@@ -41,6 +41,9 @@ backend/.venv/
 *.pyc
 .pytest_cache/
 
+# audit scratch (screenshots, downloaded scripts, throwaway envs)
+docs/audit/scratch/
+
 # research artifacts are large / machine-generated
 docs/research/**/raw/
 docs/research/**/screens/
