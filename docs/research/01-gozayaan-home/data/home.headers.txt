@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Tue, 29 Dec 2026 14:16:01 GMT
+content-type: text/html; charset=utf-8
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: accelerometer=(), camera=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+content-security-policy: default-src *  data: blob: filesystem: about: ws: wss: 'unsafe-inline' 'unsafe-eval' ; script-src * data: blob: 'unsafe-inline' 'unsafe-eval'; connect-src * data: blob: 'unsafe-inline'; img-src * data: blob: 'unsafe-inline'; frame-src *; style-src * data: blob: 'unsafe-inline'; font-src * data: blob: 'unsafe-inline'; frame-ancestors 'self'
+cache-control: max-age=0 s-maxage=0
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CpjXzPvP2DdqBNX%2BEIejvqk7k2jnSzJpM5vxhk7uAPrVTOxcHbGl5lFppOMSEWrsxwoSxXOdn5iqgAeRMjM1fP4FFqdt4nZslLZ%2FQLDsH%2B2d5qwyifEH4TbbCjl4a8Y%3D"}]}
+vary: Accept-Encoding
+x-kong-upstream-latency: 3
+x-kong-proxy-latency: 0
+via: kong/3.6.1
+x-kong-request-id: 7de4c46eea283f1a27b47d002c736756
+cf-cache-status: DYNAMIC
+server: cloudflare
+cf-ray: a7196b900e007871-DAC
+alt-svc: h3=":443"; ma=86400
+

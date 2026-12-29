@@ -1,0 +1,93 @@
+{
+ "captured": "2026-12-29",
+ "background": "#00026E",
+ "columns": [
+  {
+   "heading": "Discover",
+   "links": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Terms",
+     "href": "/terms"
+    },
+    {
+     "label": "Talent & Culture",
+     "href": "/talent"
+    },
+    {
+     "label": "About Us",
+     "href": "/about-us"
+    },
+    {
+     "label": "Refund Policy",
+     "href": "/refund-policy"
+    },
+    {
+     "label": "EMI Policy",
+     "href": "/emi-policy"
+    },
+    {
+     "label": "Privacy Policy",
+     "href": "/privacy-policy"
+    },
+    {
+     "label": "Corporate Solutions",
+     "href": "/corporatesolutions"
+    }
+   ]
+  },
+  {
+   "heading": "Payment Methods",
+   "count": 11,
+   "methods": [
+    "visa",
+    "amex",
+    "mastercard",
+    "unionpay",
+    "diners",
+    "dbbl",
+    "takapay",
+    "bkash",
+    "nagad",
+    "upay",
+    "tap"
+   ],
+   "note": "rendered as icon font classes payment-icon icon-payment-{name}"
+  },
+  {
+   "heading": "Need Help ?",
+   "text": "We're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the support you need.",
+   "subheading": "Experience Center",
+   "link": {
+    "label": "Locate a GoZayaan Experience Center near you",
+    "href": "/experience-centers"
+   }
+  },
+  {
+   "heading": "Contact",
+   "email": "info@gozayaan.com",
+   "phone": "+88 09678 332211",
+   "social": [
+    {
+     "network": "Facebook",
+     "url": "https://www.facebook.com/GoZayaanBD"
+    },
+    {
+     "network": "YouTube",
+     "url": "https://www.youtube.com/channel/UCPcc3SEA1Ig3QMqNaW91-Ng"
+    },
+    {
+     "network": "Instagram",
+     "url": "https://www.instagram.com/gozayaan/"
+    }
+   ]
+  }
+ ],
+ "copyright": "© Copyright GoZayaan Ltd.",
+ "trust_license_info_on_home": null,
+ "trust_notes": "No IATA / ATAB / TOAB / licence numbers or trust badges found in homepage DOM text. Only payment icons, contact info, Experience Center locator and copyright. Terms/Privacy/Refund/EMI policy links in footer.",
+ "footer_link_count_total": 12
+}

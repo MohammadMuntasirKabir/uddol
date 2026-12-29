@@ -1,0 +1,295 @@
+{
+  "summary": {
+    "url": "https://takeoffbd.com/flights?type=2&departure_id=DAC&arrival_id=CXB&outbound_date=2027-01-20&return_date=&adults=1&travel_class=1&fare_type=1",
+    "scrollH": 3388,
+    "cards": 10,
+    "buttons": [
+      {
+        "t": "Sign In",
+        "id": "home-signin-button",
+        "aria": null
+      },
+      {
+        "t": "Sign Up",
+        "id": "home-signup-button",
+        "aria": null
+      },
+      {
+        "t": "Departure 20 Jan, 2027 Wednesday",
+        "id": "departure-date-input-form-1",
+        "aria": null
+      },
+      {
+        "t": "Return Bigger savings on return flight",
+        "id": "flight-return-date-selector",
+        "aria": null
+      },
+      {
+        "t": "Modify Search",
+        "id": "search-flight-button",
+        "aria": null
+      },
+      {
+        "t": "",
+        "id": "prev-button",
+        "aria": null
+      },
+      {
+        "t": "",
+        "id": "next-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "View Details",
+        "id": "show-hide-button",
+        "aria": null
+      },
+      {
+        "t": "View Prices",
+        "id": "select-button",
+        "aria": null
+      },
+      {
+        "t": "Select",
+        "id": "select-button",
+        "aria": null
+      }
+    ],
+    "inputs": [
+      {
+        "type": "text",
+        "ph": "Airport/City",
+        "testid": "$departure-airport-input-form-1",
+        "val": "DAC"
+      },
+      {
+        "type": "text",
+        "ph": "Airport/City",
+        "testid": "$destination-airport-input-form-1",
+        "val": "CXB"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "min-h-[100vh] bg-brand-13 pb-16",
+        "h": 3308,
+        "text": "One Way Round Trip Multi City From Dhaka DAC , Hazrat Shahjalal International Airport To Cox's Bazar"
+      }
+    ],
+    "textLen": 3020
+  },
+  "fullText": "Flight\nPromotions\nBusiness Class\n\nSign In\n\nSign Up\n\nOne Way\nRound Trip\nMulti City\n\nFrom\n\nDhaka\n\nDAC\n\n, Hazrat Shahjalal International Airport\n\nTo\n\nCox's Bazar\n\nCXB\n\n, Cox's Bazar Airport\n\nDeparture\n\n20 Jan, 2027\n\nWednesday\n\nReturn\n\nBigger savings on\nreturn flight\n\nTraveller, Class\n\n1 Traveller\n\nEconomy\n\nModify\nSearch\nRegular Fare\nStudent Fare\n\nTime Remaining\n\n29:46\n\nDeparture\n\n20 Jan, Wednesday\n\nPrice Range\n\n৳ 4,527\n\n৳ 5,349\n\nStops\n\nNon-stop\n\nAirlines\n\nUS Bangla Airlines\n\n৳ 4,527\n\nAir Astra\n\n৳ 4,849\n\nFlight Schedules\n\nDeparture\n\nArrival\n\nDeparture Dhaka: Anytime\n\nEarly Morning\n\n00:00-05:59\n\nMorning\n\n06:00-11:59\n\nAfternoon\n\n12:00-17:59\n\nEvening\n\n18:00-23:59\n\nBaggage Policy\n\n20 KG\n\nRefundability\n\nPartially Refundable\n\nLayover Time\n\n0 hrs\n\n15+ hrs\n\nAircraft\n\nATR 72\n\nATR 72 - 600\n\nBoeing 737-800\n\nShowing 20 Flights & 2 Airlines\n\nCheapest\n\n৳ 4,527\n\nFastest\n\n55m\n\nEarliest\n\n07:10\n\nMore Sorts\n\nEarly Departure\n\nLate Departure\n\nEarly Arrival\n\nLate Arrival\n\nBS (10)\n\nBDT 4,527\n\n2A (10)\n\nBDT 4,849\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n10:25\n\nDAC\n\n55m\n\nNon-stop\n\n20 Jan, Wednesday\n\n11:20\n\nCXB\n\nRecommended\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n07:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:15\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n07:50\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:55\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n08:50\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n09:55\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n14:00\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n15:05\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n15:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n16:15\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n16:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n17:15\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n18:30\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n19:35\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n19:20\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n20:25\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n5 seat(s) left\n\nAir Astra\n\n20 Jan, Wednesday\n\n07:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:15\n\nCXB\n\nView Details\n\nBDT 4,849\n\nView Prices\n\nSelect",
+  "details": {
+    "text": "Partially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n10:25\n\nDAC\n\n55m\n\nNon-stop\n\n20 Jan, Wednesday\n\n11:20\n\nCXB\n\nFlight Details\n\nBaggage\n\nPolicy\n\nDAC - CXB (Depart)\n\n10:25\n\n20 Jan, Wednesday\n\nDeparture, Dhaka\n\nDAC - Hazrat Shahjalal International Airport, Bangladesh (TD)\n\nEconomy (Q)\n\nBS 147\n\nUS Bangla Airlines\n\nBoeing 737-800\n\n11:20\n\n20 Jan, Wednesday\n\nArrival, Cox's Bazar\n\nCXB - Cox's Bazar Airport, Bangladesh\n\nRecommended\n\nHide Details\nAdult X 1\nBase Fare\nBDT 3,224 x 1\n\n\nBDT 3,224\nTax\nBDT 1,625 x 1\n\n\nBDT 1,625\nAir Fare\nBDT 4,849\nCoupon\n- BDT 322\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect",
+    "html": "<div class=\"grid w-full grid-cols-7 overflow-hidden rounded-3xl bg-brand-3 p-3\"><div class=\"relative col-span-full flex h-full flex-col md:col-span-5 md:pr-3\"><span class=\"absolute -left-[21px] bottom-10 h-5 w-5 rounded-full bg-brand-10 md:-right-2.5 md:-top-5 md:left-auto\"></span><span class=\"absolute -right-[21px] bottom-10 h-5 w-5 rounded-full bg-brand-10 md:-bottom-5 md:-right-2.5\"></span><div class=\"flex h-fit flex-wrap justify-between gap-2 text-xs\"><div class=\"flex h-fit flex-wrap gap-2\"><div class=\"flex items-center gap-2 rounded-full bg-brand-tint px-2 py-1 font-medium text-brand-1\"><div class=\"relative h-4 w-4\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fcurrency.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div><p class=\"bg-brand-gradient bg-clip-text text-transparent\">Partially Refundable</p><div class=\"flex items-center justify-center\"><div aria-hidden=\"true\" class=\"flex h-full items-center justify-center\" style=\"border-radius: 50%; background-color: rgb(4, 100, 190); width: 8px; height: 8px;\"></div></div></div></div><div class=\"text-brand-gradient flex items-center gap-2 rounded-full border border-brand-20 bg-brand-tint bg-brand-gradient bg-clip-text px-2 py-0.5 font-medium text-transparent\"><div class=\"relative h-[14px] w-3\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fseat.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div><p>9 seat(s) left</p></div></div><div class=\"h-fit\"><div class=\"grid h-fit w-full grid-cols-3 gap-3 py-4 lg:grid-cols-11 lg:gap-0 xl:h-fit  \"><div class=\"col-span-3 flex items-center justify-start lg:col-span-3\"><div class=\"flex h-full flex-col gap-1 md:pt-5 lg:pt-0\"><div class=\"relative my-auto flex h-fit w-8 lg:w-14\"><div class=\"absolute flex justify-center  pl-1.5 -top-3 left-0 md:-top-7 z-20 \"><div class=\"flex items-center justify-center h-8 w-8 rounded-full p-2 lg:h-14 lg:w-14 lg:p-0 bg-brand-9 \"><img alt=\"default-image\" loading=\"lazy\" width=\"28\" height=\"28\" decoding=\"async\" data-nimg=\"1\" class=\"\" src=\"https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAirlineLogosV2%2FBS.svg&amp;w=64&amp;q=75\" style=\"color: transparent;\"></div></div></div></div><div class=\"flex h-full w-full flex-col items-start justify-center pl-4\"><p class=\"w-full text-sm font-medium text-brand-8\">US Bangla Airlines</p></div></div><div class=\"col-span-1 flex w-full flex-col items-center justify-center gap-0 text-start md:truncate lg:col-span-2\"><p class=\"hidden w-full truncate text-xs font-medium text-brand-7 lg:block\">20 Jan, Wednesday </p><p class=\"w-full text-center text-lg font-semibold lowercase text-brand-8 lg:text-start\">10:25</p><p class=\"w-full text-center text-brand-7 md:truncate lg:text-start font-medium\">DAC</p></div><div class=\" col-span-1 w-full text-xs lg:col-span-4\"><div class=\" flex h-fit flex-col items-center justify-center\"><p class=\"text-base font-medium text-brand-8\"> 55m </p><div class=\"relative h-3 w-full lg:h-8\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Flayover-non-stop.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div><div class=\"flex w-full items-center justify-center gap-1 truncate text-brand-7 font-medium\"><p>Non-stop</p></div></div></div><div class=\"relative col-span-1 flex w-full flex-col items-center justify-center text-center lg:col-span-2 lg:text-end\"><p class=\"hidden w-full truncate text-xs font-medium text-brand-7 lg:block\">20 Jan, Wednesday </p><p class=\" w-full text-lg font-semibold lowercase text-brand-8\">11:20 </p><p class=\"w-full text-brand-7 md:truncate font-medium\">CXB</p></div></div></div><div class=\" border-t border-solid border-brand-10 py-3\"><div class=\"h-full w-full\" data-testid=\"flight-details-section\"><div class=\"flex bg-brand-3\"><p aria-hidden=\"true\" class=\"flex-1 cursor-pointer rounded-t-lg border-b py-3 text-center text-sm  border-brand-1 bg-brand-tint text-brand-2\" data-testid=\"flight-details-tab-Flight Details\">Flight Details</p><p aria-hidden=\"true\" class=\"flex-1 cursor-pointer rounded-t-lg border-b py-3 text-center text-sm   border-brand-6 text-brand-7\" data-testid=\"flight-details-tab-Baggage\">Baggage</p><p aria-hidden=\"true\" class=\"flex-1 cursor-pointer rounded-t-lg border-b py-3 text-center text-sm   border-brand-6 text-brand-7\" data-testid=\"flight-details-tab-Policy\">Policy</p></div><div class=\"h-full w-full\" data-testid=\"flightdetails-section\"><div><div class=\"w-full overflow-x-auto\"><div class=\"flex w-max gap-4 py-4\"><div aria-hidden=\"true\" class=\"flex cursor-pointer items-center gap-2 text-lg font-semibold bg-brand-gradient bg-clip-text text-transparent\"><div><div class=\"relative h-[18px] w-[18px]  \"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fradio-active.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div></div><div>DAC - CXB (Depart)</div></div></div></div><div class=\"flex w-full flex-col gap-y-3\"><div class=\"grid w-full grid-cols-8 gap-y-3\"><div class=\" col-span-2 rounded-l-lg bg-brand-9 font-medium\"><div class=\"flex h-full w-full items-center py-3\"><div class=\"text-right w-full\"><p class=\"font-medium text-brand-8 \">10:25</p><p class=\"text-xs text-brand-7\">20 Jan, Wednesday</p></div></div></div><div class=\"col-span-1 flex items-center justify-center bg-brand-9\"><div class=\"relative h-[18px] w-[18px]\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Flocation.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div></div><div class=\" col-span-5 rounded-r-lg bg-brand-9 font-medium\"><div class=\"flex h-full w-full items-center py-3\"><div class=\"text-left w-full\"><p class=\"font-medium text-brand-8 \">Departure, Dhaka</p><p class=\"text-xs text-brand-7\">DAC - Hazrat Shahjalal International Airport, Bangladesh (TD)</p></div></div></div><div class=\"col-span-2 \"><div class=\"flex h-full w-full items-center py-3\"><div class=\"text-right w-full\"><p class=\"font-medium bg-brand-gradient bg-clip-text text-transparent \">Economy (Q)</p><p class=\"text-xs text-brand-7\">BS 147</p></div></div></div><div class=\"relative col-span-1 flex items-center justify-center\"><span class=\"absolute h-[90px] w-[1px] bg-brand-5\"></span><div class=\"flex items-center justify-center z-10 h-6 w-6 rounded-full bg-brand-9 shadow-[0_4px_8px_-2px_rgba(16,24,40,0.20)]\"><img alt=\"default-image\" loading=\"lazy\" width=\"15\" height=\"15\" decoding=\"async\" data-nimg=\"1\" class=\" \" src=\"/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAirlineLogosV2%2FBS.svg&amp;w=32&amp;q=75\" style=\"color: transparent;\"></div></div><div class=\"col-span-5 \"><div class=\"flex h-full w-full items-center py-3\"><div class=\"text-left w-full\"><p class=\"font-medium text-brand-8 \">US Bangla Airlines</p><p class=\"text-xs text-brand-7\">Boeing 737-800</p></div></div></div><div class=\"col-span-2 rounded-l-lg bg-brand-9\"><div class=\"flex h-full w-full items-center py-3\"><div class=\"text-right w-full\"><p class=\"font-medium text-brand-8 \">11:20</p><p class=\"text-xs text-brand-7\">20 Jan, Wednesday</p></div></div></div><div class=\"col-span-1 flex items-center justify-center bg-brand-9\"><div class=\"relative h-[18px] w-[18px]  \"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Flocation.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div></div><div class=\"col-span-5 rounded-r-lg bg-brand-9\"><div class=\"flex h-full w-full items-center py-3\"><div class=\"text-left w-full\"><p class=\"font-medium text-brand-8 \">Arrival, Cox's Bazar</p><p class=\"text-xs text-brand-7\">CXB - Cox's Bazar Airport, Bangladesh </p></div></div></div></div></div></div></div></div></div><div class=\"relative flex h-full w-full items-end\"><div class=\"flex h-fit w-full items-center justify-center border-t border-dashed border-brand-10 pt-3 md:border-solid\"><div class=\"absolute bottom-3 left-0 md:bottom-0\"><div class=\"flex h-fit items-center gap-2 rounded-full bg-neutral-tint px-2 py-1 text-xxs font-medium text-neutral md:text-xs\"><div class=\"relative h-3 w-3 md:h-4 md:w-4\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Flike.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div><p>Recommended</p></div></div><button class=\"flex items-center gap-2 bg-brand-gradient bg-clip-text pb-3 text-sm font-semibold text-transparent md:pb-0\" data-testid=\"show-hide-button\">Hide Details<div class=\"relative h-[10px] w-[10px] transition-all duration-300 -rotate-90\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fnext-color.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div></button></div></div></div><div class=\"col-span-full flex flex-col justify-between border-dashed border-brand-5 md:col-span-2 md:border-l\" data-testid=\"price-section\"><div class=\"space-y-3 pb-20 pl-3 text-sm\"><div class=\"space-y-4 rounded-lg bg-brand-9 p-2\"><div class=\"grid grid-cols-2 gap-2 border-b border-brand-5 pb-4 font-medium last:border-none last:pb-0 false\"><div class=\" col-span-2 text-brand-8\">Adult X 1</div><div><div class=\"col-span-1 text-xs text-brand-8\">Base Fare</div><div class=\"col-span-1 text-xs text-brand-7\">BDT 3,224 x 1</div></div><div><br><div class=\"col-span-1 text-end text-brand-8\">BDT 3,224</div></div><div><div class=\"col-span-1 font-medium text-xs text-brand-8\">Tax</div><div class=\"col-span-1 font-medium text-xs text-brand-7\">BDT 1,625 x 1</div></div><div><br><div class=\"col-span-1 text-end text-brand-8\">BDT 1,625</div></div></div></div><div class=\"grid grid-cols-2 gap-2 rounded-lg bg-brand-9 p-3 font-medium\"><div class=\"col-span-1 text-brand-8\">Air Fare</div><div class=\"col-span-1 text-end text-brand-8\">BDT 4,849</div></div><div class=\"grid grid-cols-2 gap-2 rounded-lg bg-brand-9 p-3 font-medium\"><div class=\"col-span-1 text-brand-11\">Coupon</div><div class=\"col-span-1 text-end text-brand-11\">- BDT 322</div></div></div><div class=\"flex h-full flex-wrap justify-between gap-2 pb-3 md:flex-col md:flex-nowrap md:gap-0 md:pb-0 md:pl-3 max-h-[150px]\"><div class=\"self-start flex h-fit w-fit items-center gap-2 rounded-full bg-brand-12 px-2 py-1 text-xxs font-medium text-brand-1 md:text-sm\"><div class=\"relative h-3 w-3 md:h-4 md:w-4\"><img alt=\"image\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"h-full object-contain\" src=\"/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fcoupon.svg&amp;w=1536&amp;q=75\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;\"></div><p class=\"bg-brand-gradient bg-clip-text text-transparent\">TOTINTBS</p></div><div class=\"flex h-full w-full flex-col justify-between\"><div class=\" flex items-center justify-between gap-2 px-1 text-start md:flex-col md:items-start md:justify-start md:gap-0 md:px-0 md:pb-3\"><div class=\"bg-brand-gradient bg-clip-text font-semibold text-transparent md:text-2xl self-start\"><p><span class=\"text-xs font-medium text-brand-20 md:text-sm\">BDT </span>4,527</p></div><div class=\"text-xs font-medium text-brand-8 line-through md:text-sm  self-start\"><p>BDT 4,849</p></div></div><div clas"
+  },
+  "viewPrices": {
+    "dialog": null,
+    "textAround": "Flight\nPromotions\nBusiness Class\n\nSign In\n\nSign Up\n\nOne Way\nRound Trip\nMulti City\n\nFrom\n\nDhaka\n\nDAC\n\n, Hazrat Shahjalal International Airport\n\nTo\n\nCox's Bazar\n\nCXB\n\n, Cox's Bazar Airport\n\nDeparture\n\n20 Jan, 2027\n\nWednesday\n\nReturn\n\nBigger savings on\nreturn flight\n\nTraveller, Class\n\n1 Traveller\n\nEconomy\n\nModify\nSearch\nRegular Fare\nStudent Fare\n\nTime Remaining\n\n29:42\n\nDeparture\n\n20 Jan, Wednesday\n\nPrice Range\n\n৳ 4,527\n\n৳ 5,349\n\nStops\n\nNon-stop\n\nAirlines\n\nUS Bangla Airlines\n\n৳ 4,527\n\nAir Astra\n\n৳ 4,849\n\nFlight Schedules\n\nDeparture\n\nArrival\n\nDeparture Dhaka: Anytime\n\nEarly Morning\n\n00:00-05:59\n\nMorning\n\n06:00-11:59\n\nAfternoon\n\n12:00-17:59\n\nEvening\n\n18:00-23:59\n\nBaggage Policy\n\n20 KG\n\nRefundability\n\nPartially Refundable\n\nLayover Time\n\n0 hrs\n\n15+ hrs\n\nAircraft\n\nATR 72\n\nATR 72 - 600\n\nBoeing 737-800\n\nShowing 20 Flights & 2 Airlines\n\nCheapest\n\n৳ 4,527\n\nFastest\n\n55m\n\nEarliest\n\n07:10\n\nMore Sorts\n\nEarly Departure\n\nLate Departure\n\nEarly Arrival\n\nLate Arrival\n\nBS (10)\n\nBDT 4,527\n\n2A (10)\n\nBDT 4,849\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n10:25\n\nDAC\n\n55m\n\nNon-stop\n\n20 Jan, Wednesday\n\n11:20\n\nCXB\n\nRecommended\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nMore fare options available for your trip.\n\nDhaka\n\nCox's Bazar\n\nUS Bangla Airlines\n\nWed, 20 Jan 27\nDeparture at 10:25 - Arrival at 11:20\n\nEconomy Lite\n\nfare offered by airline\n\nBaggage\n\n7.0 KG Cabin Baggage /Adult\n\n20 KG Check-In Baggage /Adult\n\nMeals & More\n\nRefund Allowed with Fee\n\nReissue Allowed with Fee\n\nGet complementary meal\n\nCabin Non-Smoking\nMiles 0% Sky Star Miles Accural\n\nBDT4,849\n\nSelected\n\nEconomy Saver\n\nfare offered by airline\n\nBaggage\n\n7.0 KG Cabin Baggage /Adult\n\n20 KG Check-In Baggage /Adult\n\nMeals & More\n\nRefund Allowed with Fee\n\nReissue Allowed with Fee\n\nGet complementary meal\n\nCabin Non-Smoking\nMiles 50% Sky Star Miles Accural\n\nBDT6,349\n\nSelect\n\nEconomy Value\n\nfare offered by airline\n\nBaggage\n\n7.0 KG Cabin Baggage /Adult\n\n20 KG Check-In Baggage /Adult\n\nMeals & More\n\nRefund Allowed with Fee\n\nReissue Allowed with Fee\n\nGet complementary meal\n\nCabin Non-Smoking\nMiles 75% Sky Star Miles Accural\n\nBDT9,000\n\nSelect\n\nEconomy Flex\n\nfare offered by airline\n\nBaggage\n\n7.0 KG Cabin Baggage /Adult\n\n20 KG Check-In Baggage /Adult\n\nMeals & More\n\nRefund Allowed with Fee\n\nReissue Allowed with Fee\n\nGet complementary meal\n\nCabin Non-Smoking\nMiles 100% Sky Star Miles Accural\n\nBDT12,050\n\nSelect\n\nOne Way\n\nEconomy Lite\n\n10:25 - 11:20\n\nBDT4,849\nSubtotal\nBDT4,527\nBDT4,849",
+    "card0": "Partially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n10:25\n\nDAC\n\n55m\n\nNon-stop\n\n20 Jan, Wednesday\n\n11:20\n\nCXB\n\nRecommended\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect"
+  },
+  "moreSorts": "Flight\nPromotions\nBusiness Class\n\nSign In\n\nSign Up\n\nOne Way\nRound Trip\nMulti City\n\nFrom\n\nDhaka\n\nDAC\n\n, Hazrat Shahjalal International Airport\n\nTo\n\nCox's Bazar\n\nCXB\n\n, Cox's Bazar Airport\n\nDeparture\n\n20 Jan, 2027\n\nWednesday\n\nReturn\n\nBigger savings on\nreturn flight\n\nTraveller, Class\n\n1 Traveller\n\nEconomy\n\nModify\nSearch\nRegular Fare\nStudent Fare\n\nTime Remaining\n\n29:41\n\nDeparture\n\n20 Jan, Wednesday\n\nPrice Range\n\n৳ 4,527\n\n৳ 5,349\n\nStops\n\nNon-stop\n\nAirlines\n\nUS Bangla Airlines\n\n৳ 4,527\n\nAir Astra\n\n৳ 4,849\n\nFlight Schedules\n\nDeparture\n\nArrival\n\nDeparture Dhaka: Anytime\n\nEarly Morning\n\n00:00-05:59\n\nMorning\n\n06:00-11:59\n\nAfternoon\n\n12:00-17:59\n\nEvening\n\n18:00-23:59\n\nBaggage Policy\n\n20 KG\n\nRefundability\n\nPartially Refundable\n\nLayover Time\n\n0 hrs\n\n15+ hrs\n\nAircraft\n\nATR 72\n\nATR 72 - 600\n\nBoeing 737-800\n\nShowing 20 Flights & 2 Airlines\n\nCheapest\n\n৳ 4,527\n\nFastest\n\n55m\n\nEarliest\n\n07:10\n\nMore Sorts\n\nEarly Departure\n\nLate Departure\n\nEarly Arrival\n\nLate Arrival\n\nBS (10)\n\nBDT 4,527\n\n2A (10)\n\nBDT 4,849\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n10:25\n\nDAC\n\n55m\n\nNon-stop\n\n20 Jan, Wednesday\n\n11:20\n\nCXB\n\nRecommended\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n07:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:15\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n07:50\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:55\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n08:50\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n09:55\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n14:00\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n15:05\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n15:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n16:15\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n16:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n17:15\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n18:30\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n19:35\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n9 seat(s) left\n\nUS Bangla Airlines\n\n20 Jan, Wednesday\n\n19:20\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n20:25\n\nCXB\n\nView Details\n\nTOTINTBS\n\nBDT 4,527\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n5 seat(s) left\n\nAir Astra\n\n20 Jan, Wednesday\n\n07:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:15\n\nCXB\n\nView Details\n\nBDT 4,849\n\nView Prices\n\nSelect",
+  "airlineFilter": {
+    "before": 10,
+    "after": 10,
+    "url": "https://takeoffbd.com/flights?type=2&departure_id=DAC&arrival_id=CXB&outbound_date=2027-01-20&return_date=&adults=1&travel_class=1&fare_type=1",
+    "text": "Flight\nPromotions\nBusiness Class\n\nSign In\n\nSign Up\n\nOne Way\nRound Trip\nMulti City\n\nFrom\n\nDhaka\n\nDAC\n\n, Hazrat Shahjalal International Airport\n\nTo\n\nCox's Bazar\n\nCXB\n\n, Cox's Bazar Airport\n\nDeparture\n\n20 Jan, 2027\n\nWednesday\n\nReturn\n\nBigger savings on\nreturn flight\n\nTraveller, Class\n\n1 Traveller\n\nEconomy\n\nModify\nSearch\nRegular Fare\nStudent Fare\n\nTime Remaining\n\n29:39\n\nDeparture\n\n20 Jan, Wednesday\n\nPrice Range\n\n৳ 4,527\n\n৳ 5,349\n\nStops\n\nNon-stop\n\nAirlines\n\n1 selected\n\nSelect All\nReset\n\nUS Bangla Airlines\n\n৳ 4,527\n\nAir Astra\n\n৳ 4,849\n\nFlight Schedules\n\nDeparture\n\nArrival\n\nDeparture Dhaka: Anytime\n\nEarly Morning\n\n00:00-05:59\n\nMorning\n\n06:00-11:59\n\nAfternoon\n\n12:00-17:59\n\nEvening\n\n18:00-23:59\n\nBaggage Policy\n\n20 KG\n\nRefundability\n\nPartially Refundable\n\nLayover Time\n\n0 hrs\n\n15+ hrs\n\nAircraft\n\nATR 72\n\nATR 72 - 600\n\nBoeing 737-800\n\nShowing 10 Flights & 1 Airline\n\nReset 1 filter\n\nCheapest\n\n৳ 4,527\n\nFastest\n\n55m\n\nEarliest\n\n07:10\n\nMore Sorts\n\nEarly Departure\n\nLate Departure\n\nEarly Arrival\n\nLate Arrival\n\nBS (10)\n\nBDT 4,527\n\n2A (10)\n\nBDT 4,849\n\nPartially Refundable\n\n5 seat(s) left\n\nAir Astra\n\n20 Jan, Wednesday\n\n07:10\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n08:15\n\nCXB\n\nView Details\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n5 seat(s) left\n\nAir Astra\n\n20 Jan, Wednesday\n\n08:00\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, Wednesday\n\n09:05\n\nCXB\n\nView Details\n\nBDT 4,849\n\nView Prices\n\nSelect\n\nPartially Refundable\n\n5 seat(s) left\n\nAir Astra\n\n20 Jan, Wednesday\n\n10:30\n\nDAC\n\n1h 5m\n\nNon-stop\n\n20 Jan, W",
+    "net": [
+      {
+        "u": "https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+        "post": "{\"tripTypeId\":1,\"routes\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"departureDate\":\"2027-01-20\"}],\"adults\":1,\"childs\":0,\"infants\":0,\"cabinClass\":1,\"preferredCarriers\":[],\"prohibitedCarriers\":[],\"childrenAges\":[],\"promoCode\":\"\",\"fareType\":1,\"isComboFare\":false}"
+      },
+      {
+        "u": "https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+        "post": "{\"tripTypeId\":1,\"routes\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"departureDate\":\"2027-01-20\"}],\"adults\":1,\"childs\":0,\"infants\":0,\"cabinClass\":1,\"preferredCarriers\":[],\"prohibitedCarriers\":[],\"childrenAges\":[],\"promoCode\":\"\",\"fareType\":1,\"isComboFare\":false}"
+      },
+      {
+        "u": "https://b2c-api.takeoffbd.com/flight/api/v1/BrandedFare",
+        "post": "{\"itemCodeRef\":\"VVQyNjEyQVgyOTA4TUgzNzA4MTd8U1hScGJsOHhOU00zTldaalpEYzVZeTFsWkRBNExUUmxOV0V0T1dZeE1TMWhZVGxtTVdRMFlqZzVNVEI4TVh3eEl6QWpNQ013fDF8NjM5MzQxNzM0MjgyNDgzODg1JHZV\",\"uniqueTransID\":\"UT2612AX2908MH370817\",\"segmentCodeRefs\":[\"SXRpbl8xNXxRRE9NT3wtMTQ4Njc4Ng==\"]}"
+      }
+    ]
+  },
+  "netSummary": [
+    {
+      "m": "POST",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+      "post": "{\"tripTypeId\":1,\"routes\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"departureDate\":\"2027-01-20\"}],\"adults\":1,\"childs\":0,\"infants\":0,\"cabinClass\":1,\"preferredCarriers\":[],\"prohibitedCarriers\":[],\"childrenAges\":[],\"promoCode\":\"\",\"fareType\":1,\"isComboFare\":false}"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+      "post": ""
+    },
+    {
+      "m": "POST",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+      "post": "{\"tripTypeId\":1,\"routes\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"departureDate\":\"2027-01-20\"}],\"adults\":1,\"childs\":0,\"infants\":0,\"cabinClass\":1,\"preferredCarriers\":[],\"prohibitedCarriers\":[],\"childrenAges\":[],\"promoCode\":\"\",\"fareType\":1,\"isComboFare\":false}"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/SetUrlData?data=undefined&uid=undefined&searchDate=2026-12-29T20:37:09.934",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetUrlData?key=B2C_Url_3aa7cb93-293f-41da-9c33-33822b83f2ce",
+      "post": ""
+    },
+    {
+      "m": "POST",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/BrandedFare",
+      "post": "{\"itemCodeRef\":\"VVQyNjEyQVgyOTA4TUgzNzA4MTd8U1hScGJsOHhOU00zTldaalpEYzVZeTFsWkRBNExUUmxOV0V0T1dZeE1TMWhZVGxtTVdRMFlqZzVNVEI4TVh3eEl6QWpNQ013fDF8NjM5MzQxNzM0MjgyNDgzODg1JHZV\",\"uniqueTransID\":\"UT2612AX2908MH370817\",\"segmentCodeRefs\":[\"SXRpbl8xNXxRRE9NT3wtMTQ4Njc4Ng==\"]}"
+    }
+  ]
+}

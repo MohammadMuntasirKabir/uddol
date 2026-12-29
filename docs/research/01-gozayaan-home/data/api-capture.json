@@ -1,0 +1,143 @@
+{
+ "logs": [
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/flight/services/?limit=50",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/brand_banners/?region=BD&platform_type=GZ_WEB",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/gozayaan_campaign/users_sales_ad/?region=BD&platform_type=GZ_WEB",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/gozayaan_campaign/user_featured_ad/?region=BD&platform_type=GZ_WEB",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://production.gozayaan.com/api/flight/trip-wise-min-fare/",
+   "postData": "{\"from_date\":\"2027-01-01\",\"currency\":\"BDT\",\"region\":\"BD\",\"platform_type\":\"GZ_WEB\",\"trip_typ\":\"One Way\",\"adult\":1,\"child\":0,\"child_age\":[],\"trips\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"preferred_time\":\"2027-01-03\"}],\"data_type\":\"CALENDAR_VIEW\"}",
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*",
+    "content-type": "application/json"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://search.gozayaan.com/airport/suggestion/v1/?region=BD",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://gozayaan.com/api/date/",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class",
+    "accept": "application/json, text/plain, */*"
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://production.gozayaan.com/api/flight/v4.0/search/",
+   "postData": "{\"adult\":1,\"child\":0,\"child_age\":[],\"infant\":0,\"cabin_class\":\"Economy\",\"trips\":[{\"origin\":\"DAC\",\"origin_type\":\"airport\",\"destination\":\"CXB\",\"destination_type\":\"airport\",\"preferred_time\":\"2027-01-03\"}],\"currency\":\"BDT\",\"region\":\"BD\",\"segment_id\":\"66115c4b-f26a-46a9-a555-3bfbfee7804e\",\"platform_type\":\"GZ_WEB\",\"trip_type\":\"One Way\"}",
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "x-kong-segment-id": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZHVsdCI6MSwiY2hpbGQiOjAsImNoaWxkX2FnZSI",
+    "accept": "application/json, text/plain, */*",
+    "content-type": "application/json"
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+   "postData": "{\"search_id\":\"4062899263372265210\",\"leg_type\":\"L1\"}",
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*",
+    "content-type": "application/json"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/get_flight_campaigns/?search_id=4062899263372265210",
+   "postData": null,
+   "headers": {
+    "referer": "https://gozayaan.com/",
+    "accept": "application/json, text/plain, */*"
+   }
+  }
+ ],
+ "responses": [
+  {
+   "url": "https://production.gozayaan.com/api/flight/trip-wise-min-fare/",
+   "status": 200,
+   "body": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"1\":[{\"date\":\"2027-01-01\",\"total_fare_amount\":4849},{\"date\":\"2027-01-02\",\"total_fare_amount\":4849},{\"date\":\"2027-01-03\",\"total_fare_amount\":4849},{\"date\":\"2027-01-04\",\"total_fare_amount\":4849},{\"date\":\"2027-01-05\",\"total_fare_amount\":4849},{\"date\":\"2027-01-06\",\"total_fare_amount\":4849},{\"date\":\"2027-01-07\",\"total_fare_amount\":4849},{\"date\":\"2027-01-08\",\"total_fare_amount\":4849},{\"date\":\"2027-01-09\",\"total_fare_amount\":4849},{\"date\":\"2027-01-10\",\"total_fare_amount\":4849},{\"date\":\"2027-01-11\",\"total_fare_amount\":4849},{\"date\":\"2027-01-12\",\"total_fare_amount\":4849},{\"date\":\"2027-01-13\",\"total_fare_amount\":4849},{\"date\":\"2027-01-14\",\"total_fare_amount\":4849},{\"date\":\"2027-01-15\",\"total_fare_amount\":4849},{\"date\":\"2027-01-16\",\"total_fare_amount\":4849},{\"date\":\"2027-01-17\",\"total_fare_amount\":4849},{\"date\":\"2027-01-18\",\"total_fare_amount\":4849},{\"date\":\"2027-01-19\",\"total_fare_amount\":4849},{\"date\":\"2027-01-20\",\"total_fare_amount\":4849},{\"date\":\"2027-01-21\",\"total_fare_amount\":4849},{\"date\":\"2027-01-22\",\"total_fare_amount\":4849},{\"date\":\"2027-01-23\",\"total_fare_amount\":4849},{\"date\":\"2027-01-24\",\"total_fare_amount\":4849},{\"date\":\"2027-01-25\",\"total_fare_amount\":4849},{\"date\":\"2027-01-26\",\"total_fare_amount\":4849},{\"date\":\"2027-01-27\",\"total_fare_amount\":4849},{\"date\":\"2027-01-28\",\"total_fare_amount\":4849},{\"date\":\"2027-01-29\",\"total_fare_amount\":4849},{\"date\":\"2027-01-30\",\"total_fare_amount\":4849},{\"date\":\"2027-01-31\",\"total_fare_amou"
+  },
+  {
+   "url": "https://search.gozayaan.com/airport/suggestion/v1/?region=BD",
+   "status": 200,
+   "body": "{\"error\":{\"code\":null,\"message\":null},\"result\":[{\"city\":\"Dhaka\",\"country\":\"Bangladesh\",\"country_code\":\"BD\",\"iata_code\":\"DAC\",\"index\":1,\"is_selectable\":true,\"name\":\"Hazrat Shahjalal International Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"Cox's Bazar\",\"country\":\"Bangladesh\",\"country_code\":\"BD\",\"iata_code\":\"CXB\",\"index\":2,\"is_selectable\":true,\"name\":\"Cox's Bazar Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"Jessore\",\"country\":\"Bangladesh\",\"country_code\":\"BD\",\"iata_code\":\"JSR\",\"index\":3,\"is_selectable\":true,\"name\":\"Jessore Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"Chittagong\",\"country\":\"Bangladesh\",\"country_code\":\"BD\",\"iata_code\":\"CGP\",\"index\":4,\"is_selectable\":true,\"name\":\"Shah Amanat International Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"Saidpur\",\"country\":\"Bangladesh\",\"country_code\":\"BD\",\"iata_code\":\"SPD\",\"index\":5,\"is_selectable\":true,\"name\":\"Saidpur Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"Sylhet Osmani\",\"country\":\"Bangladesh\",\"country_code\":\"BD\",\"iata_code\":\"ZYL\",\"index\":6,\"is_selectable\":true,\"name\":\"Osmany International Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"London\",\"country\":\"United Kingdom\",\"country_code\":\"GB\",\"iata_code\":\"LHR\",\"index\":7,\"is_selectable\":true,\"name\":\"London Heathrow Airport\",\"node_count\":0,\"nodes\":[],\"type\":\"airport\"},{\"city\":\"New York\",\"country\":\"United States\",\"country_code\":\"US\",\"iata_code\":\"JFK\",\"index\":8,\"is_selectable\":true,\"name"
+  },
+  {
+   "url": "https://gozayaan.com/api/date/",
+   "status": 200,
+   "body": "{\"date\":1798555371,\"status\":true}"
+  },
+  {
+   "url": "https://production.gozayaan.com/api/flight/v4.0/search/",
+   "status": 200,
+   "body": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"search_id\":\"4062899263372265210\",\"search_params\":{\"adult\":1,\"child\":0,\"child_age\":[],\"infant\":0,\"cabin_class\":\"Economy\",\"trips\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"preferred_time\":\"2027-01-03\",\"origin_details\":{\"city\":\"Dhaka\",\"country\":\"Bangladesh\",\"code\":\"BD\",\"name\":\"Hazrat Shahjalal International Airport\",\"iata_code\":\"DAC\",\"type\":\"airport\"},\"destination_details\":{\"city\":\"Cox's Bazar\",\"country\":\"Bangladesh\",\"code\":\"BD\",\"name\":\"Cox's Bazar Airport\",\"iata_code\":\"CXB\",\"type\":\"airport\"}}],\"platform_type\":\"GZ_WEB\",\"currency\":\"BDT\",\"region\":\"BD\",\"segment_id\":\"66115c4b-f26a-46a9-a555-3bfbfee7804e\",\"flight_type\":\"DOM\",\"trip_type\":\"One Way\"},\"message\":\"Flight search initiated\"},\"status\":true}"
+  },
+  {
+   "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+   "status": 200,
+   "body": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"fares\":[{\"id\":\"4062899268640310835\",\"hash_str\":\"2A|DAC-CXB-2027-01-03-2A-463-AT7\",\"hash\":\"851585022065455257\",\"leg_hashes\":[\"851585022065455257\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3224,\"total_fare_amount\":4849,\"expires_at\":\"2026-12-29 20:42:36\"},{\"id\":\"4062899269470783234\",\"hash_str\":\"BS|DAC-CXB-2027-01-03-BS-157-AT7\",\"hash\":\"14856387532768258689\",\"leg_hashes\":[\"14856387532768258689\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3224,\"total_fare_amount\":4849,\"expires_at\":\"2026-12-29 20:42:36\"},{\"id\":\"4062899283001607743\",\"hash_str\":\"VQ|DAC-CXB-2027-01-03-VQ-935-ATR725\",\"hash\":\"4070328469292663056\",\"leg_hashes\":[\"4070328469292663056\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3224,\"total_fare_amount\":4849,\"expires_at\":\"1-01-01 06:01:40\"},{\"id\":\"4062899269470783236\",\"hash_str\":\"BS|DAC-CXB-2027-01-03-BS-159-AT7\",\"hash\":\"10113270507215425283\",\"leg_hashes\":[\"10113270507215425283\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3224,\"total_fare_amount\":4849,\"expires_at\":\"2026-12-29 20:42:36\"},{\"id\":\"4062899268640310824\",\"hash_str\":\"2A|DAC-CXB-2027-01-03-2A-451-AT7\",\"hash\":\"4743101144796834478\",\"leg_hashes\":[\"4743101144796834478\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3724,\"total_fare_amount\":5349,\"expires_at\":\"2026-12-29 20:42:36\"},{"
+  }
+ ]
+}

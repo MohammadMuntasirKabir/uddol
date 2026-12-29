@@ -1,0 +1,131 @@
+{
+ "id": "footer",
+ "style": {
+  "background": "#FFFFFF",
+  "borderTop": "1px solid #E6F4FA",
+  "topGlow": "linear-gradient(to bottom, rgba(185,238,255,.65), transparent)",
+  "textSize": "14px"
+ },
+ "columns": [
+  {
+   "title": "(brand/licences)",
+   "items": [
+    "MoCAT Certificate No: 0000972",
+    "IATA Certificate No: 42310273",
+    "DBID License No: 476189542"
+   ],
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/takeofftravelbd/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/takeofftravelsbd/"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@takeofftravels9509"
+    }
+   ]
+  },
+  {
+   "title": "Contact Us",
+   "items": [
+    "Alam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A",
+    "Dhaka-1213, Bangladesh",
+    "support@takeoffbd.com",
+    "+88 01779999938",
+    "+88 09647778899",
+    "Office Hours : 24/7",
+    "View Map"
+   ],
+   "note": "all items link to \"/\""
+  },
+  {
+   "title": "Discover",
+   "links": [
+    {
+     "label": "Flight",
+     "href": "/flight"
+    },
+    {
+     "label": "About Us",
+     "href": "/about-us"
+    },
+    {
+     "label": "Contact Us",
+     "href": "/about-us?id=contact_us"
+    },
+    {
+     "label": "Promotions",
+     "href": "/takeoff-offers"
+    },
+    {
+     "label": "Business Class",
+     "href": "/business-class"
+    }
+   ]
+  },
+  {
+   "title": "Help & Support",
+   "links": [
+    {
+     "label": "FAQ",
+     "href": "/faq"
+    },
+    {
+     "label": "Privacy Policy",
+     "href": "/privacy-policy"
+    },
+    {
+     "label": "Refund & Cancellation",
+     "href": "/refund-policy"
+    },
+    {
+     "label": "Rescheduling Policy",
+     "href": "/rescheduling-policy"
+    },
+    {
+     "label": "EMI Policy",
+     "href": "/emi-policy"
+    },
+    {
+     "label": "Terms & Conditions",
+     "href": "/terms-conditions"
+    }
+   ]
+  }
+ ],
+ "badges": [
+  {
+   "label": "Authorized by",
+   "file": "Iata.svg"
+  },
+  {
+   "label": "Verified by",
+   "file": "dbid.svg"
+  },
+  {
+   "label": "",
+   "file": "ecab.svg"
+  },
+  {
+   "label": "Partner by",
+   "file": "saudi.svg"
+  },
+  {
+   "label": "Accredited Member",
+   "file": "atab.svg"
+  }
+ ],
+ "payments": [
+  "bkash",
+  "nagad",
+  "mastercard",
+  "dbbl",
+  "visa",
+  "atm"
+ ],
+ "copyright": "Copyright \u00a9 2025 Takeoff Travels. All rights reserved"
+}

@@ -1,0 +1,77 @@
+{
+  "source": "GET https://api.flyghuri.com/api/v1/currency/rate",
+  "count": 5,
+  "note": "Agency signup \"Currency\" select lists these; BDT auto-selected on load; currency_rate is against BDT (1.00).",
+  "items": [
+    {
+      "currency": {
+        "id": 13,
+        "code": "BHD",
+        "symbol": ".\u062f.\u0628",
+        "name": "Bahraini Dinar"
+      },
+      "country": {
+        "code": "BH",
+        "flag": "https://api.flyghuri.com/media/logo/countries/BH.svg",
+        "name": "Bahrain"
+      },
+      "currency_rate": "328.00"
+    },
+    {
+      "currency": {
+        "id": 76,
+        "code": "INR",
+        "symbol": "\u20b9",
+        "name": "Indian Rupee"
+      },
+      "country": {
+        "code": "IN",
+        "flag": "https://api.flyghuri.com/media/logo/countries/IN.svg",
+        "name": "India"
+      },
+      "currency_rate": "1.28"
+    },
+    {
+      "currency": {
+        "id": 182,
+        "code": "AED",
+        "symbol": "\u062f.\u0625",
+        "name": "UAE Dirham"
+      },
+      "country": {
+        "code": "AE",
+        "flag": "https://api.flyghuri.com/media/logo/countries/AE.svg",
+        "name": "United Arab Emirates"
+      },
+      "currency_rate": "34.30"
+    },
+    {
+      "currency": {
+        "id": 184,
+        "code": "USD",
+        "symbol": "$",
+        "name": "United States Dollar"
+      },
+      "country": {
+        "code": "US",
+        "flag": "https://api.flyghuri.com/media/logo/countries/US.svg",
+        "name": "United States"
+      },
+      "currency_rate": "123.74"
+    },
+    {
+      "currency": {
+        "id": 14,
+        "code": "BDT",
+        "symbol": "\u09f3",
+        "name": "Bangladeshi Taka"
+      },
+      "country": {
+        "code": "BD",
+        "flag": "https://api.flyghuri.com/media/logo/countries/BD.svg",
+        "name": "Bangladesh"
+      },
+      "currency_rate": "1.00"
+    }
+  ]
+}

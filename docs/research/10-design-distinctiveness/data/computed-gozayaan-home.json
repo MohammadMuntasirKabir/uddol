@@ -1,0 +1,2600 @@
+{
+ "390": {
+  "url": "https://gozayaan.com/?search=flight",
+  "title": "GoZayaan",
+  "metaDescription": "Welcome to GoZayaan, the ultimate online platform for next generation traveling! We aim to put you in charge of your travel plan. Your dream trip is just a few clicks away, with GoZayaan!",
+  "body": {
+   "tag": "body",
+   "cls": "",
+   "text": "GoZayaan Get the app for a smoother experience Use App Sign In Flight Hotel Tour Visa One ",
+   "color": "#6e6b7b",
+   "bg": "#ebf0f4",
+   "bgImage": null,
+   "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+   "fontSize": "14px",
+   "fontWeight": "400",
+   "lineHeight": "22px",
+   "letterSpacing": "0.14px",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px none rgb(110, 107, 123)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 844
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 821,
+   "background": [
+    [
+     "#ffffff",
+     71
+    ],
+    [
+     "#fdcc02",
+     60
+    ],
+    [
+     "#ecf3fe",
+     25
+    ],
+    [
+     "#00026e",
+     4
+    ]
+   ],
+   "text": [
+    [
+     "#00026e",
+     240
+    ],
+    [
+     "#6e6b7b",
+     218
+    ],
+    [
+     "#ffffff",
+     46
+    ],
+    [
+     "#22292f",
+     23
+    ],
+    [
+     "#3a4856",
+     6
+    ],
+    [
+     "#5d6974",
+     5
+    ],
+    [
+     "#022738",
+     4
+    ]
+   ],
+   "fonts": [
+    [
+     "Avenir Next",
+     356
+    ],
+    [
+     "Gilroy",
+     186
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     371
+    ],
+    [
+     "600",
+     143
+    ],
+    [
+     "500",
+     24
+    ],
+    [
+     "700",
+     4
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     569
+    ],
+    [
+     "5px",
+     86
+    ],
+    [
+     "8px",
+     58
+    ],
+    [
+     "10px",
+     48
+    ],
+    [
+     "4px",
+     23
+    ],
+    [
+     "100px",
+     17
+    ],
+    [
+     "15px",
+     6
+    ],
+    [
+     "5.012px",
+     4
+    ],
+    [
+     "100%",
+     3
+    ],
+    [
+     "50%",
+     2
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0.04) 0px 10px 10px 3px",
+     58
+    ],
+    [
+     "rgba(0, 0, 0, 0.16) 0px 1.5px 3px 0px",
+     4
+    ],
+    [
+     "rgba(24, 33, 77, 0.05) 0px 20px 100px 10px",
+     1
+    ],
+    [
+     "rgba(0, 117, 255, 0.09) 0px 4px 10px 0px",
+     1
+    ],
+    [
+     "rgba(34, 41, 47, 0.1) 0px 4px 24px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "div",
+     "cls": "header-column col-12",
+     "text": "Sign In",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px 14px",
+     "rect": {
+      "x": 5,
+      "y": 74,
+      "w": 380,
+      "h": 40
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "promotion-navbar",
+     "text": "Hot Deals All Flight Hotel Tour Others",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 14,
+      "y": 1151,
+      "w": 362,
+      "h": 81
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "promotion-navbar",
+     "text": "Special Offers All Flight Hotel Other",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 14,
+      "y": 2010,
+      "w": 362,
+      "h": 81
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#00026e",
+     "weight": "400",
+     "size": "14px"
+    }
+   ],
+   "h1": [],
+   "h2": [],
+   "buttons": [
+    {
+     "tag": "a",
+     "cls": "btn app-link btn-secondary rounded-pill",
+     "text": "Use App",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "12px",
+     "fontWeight": "700",
+     "lineHeight": "14px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "700px",
+     "boxShadow": null,
+     "border": "1px solid rgb(253, 204, 2)",
+     "textTransform": "none",
+     "padding": "8px 12px",
+     "rect": {
+      "x": 304,
+      "y": 13,
+      "w": 76,
+      "h": 32
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "btn chat btn-link",
+     "text": "",
+     "color": "#00026e",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "borderRadius": "5.012px",
+     "boxShadow": null,
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 203,
+      "y": 79,
+      "w": 30,
+      "h": 30
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#00026e",
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "borderRadius": "5.012px",
+     "boxShadow": null,
+     "border": "1px solid rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "11.004px 21px",
+     "rect": {
+      "x": 243,
+      "y": 75,
+      "w": 88,
+      "h": 38
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "btn p-0 btn-link",
+     "text": "",
+     "color": "#00026e",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "borderRadius": "5.012px",
+     "boxShadow": null,
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 341,
+      "y": 79,
+      "w": 30,
+      "h": 30
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "search-btn",
+     "text": "Search",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "16px",
+     "fontWeight": "700",
+     "lineHeight": "22px",
+     "letterSpacing": "normal",
+     "borderRadius": "10px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "10px 40px",
+     "rect": {
+      "x": 129,
+      "y": 601,
+      "w": 132,
+      "h": 42
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "10px",
+     "rect": {
+      "x": 184,
+      "y": 1657,
+      "w": 110,
+      "h": 34
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "10px",
+     "rect": {
+      "x": 484,
+      "y": 1657,
+      "w": 110,
+      "h": 34
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "10px",
+     "rect": {
+      "x": 784,
+      "y": 1657,
+      "w": 110,
+      "h": 34
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "10px",
+     "rect": {
+      "x": 1084,
+      "y": 1657,
+      "w": 110,
+      "h": 34
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "10px",
+     "rect": {
+      "x": 1384,
+      "y": 1657,
+      "w": 110,
+      "h": 34
+     }
+    }
+   ],
+   "inputs": [],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "div",
+     "cls": "app-banner",
+     "text": "GoZayaan Get the app for a smoother experience Use App",
+     "color": "#6e6b7b",
+     "bg": "#00026e",
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "10px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 59
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "banner-text",
+     "text": "GoZayaan Get the app for a smoother experience",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 86,
+      "y": 12,
+      "w": 182,
+      "h": 34
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "home-banner",
+     "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal Inter",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 59,
+      "w": 390,
+      "h": 850
+     }
+    },
+    {
+     "tag": "picture",
+     "cls": "image-kit home-banner-bg",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 59,
+      "w": 390,
+      "h": 850
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "searchbar-wrapper",
+     "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal Inter",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "200px 0px 0px",
+     "rect": {
+      "x": 0,
+      "y": 59,
+      "w": 390,
+      "h": 563
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "full searchbar-hidden",
+     "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal Inter",
+     "color": "#6e6b7b",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "20px",
+     "boxShadow": "rgba(24, 33, 77, 0.05) 0px 20px 100px 10px",
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "50px 15px 40px",
+     "rect": {
+      "x": 14,
+      "y": 259,
+      "w": 362,
+      "h": 363
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "search-type",
+     "text": "Flight Hotel Tour Visa",
+     "color": "#6e6b7b",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "10px",
+     "boxShadow": "rgba(0, 117, 255, 0.09) 0px 4px 10px 0px",
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px 10px",
+     "rect": {
+      "x": 50,
+      "y": 221,
+      "w": 290,
+      "h": 66
+     }
+    },
+    {
+     "tag": "span",
+     "cls": "search-type-tab active",
+     "text": "Flight",
+     "color": "#00026e",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "26px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "15px 10px 5px",
+     "rect": {
+      "x": 60,
+      "y": 221,
+      "w": 67,
+      "h": 66
+     }
+    }
+   ],
+   "cards": [
+    {
+     "tag": "div",
+     "cls": "promotion-tab offer-tab",
+     "text": "All Flight Hotel Other",
+     "color": "#6e6b7b",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "100px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "capitalize",
+     "padding": "5px 10px",
+     "rect": {
+      "x": 14,
+      "y": 2055,
+      "w": 362,
+      "h": 36
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 26,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 375,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 723,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1072,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1420,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1769,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 2117,
+      "y": 2118,
+      "w": 315,
+      "h": 200
+     }
+    }
+   ],
+   "footer": [
+    {
+     "tag": "ul",
+     "cls": "footer-links",
+     "text": "Home Terms Talent & Culture About Us",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 14,
+      "y": 2873,
+      "w": 181,
+      "h": 112
+     }
+    },
+    {
+     "tag": "li",
+     "cls": "footer-link",
+     "text": "Home",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 14,
+      "y": 2873,
+      "w": 181,
+      "h": 22
+     }
+    },
+    {
+     "tag": "li",
+     "cls": "footer-link",
+     "text": "Terms",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 14,
+      "y": 2901,
+      "w": 181,
+      "h": 22
+     }
+    }
+   ]
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [],
+   "h3Text": [
+    "GoZayaan"
+   ],
+   "buttonTexts": [
+    "Use App",
+    "Sign In",
+    "Search",
+    "Learn More",
+    "Download",
+    "I Understand"
+   ],
+   "images": [
+    {
+     "alt": "home banner",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/homepage-background.jpg?tr=f-auto,w-580,h-650,pr-true",
+     "w": 390,
+     "h": 850
+    },
+    {
+     "alt": "flight",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/flight-mobile-3.png?tr=f-auto,pr-true",
+     "w": 270,
+     "h": 101
+    },
+    {
+     "alt": "hotel",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/hotel-mobile-3.png?tr=f-auto,pr-true",
+     "w": 270,
+     "h": 101
+    },
+    {
+     "alt": "discount",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/discount-mobile-3.png?tr=f-auto,pr-true",
+     "w": 270,
+     "h": 101
+    },
+    {
+     "alt": "account",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/account-mobile-3.png?tr=f-auto,pr-true",
+     "w": 270,
+     "h": 101
+    },
+    {
+     "alt": "Up to 18% Discount on Int’l Flight Bookings",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_AMEX0126.jpg",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Flight Bookings",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_ABKASH27.jpg",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "Up to BDT 10,000 Discount on Any Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic and Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "Up to BDT 30,000 Discount on Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Hotel Bookings for AMEX Ultramarine Cardholders",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Hotel Bookings for AMEX Ultramarine Cardholders",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Hotel Bookings for Mobile Banking Payment",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Hotel Bookings for Card Payment",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Hotel Bookings for bKash",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Selected Saint Martin Cruises for bKash payment.",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Flight Booking for Selected Cards",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic & International Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "Special Deal for GP Star",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic and Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Tour Booking for Mobile Banking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On domestic tours for card payments",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Flight Booking for Mobile Banking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Flight Booking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Flight Booking for Mobile Banking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Domestic Flight Booking for Selected Cards",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "On Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 270,
+     "h": 200
+    },
+    {
+     "alt": "special offer image",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-idNXIKbD2S326-x-200%20(45).jpg",
+     "w": 315,
+     "h": 200
+    },
+    {
+     "alt": "special offer image",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-FLIaC0jJzB326-x-200.jpg",
+     "w": 315,
+     "h": 200
+    }
+   ],
+   "svgCount": 53,
+   "bgImageUrls": [
+    "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='24' height='24'%3E%3Cdefs%3E%3",
+    "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none'%3E%3Crect width='14' height='14' x='1' y='1' ",
+    "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='45' fill='none'%3E%3Cpath fill='%23fff' stroke='%23DADCDF' d=",
+    "url(\"https://ik.imagekit.io/w13m3d3rhif/web/icons/payment-icons-footer.v1.0.0.svg?tr=f-auto\")"
+   ]
+  },
+  "links": [
+   "https://gozayaan.go.link/hT5NR",
+   "/",
+   "/?search=flight",
+   "/?search=hotel",
+   "/?search=tour",
+   "/?search=visa",
+   "/giftcard",
+   "/corporatesolutions",
+   "/club-limitless",
+   "/campaign/id/644",
+   "/campaign/id/747",
+   "/campaign/id/749",
+   "/campaign/id/746",
+   "/campaign/id/753",
+   "/campaign/id/724",
+   "/campaign/id/725",
+   "/campaign/id/726",
+   "/campaign/id/736",
+   "/campaign/id/738",
+   "/campaign/id/735",
+   "/campaign/id/750",
+   "/campaign/id/739",
+   "/campaign/id/734",
+   "/campaign/id/45",
+   "/campaign/id/723",
+   "/campaign/id/742",
+   "/campaign/id/743",
+   "/campaign/id/744",
+   "/campaign/id/732",
+   "/campaign/id/731",
+   "/campaign/id/730",
+   "/offer/id/208",
+   "/offer/id/343",
+   "/offer/id/245",
+   "/offer/id/336",
+   "/offer/id/195",
+   "/offer/id/204",
+   "/offer/id/323",
+   "/offer/id/296",
+   "/offer/id/213",
+   "/offer/id/194",
+   "/offer/id/198",
+   "/offer/id/284",
+   "/offer/id/267",
+   "/offer/id/272",
+   "/offer/id/280",
+   "/offer/id/281",
+   "/offer/id/282",
+   "/offer/id/283",
+   "/offer/id/324",
+   "/offer/id/334",
+   "/offer/id/333",
+   "/offer/id/357",
+   "/offer/id/346",
+   "/offer/id/355",
+   "/offer/id/353",
+   "/offer/id/354",
+   "/offer/id/279",
+   "/offer/id/356",
+   "/offer/id/358",
+   "/offer/id/359",
+   "/offer/id/360",
+   "/offer/id/361",
+   "/offer/id/362",
+   "/offer/id/363",
+   "/offer/id/364",
+   "https://gozayaan.com/giftcard",
+   "https://youtube.com/shorts/c20M1bLxOAI?feature=share",
+   "https://cutt.ly/v3nSxdX",
+   "https://gozayaan.com/emi-policy",
+   "/terms",
+   "/talent",
+   "/about-us",
+   "/refund-policy",
+   "/emi-policy",
+   "/privacy-policy",
+   "/experience-centers",
+   "mailto:info@gozayaan.com",
+   "tel:+8809678332211",
+   "https://www.facebook.com/GoZayaanBD",
+   "https://www.youtube.com/channel/UCPcc3SEA1Ig3QMqNaW91-Ng",
+   "https://www.instagram.com/gozayaan/",
+   "https://fastcom.ascendai.site/"
+  ],
+  "stylesheetHosts": [
+   "cdn.gozayaan.com",
+   "cdnjs.cloudflare.com",
+   "gozayaan.com",
+   "accounts.google.com"
+  ],
+  "scriptHosts": [
+   "www.googletagmanager.com",
+   "connect.facebook.net",
+   "cdn.segment.com",
+   "cdn.mxpnl.com",
+   "www.datadoghq-browser-agent.com",
+   "cdn.adjust.com",
+   "gozayaan.com",
+   "static.hotjar.com",
+   "cdn.gozayaan.com",
+   "securepubads.g.doubleclick.net",
+   "googleads.g.doubleclick.net",
+   "script.hotjar.com",
+   "accounts.google.com",
+   "fastcom.ascendai.site"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": [
+   "POST https://gozayaan.com/cdn-cgi/rum?",
+   "POST https://gozayaan.com/cdn-cgi/rum?",
+   "POST https://gozayaan.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.954425671509033:1798549847:wOoy5iPDtdhv41j60wDlhJ-gg89y4f4oszQN7crtqOw/a7197081a8",
+   "POST https://gozayaan.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.954425671509033:1798549847:wOoy5iPDtdhv41j60wDlhJ-gg89y4f4oszQN7crtqOw/a7197081a8",
+   "GET https://production.gozayaan.com/api/flight/services/?limit=50",
+   "POST https://app.adjust.com/session",
+   "GET https://production.gozayaan.com/api/business_rules/brand_banners/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/gozayaan_campaign/user_featured_ad/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/gozayaan_campaign/users_sales_ad/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+   "GET https://accounts.google.com/gsi/status?client_id=573631129203-t9d66mm5hjlf5sv8goiqkg0d54664bd8.apps.googleusercontent.com&cas=jbBtPMh2xWShQHCSICqS1R2OMZz5Xq6T4x",
+   "GET https://app.adjust.com/attribution?app_token=fpuy3twsiq68&environment=production&created_at=2026-12-29T20%3A19%3A25.902Z%2B0600&sent_at=2026-12-29T20%3A19%3A27.",
+   "GET https://vc.hotjar.io/sessions/2029163?s=0.25&r=0.24876072028493557"
+  ]
+ },
+ "1440": {
+  "url": "https://gozayaan.com/?search=flight",
+  "title": "GoZayaan",
+  "metaDescription": "Welcome to GoZayaan, the ultimate online platform for next generation traveling! We aim to put you in charge of your travel plan. Your dream trip is just a few clicks away, with GoZayaan!",
+  "body": {
+   "tag": "body",
+   "cls": "",
+   "text": "Support Sign In Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat",
+   "color": "#6e6b7b",
+   "bg": "#ebf0f4",
+   "bgImage": null,
+   "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+   "fontSize": "14px",
+   "fontWeight": "400",
+   "lineHeight": "22px",
+   "letterSpacing": "0.14px",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px none rgb(110, 107, 123)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 900
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 816,
+   "background": [
+    [
+     "#ffffff",
+     71
+    ],
+    [
+     "#fdcc02",
+     59
+    ],
+    [
+     "#ecf3fe",
+     25
+    ],
+    [
+     "#00026e",
+     3
+    ]
+   ],
+   "text": [
+    [
+     "#00026e",
+     241
+    ],
+    [
+     "#6e6b7b",
+     217
+    ],
+    [
+     "#ffffff",
+     43
+    ],
+    [
+     "#22292f",
+     23
+    ],
+    [
+     "#3a4856",
+     6
+    ],
+    [
+     "#5d6974",
+     5
+    ],
+    [
+     "#022738",
+     4
+    ]
+   ],
+   "fonts": [
+    [
+     "Avenir Next",
+     353
+    ],
+    [
+     "Gilroy",
+     186
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     368
+    ],
+    [
+     "600",
+     140
+    ],
+    [
+     "500",
+     25
+    ],
+    [
+     "700",
+     6
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     564
+    ],
+    [
+     "10px",
+     71
+    ],
+    [
+     "5px",
+     63
+    ],
+    [
+     "8px",
+     57
+    ],
+    [
+     "4px",
+     23
+    ],
+    [
+     "100px",
+     15
+    ],
+    [
+     "50%",
+     6
+    ],
+    [
+     "15px",
+     6
+    ],
+    [
+     "5.012px",
+     4
+    ],
+    [
+     "100%",
+     3
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0.04) 0px 10px 10px 3px",
+     58
+    ],
+    [
+     "rgb(75, 88, 101) 0px 0px 10px -4px",
+     4
+    ],
+    [
+     "rgba(0, 0, 0, 0.16) 0px 1.5px 3px 0px",
+     4
+    ],
+    [
+     "rgba(24, 33, 77, 0.05) 0px 20px 100px 10px",
+     1
+    ],
+    [
+     "rgba(0, 117, 255, 0.09) 0px 4px 10px 0px",
+     1
+    ],
+    [
+     "rgba(34, 41, 47, 0.1) 0px 4px 24px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "div",
+     "cls": "header-column col-12",
+     "text": "Support Sign In",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px 14px",
+     "rect": {
+      "x": 150,
+      "y": 0,
+      "w": 1140,
+      "h": 80
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "promotion-navbar",
+     "text": "Hot Deals All Flight Hotel Tour Others",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 1104,
+      "w": 1112,
+      "h": 32
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "promotion-navbar",
+     "text": "Special Offers All Flight Hotel Other",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 1441,
+      "w": 1112,
+      "h": 32
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#00026e",
+     "weight": "400",
+     "size": "14px"
+    }
+   ],
+   "h1": [],
+   "h2": [],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "btn chat btn-link",
+     "text": "Support",
+     "color": "#00026e",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "borderRadius": "5.012px",
+     "boxShadow": null,
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1032,
+      "y": 25,
+      "w": 95,
+      "h": 30
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#00026e",
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "borderRadius": "5.012px",
+     "boxShadow": null,
+     "border": "1px solid rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "11.004px 21px",
+     "rect": {
+      "x": 1143,
+      "y": 21,
+      "w": 88,
+      "h": 38
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "btn p-0 btn-link",
+     "text": "",
+     "color": "#00026e",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "borderRadius": "5.012px",
+     "boxShadow": null,
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1246,
+      "y": 25,
+      "w": 30,
+      "h": 30
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "search-btn",
+     "text": "Search",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "18px",
+     "fontWeight": "700",
+     "lineHeight": "22px",
+     "letterSpacing": "normal",
+     "borderRadius": "10px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "15px 50px",
+     "rect": {
+      "x": 641,
+      "y": 367,
+      "w": 158,
+      "h": 52
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "12px 15px",
+     "rect": {
+      "x": 464,
+      "y": 1351,
+      "w": 120,
+      "h": 38
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "12px 15px",
+     "rect": {
+      "x": 925,
+      "y": 1351,
+      "w": 120,
+      "h": 38
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "12px 15px",
+     "rect": {
+      "x": 1386,
+      "y": 1351,
+      "w": 120,
+      "h": 38
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "12px 15px",
+     "rect": {
+      "x": 1847,
+      "y": 1351,
+      "w": 120,
+      "h": 38
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "12px 15px",
+     "rect": {
+      "x": 2308,
+      "y": 1351,
+      "w": 120,
+      "h": 38
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "brand-btn",
+     "text": "Learn More",
+     "color": "#00026e",
+     "bg": "#fdcc02",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "12px 15px",
+     "rect": {
+      "x": 2769,
+      "y": 1351,
+      "w": 120,
+      "h": 38
+     }
+    }
+   ],
+   "inputs": [],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "div",
+     "cls": "home-banner",
+     "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal Inter",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 650
+     }
+    },
+    {
+     "tag": "picture",
+     "cls": "image-kit home-banner-bg",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 650
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "searchbar-wrapper",
+     "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal Inter",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "200px 0px 0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 393
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "full searchbar-visible",
+     "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal Inter",
+     "color": "#6e6b7b",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "20px",
+     "boxShadow": "rgba(24, 33, 77, 0.05) 0px 20px 100px 10px",
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "50px 30px 40px",
+     "rect": {
+      "x": 164,
+      "y": 200,
+      "w": 1112,
+      "h": 193
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "search-type",
+     "text": "Flight Hotel Tour Visa",
+     "color": "#6e6b7b",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "10px",
+     "boxShadow": "rgba(0, 117, 255, 0.09) 0px 4px 10px 0px",
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px 60px",
+     "rect": {
+      "x": 420,
+      "y": 161,
+      "w": 600,
+      "h": 68
+     }
+    },
+    {
+     "tag": "span",
+     "cls": "search-type-tab active",
+     "text": "Flight",
+     "color": "#00026e",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "26px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(0, 2, 110)",
+     "textTransform": "none",
+     "padding": "20px",
+     "rect": {
+      "x": 480,
+      "y": 161,
+      "w": 120,
+      "h": 68
+     }
+    },
+    {
+     "tag": "span",
+     "cls": "search-type-tab",
+     "text": "Hotel",
+     "color": "#3a4856",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "26px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(58, 72, 86)",
+     "textTransform": "none",
+     "padding": "20px",
+     "rect": {
+      "x": 600,
+      "y": 161,
+      "w": 120,
+      "h": 68
+     }
+    },
+    {
+     "tag": "span",
+     "cls": "search-type-tab",
+     "text": "Tour",
+     "color": "#3a4856",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Gilroy",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "26px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(58, 72, 86)",
+     "textTransform": "none",
+     "padding": "20px",
+     "rect": {
+      "x": 720,
+      "y": 161,
+      "w": 120,
+      "h": 68
+     }
+    }
+   ],
+   "cards": [
+    {
+     "tag": "div",
+     "cls": "promotion-tab offer-tab",
+     "text": "All Flight Hotel Other",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "capitalize",
+     "padding": "0px",
+     "rect": {
+      "x": 953,
+      "y": 1441,
+      "w": 323,
+      "h": 32
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 176,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 562,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 948,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1334,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1720,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 2106,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "offer-img-placeholder",
+     "text": "",
+     "color": "#6e6b7b",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(110, 107, 123)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 2492,
+      "y": 1500,
+      "w": 326,
+      "h": 200
+     }
+    }
+   ],
+   "footer": [
+    {
+     "tag": "ul",
+     "cls": "footer-links",
+     "text": "Home Terms Talent & Culture About Us",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 2291,
+      "w": 104,
+      "h": 112
+     }
+    },
+    {
+     "tag": "li",
+     "cls": "footer-link",
+     "text": "Home",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 2291,
+      "w": 104,
+      "h": 22
+     }
+    },
+    {
+     "tag": "li",
+     "cls": "footer-link",
+     "text": "Terms",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "22px",
+     "letterSpacing": "0.14px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 2319,
+      "w": 104,
+      "h": 22
+     }
+    }
+   ]
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [],
+   "h3Text": [],
+   "buttonTexts": [
+    "Support",
+    "Sign In",
+    "Search",
+    "Learn More",
+    "Download",
+    "I Understand"
+   ],
+   "images": [
+    {
+     "alt": "home banner",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/homepage-background.jpg?tr=f-auto,pr-true",
+     "w": 1440,
+     "h": 650
+    },
+    {
+     "alt": "flight",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/flight-web-3.png?tr=f-auto,pr-true",
+     "w": 360,
+     "h": 133
+    },
+    {
+     "alt": "hotel",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/hotel-web-3.png?tr=f-auto,pr-true",
+     "w": 360,
+     "h": 133
+    },
+    {
+     "alt": "discount",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/discount-web-3.png?tr=f-auto,pr-true",
+     "w": 360,
+     "h": 133
+    },
+    {
+     "alt": "account",
+     "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/account-web-3.png?tr=f-auto,pr-true",
+     "w": 360,
+     "h": 133
+    },
+    {
+     "alt": "campaign image",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_03d46125-095f-41f5-8884-9dd04a0f982a.jpg",
+     "w": 1112,
+     "h": 171
+    },
+    {
+     "alt": "Up to 18% Discount on Int’l Flight Bookings",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_AMEX0126.jpg",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Flight Bookings",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_ABKASH27.jpg",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Flight Bookings",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_EDOM1226.jpg",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "Up to BDT 10,000 Discount on Any Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic and Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "Up to BDT 30,000 Discount on Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Hotel Bookings for AMEX Ultramarine Cardholders",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Hotel Bookings for AMEX Ultramarine Cardholders",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Hotel Bookings for Mobile Banking Payment",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Hotel Bookings for Card Payment",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Hotel Bookings for bKash",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Selected Saint Martin Cruises for bKash payment.",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Flight Booking for Selected Cards",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic & International Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "Special Deal for GP Star",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic and Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Tour Booking for Mobile Banking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On domestic tours for card payments",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Flight Booking for Mobile Banking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Flight Booking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Flight Booking for Mobile Banking",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Domestic Flight Booking for Selected Cards",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "On Int’l Flight Bookings",
+     "src": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbn",
+     "w": 160,
+     "h": 120
+    },
+    {
+     "alt": "special offer image",
+     "src": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-idNXIKbD2S326-x-200%20(45).jpg",
+     "w": 326,
+     "h": 200
+    }
+   ],
+   "svgCount": 53,
+   "bgImageUrls": [
+    "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none'%3E%3Crect width='14' height='14' x='1' y='1' ",
+    "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='45' fill='none'%3E%3Cpath fill='%23fff' stroke='%23DADCDF' d=",
+    "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='24' height='24'%3E%3Cdefs%3E%3",
+    "url(\"https://ik.imagekit.io/w13m3d3rhif/web/icons/payment-icons-footer.v1.0.0.svg?tr=f-auto\")"
+   ]
+  },
+  "links": [
+   "https://gozayaan.go.link/hT5NR",
+   "/",
+   "/?search=flight",
+   "/?search=hotel",
+   "/?search=tour",
+   "/?search=visa",
+   "/giftcard",
+   "/corporatesolutions",
+   "/club-limitless",
+   "/campaign/id/644",
+   "/campaign/id/747",
+   "/campaign/id/749",
+   "/campaign/id/746",
+   "/campaign/id/753",
+   "/campaign/id/724",
+   "/campaign/id/725",
+   "/campaign/id/726",
+   "/campaign/id/736",
+   "/campaign/id/738",
+   "/campaign/id/735",
+   "/campaign/id/750",
+   "/campaign/id/739",
+   "/campaign/id/734",
+   "/campaign/id/45",
+   "/campaign/id/723",
+   "/campaign/id/742",
+   "/campaign/id/743",
+   "/campaign/id/744",
+   "/campaign/id/732",
+   "/campaign/id/731",
+   "/campaign/id/730",
+   "/offer/id/208",
+   "/offer/id/343",
+   "/offer/id/245",
+   "/offer/id/336",
+   "/offer/id/195",
+   "/offer/id/204",
+   "/offer/id/323",
+   "/offer/id/296",
+   "/offer/id/213",
+   "/offer/id/194",
+   "/offer/id/198",
+   "/offer/id/284",
+   "/offer/id/267",
+   "/offer/id/272",
+   "/offer/id/280",
+   "/offer/id/281",
+   "/offer/id/282",
+   "/offer/id/283",
+   "/offer/id/324",
+   "/offer/id/334",
+   "/offer/id/333",
+   "/offer/id/357",
+   "/offer/id/346",
+   "/offer/id/355",
+   "/offer/id/353",
+   "/offer/id/354",
+   "/offer/id/279",
+   "/offer/id/356",
+   "/offer/id/358",
+   "/offer/id/359",
+   "/offer/id/360",
+   "/offer/id/361",
+   "/offer/id/362",
+   "/offer/id/363",
+   "/offer/id/364",
+   "https://gozayaan.com/giftcard",
+   "https://youtube.com/shorts/c20M1bLxOAI?feature=share",
+   "https://cutt.ly/v3nSxdX",
+   "https://gozayaan.com/emi-policy",
+   "/terms",
+   "/talent",
+   "/about-us",
+   "/refund-policy",
+   "/emi-policy",
+   "/privacy-policy",
+   "/experience-centers",
+   "mailto:info@gozayaan.com",
+   "tel:+8809678332211",
+   "https://www.facebook.com/GoZayaanBD",
+   "https://www.youtube.com/channel/UCPcc3SEA1Ig3QMqNaW91-Ng",
+   "https://www.instagram.com/gozayaan/",
+   "https://fastcom.ascendai.site/"
+  ],
+  "stylesheetHosts": [
+   "cdn.gozayaan.com",
+   "cdnjs.cloudflare.com",
+   "gozayaan.com",
+   "accounts.google.com"
+  ],
+  "scriptHosts": [
+   "cdn.segment.com",
+   "www.googletagmanager.com",
+   "cdn.mxpnl.com",
+   "www.datadoghq-browser-agent.com",
+   "cdn.adjust.com",
+   "gozayaan.com",
+   "static.hotjar.com",
+   "cdn.gozayaan.com",
+   "securepubads.g.doubleclick.net",
+   "googleads.g.doubleclick.net",
+   "accounts.google.com",
+   "fastcom.ascendai.site"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": [
+   "POST https://gozayaan.com/cdn-cgi/rum?",
+   "POST https://gozayaan.com/cdn-cgi/rum?",
+   "GET https://production.gozayaan.com/api/flight/services/?limit=50",
+   "POST https://gozayaan.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.954425671509033:1798549847:wOoy5iPDtdhv41j60wDlhJ-gg89y4f4oszQN7crtqOw/a71970273b",
+   "POST https://gozayaan.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.954425671509033:1798549847:wOoy5iPDtdhv41j60wDlhJ-gg89y4f4oszQN7crtqOw/a71970273b",
+   "POST https://app.adjust.com/session",
+   "GET https://production.gozayaan.com/api/business_rules/brand_banners/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/gozayaan_campaign/users_sales_ad/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/gozayaan_campaign/user_featured_ad/?region=BD&platform_type=GZ_WEB",
+   "GET https://production.gozayaan.com/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+   "GET https://accounts.google.com/gsi/status?client_id=573631129203-t9d66mm5hjlf5sv8goiqkg0d54664bd8.apps.googleusercontent.com&cas=E%2BEqlmKUE6vSrXD5%2FfxbRvouJ95zPN"
+  ]
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "captured": "2026-12-29",
+ "hero_campaign_banner": {
+  "section": ".hero-campaign-banner (below how-to carousel, above Hot Deals)",
+  "desktop_image": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_03d46125-095f-41f5-8884-9dd04a0f982a.jpg",
+  "mobile_image": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_3edac5cf-4528-4f28-8a55-64e3f55b5d29.jpg",
+  "click_behavior": "opens Bootstrap modal with iframe https://www.youtube.com/embed/R5KuC53vKts",
+  "source_api": [
+   {
+    "id": 17,
+    "title": null,
+    "index": 1,
+    "web_url": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_03d46125-095f-41f5-8884-9dd04a0f982a.jpg",
+    "app_url": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_3edac5cf-4528-4f28-8a55-64e3f55b5d29.jpg",
+    "url": "https://www.youtube.com/embed/R5KuC53vKts",
+    "interaction_type": "VIDEO",
+    "placement_type": null,
+    "platform_type": [
+     "GZ_WEB",
+     "ANDROID",
+     "IOS",
+     "BKASH_APP",
+     "UPAY_APP"
+    ]
+   },
+   {
+    "id": 14,
+    "title": null,
+    "index": 1,
+    "web_url": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_5cfa7c96-c61a-4950-bd49-0be851b1cd25.jpg",
+    "app_url": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_e0fab984-544a-43c8-9f42-d1d07ccfcbc8.jpg",
+    "url": "https://www.youtube.com/embed/KSKoB86pCps?playsinline=1",
+    "interaction_type": "VIDEO",
+    "placement_type": null,
+    "platform_type": [
+     "GZ_WEB",
+     "ANDROID",
+     "IOS",
+     "BKASH_APP",
+     "UPAY_APP"
+    ]
+   }
+  ]
+ },
+ "how_to_tutorials": {
+  "section": ".tutorials-container",
+  "count": 4,
+  "type": "horizontal carousel of image cards; click opens video modal (observed iframe https://www.youtube.com/embed/_FQivqgyZ9I for card 1)",
+  "cards": [
+   {
+    "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/flight-web-3.png?tr=f-auto,pr-true",
+    "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/flight-mobile-3.png?tr=f-auto,pr-true",
+    "alt": "flight"
+   },
+   {
+    "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/hotel-web-3.png?tr=f-auto,pr-true",
+    "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/hotel-mobile-3.png?tr=f-auto,pr-true",
+    "alt": "hotel"
+   },
+   {
+    "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/discount-web-3.png?tr=f-auto,pr-true",
+    "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/discount-mobile-3.png?tr=f-auto,pr-true",
+    "alt": "discount"
+   },
+   {
+    "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/account-web-3.png?tr=f-auto,pr-true",
+    "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/account-mobile-3.png?tr=f-auto,pr-true",
+    "alt": "account"
+   }
+  ],
+  "hidden_5th_card_in_dom": {
+   "alt": "account (blurred)",
+   "note": "4th card has class \"blur\"; inspect carousel for additional cards beyond 4"
+  }
+ },
+ "featured_ads_strip": {
+  "section": "3rd .promotion-wrapper (below Special Offers)",
+  "count": 5,
+  "cards": [
+   {
+    "link": "https://gozayaan.com/giftcard",
+    "btn": "Learn More",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_87b2317d-7c61-4763-9752-e71e10509a64.jpg",
+    "mobileImg": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_872bcc27-2855-4161-8350-a64b52093ab4.jpg"
+   },
+   {
+    "link": "https://youtube.com/shorts/c20M1bLxOAI?feature=share",
+    "btn": "Learn More",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_e7c08925-77e9-4ef5-bf3f-43541576092a.jpg",
+    "mobileImg": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_ebfd1117-3a10-4c15-85ac-c69766ac1f6b.jpg"
+   },
+   {
+    "link": "https://cutt.ly/v3nSxdX",
+    "btn": "Download",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_3cad8478-4139-4c38-a26c-fb63415a67e0.jpg",
+    "mobileImg": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_4be0e1fb-6757-4721-bdb3-48ad6d5c0b2f.jpg"
+   },
+   {
+    "link": "https://gozayaan.com/emi-policy",
+    "btn": "Learn More",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA=",
+    "mobileImg": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA="
+   },
+   {
+    "link": null,
+    "btn": "",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA=",
+    "mobileImg": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA="
+   }
+  ],
+  "source_api": [
+   {
+    "id": 37,
+    "priority": 1,
+    "web_1x": null,
+    "web_2x": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_87b2317d-7c61-4763-9752-e71e10509a64.jpg",
+    "app_1x": null,
+    "app_2x": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_872bcc27-2855-4161-8350-a64b52093ab4.jpg",
+    "button_text": "Learn More",
+    "redirect_url": "https://gozayaan.com/giftcard",
+    "platform_type": [
+     "GZ_WEB",
+     "ANDROID",
+     "IOS",
+     "BKASH_APP",
+     "UPAY_APP"
+    ]
+   },
+   {
+    "id": 35,
+    "priority": 2,
+    "web_1x": null,
+    "web_2x": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_e7c08925-77e9-4ef5-bf3f-43541576092a.jpg",
+    "app_1x": null,
+    "app_2x": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_ebfd1117-3a10-4c15-85ac-c69766ac1f6b.jpg",
+    "button_text": "Learn More",
+    "redirect_url": "https://youtube.com/shorts/c20M1bLxOAI?feature=share",
+    "platform_type": [
+     "GZ_WEB",
+     "ANDROID",
+     "IOS",
+     "BKASH_APP",
+     "UPAY_APP"
+    ]
+   },
+   {
+    "id": 32,
+    "priority": 3,
+    "web_1x": null,
+    "web_2x": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_3cad8478-4139-4c38-a26c-fb63415a67e0.jpg",
+    "app_1x": null,
+    "app_2x": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_4be0e1fb-6757-4721-bdb3-48ad6d5c0b2f.jpg",
+    "button_text": "Download",
+    "redirect_url": "https://cutt.ly/v3nSxdX",
+    "platform_type": [
+     "GZ_WEB"
+    ]
+   },
+   {
+    "id": 1,
+    "priority": 4,
+    "web_1x": null,
+    "web_2x": "https://storage.googleapis.com/gz-main-prod-main/branding/freatured_ad/emi-lg.jpg",
+    "app_1x": null,
+    "app_2x": "https://storage.googleapis.com/gz-main-prod-main/branding/freatured_ad/emi-mb.jpg",
+    "button_text": "Learn More",
+    "redirect_url": "https://gozayaan.com/emi-policy",
+    "platform_type": [
+     "GZ_WEB",
+     "ANDROID",
+     "IOS"
+    ]
+   },
+   {
+    "id": 2,
+    "priority": 5,
+    "web_1x": null,
+    "web_2x": "https://storage.googleapis.com/gz-main-prod-main/branding/freatured_ad/homepage-lg-int-hotel.png",
+    "app_1x": null,
+    "app_2x": "https://storage.googleapis.com/gz-main-prod-main/branding/freatured_ad/homepage-mb-int-hotel.png",
+    "button_text": "",
+    "redirect_url": "",
+    "platform_type": [
+     "GZ_WEB",
+     "ANDROID",
+     "IOS"
+    ]
+   }
+  ]
+ },
+ "mobile_app_banner": {
+  "visible": "mobile only (390px); desktop height 0",
+  "text": "GoZayaan — Get the app for a smoother experience",
+  "cta": "Use App",
+  "href": "https://gozayaan.go.link/hT5NR",
+  "bg": "#00026E",
+  "dismissible": true
+ },
+ "cookie_consent": {
+  "text": "We use cookies and other site data to make your experience better. We advise you to go through the details.",
+  "link_text": "details.",
+  "link": "/terms",
+  "cta": "I Understand",
+  "cta_style": "yellow pill/rounded button, navy text"
+ },
+ "sales_ad_api": []
+}

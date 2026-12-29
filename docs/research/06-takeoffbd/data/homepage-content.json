@@ -1,0 +1,172 @@
+{
+ "title": "Takeoff | Flights",
+ "metaDescription": "Takeoff: Seamlessly book flights in one place. Your next adventure starts here!",
+ "hero": {
+  "headlineLight": "It's Time to Take Off",
+  "headlineBold": "Explore The World",
+  "headlineColor": "#5B2900",
+  "headlineFont": "Open Sans (light 300 / semibold 600)",
+  "headlineHiddenOn": "mobile (md:block)",
+  "background": "<video src=\"/videos/hero.mp4\" autoplay loop muted playsinline> + fallback /images/hero/hero-video-frame-2.webp; height 408px at 1440; on mobile only blue gradient background, no video"
+ },
+ "studentFareRules": "Only students above 12 years of age are eligible for special fares and/or additional baggage allowances. Carrying valid student ID cards and student visas (where applicable) is mandatory. else the passenger may be denied boarding or asked to pay for extra baggage.",
+ "tripTypes": [
+  "One Way",
+  "Round Trip",
+  "Multi City"
+ ],
+ "travellerFields": {
+  "Adult": "12 years and above",
+  "Children": "2 years - under 12 years",
+  "Infants": "Below 2 years"
+ },
+ "oneWayReturnField": "Return field disabled with helper \"Bigger savings on return flight\"",
+ "multiCity": "Adds another route row (From / To / Departure \"Pick a date\") + \"Add City\" link",
+ "hotDeals": [
+  {
+   "id": 10,
+   "name": "Book Your Flight at the Best Rates with Takeoff Travels",
+   "description": "Book Your Flight at the Best Rates with Takeoff Travels",
+   "webUrl": "book-your-flight-at-the-best-rates-with-takeoff-travels-8db978e3",
+   "blogHref": "/blog/book-your-flight-at-the-best-rates-with-takeoff-travels-8db978e3",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/13-Sep-2026/e65ee58e35dc4ae1b43ce4e92dd8d62b5996826febf5416e8b1eb9054650459e.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 9,
+   "name": "Fly from Dhaka to 140+ Destinations with Ethiopian Airlines.",
+   "description": "Fly from Dhaka to 140+ Destinations across Africa, Europe, and North America with Ethiopian Airlines.",
+   "webUrl": "best-deal-in-air-astra-8d6e19e9",
+   "blogHref": "/blog/best-deal-in-air-astra-8d6e19e9",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/13-Sep-2026/11196702ebdf4335b73f3edd96b5358915a953ad29a84beaa2cd78d9524767fe.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 11,
+   "name": "Fly Air Astra at Exclusive Fares with Takeoff Travels",
+   "description": "Fly Air Astra at Exclusive Fares with Takeoff Travels",
+   "webUrl": "fly-air-astra-at-exclusive-fares-with-takeoff-travels-c312affc",
+   "blogHref": "/blog/fly-air-astra-at-exclusive-fares-with-takeoff-travels-c312affc",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/14-Sep-2026/6110b39e8a2f47a1b3195abfa4630dda4bb93b3c098c42208b2552b7628b5f2d.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 12,
+   "name": "Enjoy Up to 16% Off with China Southern Airlines!",
+   "description": "Enjoy Up to 16% Off with China Southern Airlines!",
+   "webUrl": "enjoy-up-to-16-off-with-china-southern-airlines-1a1db89c",
+   "blogHref": "/blog/enjoy-up-to-16-off-with-china-southern-airlines-1a1db89c",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/14-Sep-2026/d452136bf8bc42f18531069fb53b63d3d6c6b46dc42447fea1adf1b2f3accaae.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 13,
+   "name": "Canton Fair Is Calling \u2014 Starts October 15, 2026!",
+   "description": "Canton Fair Is Calling \u2014 Starts October 15, 2026!",
+   "webUrl": "canton-fair-is-calling--starts-october-15-2026-f99cfcb3",
+   "blogHref": "/blog/canton-fair-is-calling--starts-october-15-2026-f99cfcb3",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/14-Sep-2026/1cd45076d2e740cca6bad8bff952bfce9d30ba8a62a446219162e7c7afd1cd58.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 14,
+   "name": "International Student Deal",
+   "description": "International Student Deal",
+   "webUrl": "international-student-deal-3228765f",
+   "blogHref": "/blog/international-student-deal-3228765f",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/15-Sep-2026/0952be96b70a4ee58552c861d449e0a002120dc77b04496b982e8b3764723776.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 15,
+   "name": "Qatar Airways Premium Class Fare 10% Discount",
+   "description": "Qatar Airways Premium Class Fare 10% Discount",
+   "webUrl": "qatar-airways-premium-class-fare-10-discount-24aeca68",
+   "blogHref": "/blog/qatar-airways-premium-class-fare-10-discount-24aeca68",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/16-Sep-2026/64dc87cfe759448d9ad09b564f606c51cf9c52a592c34fe8bc73e0439ac3aecb.png",
+   "isTrending": true,
+   "serviceCode": 1
+  },
+  {
+   "id": 16,
+   "name": "Qatar Airways Special Discount in Business Class!",
+   "description": "Qatar Airways Special Discount in Business Class!",
+   "webUrl": "qatar-airways-special-discount-in-business-class-5ce537af",
+   "blogHref": "/blog/qatar-airways-special-discount-in-business-class-5ce537af",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HotDeal/20-Sep-2026/b4c3b7cc85374e81935e87089a0d1292cf4a816a3426467a9ef7d973feb11f7b.png",
+   "isTrending": true,
+   "serviceCode": 1
+  }
+ ],
+ "bannerTemplate": [
+  {
+   "id": 2,
+   "name": "Best Deal in Air Astra",
+   "fileName": "AdminUpload/Banner/13-Sep-2026/1c7f86fc646047f9bb59cc7d99ce20831467c307c81c49a682e62f43e507a3f8.png",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/Banner/13-Sep-2026/1c7f86fc646047f9bb59cc7d99ce20831467c307c81c49a682e62f43e507a3f8.png",
+   "action": null,
+   "priority": 1,
+   "externalLink": null
+  }
+ ],
+ "heroBannerTemplate": [
+  {
+   "id": 12,
+   "serviceCode": 0,
+   "headerText": "Due to the 3 Days Bank Holiday",
+   "subText": "Due to the 3 Days Bank Holiday",
+   "imageFileName": "AdminUpload/HeroBanner/29-Dec-2026/9899e89f8ba64714bc9c9fbea69f37b640a3d3f6d78a4615992071e25b2dd97d.jpg",
+   "homeAdsFileName": "AdminUpload/HeroBanner/29-Dec-2026/4f62f4c5b4ef4f439da4d9aabf381243055eb0b0a62d47fe9d963da69b10fbfe.jpg",
+   "imageUrl": "https://cdn.takeoffbd.com/AdminUpload/HeroBanner/29-Dec-2026/9899e89f8ba64714bc9c9fbea69f37b640a3d3f6d78a4615992071e25b2dd97d.jpg",
+   "homeAdsUrl": "https://cdn.takeoffbd.com/AdminUpload/HeroBanner/29-Dec-2026/4f62f4c5b4ef4f439da4d9aabf381243055eb0b0a62d47fe9d963da69b10fbfe.jpg",
+   "isActive": true
+  }
+ ],
+ "serviceList": [
+  {
+   "serviceCode": 1,
+   "name": "Flight",
+   "isFeatured": true
+  },
+  {
+   "serviceCode": 7,
+   "name": "Hotel",
+   "isFeatured": false
+  },
+  {
+   "serviceCode": 2,
+   "name": "Holiday",
+   "isFeatured": false
+  },
+  {
+   "serviceCode": 3,
+   "name": "Visa",
+   "isFeatured": false
+  }
+ ],
+ "bottomNav": [
+  {
+   "label": "My Bookings (icon)",
+   "href": "/profile/my-bookings"
+  },
+  {
+   "label": "Search (icon)",
+   "href": "/"
+  },
+  {
+   "label": "Profile (icon)",
+   "href": "/profile"
+  },
+  {
+   "label": "Support (icon)",
+   "href": "/profile/support"
+  }
+ ],
+ "livechat": "https://livechat.takeoffbd.com/gPlexAIChatBot/public/scripts/sdk/client.min.js (Gplex AI ChatBot SDK)"
+}

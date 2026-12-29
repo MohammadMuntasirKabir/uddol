@@ -1,0 +1,109 @@
+{
+ "topAirlines": [
+  {
+   "name": "US Bangla Airlines",
+   "airlineId": 88,
+   "airlineName": "US Bangla Airlines",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/02-Dec-2025/86e11c25-34ec-41a6-8a2f-608eed90d897.svg",
+   "priority": 1
+  },
+  {
+   "name": "Air Astra",
+   "airlineId": 30236,
+   "airlineName": "Air Astra",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/02-Dec-2025/c34afeeb-c95d-449c-b09a-e2bcf1b41a5c.svg",
+   "priority": 2
+  },
+  {
+   "name": "Novo Air",
+   "airlineId": 226,
+   "airlineName": "Novo Air",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/0241078a-a464-4cb6-8e3b-86855a05275c.svg",
+   "priority": 3
+  },
+  {
+   "name": "Biman Bangladesh Airlines",
+   "airlineId": 83,
+   "airlineName": "Biman Bangladesh Airlines",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/44e554b4-8975-4220-8a62-152f27608f3a.svg",
+   "priority": 4
+  },
+  {
+   "name": "Qatar Airways",
+   "airlineId": 30245,
+   "airlineName": "Qatar Airways",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/356ea141-e40b-4e72-aea5-b631d0d1290e.svg",
+   "priority": 5
+  },
+  {
+   "name": "Singapore Airlines",
+   "airlineId": 221,
+   "airlineName": "Singapore Airlines",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/6ce252b6-9007-4ae5-92a8-3c6902123380.svg",
+   "priority": 6
+  },
+  {
+   "name": "Emirates Airlines",
+   "airlineId": 125,
+   "airlineName": "Emirates Airlines",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/02-Dec-2025/6629d5e5-ec1f-4ea9-a47f-5b457ffcd120.svg",
+   "priority": 7
+  },
+  {
+   "name": "Malaysia Airlines",
+   "airlineId": 188,
+   "airlineName": "Malaysia Airlines",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/4a828bc5-a47e-40fd-8e11-cc35ed614717.svg",
+   "priority": 9
+  },
+  {
+   "name": "Turkish Airline",
+   "airlineId": 30241,
+   "airlineName": "Turkish Airline",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/46f29b66-5294-4799-a692-b122d6c5fb3e.svg",
+   "priority": 10
+  },
+  {
+   "name": "Cathay Pacific Airways",
+   "airlineId": 98,
+   "airlineName": "Cathay Pacific Airways",
+   "logoUrl": "https://cdn.takeoffbd.com/AdminUpload/TopAirline/03-Dec-2025/9acb0b3a-749a-4cc1-a754-4ac144981df8.svg",
+   "priority": 12
+  }
+ ],
+ "seenInSearch": [
+  {
+   "code": "BS",
+   "name": "US Bangla Airlines",
+   "logoUrl": "https://cdn.takeoffbd.com/AirlineLogosV2/BS.svg",
+   "flights": 10,
+   "priceFrom": 4527
+  },
+  {
+   "code": "2A",
+   "name": "Air Astra",
+   "logoUrl": "https://cdn.takeoffbd.com/AirlineLogosV2/2A.svg",
+   "flights": 10,
+   "priceFrom": 4849
+  }
+ ],
+ "businessClassPageAirlines": [
+  "Singapore Airlines",
+  "Qatar Airways",
+  "Turkish Airlines",
+  "Emirates Airline",
+  "Etihad Airways",
+  "Cathay Pacific",
+  "Malaysia Airways",
+  "Oman Air",
+  "Thai Airlines",
+  "Biman Bangladesh"
+ ],
+ "cabinClassesInTravellerPopover": [
+  "Economy/Premium Economy",
+  "Premium Economy",
+  "First/Business",
+  "Business",
+  "First Class"
+ ]
+}

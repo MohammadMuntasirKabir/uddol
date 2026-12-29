@@ -1,0 +1,200 @@
+[
+ {
+  "path": "/",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Home: hero video, search widget, hot deals carousel, footer."
+ },
+ {
+  "path": "/flight",
+  "status": 200,
+  "title": "Air Ticket Booking Online | Best Prices with Takeoff Travels",
+  "notes": "Flight landing: same hero + search widget + student fare rule text."
+ },
+ {
+  "path": "/flights",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Results page. Query: type, departure_id, arrival_id, outbound_date, return_date, adults, travel_class, fare_type (observed type=2 one-way, travel_class=1 economy, fare_type=1 regular)."
+ },
+ {
+  "path": "/flight-booking",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Booking step. Logged-out + invalid flightId redirects client-side to /alert?details=<gzip-b64> showing \"Something went wrong! Redis server down...\"."
+ },
+ {
+  "path": "/payment",
+  "status": 307,
+  "redirect": "/signin?callbackUrl=%2Fpayment",
+  "notes": "Auth-protected."
+ },
+ {
+  "path": "/profile",
+  "status": 307,
+  "redirect": "/signin?callbackUrl=%2Fprofile",
+  "notes": "Auth-protected (NextAuth middleware pattern)."
+ },
+ {
+  "path": "/profile/my-bookings",
+  "status": 307,
+  "redirect": "/signin?callbackUrl=%2Fprofile%2Fmy-bookings"
+ },
+ {
+  "path": "/profile/support",
+  "status": 307,
+  "redirect": "/signin?callbackUrl=%2Fprofile%2Fsupport"
+ },
+ {
+  "path": "/signin",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Client-side auth card; starts with Email Address / Mobile Number chooser."
+ },
+ {
+  "path": "/signup",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Signup card: Email*, Mobile Number (+880), Send OTP, social."
+ },
+ {
+  "path": "/forget-password",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Client-rendered auth card state; direct visit shows \"Invalid Url\" and fires POST /api/auth/signout."
+ },
+ {
+  "path": "/forgot-password",
+  "status": 200,
+  "notes": "Empty shell (no content) \u2014 not a real route (in-card flow instead)."
+ },
+ {
+  "path": "/reset-password",
+  "status": 200,
+  "notes": "Empty shell (client-side state only)."
+ },
+ {
+  "path": "/login",
+  "status": 200,
+  "notes": "Empty shell; real login is /signin."
+ },
+ {
+  "path": "/register",
+  "status": 200,
+  "notes": "Empty shell; real signup is /signup."
+ },
+ {
+  "path": "/about-us",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "About content + contact form (data-testid contact-us). ?id=contact_us used as contact deep link but renders same SSR."
+ },
+ {
+  "path": "/faq",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Radix accordion, 13 questions, category \"Flight\" (#flight)."
+ },
+ {
+  "path": "/takeoff-offers",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "SSR only heading \"Promotions\"; content client-rendered."
+ },
+ {
+  "path": "/business-class",
+  "status": 200,
+  "title": "Business Class Flight Booking | Premium Deals with Takeoff Travels",
+  "notes": "Dedicated landing: own search widget (\"Search Flight\"), 11 benefit items, 10 airlines, 3 perks, 10 FAQs."
+ },
+ {
+  "path": "/apps",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "App promo: Google Play com.triplover.user + App Store id6462388200; meta al:android:package com.takeoffbd.user (mismatch)."
+ },
+ {
+  "path": "/hotel",
+  "status": 200,
+  "title": "Find & Book Hotels Online | Best Deals with Takeoff Travels",
+  "notes": "Renders flight home hero+widget (unfinished service page)."
+ },
+ {
+  "path": "/holiday",
+  "status": 200,
+  "title": "Holiday Packages & Deals | Plan Your Trip with Takeoff Travels",
+  "notes": "Renders flight home hero+widget."
+ },
+ {
+  "path": "/visa",
+  "status": 200,
+  "title": "Takeoff | Flights",
+  "notes": "Renders flight home hero+widget."
+ },
+ {
+  "path": "/umrah",
+  "status": 200,
+  "title": "Umrah Packages Online| Best Packages with Takeoff Travels",
+  "notes": "\"Sorry! We did not find any suitable option for your search\"."
+ },
+ {
+  "path": "/blog",
+  "status": 200,
+  "notes": "Empty shell; individual posts live at /blog/<slug>. 8 hot-deal posts."
+ },
+ {
+  "path": "/terms-conditions",
+  "status": 200,
+  "notes": "Long legal text (225KB HTML)."
+ },
+ {
+  "path": "/privacy-policy",
+  "status": 200,
+  "notes": "Policy page."
+ },
+ {
+  "path": "/refund-policy",
+  "status": 200,
+  "notes": "Refund & cancellation policy."
+ },
+ {
+  "path": "/rescheduling-policy",
+  "status": 200,
+  "notes": "Rescheduling policy."
+ },
+ {
+  "path": "/emi-policy",
+  "status": 200,
+  "notes": "EMI policy."
+ },
+ {
+  "path": "/alert",
+  "status": 200,
+  "notes": "Error route: ?details=<gzip-base64 json>; shows friendly error (\"Redis server down...\") + Try Again."
+ },
+ {
+  "path": "/service-request/group-fare",
+  "status": null,
+  "notes": "Seen in JS route table only (not fetched)."
+ },
+ {
+  "path": "/profile/my-bookings/{cash-on-delivery,group-fare,holidays,hotel,insurance,meet-and-greet,umrah,visa}",
+  "status": null,
+  "notes": "Seen in JS chunk route table only (not fetched)."
+ },
+ {
+  "path": "/api/auth/session",
+  "status": 200,
+  "notes": "NextAuth; anonymous returns {}."
+ },
+ {
+  "path": "/api/auth/providers",
+  "status": 200,
+  "notes": "google, facebook, apple (oauth) + signIn (credentials)."
+ },
+ {
+  "path": "/api/auth/csrf",
+  "status": 200,
+  "notes": "NextAuth csrf token."
+ }
+]

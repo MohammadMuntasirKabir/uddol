@@ -1,0 +1,80 @@
+{
+ "page": "https://sharetrip.net/",
+ "captured": "2026-12-29T14:15Z",
+ "all_hosts": {
+  "cdn.sharetrip.net": 55,
+  "tbbd-flight.s3.ap-southeast-1.amazonaws.com": 47,
+  "assets.sharetrip.net": 29,
+  "cdn-tbbd-flight.sharetrip.net": 18,
+  "www.google.com": 9,
+  "api.sharetrip.net": 8,
+  "r.clarity.ms": 6,
+  "accounts.google.com": 5,
+  "www.google.com.bd": 4,
+  "st.sharetrip.net": 3,
+  "googleads.g.doubleclick.net": 3,
+  "connect.facebook.net": 2,
+  "c.clarity.ms": 2,
+  "sharetrip.net": 1,
+  "my1health.com": 1,
+  "www.googletagmanager.com": 1,
+  "google.com": 1,
+  "flagcdn.com": 1,
+  "www.clarity.ms": 1,
+  "ad.doubleclick.net": 1,
+  "cdn.jsdelivr.net": 1,
+  "www.facebook.com": 1,
+  "scripts.clarity.ms": 1,
+  "analytics.google.com": 1,
+  "stats.g.doubleclick.net": 1,
+  "c.bing.com": 1
+ },
+ "xhr_fetch_hosts": {
+  "api.sharetrip.net": 8,
+  "www.google.com": 6,
+  "r.clarity.ms": 6,
+  "accounts.google.com": 1,
+  "st.sharetrip.net": 1,
+  "ad.doubleclick.net": 1
+ },
+ "api_requests_first_seen": [
+  {
+   "method": "GET",
+   "path": "/api/v1/global-currency-config"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/lifestyle/shop/top-selling-brands"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/lifestyle/shop/items/top-selling-products"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/lifestyle/shop/global-categories"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/ads"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/hotel/place-autocomplete"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/esim/country/list"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/transfer/places/find-all"
+  }
+ ],
+ "notes": [
+  "First homepage load issues 204 requests; 41 script chunks and 12 stylesheets from cdn.sharetrip.net.",
+  "api.sharetrip.net requests use GET; no auth header observed on anonymous homepage calls.",
+  "API envelope: {\"code\":\"SUCCESS\",\"message\":...,\"response\":...,\"traceId\":\"\"}.",
+  "st.sharetrip.net is a server-side GTM endpoint (/_/set_cookie)."
+ ]
+}

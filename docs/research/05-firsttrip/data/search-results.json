@@ -1,0 +1,246 @@
+{
+ "search_url_pattern": "https://firsttrip.com/flights?type=1&departure_id=DAC&arrival_id=CXB&outbound_date=2027-01-20&return_date=2027-01-24&adults=1&travel_class=1&fare_type=1",
+ "params_observed": {
+  "type": "1 (search form tab/trip selector; round-trip still sends type=1 while API tripTypeId=2)",
+  "departure_id": "origin IATA",
+  "arrival_id": "destination IATA",
+  "outbound_date": "YYYY-MM-DD",
+  "return_date": "YYYY-MM-DD",
+  "adults": "1",
+  "travel_class": "1 = Economy",
+  "fare_type": "1 = Regular Fare (2 presumably Student Fare - not tested)"
+ },
+ "query_used": {
+  "origin": "DAC",
+  "destination": "CXB",
+  "outbound": "2027-01-20",
+  "return": "2027-01-24",
+  "pax": 1,
+  "class": "Economy",
+  "fare": "Regular",
+  "timestamp": "2026-12-29T20:33+06:00"
+ },
+ "default_search_form": {
+  "from": "Dhaka (DAC) - Hazrat Shahjalal International Airport",
+  "to": "Cox's Bazar (CXB) - Cox's Bazar Airport",
+  "departure_default": "today+2d (31 Dec 2026 on 2026-12-29)",
+  "return_default": "+3d after departure (3 Jan 2027)",
+  "traveller": "1 Traveller, Economy",
+  "fare_type": "Regular Fare",
+  "prefill_note": "server HTML has empty From/To; defaults hydrated client-side"
+ },
+ "header_compact": "On results, the search widget becomes a compressed 'Modify' bar showing trip radios, From/To, Departure/Return, Traveller/Class, fare radios, and a red 'Modify Search' button; the hero video is dropped",
+ "fare_date_strip": {
+  "title": "none (carousel)",
+  "items_shown": 7,
+  "item_format": "<dep start> - <ret end> / BDT <fare>",
+  "items": [
+   "17 Jan - 21 Jan BDT 9,698",
+   "18 Jan - 22 Jan BDT 9,698",
+   "19 Jan - 23 Jan BDT 9,698",
+   "20 Jan - 24 Jan BDT 9,698 (selected)",
+   "21 Jan - 25 Jan BDT 9,698",
+   "22 Jan - 26 Jan BDT 9,698",
+   "23 Jan - 27 Jan BDT 9,698"
+  ],
+  "prices_note": "strip shows pre-discount totalPrice (9,698); card shows discounted 8,731",
+  "extra_button": "Pricing Table"
+ },
+ "fare_hold_timer": {
+  "desktop": "Time Remaining 29:51 (progress bar)",
+  "mobile": "We are holding your fare for 29:50",
+  "source": "searchDuration=1800 (30 min) in API response"
+ },
+ "results_count": "Showing 469 Flights & 4 Airlines (desktop & mobile; a later load showed 444 / 3 - live inventory); API totalFlights 720 / 17 suppliers (SSE events page through 100 at a time)",
+ "sort_tabs": [
+  {
+   "label": "Cheapest",
+   "testid": "CHEAPEST-sort",
+   "sub": "\u09f3 8,731",
+   "default": true
+  },
+  {
+   "label": "Combo Flight",
+   "testid": "COMBO_FARE-sort",
+   "sub": null
+  },
+  {
+   "label": "Fastest",
+   "testid": "FASTEST-sort",
+   "sub": "1h 50m"
+  },
+  {
+   "label": "Earliest",
+   "testid": "EARLIEST-sort",
+   "sub": "07:10"
+  }
+ ],
+ "airline_quick_strip": [
+  {
+   "label": "BS (320)",
+   "fare": "\u09f3 8,731"
+  },
+  {
+   "label": "2A (320)",
+   "fare": "\u09f3 8,731"
+  },
+  {
+   "label": "VQ (25)",
+   "fare": "\u09f3 10,698"
+  },
+  {
+   "label": "BG (24)",
+   "fare": "\u09f3 11,084"
+  }
+ ],
+ "filters": [
+  {
+   "section": "Price Range",
+   "control": "dual-handle red range slider",
+   "values": "\u09f3 8,731 \u2013 \u09f3 21,598"
+  },
+  {
+   "section": "Stops",
+   "control": "checkboxes",
+   "options": [
+    "Non-stop",
+    "1 Stop"
+   ]
+  },
+  {
+   "section": "Airlines",
+   "control": "logo checkbox list with cheapest fare per airline",
+   "options": [
+    "US-Bangla Airlines \u09f3 8,731",
+    "Air Astra \u09f3 8,731",
+    "Novo Air \u09f3 10,698",
+    "Biman Bangladesh Airlines \u09f3 11,084"
+   ]
+  },
+  {
+   "section": "Flight Schedules",
+   "control": "time-bucket chips for Departure and Arrival, per airport (Departure Dhaka / Departure Cox's Bazar)",
+   "options": [
+    "Anytime",
+    "Early Morning 00:00-05:59",
+    "Morning 06:00-11:59",
+    "Afternoon 12:00-17:59",
+    "Evening 18:00-23:59"
+   ]
+  },
+  {
+   "section": "Baggage Policy",
+   "control": "segmented by direction (DAC-CXB / CXB-DAC)",
+   "options": [
+    "20 KG"
+   ]
+  },
+  {
+   "section": "Refundability",
+   "control": "checkbox",
+   "options": [
+    "Partially Refundable"
+   ]
+  },
+  {
+   "section": "Layover Time",
+   "control": "checkbox",
+   "options": [
+    "0 hrs",
+    "15+ hrs"
+   ]
+  },
+  {
+   "section": "Aircraft",
+   "control": "checkbox",
+   "options": [
+    "ATR 72",
+    "ATR 72 - 600",
+    "ATR725",
+    "Boeing 737-800",
+    "DH8"
+   ]
+  }
+ ],
+ "mobile_filter": "Filters collapse into a 'Filters' bar / testid mobile-filter-button; sort tabs become a horizontally scrolling pill strip under 'Showing N Flights & M Airlines'",
+ "flight_card_anatomy": {
+  "shape": "ticket-stub coupon: left itinerary block + right price stub separated by vertical dashed perforation with semicircular notches top & bottom",
+  "badges_top": [
+   "Partially Refundable (brand-soft pill, red text)",
+   "9 seat(s) left (outlined pill)"
+  ],
+  "itinerary": "per direction: airline logo (rounded container) + carrier name, date ('20 Jan, Wednesday'), departure time + origin code, dotted route line with plane + duration ('55m'/'1h 5m') + 'Non-stop', arrival time + destination code",
+  "labels": [
+   "Recommended (thumbs-up)",
+   "Combo Flight",
+   "Separate Tickets (promotion-surface pill)",
+   "Cheapest / Fastest / Earliest contextual badges on some cards"
+  ],
+  "price_block": "promo pill with coupon code (FTEBLDOM12) at the top of the stub; large red BDT 8,731; struck BDT 9,698; 'Economy'; '1 Traveler'",
+  "buttons": [
+   "View Details (expand)",
+   "View Prices (outline, red)",
+   "Select (solid red)"
+  ]
+ },
+ "fare_selection_modal": {
+  "trigger": "View Prices",
+  "title": "More fare options available for your trip. (close X)",
+  "tabs": [
+   "Onward",
+   "Return"
+  ],
+  "header": "Dhaka \u2192 Cox's Bazar | US-Bangla Airlines | Wed, 20 Jan 27 | Departure at 10:25 - Arrival at 11:20",
+  "fare_families": [
+   {
+    "name": "Economy Lite",
+    "price_bdt": 4849,
+    "selected": true,
+    "included": [
+     "7.0 Kg Cabin Baggage /Adult",
+     "20 Kg Check-In Baggage /Adult",
+     "Refund Allowed with Fee",
+     "Reissue Allowed with Fee",
+     "Get complementary meal",
+     "Cabin Non-Smoking",
+     "Miles 25% Sky Star Miles Accural"
+    ]
+   },
+   {
+    "name": "Economy Saver",
+    "price_bdt": 6349,
+    "included": [
+     "7.0 Kg Cabin Baggage /Adult",
+     "20 Kg Check-In Baggage /Adult",
+     "Refund Allowed with Fee",
+     "Reissue Allowed with Fee",
+     "Get complementary meal",
+     "Cabin Non-Smoking",
+     "Miles 50% Sky Star Miles Accural"
+    ]
+   },
+   {
+    "name": "Economy Value",
+    "price_bdt": 9000,
+    "included": [
+     "7.0 Kg Cabin Baggage /Adult",
+     "20 Kg Check-In Baggage /Adult",
+     "Refund Allowed with Fee",
+     "Reissue Allowed with Fee",
+     "Get complementary meal",
+     "Cabin Non-Smoking",
+     "Miles 75% Sky Star Miles Accural"
+    ]
+   }
+  ],
+  "footer": "Per-direction Subtotal (Onward 10:25-11:20 / Return ...) with chosen fare \u00d72, combined total BDT 8,731 (struck 9,698); primary CTA 'Continue'",
+  "note": "Each fare column is labelled 'fare offered by airline' \u2014 these are airline branded fares (NDC), not Firsttrip bundles"
+ },
+ "logged_out_gate": {
+  "path": "View Prices \u2192 choose fare \u2192 Continue \u2192 opens NEW TAB https://firsttrip.com/flight-booking?flightId=B2C_Url_<uuid>&travel_class=1",
+  "what_renders": "The booking page (multi-step tab bar with 'Flight details' active, Traveler 1 name/DOB/passport fields, Contact Info mobile/email, right-hand Flight Summary card) is rendered but dimmed/blurred behind a centered 'Sign In' modal",
+  "modal": "Sign In / Sign in to your account / Email* + Mobile Number inputs side by side / 'Sign In with Password' (red, lock icon) / 'Send OTP' (outline) / 'Or Sign In with' Google, Facebook, Apple / \"Don't have an account? Sign up!\" / '< Back'",
+  "reach": "Anonymous users can search, filter, sort, open the fare modal and see all prices. Nothing further: booking requires sign-in; we did not sign in or submit anything.",
+  "note": "Clicking the card 'Select' while the card is not yet expanded/without a chosen branded fare produced no navigation in our run; the reliable path is View Prices \u2192 Continue."
+ }
+}

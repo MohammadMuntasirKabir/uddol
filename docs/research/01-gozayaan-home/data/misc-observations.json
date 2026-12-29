@@ -1,0 +1,180 @@
+{
+ "captured": "2026-12-29",
+ "cookie_consent": "Floating white bar bottom-center; \"I Understand\" yellow button; \"details.\" links /terms; appears desktop + mobile.",
+ "google_one_tap": "Mobile anonymous visit showed Google sign-in bottom sheet (Bengali: \"Google এর মাধ্যমে gozayaan.com এ প্রবেশ করুন\" with blue \"চালিয়ে যান\" Continue) — third-party GIS prompt; not interacted with.",
+ "support_button": "Anonymous click on Support (headset) navigates to /account/signin — chat requires login.",
+ "signin_page": {
+  "url": "https://gozayaan.com/account/signin",
+  "inputs": [
+   {
+    "type": "email",
+    "name": "",
+    "placeholder": "someone@example.com",
+    "id": "email"
+   },
+   {
+    "type": "password",
+    "name": "",
+    "placeholder": "some@pass#123",
+    "id": "password"
+   },
+   {
+    "type": "file",
+    "name": "",
+    "placeholder": "",
+    "id": "ascend-wc-file"
+   }
+  ],
+  "buttons": [
+   "Support",
+   "Sign In",
+   "",
+   "",
+   "",
+   "Sign In",
+   "I Understand"
+  ],
+  "snippet": "Flight Hotel Tour Visa Gift Card Support Sign In Login with Google Sign in with Google OR Sign In Email Password Forgot Password? Sign In Don't have an Account? Sign Up Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions Payment Methods Need Help ? We're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the"
+ },
+ "signup_page": {
+  "url": "https://gozayaan.com/account/signup",
+  "title": "Sign Up | GoZayaan",
+  "text": "Sign Up Create an account to easily use gozayaan.com services. Email Mobile +880 Password By creating an account you agree to our Terms & Conditions Sign Up Already have an Account? Sign In",
+  "inputs": [
+   {
+    "type": "email",
+    "id": "email",
+    "placeholder": "someone@example.com"
+   },
+   {
+    "type": "text",
+    "id": "",
+    "placeholder": "1XXX XXXXXX"
+   },
+   {
+    "type": "password",
+    "id": "password",
+    "placeholder": "some@pass#123"
+   },
+   {
+    "type": "checkbox",
+    "id": "__BVID__150",
+    "placeholder": ""
+   },
+   {
+    "type": "file",
+    "id": "ascend-wc-file",
+    "placeholder": ""
+   }
+  ],
+  "buttons": [
+   "Sign Up"
+  ],
+  "links": [
+   {
+    "t": "Terms & Conditions",
+    "h": "/terms"
+   },
+   {
+    "t": "Terms",
+    "h": "/terms"
+   },
+   {
+    "t": "Refund Policy",
+    "h": "/refund-policy"
+   },
+   {
+    "t": "EMI Policy",
+    "h": "/emi-policy"
+   },
+   {
+    "t": "Privacy Policy",
+    "h": "/privacy-policy"
+   },
+   {
+    "t": "details.",
+    "h": "/terms"
+   }
+  ]
+ },
+ "forgot_page": {
+  "url": "https://gozayaan.com/account/forgot-password",
+  "cardText": "Forgot Password? Please enter your email address and we'll send you a link to reset your password. Email Send Mail",
+  "inputs": [
+   {
+    "type": "email",
+    "id": "email",
+    "placeholder": "someone@example.com"
+   },
+   {
+    "type": "file",
+    "id": "ascend-wc-file",
+    "placeholder": ""
+   }
+  ]
+ },
+ "tutorial_modal": {
+  "cls": "modal fade show",
+  "iframes": [
+   "https://www.youtube.com/embed/_FQivqgyZ9I"
+  ],
+  "text": "",
+  "html": "<div id=\"__BVID__55\" role=\"dialog\" aria-describedby=\"__BVID__55___BV_modal_body_\" class=\"modal fade show\" aria-modal=\"true\" style=\"display: block;\"><div class=\"modal-dialog modal-lg modal-dialog-centered\"><span tabindex=\"0\"></span><div id=\"__BVID__55___BV_modal_content_\" tabindex=\"-1\" class=\"modal-content\"><!----><div id=\"__BVID__55___BV_modal_body_\" class=\"modal-body\"><div data-v-0e78ab43=\"\" class=\"text-center\"><iframe data-v-0e78ab43=\"\" src=\"https://www.youtube.com/embed/_FQivqgyZ9I\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media;\n        gyroscope; picture-in-picture\" allowfullscreen=\"allowfullscreen\"></iframe> <!----></div></div><!----></div><span tabindex=\"0\"></span></div></div>"
+ },
+ "campaign_modal": {
+  "url": "https://gozayaan.com/?search=flight",
+  "modal": [
+   {
+    "tag": "BODY",
+    "cls": "modal-open",
+    "src": null,
+    "html": "<body class=\"modal-open\" data-modal-open-count=\"1\">\n    <div id=\"__nuxt\"><!----><div id=\"__layout\"><div><div data-v-3ad4c482=\"\" class=\"app-banner\"><i data-v-3ad4c482=\"\" class=\"icon icon-close\"></i> <div data-v-3ad4c482=\"\" class=\"logo-wrapper\"><svg data-v-3ad4c482=\"\" width=\"24\" height=\"22\" fill=\"none"
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal fade show",
+    "src": null,
+    "html": "<div id=\"__BVID__144\" role=\"dialog\" aria-describedby=\"__BVID__144___BV_modal_body_\" class=\"modal fade show\" aria-modal=\"true\" style=\"display: block;\"><div class=\"modal-dialog modal-lg modal-dialog-centered\"><span tabindex=\"0\"></span><div id=\"__BVID__144___BV_modal_content_\" tabindex=\"-1\" class=\"moda"
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal-dialog modal-lg modal-dialog-centered",
+    "src": null,
+    "html": "<div class=\"modal-dialog modal-lg modal-dialog-centered\"><span tabindex=\"0\"></span><div id=\"__BVID__144___BV_modal_content_\" tabindex=\"-1\" class=\"modal-content\"><!----><div id=\"__BVID__144___BV_modal_body_\" class=\"modal-body\"><div data-v-d4dd4c06=\"\" class=\"text-center\"><iframe data-v-d4dd4c06=\"\" src"
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal-content",
+    "src": null,
+    "html": "<div id=\"__BVID__144___BV_modal_content_\" tabindex=\"-1\" class=\"modal-content\"><!----><div id=\"__BVID__144___BV_modal_body_\" class=\"modal-body\"><div data-v-d4dd4c06=\"\" class=\"text-center\"><iframe data-v-d4dd4c06=\"\" src=\"https://www.youtube.com/embed/R5KuC53vKts\" title=\"YouTube video player\" framebord"
+   }
+  ]
+ },
+ "app_banner": {
+  "top": 0,
+  "h": 59,
+  "pos": "static",
+  "bg": "rgb(0, 2, 110)",
+  "text": "GoZayaan Get the app for a smoother experience Use App",
+  "html": "<div data-v-3ad4c482=\"\" class=\"app-banner\"><i data-v-3ad4c482=\"\" class=\"icon icon-close\"></i> <div data-v-3ad4c482=\"\" class=\"logo-wrapper\">[SVG]</div> <div data-v-3ad4c482=\"\" class=\"banner-text\"><h3 data-v-3ad4c482=\"\">GoZayaan</h3> <p data-v-3ad4c482=\"\">Get the app for a smoother experience</p></div> <a data-v-3ad4c482=\"\" href=\"https://gozayaan.go.link/hT5NR\" rel=\"noopener\" target=\"_blank\" class=\"btn app-link btn-secondary rounded-pill\">\n    Use App\n  </a></div>",
+  "links": [
+   {
+    "t": "Use App",
+    "h": "https://gozayaan.go.link/hT5NR"
+   }
+  ]
+ },
+ "mobile_positions": {
+  "tutorials": 944,
+  "campaigns": 1094,
+  "deals": 1264,
+  "offers": 1843,
+  "third": 2375,
+  "footer": 2603
+ },
+ "page_weights": {
+  "desktop_doc_height_px": 2615,
+  "mobile_doc_height_px": 3449
+ },
+ "source_stack": "Nuxt 2 SSR SPA (window.__NUXT__), Vue 2 + BootstrapVue modals (__BVID__ ids), scoped data-v-* CSS, jQuery loaded dynamically (config.jQueryScript 3.3.1), bKash checkout script in config; served behind Cloudflare + Kong."
+}

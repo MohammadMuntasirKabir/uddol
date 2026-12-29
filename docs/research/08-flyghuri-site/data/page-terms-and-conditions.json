@@ -1,0 +1,450 @@
+{
+  "url": "https://flyghuri.com/terms-and-conditions",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "metaDesc": "Search, compare, and book flights to anywhere in the world",
+  "bodyText": "Sign In\nSign Up\nTerms & Conditions\nWelcome to Flyghuri. By accessing or using our website, mobile application, or any of our services, you agree to comply with and be bound by the following Terms and Conditions.\n1. Definitions\n2. Acceptance of Terms\n3. Eligibility\n4. Booking and Payment\n5. Cancellation, Refund, and Change Policies\n6. User Responsibilities\n7. Intellectual Property\n8. Limitation of Liability\n9. Third-Party Services\n10. Privacy\n11. Modifications to Terms\n12. Governing Law and Jurisdiction\n13. Web Security & User Responsibility\n14. Service Response Time\n15. Deleting Your Flyghuri Account\n16. Flight Service Terms\n17. Bank Transfer Terms\n18. Changes to Terms\n19. Contact Us\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\nQuick Links\nAbout Us\nCareers\nPress & Media\nPartners\nPolicies\nFAQ\nPrivacy Policy\nTerms & Conditions\nCancellation & Reissue Policy\nContact\nsupport@flyghuri.com\nUpcoming App\nAPPROVED BY\nREGISTERED AT\nWE ACCEPT\n© 2026 FlyGhuri. All rights reserved.\nflyghuri.com\nAge Calculator\nDate of Birth\nDeparture Date (optional)\nPick a date of birth to see the exact age — as of today, or on the departure date if you add one.",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Terms & Conditions",
+      "cls": "text-xl font-bold text-gray-900 mb-2"
+    },
+    {
+      "tag": "H2",
+      "text": "1. Definitions",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "2. Acceptance of Terms",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "3. Eligibility",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "4. Booking and Payment",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "5. Cancellation, Refund, and Change Policies",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "6. User Responsibilities",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "7. Intellectual Property",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "8. Limitation of Liability",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "9. Third-Party Services",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "10. Privacy",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "11. Modifications to Terms",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "12. Governing Law and Jurisdiction",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "13. Web Security & User Responsibility",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "14. Service Response Time",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "15. Deleting Your Flyghuri Account",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "16. Flight Service Terms",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "17. Bank Transfer Terms",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "18. Changes to Terms",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H2",
+      "text": "19. Contact Us",
+      "cls": "text-sm sm:text-md font-semibold text-gray-900"
+    },
+    {
+      "tag": "H3",
+      "text": "Quick Links",
+      "cls": "text-base font-bold mb-4"
+    },
+    {
+      "tag": "H3",
+      "text": "Policies",
+      "cls": "text-base font-bold mb-4"
+    },
+    {
+      "tag": "H3",
+      "text": "Contact",
+      "cls": "text-base font-bold mb-4"
+    },
+    {
+      "tag": "H4",
+      "text": "Upcoming App",
+      "cls": "text-sm font-bold mb-2"
+    },
+    {
+      "tag": "H2",
+      "text": "Age Calculator",
+      "cls": "text-sm font-bold text-gray-900"
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "/",
+      "visible": true
+    },
+    {
+      "text": "Sign In",
+      "href": "/auth/login",
+      "visible": true
+    },
+    {
+      "text": "Sign Up",
+      "href": "/auth/signup",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/flyghuri",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/company/flyghuri/posts/?feedView=all",
+      "visible": true
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us",
+      "visible": true
+    },
+    {
+      "text": "Careers",
+      "href": "/careers",
+      "visible": true
+    },
+    {
+      "text": "Press & Media",
+      "href": "/press-media",
+      "visible": true
+    },
+    {
+      "text": "Partners",
+      "href": "/partners",
+      "visible": true
+    },
+    {
+      "text": "FAQ",
+      "href": "/faq",
+      "visible": true
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy",
+      "visible": true
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-and-conditions",
+      "visible": true
+    },
+    {
+      "text": "Cancellation & Reissue Policy",
+      "href": "/cancellation-reissue-policy",
+      "visible": true
+    },
+    {
+      "text": "support@flyghuri.com",
+      "href": "mailto:support@flyghuri.com",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true
+    },
+    {
+      "text": "",
+      "href": "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html",
+      "visible": true
+    },
+    {
+      "text": "flyghuri.com",
+      "href": "https://flyghuri.com",
+      "visible": true
+    }
+  ],
+  "images": [
+    {
+      "src": "https://flyghuri.com/assets/fg-logo-dark.png",
+      "alt": "FlyGhuri"
+    },
+    {
+      "src": "https://flyghuri.com/assets/fg-logo.png",
+      "alt": "FlyGhuri"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg",
+      "alt": "Google Play"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg",
+      "alt": "App Store"
+    },
+    {
+      "src": "https://flyghuri.com/assets/partners/iata.png",
+      "alt": "IATA"
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpartners%2Fdnb.webp&w=96&q=75",
+      "alt": "D&B"
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fbkash.png&w=96&q=75",
+      "alt": "bKash"
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fnagad.webp&w=96&q=75",
+      "alt": "Nagad"
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fvisa.png&w=128&q=75",
+      "alt": "Visa"
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fmastercard.png&w=96&q=75",
+      "alt": "Mastercard"
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Famex.webp&w=96&q=75",
+      "alt": "Amex"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "HEADER",
+      "cls": "fixed left-0 right-0 top-0 z-40 h-16 w-full transition-all duration-300 bg-primary-600 shadow-md",
+      "bg": "rgb(87, 43, 180)",
+      "h": 64,
+      "txt": "Sign In\nSign Up"
+    },
+    {
+      "tag": "DIV",
+      "cls": "min-h-screen py-4",
+      "bg": "rgba(0, 0, 0, 0)",
+      "h": 1188,
+      "txt": "Terms & Conditions\nWelcome to Flyghuri. By accessing or using our website, mobile application, or any of our services, you agree to comply with and be bound by "
+    }
+  ],
+  "bodyFont": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+  "bodyBg": "rgb(243, 244, 246)",
+  "header": {
+    "cls": "fixed left-0 right-0 top-0 z-40 h-16 w-full transition-all duration-300 bg-primary-600 shadow-md",
+    "bg": "rgb(87, 43, 180)",
+    "h": 64,
+    "text": "Sign In\nSign Up"
+  },
+  "net": [
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/terms-and-conditions",
+      "rt": "document",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/terms-and-conditions",
+      "rt": "document"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/auth/login?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/auth/signup?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/auth/login?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/auth/signup?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/about-us?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/careers?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/press-media?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/partners?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/faq?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/about-us?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/careers?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/privacy-policy?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/cancellation-reissue-policy?_rsc=1li4e",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/press-media?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/partners?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/faq?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/privacy-policy?_rsc=1li4e",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/cancellation-reissue-policy?_rsc=1li4e",
+      "rt": "fetch"
+    }
+  ]
+}

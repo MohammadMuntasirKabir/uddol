@@ -1,0 +1,33 @@
+{
+  "note": "HTTP status probed with curl (unknown paths and robots.txt/sitemap.xml serve the Next.js not-found page with HTTP 200 or 404 as shown; robots/sitemap return the HTML not-found shell, not real files)",
+  "routes": {
+    "about-us": 200,
+    "careers": 200,
+    "press-media": 200,
+    "partners": 200,
+    "faq": 200,
+    "privacy-policy": 200,
+    "terms-and-conditions": 200,
+    "cancellation-reissue-policy": 200,
+    "hotel": 200,
+    "booking": 200,
+    "refund-policy": 404,
+    "hotels": 404,
+    "visa": 404,
+    "visas": 404,
+    "offers": 404,
+    "offer": 404,
+    "deals": 404,
+    "promotions": 404,
+    "blog": 404,
+    "contact": 404,
+    "contact-us": 404,
+    "explore": 404,
+    "flights": 404,
+    "my-bookings": 404,
+    "terms": 404,
+    "conditions": 404,
+    "robots.txt": 200,
+    "sitemap.xml": 200
+  }
+}

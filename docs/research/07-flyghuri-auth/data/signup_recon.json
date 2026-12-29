@@ -1,0 +1,5572 @@
+{
+  "meta": {
+    "url": "https://flyghuri.com/auth/signup",
+    "captured_at": "2026-12-29T14:33:27.238Z",
+    "viewport": "1440x900",
+    "note": "All POSTs to api.flyghuri.com were intercepted and fulfilled with mocks; no live write calls were made."
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "/api/v1/country",
+      "postData": null
+    },
+    {
+      "console_error": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BD.svg",
+      "postData": null
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/auth/send-email-verification",
+      "postData": "{\"email\":\"uddol.recon@example.com\"}"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/auth/send-email-verification",
+      "sent": "{\"email\":\"uddol.recon@example.com\"}"
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/auth/verify-email-otp",
+      "postData": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"}"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/auth/verify-email-otp",
+      "sent": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"}"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/currency/rate",
+      "postData": null
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/auth/send-email-verification",
+      "postData": "{\"email\":\"uddol.recon@example.com\"}"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/auth/send-email-verification",
+      "sent": "{\"email\":\"uddol.recon@example.com\"}"
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/auth/verify-email-otp",
+      "postData": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"}"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/auth/verify-email-otp",
+      "sent": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AF.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/DZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BS.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BB.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BJ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/HK.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BF.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CV.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CF.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/HR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/DK.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/DJ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/DM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/DO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/EC.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/EG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SV.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GQ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ER.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/EE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ET.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/FJ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/FI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/FR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/DE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/HT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/HN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/HU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IS.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ID.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IQ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/IT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/JM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/JP.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/JO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LV.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LB.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LS.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MV.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ML.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MX.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/FM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MC.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ME.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NP.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KP.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/MK.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/NO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/OM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PK.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/PT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/QA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/RO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/RU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/RW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LC.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/VC.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/WS.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/RS.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SC.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SK.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SI.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SB.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ZA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/KR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SS.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ES.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/LK.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/CH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/SY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ST.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ZW.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TJ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TH.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TL.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TO.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TT.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TR.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TM.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/TV.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/UG.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/UA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/AE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/GB.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/US.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/UY.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/UZ.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/VU.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/VA.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/VE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/VN.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/YE.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/ZM.svg",
+      "postData": null
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/uploads/file",
+      "postData": "------WebKitFormBoundaryKsD0r55obAAc1ysB\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundaryKsD0r55obAAc1ysB--\r\n"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/uploads/file",
+      "sent": "------WebKitFormBoundaryKsD0r55obAAc1ysB\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundaryKsD0r55obAAc1ysB--\r\n"
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/uploads/file",
+      "postData": "------WebKitFormBoundary0TuKsjrseGSem7Bc\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundary0TuKsjrseGSem7Bc--\r\n"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/uploads/file",
+      "sent": "------WebKitFormBoundary0TuKsjrseGSem7Bc\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundary0TuKsjrseGSem7Bc--\r\n"
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/uploads/file",
+      "postData": "------WebKitFormBoundaryPAVD06CAHkyCFsdN\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundaryPAVD06CAHkyCFsdN--\r\n"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/uploads/file",
+      "sent": "------WebKitFormBoundaryPAVD06CAHkyCFsdN\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundaryPAVD06CAHkyCFsdN--\r\n"
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/uploads/file",
+      "postData": "------WebKitFormBoundaryirhIv9cWMBMe6sOr\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundaryirhIv9cWMBMe6sOr--\r\n"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/uploads/file",
+      "sent": "------WebKitFormBoundaryirhIv9cWMBMe6sOr\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundaryirhIv9cWMBMe6sOr--\r\n"
+    },
+    {
+      "method": "POST",
+      "url": "/api/v1/uploads/file",
+      "postData": "------WebKitFormBoundary1rKrDXA3IDofZzB7\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundary1rKrDXA3IDofZzB7--\r\n"
+    },
+    {
+      "mocked": true,
+      "method": "POST",
+      "path": "/uploads/file",
+      "sent": "------WebKitFormBoundary1rKrDXA3IDofZzB7\r\nContent-Disposition: form-data; name=\"file\"; filename=\"recon-doc.png\"\r\nContent-Type: image/png\r\n\r\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�c���P\u000f\u0000\u0004�\u0001����!\u0000\u0000\u0000\u0000IEND�B`�\r\n------WebKitFormBoundary1rKrDXA3IDofZzB7--\r\n"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/country",
+      "postData": null
+    },
+    {
+      "console_error": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.flyghuri.com/media/logo/countries/BD.svg",
+      "postData": null
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/currency/rate",
+      "postData": null
+    }
+  ],
+  "steps": {
+    "individual_initial": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 373,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 720,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "input",
+        "id": "firstName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "First Name",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 393,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "lastName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Last Name",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 393,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "email",
+        "name": "",
+        "type": "email",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Email Address",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 447,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Verify",
+        "text": "Verify",
+        "value": "",
+        "accept": "",
+        "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 651,
+          "y": 451,
+          "w": 55,
+          "h": 31
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "+880",
+        "text": "+880",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed",
+        "box": {
+          "x": 727,
+          "y": 448,
+          "w": 103,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "10 digits",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+        "box": {
+          "x": 830,
+          "y": 448,
+          "w": 240,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "password",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create Password",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 501,
+          "w": 702,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 933,
+          "y": 512,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Auto Generate",
+        "text": "Auto Generate",
+        "value": "",
+        "accept": "",
+        "cls": "px-2 py-1 text-xs bg-primary-50 text-primary-600 hover:bg-primary-100 font-semibold rounded border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 957,
+          "y": 507,
+          "w": 102,
+          "h": 26
+        }
+      },
+      {
+        "tag": "input",
+        "id": "confirmPassword",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Confirm Password",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 555,
+          "w": 702,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 1043,
+          "y": 566,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "submit",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create My Account",
+        "text": "Create My Account",
+        "value": "",
+        "accept": "",
+        "cls": "w-full bg-primary-600 hover:bg-primary-700 text-white px-5 py-3.5 rounded-xl text-sm font-bold transition-all flex items-center justify-center gap-2 shadow-sm s",
+        "box": {
+          "x": 369,
+          "y": 634,
+          "w": 702,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 1368,
+          "y": 772,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 1392,
+          "y": 291,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 1719,
+          "y": 306,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 361,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 372,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 415,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 426,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ],
+    "styles": {
+      "body": {
+        "_sel": "body",
+        "w": 1440,
+        "h": 1269,
+        "backgroundColor": "rgb(243, 244, 246)",
+        "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(0, 0, 0)"
+      },
+      "card": {
+        "_sel": ".bg-white.rounded-2xl",
+        "w": 768,
+        "h": 623,
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "16px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+        "borderColor": "rgb(243, 244, 246)",
+        "padding": "32px",
+        "maxWidth": "none"
+      },
+      "h2": {
+        "_sel": "h2",
+        "w": 702,
+        "h": 32,
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "color": "rgb(54, 27, 112)",
+        "letterSpacing": "-0.6px",
+        "lineHeight": "32px"
+      },
+      "subtext": {
+        "_sel": "h2 + p",
+        "w": 702,
+        "h": 20,
+        "fontSize": "14px",
+        "color": "rgb(107, 114, 128)"
+      },
+      "tabActive": {
+        "_sel": ".bg-gray-100.rounded-xl button.bg-white",
+        "w": 347,
+        "h": 40,
+        "backgroundColor": "rgb(255, 255, 255)",
+        "color": "rgb(71, 35, 148)",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "borderRadius": "8px",
+        "padding": "10px 16px"
+      },
+      "tabIdle": {
+        "_sel": ".bg-gray-100.rounded-xl button:not(.bg-white)",
+        "w": 347,
+        "h": 40,
+        "color": "rgb(107, 114, 128)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "input": {
+        "_sel": "input.block",
+        "w": 345,
+        "h": 38,
+        "height": "38px",
+        "fontSize": "14px",
+        "borderColor": "rgb(209, 213, 219)",
+        "borderRadius": "8px",
+        "color": "rgb(17, 24, 39)",
+        "paddingLeft": "40px",
+        "paddingRight": "10px",
+        "backgroundColor": "rgba(0, 0, 0, 0)"
+      },
+      "inputLabel": {
+        "_sel": "label.absolute",
+        "w": 88,
+        "h": 20,
+        "fontSize": "14px",
+        "color": "rgb(107, 114, 128)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "paddingLeft": "8px",
+        "paddingRight": "8px"
+      },
+      "primaryBtn": {
+        "_sel": "button[type=submit]",
+        "w": 702,
+        "h": 48,
+        "backgroundColor": "rgb(87, 43, 180)",
+        "color": "rgb(255, 255, 255)",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "borderRadius": "12px",
+        "paddingTop": "14px",
+        "paddingBottom": "14px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(226, 219, 242) 0px 1px 2px 0px"
+      },
+      "verifyBtn": {
+        "_sel": "button[type=button]",
+        "w": 347,
+        "h": 40,
+        "backgroundColor": "rgb(255, 255, 255)",
+        "color": "rgb(71, 35, 148)",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "borderRadius": "8px",
+        "borderColor": "rgb(229, 231, 235)",
+        "paddingTop": "10px",
+        "paddingBottom": "10px"
+      },
+      "errorText": null,
+      "helperText": {
+        "_sel": "p.text-\\[10px\\]",
+        "w": 702,
+        "h": 15,
+        "fontSize": "10px",
+        "color": "rgb(107, 114, 128)"
+      },
+      "trustRow": {
+        "_sel": ".text-\\[10px\\].text-gray-400",
+        "w": 768,
+        "h": 15,
+        "fontSize": "10px",
+        "color": "rgb(156, 163, 175)",
+        "letterSpacing": "1px",
+        "fontWeight": "700"
+      },
+      "root": {
+        "_sel": "html",
+        "w": 1440,
+        "h": 1269,
+        "backgroundColor": "rgba(0, 0, 0, 0)"
+      },
+      "primaryVars": {
+        "p50": "242 238 249",
+        "p100": "226 219 242",
+        "p500": "107 68 189",
+        "p600": "87 43 180",
+        "p700": "71 35 148",
+        "p800": "54 27 112",
+        "tone": null
+      },
+      "fonts": [
+        "__Inter_7c7bf3 100 900",
+        "__Inter_Fallback_7c7bf3 normal"
+      ]
+    },
+    "individual_empty_errors": [
+      "First name is required",
+      "Last name is required",
+      "Email is required",
+      "Phone number is required",
+      "Password is required",
+      "Please confirm your password"
+    ],
+    "individual_invalid_errors": [
+      "Enter a valid email address",
+      "Phone number is required",
+      "Password must be at least 8 characters",
+      "Passwords do not match"
+    ],
+    "individual_verify_invalid": [
+      "Enter a valid email address",
+      "Phone number is required",
+      "Password must be at least 8 characters",
+      "Passwords do not match"
+    ],
+    "requests_after_invalid_verify": [],
+    "auto_generate": {
+      "password_type": "text",
+      "password_len": 12,
+      "has_upper": true,
+      "has_lower": true,
+      "has_digit": true,
+      "has_special": true,
+      "confirm_equals_password": true,
+      "confirm_type": "text"
+    },
+    "password_hint": "Must be at least 8 characters with uppercase, lowercase, number & special character",
+    "otp_modal_controls": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 373,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 720,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "input",
+        "id": "firstName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "First Name",
+        "text": "",
+        "value": "Recon",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 393,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "lastName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Last Name",
+        "text": "",
+        "value": "Tester",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 393,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "email",
+        "name": "",
+        "type": "email",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Email Address",
+        "text": "",
+        "value": "uddol.recon@example.com",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 447,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Verify",
+        "text": "Verify",
+        "value": "",
+        "accept": "",
+        "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 651,
+          "y": 451,
+          "w": 55,
+          "h": 31
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "+880",
+        "text": "+880",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed",
+        "box": {
+          "x": 727,
+          "y": 448,
+          "w": 103,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "10 digits",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+        "box": {
+          "x": 830,
+          "y": 448,
+          "w": 240,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "password",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create Password",
+        "text": "",
+        "value": "30mvU@w4?RKG",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 521,
+          "w": 702,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 933,
+          "y": 532,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Auto Generate",
+        "text": "Auto Generate",
+        "value": "",
+        "accept": "",
+        "cls": "px-2 py-1 text-xs bg-primary-50 text-primary-600 hover:bg-primary-100 font-semibold rounded border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 957,
+          "y": 527,
+          "w": 102,
+          "h": 26
+        }
+      },
+      {
+        "tag": "input",
+        "id": "confirmPassword",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Confirm Password",
+        "text": "",
+        "value": "30mvU@w4?RKG",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 575,
+          "w": 702,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 1043,
+          "y": 586,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "submit",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create My Account",
+        "text": "Create My Account",
+        "value": "",
+        "accept": "",
+        "cls": "w-full bg-primary-600 hover:bg-primary-700 text-white px-5 py-3.5 rounded-xl text-sm font-bold transition-all flex items-center justify-center gap-2 shadow-sm s",
+        "box": {
+          "x": 369,
+          "y": 654,
+          "w": 702,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 1368,
+          "y": 772,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 1392,
+          "y": 291,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 1719,
+          "y": 306,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 361,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 372,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 415,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 426,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full text-gray-400 hover:text-gray-600 hover:bg-gray-100 transition-all",
+        "box": {
+          "x": 864,
+          "y": 280,
+          "w": 32,
+          "h": 32
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "numeric",
+        "maxlength": "6",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "OTP digit 1",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "w-11 h-13 text-center text-lg font-bold rounded-xl border-2 transition-all outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 border-gray",
+        "box": {
+          "x": 568,
+          "y": 464,
+          "w": 44,
+          "h": 52
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "numeric",
+        "maxlength": "6",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "OTP digit 2",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "w-11 h-13 text-center text-lg font-bold rounded-xl border-2 transition-all outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 border-gray",
+        "box": {
+          "x": 620,
+          "y": 464,
+          "w": 44,
+          "h": 52
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "numeric",
+        "maxlength": "6",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "OTP digit 3",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "w-11 h-13 text-center text-lg font-bold rounded-xl border-2 transition-all outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 border-gray",
+        "box": {
+          "x": 672,
+          "y": 464,
+          "w": 44,
+          "h": 52
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "numeric",
+        "maxlength": "6",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "OTP digit 4",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "w-11 h-13 text-center text-lg font-bold rounded-xl border-2 transition-all outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 border-gray",
+        "box": {
+          "x": 724,
+          "y": 464,
+          "w": 44,
+          "h": 52
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "numeric",
+        "maxlength": "6",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "OTP digit 5",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "w-11 h-13 text-center text-lg font-bold rounded-xl border-2 transition-all outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 border-gray",
+        "box": {
+          "x": 776,
+          "y": 464,
+          "w": 44,
+          "h": 52
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "numeric",
+        "maxlength": "6",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "OTP digit 6",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "w-11 h-13 text-center text-lg font-bold rounded-xl border-2 transition-all outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 border-gray",
+        "box": {
+          "x": 828,
+          "y": 464,
+          "w": 44,
+          "h": 52
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Verify Email",
+        "text": "Verify Email",
+        "value": "",
+        "accept": "",
+        "cls": "w-full py-3 rounded-xl bg-primary-600 hover:bg-primary-700 text-white text-sm font-bold transition-all shadow-sm shadow-primary-200 disabled:opacity-60 disabled",
+        "box": {
+          "x": 560,
+          "y": 532,
+          "w": 320,
+          "h": 44
+        }
+      }
+    ],
+    "otp_modal_text": "",
+    "otp_button_disabled_when_empty": true,
+    "otp_input_count": 6,
+    "individual_verified_text": "Verified",
+    "individual_post_verify_errors": [
+      "Phone number is required",
+      "Password is required",
+      "Please confirm your password"
+    ],
+    "post_calls_so_far": [
+      {
+        "method": "POST",
+        "url": "/api/v1/auth/send-email-verification",
+        "postData": "{\"email\":\"uddol.recon@example.com\"}"
+      },
+      {
+        "mocked": true,
+        "method": "POST",
+        "path": "/auth/send-email-verification",
+        "sent": "{\"email\":\"uddol.recon@example.com\"}"
+      },
+      {
+        "method": "POST",
+        "url": "/api/v1/auth/verify-email-otp",
+        "postData": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"}"
+      },
+      {
+        "mocked": true,
+        "method": "POST",
+        "path": "/auth/verify-email-otp",
+        "sent": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"}"
+      }
+    ],
+    "tab_switch_resets": {
+      "firstName_value_after_switch_back": "",
+      "email_value_after_switch_back": "",
+      "verified_badge": false,
+      "errors_visible": []
+    },
+    "tabs": [
+      {
+        "text": "Individual",
+        "active": true,
+        "aria": null,
+        "role": null
+      },
+      {
+        "text": "Business",
+        "active": false,
+        "aria": null,
+        "role": null
+      }
+    ],
+    "business_step1_controls": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 373,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 720,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "input",
+        "id": "firstName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "First Name *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 486,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "lastName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Last Name *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 486,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "userEmail",
+        "name": "",
+        "type": "email",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Email Address *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 536,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Verify",
+        "text": "Verify",
+        "value": "",
+        "accept": "",
+        "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 651,
+          "y": 540,
+          "w": 55,
+          "h": 31
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "+880",
+        "text": "+880",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed",
+        "box": {
+          "x": 727,
+          "y": 537,
+          "w": 103,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "10 digits",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+        "box": {
+          "x": 830,
+          "y": 537,
+          "w": 240,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "password",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create Password *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 586,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 686,
+          "y": 597,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "confirmPassword",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Confirm Password *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 586,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 1043,
+          "y": 597,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Continue",
+        "text": "Continue",
+        "value": "",
+        "accept": "",
+        "cls": "ml-auto px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-sm font-bold transition-all shadow-sm shadow-primary-100 active:scale-[0.98]",
+        "box": {
+          "x": 977,
+          "y": 652,
+          "w": 94,
+          "h": 36
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 1368,
+          "y": 772,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 1392,
+          "y": 291,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 1719,
+          "y": 306,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 361,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 372,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 415,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 426,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ],
+    "business_wizard_labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "business_step1_empty_errors": [
+      "First name is required",
+      "Last name is required",
+      "Email is required",
+      "Phone number is required",
+      "Password is required",
+      "Please confirm your password"
+    ],
+    "business_phone_inputs": 1,
+    "business_step1_after_continue": {
+      "step_labels": [
+        "",
+        "2",
+        "3",
+        "4",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "errors": [],
+      "visible_ids": [
+        "Individual",
+        "Business",
+        "agencyName",
+        "agencyEmail",
+        "+880",
+        "",
+        "iataNumber",
+        "",
+        "address",
+        "Back",
+        "Continue",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "business_step1b_controls": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 373,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 720,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "input",
+        "id": "agencyName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Agency Name *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 486,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "agencyEmail",
+        "name": "",
+        "type": "email",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Agency Email",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 486,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "+880",
+        "text": "+880",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed",
+        "box": {
+          "x": 370,
+          "y": 537,
+          "w": 103,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "10 digits",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+        "box": {
+          "x": 473,
+          "y": 537,
+          "w": 240,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "iataNumber",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "IATA Number",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 536,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Currency",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 cursor-pointer focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 586,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-8 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-20",
+        "box": {
+          "x": 666,
+          "y": 597,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Country",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 cursor-pointer focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 586,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "City",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 cursor-pointer focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 369,
+          "y": 636,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "address",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Address",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 726,
+          "y": 636,
+          "w": 345,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Back",
+        "text": "Back",
+        "value": "",
+        "accept": "",
+        "cls": "px-4 py-2 rounded-lg text-sm font-bold border-2 border-primary-600 text-primary-600 hover:bg-primary-50 transition-all disabled:opacity-50",
+        "box": {
+          "x": 369,
+          "y": 752,
+          "w": 70,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Continue",
+        "text": "Continue",
+        "value": "",
+        "accept": "",
+        "cls": "ml-auto px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-sm font-bold transition-all shadow-sm shadow-primary-100 active:scale-[0.98]",
+        "box": {
+          "x": 977,
+          "y": 754,
+          "w": 94,
+          "h": 36
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 1368,
+          "y": 772,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 1392,
+          "y": 291,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 1719,
+          "y": 306,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 361,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 372,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 415,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 426,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ],
+    "country_trigger_box": {
+      "x": 899,
+      "y": 605,
+      "h": 38
+    },
+    "country_trigger_found": true,
+    "country_dropdown": {
+      "count": 197,
+      "first5": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Andorra",
+        "Angola"
+      ],
+      "has_search": true
+    },
+    "business_step2_controls": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 373,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 720,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Back",
+        "text": "Back",
+        "value": "",
+        "accept": "",
+        "cls": "px-4 py-2 rounded-lg text-sm font-bold border-2 border-primary-600 text-primary-600 hover:bg-primary-50 transition-all disabled:opacity-50",
+        "box": {
+          "x": 369,
+          "y": 652,
+          "w": 70,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Continue",
+        "text": "Continue",
+        "value": "",
+        "accept": "",
+        "cls": "ml-auto px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-sm font-bold transition-all shadow-sm shadow-primary-100 active:scale-[0.98]",
+        "box": {
+          "x": 977,
+          "y": 654,
+          "w": 94,
+          "h": 36
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 1368,
+          "y": 772,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 1392,
+          "y": 291,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 1719,
+          "y": 306,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 361,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 372,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 415,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 426,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ],
+    "business_step2_empty_errors": [
+      "*",
+      "NID copy is required",
+      "Trade license copy is required"
+    ],
+    "upload_result": [],
+    "file_input_count": 5,
+    "after_upload_errors": [
+      "*"
+    ],
+    "review_controls": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 373,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 720,
+          "y": 325,
+          "w": 347,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Edit",
+        "text": "Edit",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1 text-xs font-bold text-primary-600 hover:text-primary-700",
+        "box": {
+          "x": 1016,
+          "y": 497,
+          "w": 39,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Edit",
+        "text": "Edit",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1 text-xs font-bold text-primary-600 hover:text-primary-700",
+        "box": {
+          "x": 1016,
+          "y": 664,
+          "w": 39,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Edit",
+        "text": "Edit",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1 text-xs font-bold text-primary-600 hover:text-primary-700",
+        "box": {
+          "x": 1016,
+          "y": 927,
+          "w": 39,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Back",
+        "text": "Back",
+        "value": "",
+        "accept": "",
+        "cls": "px-4 py-2 rounded-lg text-sm font-bold border-2 border-primary-600 text-primary-600 hover:bg-primary-50 transition-all disabled:opacity-50",
+        "box": {
+          "x": 369,
+          "y": 1163,
+          "w": 70,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Register Agency",
+        "text": "Register Agency",
+        "value": "",
+        "accept": "",
+        "cls": "ml-auto px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-sm font-bold transition-all shadow-sm shadow-primary-100 disabled:opacity-70 di",
+        "box": {
+          "x": 926,
+          "y": 1165,
+          "w": 145,
+          "h": 36
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 1368,
+          "y": 772,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 1392,
+          "y": 291,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 1719,
+          "y": 306,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 361,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 372,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 1457,
+          "y": 415,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 1715,
+          "y": 426,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ],
+    "review_text": "Create your account\n\nJoin to manage bookings and get faster checkout.\n\nIndividual\nBusiness\nUser Information\nCompany Information\nUpload Documents\n4\nReview\nUSER INFORMATION\nEdit\nNAME\nRecon Tester\nEMAIL\nuddol.recon@example.com\nPHONE\n+880 1712345678\nCOMPANY INFORMATION\nEdit\nAGENCY NAME\nRecon Demo Travels\nAGENCY EMAIL\n—\nPHONE\n—\nIATA NUMBER\n00-0 0000 0\nCURRENCY\nBDT - Bangladeshi Taka\nCOUNTRY / CITY\n—\nADDRESS\nRecon Road 1\nAGENCY LOGO\n—\nUPLOADED DOCUMENTS\nEdit\nNID Copy:\nrecon-doc.png\nTrade License Copy:\nrecon-doc.png\nCivil Aviation Certificate:\nrecon-doc.png\nTIN Certificate:\nrecon-doc.png\nIncorporation Certificate:\nrecon-doc.png\n\nPlease review your information carefully. Use \"Edit\" on any section to make changes before submitting.\n\nBack\nRegister Agency\n\nAlready have an account? Sign In\n\nSECURE ENCRYPTION\nINSTANT CONFIRMATION\n24/7 SUPPORT\n\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\n\nQuick Links\nAbout Us\nCareers\nPress & Media\nPartners\nPolicies\nFAQ\nPrivacy Policy\nTerms & Conditions\nCancellation & Reissue Policy\nContact\nsupport@flyghuri.com\nUpcoming App\n\nAPPROVED BY\n\nREGISTERED AT\n\nWE ACCEPT\n\n© 2026 FlyGhuri. All rights reserved.\n\nflyghuri.com",
+    "confirm_modal_text": "Submit Agency Registration?\n\nPlease make sure all the information you provided is correct. You can still go back and edit before confirming.\n\nReview Again\nYes, Submit",
+    "mobile_individual": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center justify-center w-10 h-10 rounded-lg transition-all bg-white/10 hover:bg-white/20",
+        "box": {
+          "x": 16,
+          "y": 12,
+          "w": 40,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 61,
+          "y": 345,
+          "w": 134,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 195,
+          "y": 345,
+          "w": 134,
+          "h": 40
+        }
+      },
+      {
+        "tag": "input",
+        "id": "firstName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "First Name",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 413,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "lastName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Last Name",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 463,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "email",
+        "name": "",
+        "type": "email",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Email Address",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 517,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Verify",
+        "text": "Verify",
+        "value": "",
+        "accept": "",
+        "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 270,
+          "y": 521,
+          "w": 55,
+          "h": 31
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "+880",
+        "text": "+880",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed",
+        "box": {
+          "x": 58,
+          "y": 568,
+          "w": 103,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "10 digits",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+        "box": {
+          "x": 161,
+          "y": 568,
+          "w": 171,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "password",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create Password",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 621,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 195,
+          "y": 632,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Auto Generate",
+        "text": "Auto Generate",
+        "value": "",
+        "accept": "",
+        "cls": "px-2 py-1 text-xs bg-primary-50 text-primary-600 hover:bg-primary-100 font-semibold rounded border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 219,
+          "y": 627,
+          "w": 102,
+          "h": 26
+        }
+      },
+      {
+        "tag": "input",
+        "id": "confirmPassword",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Confirm Password",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 675,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 305,
+          "y": 686,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "submit",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create My Account",
+        "text": "Create My Account",
+        "value": "",
+        "accept": "",
+        "cls": "w-full bg-primary-600 hover:bg-primary-700 text-white px-5 py-3.5 rounded-xl text-sm font-bold transition-all flex items-center justify-center gap-2 shadow-sm s",
+        "box": {
+          "x": 57,
+          "y": 769,
+          "w": 276,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 318,
+          "y": 716,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 342,
+          "y": 449,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 669,
+          "y": 324,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 407,
+          "y": 379,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 665,
+          "y": 390,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 407,
+          "y": 433,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 665,
+          "y": 444,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ],
+    "mobile_business": [
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center justify-center w-10 h-10 rounded-lg transition-all bg-white/10 hover:bg-white/20",
+        "box": {
+          "x": 16,
+          "y": 12,
+          "w": 40,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Individual",
+        "text": "Individual",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hover:text-gray-700",
+        "box": {
+          "x": 61,
+          "y": 345,
+          "w": 134,
+          "h": 40
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Business",
+        "text": "Business",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-primary-700 shadow-sm",
+        "box": {
+          "x": 195,
+          "y": 345,
+          "w": 134,
+          "h": 40
+        }
+      },
+      {
+        "tag": "input",
+        "id": "firstName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "First Name *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 493,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "lastName",
+        "name": "",
+        "type": "text",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Last Name *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 543,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "input",
+        "id": "userEmail",
+        "name": "",
+        "type": "email",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Email Address *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 593,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Verify",
+        "text": "Verify",
+        "value": "",
+        "accept": "",
+        "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary-200 whitespace-nowrap transition-colors",
+        "box": {
+          "x": 270,
+          "y": 597,
+          "w": 55,
+          "h": 31
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "+880",
+        "text": "+880",
+        "value": "",
+        "accept": "",
+        "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed",
+        "box": {
+          "x": 58,
+          "y": 644,
+          "w": 103,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "10 digits",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+        "box": {
+          "x": 161,
+          "y": 644,
+          "w": 171,
+          "h": 36
+        }
+      },
+      {
+        "tag": "input",
+        "id": "password",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Create Password *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 693,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 305,
+          "y": 704,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "confirmPassword",
+        "name": "",
+        "type": "password",
+        "placeholder": " ",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Confirm Password *",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-none focus:ring-0 focus:border-primary-60",
+        "box": {
+          "x": 57,
+          "y": 743,
+          "w": 276,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+        "box": {
+          "x": 305,
+          "y": 754,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Continue",
+        "text": "Continue",
+        "value": "",
+        "accept": "",
+        "cls": "ml-auto px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-sm font-bold transition-all shadow-sm shadow-primary-100 active:scale-[0.98]",
+        "box": {
+          "x": 239,
+          "y": 809,
+          "w": 94,
+          "h": 36
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Scroll to bottom",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex items-center justify-center",
+        "box": {
+          "x": 318,
+          "y": 716,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Open age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white p-3 rounded-l-xl shadow-md hover:bg-pri",
+        "box": {
+          "x": 342,
+          "y": 449,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "Close age calculator",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "p-1 rounded-md text-gray-400 hover:text-gray-600 hover:bg-gray-100",
+        "box": {
+          "x": 669,
+          "y": 324,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2000",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Date of Birth",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 407,
+          "y": 379,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 665,
+          "y": 390,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "input",
+        "id": "",
+        "name": "",
+        "type": "text",
+        "placeholder": "01-01-2027",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "10",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "Departure Date (optional)",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-0 focus:border-primary-600 peer cursor-p",
+        "box": {
+          "x": 407,
+          "y": 433,
+          "w": 286,
+          "h": 38
+        }
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "button",
+        "placeholder": "",
+        "autocomplete": "",
+        "inputmode": "",
+        "maxlength": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "ariaLabel": "",
+        "ariaInvalid": "",
+        "label": "",
+        "text": "",
+        "value": "",
+        "accept": "",
+        "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors",
+        "box": {
+          "x": 665,
+          "y": 444,
+          "w": 16,
+          "h": 16
+        }
+      }
+    ]
+  },
+  "finished_at": "2026-12-29T14:33:54.146Z"
+}

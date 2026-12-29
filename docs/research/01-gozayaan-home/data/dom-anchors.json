@@ -1,0 +1,79 @@
+{
+ "scrollH": 2615,
+ "kids": [
+  {
+   "info": "div#. top=0 h=2188 w=1440 display=block pos=static ov=visible",
+   "kids": 5,
+   "htmlLen": 222210,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Bazar CXB, Cox's Bazar Airport DEPARTURE DATE 03 Jan'27 Sunday RETURN DATE Save more"
+  }
+ ],
+ "anchors": {
+  "Hot Deals": {
+   "txt": "Hot Deals All Flight Hotel Tour Others",
+   "chain": []
+  },
+  "Special": {
+   "txt": "Special Deal for GP Star Up to 10% discount on flight bookings & up to 70% discount on hotel booking",
+   "chain": []
+  },
+  "Download": {
+   "txt": "Learn More Learn More Download Learn More",
+   "chain": []
+  },
+  "app": {
+   "txt": "GoZayaan Get the app for a smoother experience",
+   "chain": []
+  },
+  "Airlines": {
+   "txt": "Up to 10% Fare Charge Benefit on China Southern Airlines",
+   "chain": [
+    "p#.promotion-title top=1720 h=44 w=326 display=block pos=static ov=visible",
+    "div#.text-wrapper top=1720 h=44 w=326 display=block pos=static ov=visible",
+    "div#.promotion-content top=1488 h=374 w=350 display=flex pos=relative ov=visible",
+    "div#.inner-wrapper top=1488 h=394 w=13474 display=flex pos=static ov=visible",
+    "div#.wrapper promotion-items top=1488 h=394 w=1112 display=flex pos=relative ov=hidden",
+    "div#.brand-carousel-multiple top=1488 h=394 w=1112 display=block pos=relative ov=hidden",
+    "div#.col-12 top=1441 h=441 w=1140 display=block pos=relative ov=visible",
+    "div#.row top=1441 h=441 w=1140 display=flex pos=static ov=visible",
+    "div#.container top=1441 h=441 w=1140 display=block pos=static ov=visible",
+    "div#.promotion-wrapper top=1441 h=441 w=1440 display=block pos=static ov=visible",
+    "div#.promotions top=1104 h=978 w=1440 display=block pos=static ov=visible",
+    "div#. top=0 h=2188 w=1440 display=block pos=static ov=visible"
+   ]
+  },
+  "Popular": {
+   "txt": "Popular Hotels",
+   "chain": [
+    "div#.header top=0 h=0 w=0 display=block pos=static ov=visible",
+    "div#.slider-wrapper top=0 h=0 w=0 display=block pos=static ov=visible",
+    "div#.featured-products top=0 h=0 w=0 display=block pos=static ov=visible",
+    "div#. top=0 h=0 w=0 display=none pos=static ov=visible",
+    "div#.container top=2132 h=0 w=1140 display=block pos=static ov=visible",
+    "div#. top=0 h=2188 w=1440 display=block pos=static ov=visible",
+    "div#.layout-wrapper top=0 h=2188 w=1440 display=block pos=static ov=visible",
+    "div#. top=0 h=2615 w=1440 display=block pos=static ov=visible",
+    "div#__layout. top=0 h=2615 w=1440 display=block pos=static ov=visible",
+    "div#__nuxt. top=0 h=2615 w=1440 display=block pos=static ov=visible"
+   ]
+  },
+  "Tourist": {
+   "txt": "Aquaholic Tourist Caravan",
+   "chain": [
+    "h6#.title top=0 h=0 w=0 display=block pos=static ov=visible",
+    "div#.contents top=0 h=0 w=0 display=block pos=absolute ov=visible",
+    "span#.content-wrapper top=0 h=0 w=0 display=block pos=relative ov=hidden",
+    "div#.inner-wrapper top=0 h=0 w=0 display=flex pos=static ov=visible",
+    "div#.wrapper top=0 h=0 w=0 display=block pos=static ov=hidden",
+    "div#.brand-carousel-multiple top=0 h=0 w=0 display=block pos=relative ov=visible",
+    "div#.slider-wrapper top=0 h=0 w=0 display=block pos=static ov=visible",
+    "div#.featured-products top=0 h=0 w=0 display=block pos=static ov=visible",
+    "div#. top=0 h=0 w=0 display=none pos=static ov=visible",
+    "div#.container top=2132 h=0 w=1140 display=block pos=static ov=visible",
+    "div#. top=0 h=2188 w=1440 display=block pos=static ov=visible",
+    "div#.layout-wrapper top=0 h=2188 w=1440 display=block pos=static ov=visible"
+   ]
+  }
+ },
+ "bodyClasses": ""
+}

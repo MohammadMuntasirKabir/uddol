@@ -1,0 +1,424 @@
+{
+ "total": 8515,
+ "domesticCount": 10,
+ "domesticAirports": [
+  {
+   "name": "fake airport",
+   "city": "Vagar",
+   "country": "Faroe Islands",
+   "iata": "fau",
+   "isDomestic": true
+  },
+  {
+   "name": "Shah Mokhdum Airport",
+   "city": "Rajshahi",
+   "country": "Bangladesh",
+   "iata": "RJH",
+   "isDomestic": true
+  },
+  {
+   "name": "Osmany International Airport",
+   "city": "Sylhet Osmani",
+   "country": "Bangladesh",
+   "iata": "ZYL",
+   "isDomestic": true
+  },
+  {
+   "name": "Jashore Airport",
+   "city": "Jashore",
+   "country": "Bangladesh",
+   "iata": "JSR",
+   "isDomestic": true
+  },
+  {
+   "name": "Hazrat Shahjalal International Airport",
+   "city": "Dhaka",
+   "country": "Bangladesh",
+   "iata": "DAC",
+   "isDomestic": true
+  },
+  {
+   "name": "Shah Amanat International Airport",
+   "city": "Chattogram",
+   "country": "Bangladesh",
+   "iata": "CGP",
+   "isDomestic": true
+  },
+  {
+   "name": "Barishal Airport",
+   "city": "Barishal",
+   "country": "Bangladesh",
+   "iata": "BZL",
+   "isDomestic": true
+  },
+  {
+   "name": "Baindoung Airport",
+   "city": "Baindoung",
+   "country": "Papua New Guinea",
+   "iata": "BDZ",
+   "isDomestic": true
+  },
+  {
+   "name": "Saidpur Airport",
+   "city": "Saidpur",
+   "country": "Bangladesh",
+   "iata": "SPD",
+   "isDomestic": true
+  },
+  {
+   "name": "Cox's Bazar Airport",
+   "city": "Cox's Bazar",
+   "country": "Bangladesh",
+   "iata": "CXB",
+   "isDomestic": true
+  }
+ ],
+ "bangladeshTagged": [
+  {
+   "name": "Shah Mokhdum Airport",
+   "city": "Rajshahi",
+   "country": "Bangladesh",
+   "iata": "RJH",
+   "isDomestic": true
+  },
+  {
+   "name": "Osmany International Airport",
+   "city": "Sylhet Osmani",
+   "country": "Bangladesh",
+   "iata": "ZYL",
+   "isDomestic": true
+  },
+  {
+   "name": "Jashore Airport",
+   "city": "Jashore",
+   "country": "Bangladesh",
+   "iata": "JSR",
+   "isDomestic": true
+  },
+  {
+   "name": "Hazrat Shahjalal International Airport",
+   "city": "Dhaka",
+   "country": "Bangladesh",
+   "iata": "DAC",
+   "isDomestic": true
+  },
+  {
+   "name": "Shah Amanat International Airport",
+   "city": "Chattogram",
+   "country": "Bangladesh",
+   "iata": "CGP",
+   "isDomestic": true
+  },
+  {
+   "name": "Barishal Airport",
+   "city": "Barishal",
+   "country": "Bangladesh",
+   "iata": "BZL",
+   "isDomestic": true
+  },
+  {
+   "name": "Saidpur Airport",
+   "city": "Saidpur",
+   "country": "Bangladesh",
+   "iata": "SPD",
+   "isDomestic": true
+  },
+  {
+   "name": "Cox's Bazar Airport",
+   "city": "Cox's Bazar",
+   "country": "Bangladesh",
+   "iata": "CXB",
+   "isDomestic": true
+  }
+ ],
+ "sampleInternational": [
+  {
+   "name": "Bhavnagar",
+   "city": "Bhaunagar",
+   "country": "India",
+   "iata": "BHU",
+   "isDomestic": false
+  },
+  {
+   "name": "Flugplatz Merzbrueck",
+   "city": "Aachen",
+   "country": "Germany",
+   "iata": "AAH",
+   "isDomestic": false
+  },
+  {
+   "name": "Zhoushan Airport",
+   "city": "Zhoushan",
+   "country": "China",
+   "iata": "HSN",
+   "isDomestic": false
+  },
+  {
+   "name": "Teuku Cut Ali Airport",
+   "city": "Tapak Tuan-Sumatra Island",
+   "country": "Indonesia",
+   "iata": "TPK",
+   "isDomestic": false
+  },
+  {
+   "name": "Pinal Airpark",
+   "city": "Marana",
+   "country": "United States",
+   "iata": "MZJ",
+   "isDomestic": false
+  },
+  {
+   "name": "Vijayanagar Aerodrome (JSW)",
+   "city": "Toranagallu",
+   "country": "India",
+   "iata": "VDY",
+   "isDomestic": false
+  },
+  {
+   "name": "Kallax",
+   "city": "Lulea",
+   "country": "Sweden",
+   "iata": "LLA",
+   "isDomestic": false
+  },
+  {
+   "name": "Innsbruck",
+   "city": "Innsbruck",
+   "country": "Austria",
+   "iata": "INN",
+   "isDomestic": false
+  },
+  {
+   "name": "Yakushima",
+   "city": "Yakushima",
+   "country": "Japan",
+   "iata": "KUM",
+   "isDomestic": false
+  },
+  {
+   "name": "Goleniow",
+   "city": "Szczecin",
+   "country": "Poland",
+   "iata": "SZZ",
+   "isDomestic": false
+  },
+  {
+   "name": "Lac Brochet Airport",
+   "city": "Lac Brochet",
+   "country": "Canada",
+   "iata": "XLB",
+   "isDomestic": false
+  },
+  {
+   "name": "Adi Sumarmo Wiryokusumo",
+   "city": "Solo City",
+   "country": "Indonesia",
+   "iata": "SOC",
+   "isDomestic": false
+  },
+  {
+   "name": "Ouro Sogui Airport",
+   "city": "Matam",
+   "country": "Senegal",
+   "iata": "MAX",
+   "isDomestic": false
+  },
+  {
+   "name": "Piracicaba Airport",
+   "city": "Piracicaba",
+   "country": "Brazil",
+   "iata": "QHB",
+   "isDomestic": false
+  },
+  {
+   "name": "Sparti Airport",
+   "city": "Sparti",
+   "country": "Greece",
+   "iata": "SPJ",
+   "isDomestic": false
+  },
+  {
+   "name": "Tacheng Airport",
+   "city": "Tacheng",
+   "country": "China",
+   "iata": "TCG",
+   "isDomestic": false
+  },
+  {
+   "name": "Franz Josef Strauss",
+   "city": "Munich",
+   "country": "Germany",
+   "iata": "MUC",
+   "isDomestic": false
+  },
+  {
+   "name": "Wapekeka Airport",
+   "city": "Angling Lake",
+   "country": "Canada",
+   "iata": "YAX",
+   "isDomestic": false
+  },
+  {
+   "name": "Ninoy Aquino Intl",
+   "city": "Manila",
+   "country": "Philippines",
+   "iata": "MNL",
+   "isDomestic": false
+  },
+  {
+   "name": "Bantry Aerodrome",
+   "city": "Bantry",
+   "country": "Ireland",
+   "iata": "BYT",
+   "isDomestic": false
+  },
+  {
+   "name": "Takoradi",
+   "city": "Takoradi",
+   "country": "Ghana",
+   "iata": "TKD",
+   "isDomestic": false
+  },
+  {
+   "name": "Monclova Intl",
+   "city": "Monclova",
+   "country": "Mexico",
+   "iata": "LOV",
+   "isDomestic": false
+  },
+  {
+   "name": "Etimesgut",
+   "city": "Ankara",
+   "country": "Turkey",
+   "iata": "ANK",
+   "isDomestic": false
+  },
+  {
+   "name": "Beslan Airport",
+   "city": "Beslan",
+   "country": "Russia",
+   "iata": "OGZ",
+   "isDomestic": false
+  },
+  {
+   "name": "Clinton Regional Airport",
+   "city": "Clinton",
+   "country": "United States",
+   "iata": "CLK",
+   "isDomestic": false
+  },
+  {
+   "name": "Olney Noble Airport",
+   "city": "Olney-Noble",
+   "country": "United States",
+   "iata": "OLY",
+   "isDomestic": false
+  },
+  {
+   "name": "Nanuque Airport",
+   "city": "Nanuque",
+   "country": "Brazil",
+   "iata": "NNU",
+   "isDomestic": false
+  },
+  {
+   "name": "Bambari Airport",
+   "city": "Bambari",
+   "country": "Central African Republic",
+   "iata": "BBY",
+   "isDomestic": false
+  },
+  {
+   "name": "Gunnison - Crested Butte",
+   "city": "Gunnison",
+   "country": "United States",
+   "iata": "GUC",
+   "isDomestic": false
+  },
+  {
+   "name": "Qingyang Airport",
+   "city": "Qingyang",
+   "country": "China",
+   "iata": "IQN",
+   "isDomestic": false
+  },
+  {
+   "name": "Hill City Municipal Airport",
+   "city": "Hill City",
+   "country": "United States",
+   "iata": "HLC",
+   "isDomestic": false
+  },
+  {
+   "name": "Confresa Airport",
+   "city": "Santa Terezinha",
+   "country": "Brazil",
+   "iata": "STZ",
+   "isDomestic": false
+  },
+  {
+   "name": "Talavera La Real",
+   "city": "Badajoz",
+   "country": "Spain",
+   "iata": "BJZ",
+   "isDomestic": false
+  },
+  {
+   "name": "Licenciado Manuel Crescencio Rejon Int",
+   "city": "Merida",
+   "country": "Mexico",
+   "iata": "MID",
+   "isDomestic": false
+  },
+  {
+   "name": "Canouan",
+   "city": "Canouan Island",
+   "country": "Saint Vincent and the Grenadines",
+   "iata": "CIW",
+   "isDomestic": false
+  },
+  {
+   "name": "Teniente Alejandro Velasco Astete Intl",
+   "city": "Cuzco",
+   "country": "Peru",
+   "iata": "CUZ",
+   "isDomestic": false
+  },
+  {
+   "name": "Perales",
+   "city": "Ibague",
+   "country": "Colombia",
+   "iata": "IBE",
+   "isDomestic": false
+  },
+  {
+   "name": "Williams County Airport",
+   "city": "Bryan",
+   "country": "United States",
+   "iata": "0G6",
+   "isDomestic": false
+  },
+  {
+   "name": "Chengdu Tianfu International Airport",
+   "city": "Chengdu",
+   "country": "China",
+   "iata": "TFU",
+   "isDomestic": false
+  },
+  {
+   "name": "Aransas County Airport",
+   "city": "Rockport",
+   "country": "United States",
+   "iata": "RKP",
+   "isDomestic": false
+  }
+ ],
+ "fields": [
+  "name",
+  "city",
+  "country",
+  "iata",
+  "isDomestic"
+ ],
+ "source": "GET /GeneralPurpose/GetAllAirportsForFrontEnd (865KB)"
+}

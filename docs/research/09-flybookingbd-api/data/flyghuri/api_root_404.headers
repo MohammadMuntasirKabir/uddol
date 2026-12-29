@@ -1,0 +1,13 @@
+HTTP/1.1 404 Not Found
+Server: nginx/1.24.0 (Ubuntu)
+Date: Tue, 29 Dec 2026 14:26:16 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 2476
+Connection: keep-alive
+X-Response-Time: 3.71ms
+X-Frame-Options: DENY
+Vary: origin
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+

@@ -1,0 +1,1207 @@
+{
+ "390": {
+  "url": "https://firsttrip.com/signup",
+  "title": "Sign Up | Firsttrip Account Registration",
+  "metaDescription": "Sign up for a Firsttrip account to manage bookings, view tickets, and access exclusive travel deals anytime, anywhere.",
+  "body": {
+   "tag": "body",
+   "cls": "__variable_4944b4 __variable_618a02 __variable_bb2e19 bg-surface-page font-switzer font-normal",
+   "text": "✕ Flight Hotel Holiday Visa Umrah Promotions Business Class FT Club Sign In Sign Up Sign u",
+   "color": "#000000",
+   "bg": "#ebeff4",
+   "bgImage": null,
+   "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -152,
+    "w": 390,
+    "h": 3407
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 245,
+   "background": [
+    [
+     "#ffffff",
+     8
+    ],
+    [
+     "#d93c29",
+     3
+    ],
+    [
+     "#f3f4f6",
+     2
+    ],
+    [
+     "#263340",
+     1
+    ],
+    [
+     "#0c141d",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#ffffff",
+     83
+    ],
+    [
+     "#000000",
+     63
+    ],
+    [
+     "#d93c29",
+     8
+    ],
+    [
+     "#1f2937",
+     7
+    ],
+    [
+     "#333333",
+     4
+    ],
+    [
+     "#b91c1c",
+     1
+    ],
+    [
+     "#ff620a",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__switzer_4944b4",
+     168
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     139
+    ],
+    [
+     "500",
+     15
+    ],
+    [
+     "700",
+     9
+    ],
+    [
+     "600",
+     4
+    ],
+    [
+     "800",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     212
+    ],
+    [
+     "9999px",
+     14
+    ],
+    [
+     "8px",
+     13
+    ],
+    [
+     "16px",
+     5
+    ],
+    [
+     "24px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24,",
+     2
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [],
+   "nav": [],
+   "navLinks": [],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-center font-bold text-surface-base md:text-start lg:text-6xl",
+     "text": "Start Exploring the World with Us!",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "24px",
+     "fontWeight": "700",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 25,
+      "y": 796,
+      "w": 340,
+      "h": 72
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "text-line-strong p-2",
+     "text": "",
+     "color": "#344054",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px",
+     "rect": {
+      "x": 5,
+      "y": 6,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "text-line-strong hover:bg-surface-soft mb-4 rounded-full p-2 text-md text-state-danger-deep transition-colors duration-2",
+     "text": "✕",
+     "color": "#b91c1c",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "18px",
+     "fontWeight": "400",
+     "lineHeight": "27px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px",
+     "rect": {
+      "x": -43,
+      "y": 30,
+      "w": 27,
+      "h": 43
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-brand-primar",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#d93c29",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 217,
+      "y": 8,
+      "w": 80,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-surface-base",
+     "text": "Sign Up",
+     "color": "#d93c29",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 305,
+      "y": 8,
+      "w": 80,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "mt-5 flex w-full cursor-pointer items-center justify-center rounded-lg py-1 \n                bg-action-primary text-acti",
+     "text": "Send OTP",
+     "color": "#ffffff",
+     "bg": "#d93c29",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 0px",
+     "rect": {
+      "x": 69,
+      "y": 340,
+      "w": 253,
+      "h": 38
+     }
+    },
+    {
+     "tag": "button",
+     "cls": " group flex h-14 w-[170px] items-center justify-center gap-2 rounded-full bg-surface-base px-3 py-2 font-medium hover:bg",
+     "text": "Get Started →",
+     "color": "#333333",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "500",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px 12px",
+     "rect": {
+      "x": 110,
+      "y": 924,
+      "w": 170,
+      "h": 56
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "h-11 rounded-lg border border-line-muted px-2 transition-[width] duration-300 ease-in w-full",
+     "text": "",
+     "color": "#000000",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(222, 222, 222)",
+     "textTransform": "none",
+     "padding": "0px 8px",
+     "rect": {
+      "x": 69,
+      "y": 195,
+      "w": 253,
+      "h": 44
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "h-11 w-full rounded-lg border border-line-muted px-2 pl-28 transition-[width] duration-300 ease-in [-moz-appearance:_tex",
+     "text": "",
+     "color": "#000000",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(222, 222, 222)",
+     "textTransform": "none",
+     "padding": "0px 8px 0px 112px",
+     "rect": {
+      "x": 69,
+      "y": 276,
+      "w": 253,
+      "h": 44
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "section",
+     "cls": "relative grid min-h-[calc(100vh)]",
+     "text": "Sign up Create an account Email* Mobile Number +880 Send OTP Already have an account? Sign",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": -96,
+      "w": 390,
+      "h": 844
+     }
+    }
+   ],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Start Exploring the World with Us!"
+   ],
+   "h3Text": [
+    "Sign up"
+   ],
+   "buttonTexts": [
+    "✕",
+    "Sign In",
+    "Sign Up",
+    "Send OTP",
+    "Get Started →"
+   ],
+   "images": [
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Flogo-v2.svg&w=128&q=100",
+     "w": 118,
+     "h": 40
+    },
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Flogo-v2.svg&w=128&q=100",
+     "w": 118,
+     "h": 40
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Fb4b060a6-a8ce-4c6b-a521-4eac845a76cb.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Ff126a674-0d86-450b-aba6-57227509cb3f.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fd91ef62e-2438-4b25-865d-c2c5b59baf6c.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fc7a61c64-a6ad-4eda-9e10-524442a3619a.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Ff06a1d71-a721-4a9a-8cf3-7f7b0ec95826.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-promotions.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-business.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-club.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "Background Image",
+     "src": "https://firsttrip.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FloginBackground.c133ead2.svg&w=400&q=100",
+     "w": 390,
+     "h": 844
+    },
+    {
+     "alt": "Flags",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fftl-media-upload.s3.ap-southeast-1.amazonaws.com%2FCommon%2Fcountryflags%2FBD.SVG&w=16&q=75",
+     "w": 16,
+     "h": 16
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fnext.svg&w=32&q=75",
+     "w": 10,
+     "h": 10
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Flogin%2Fgoogle-icon.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Flogin%2Ffb-icon.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Flogin%2Fapple-icon.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Hero background image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Ffooter-cta.webp&w=256&q=100",
+     "w": 390,
+     "h": 280
+    },
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Ffooter-logo.svg&w=256&q=100",
+     "w": 142,
+     "h": 48
+    },
+    {
+     "alt": "facebook",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FFacebook.svg&w=16&q=75",
+     "w": 40,
+     "h": 41
+    },
+    {
+     "alt": "twitter",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FTwitter.svg&w=16&q=75",
+     "w": 40,
+     "h": 41
+    },
+    {
+     "alt": "instagram",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FInstagram.svg&w=16&q=75",
+     "w": 40,
+     "h": 41
+    },
+    {
+     "alt": "linkedin",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FLinkedIn.svg&w=16&q=75",
+     "w": 40,
+     "h": 41
+    },
+    {
+     "alt": "youtube",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FYouTube.svg&w=16&q=75",
+     "w": 40,
+     "h": 41
+    },
+    {
+     "alt": "tiktok",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FTikTok.svg&w=16&q=75",
+     "w": 40,
+     "h": 41
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2Flocation.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "Authorized by",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-iata.svg&w=96&q=75",
+     "w": 90,
+     "h": 33
+    },
+    {
+     "alt": "Verified by",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-basis.svg&w=96&q=75",
+     "w": 90,
+     "h": 36
+    },
+    {
+     "alt": "Firsttrip certification",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-ecab.png&w=96&q=75",
+     "w": 90,
+     "h": 43
+    },
+    {
+     "alt": "Firsttrip certification",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-dbid.png&w=96&q=75",
+     "w": 90,
+     "h": 37
+    },
+    {
+     "alt": "Firsttrip certification",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-pci.svg&w=96&q=75",
+     "w": 90,
+     "h": 33
+    }
+   ],
+   "svgCount": 2,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/flight",
+   "/signin",
+   "/signup",
+   "/profile/my-bookings",
+   "/",
+   "/profile",
+   "/profile/support",
+   "/terms-conditions",
+   "/privacy-policy",
+   "https://www.facebook.com/firsttrip.official/",
+   "https://x.com/firsttrip_offc",
+   "https://www.instagram.com/firsttrip.official/",
+   "https://www.linkedin.com/company/firsttripofficial",
+   "https://www.youtube.com/@firsttrip.official",
+   "https://www.tiktok.com/@firsttrip.official",
+   "/hotel",
+   "/holiday",
+   "/visa",
+   "/umrah",
+   "/firsttrip-offers",
+   "/business-class",
+   "/ft-club",
+   "https://blog.firsttrip.com/",
+   "/about-us",
+   "/about-us?id=contact_us",
+   "/media-center",
+   "/emi-policy",
+   "/faq"
+  ],
+  "stylesheetHosts": [
+   "firsttrip.com"
+  ],
+  "scriptHosts": [
+   "scripts.clarity.ms",
+   "www.clarity.ms",
+   "web.routing.firsttrip.com",
+   "connect.facebook.net",
+   "www.googletagmanager.com",
+   "firsttrip.com",
+   "googleads.g.doubleclick.net",
+   "appleid.cdn-apple.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": [
+   "POST https://s.clarity.ms/collect"
+  ]
+ },
+ "1440": {
+  "url": "https://firsttrip.com/signup",
+  "title": "Sign Up | Firsttrip Account Registration",
+  "metaDescription": "Sign up for a Firsttrip account to manage bookings, view tickets, and access exclusive travel deals anytime, anywhere.",
+  "body": {
+   "tag": "body",
+   "cls": "__variable_4944b4 __variable_618a02 __variable_bb2e19 bg-surface-page font-switzer font-normal",
+   "text": "Sign In Sign Up Sign up Create an account Email* Mobile Number +880 Send OTP Already have ",
+   "color": "#000000",
+   "bg": "#ebeff4",
+   "bgImage": null,
+   "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -80,
+    "w": 1440,
+    "h": 2207
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 214,
+   "background": [
+    [
+     "#ffffff",
+     7
+    ],
+    [
+     "#d93c29",
+     3
+    ],
+    [
+     "#f3f4f6",
+     1
+    ],
+    [
+     "#263340",
+     1
+    ],
+    [
+     "#0c141d",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#ffffff",
+     83
+    ],
+    [
+     "#000000",
+     51
+    ],
+    [
+     "#d93c29",
+     8
+    ],
+    [
+     "#333333",
+     4
+    ],
+    [
+     "#ff620a",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__switzer_4944b4",
+     147
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     126
+    ],
+    [
+     "700",
+     9
+    ],
+    [
+     "500",
+     7
+    ],
+    [
+     "600",
+     4
+    ],
+    [
+     "800",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     191
+    ],
+    [
+     "9999px",
+     10
+    ],
+    [
+     "8px",
+     7
+    ],
+    [
+     "16px",
+     5
+    ],
+    [
+     "24px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24,",
+     2
+    ]
+   ]
+  },
+  "samples": {
+   "header": [],
+   "nav": [],
+   "navLinks": [],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-center font-bold text-surface-base md:text-start lg:text-6xl",
+     "text": "Start Exploring the World with Us!",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "48px",
+     "fontWeight": "700",
+     "lineHeight": "72px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": 1052,
+      "w": 756,
+      "h": 72
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-brand-primar",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#d93c29",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1084,
+      "y": 20,
+      "w": 99,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-surface-base",
+     "text": "Sign Up",
+     "color": "#d93c29",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1191,
+      "y": 20,
+      "w": 99,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "mt-5 flex w-full cursor-pointer items-center justify-center rounded-lg py-1 \n                bg-action-primary text-acti",
+     "text": "Send OTP",
+     "color": "#ffffff",
+     "bg": "#d93c29",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 0px",
+     "rect": {
+      "x": 552,
+      "y": 462,
+      "w": 336,
+      "h": 41
+     }
+    },
+    {
+     "tag": "button",
+     "cls": " group flex h-14 w-[170px] items-center justify-center gap-2 rounded-full bg-surface-base px-3 py-2 font-medium hover:bg",
+     "text": "Get Started →",
+     "color": "#333333",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "500",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px 12px",
+     "rect": {
+      "x": 150,
+      "y": 1180,
+      "w": 170,
+      "h": 56
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "h-11 rounded-lg border border-line-muted px-2 transition-[width] duration-300 ease-in w-full",
+     "text": "",
+     "color": "#000000",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(222, 222, 222)",
+     "textTransform": "none",
+     "padding": "0px 8px",
+     "rect": {
+      "x": 552,
+      "y": 317,
+      "w": 336,
+      "h": 44
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "h-11 w-full rounded-lg border border-line-muted px-2 pl-28 transition-[width] duration-300 ease-in [-moz-appearance:_tex",
+     "text": "",
+     "color": "#000000",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(222, 222, 222)",
+     "textTransform": "none",
+     "padding": "0px 8px 0px 112px",
+     "rect": {
+      "x": 552,
+      "y": 398,
+      "w": 336,
+      "h": 44
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "section",
+     "cls": "relative grid min-h-[calc(100vh)]",
+     "text": "Sign up Create an account Email* Mobile Number +880 Send OTP Already have an account? Sign",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     }
+    }
+   ],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Start Exploring the World with Us!"
+   ],
+   "h3Text": [
+    "Sign up"
+   ],
+   "buttonTexts": [
+    "Sign In",
+    "Sign Up",
+    "Send OTP",
+    "Get Started →"
+   ],
+   "images": [
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Flogo-v2.svg&w=256&q=100",
+     "w": 153,
+     "h": 52
+    },
+    {
+     "alt": "Background Image",
+     "src": "https://firsttrip.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FloginBackground.c133ead2.svg&w=1536&q=100",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "alt": "Flags",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fftl-media-upload.s3.ap-southeast-1.amazonaws.com%2FCommon%2Fcountryflags%2FBD.SVG&w=16&q=75",
+     "w": 16,
+     "h": 16
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fnext.svg&w=32&q=75",
+     "w": 10,
+     "h": 10
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Flogin%2Fgoogle-icon.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Flogin%2Ffb-icon.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Flogin%2Fapple-icon.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Hero background image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Ffooter-cta.webp&w=1140&q=100",
+     "w": 1440,
+     "h": 488
+    },
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Ffooter-logo.svg&w=256&q=100",
+     "w": 142,
+     "h": 48
+    },
+    {
+     "alt": "facebook",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FFacebook.svg&w=16&q=75",
+     "w": 37,
+     "h": 38
+    },
+    {
+     "alt": "twitter",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FTwitter.svg&w=16&q=75",
+     "w": 37,
+     "h": 38
+    },
+    {
+     "alt": "instagram",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FInstagram.svg&w=16&q=75",
+     "w": 37,
+     "h": 38
+    },
+    {
+     "alt": "linkedin",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FLinkedIn.svg&w=16&q=75",
+     "w": 37,
+     "h": 38
+    },
+    {
+     "alt": "youtube",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FYouTube.svg&w=16&q=75",
+     "w": 37,
+     "h": 38
+    },
+    {
+     "alt": "tiktok",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2FTikTok.svg&w=16&q=75",
+     "w": 37,
+     "h": 38
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ffooter%2FV2%2Flocation.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "Authorized by",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-iata.svg&w=96&q=75",
+     "w": 90,
+     "h": 33
+    },
+    {
+     "alt": "Verified by",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-basis.svg&w=96&q=75",
+     "w": 90,
+     "h": 36
+    },
+    {
+     "alt": "Firsttrip certification",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-ecab.png&w=96&q=75",
+     "w": 90,
+     "h": 43
+    },
+    {
+     "alt": "Firsttrip certification",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-dbid.png&w=96&q=75",
+     "w": 90,
+     "h": 37
+    },
+    {
+     "alt": "Firsttrip certification",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fcert-pci.svg&w=96&q=75",
+     "w": 90,
+     "h": 33
+    },
+    {
+     "alt": "Payment Method",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fpayment-methods.svg&w=750&q=75",
+     "w": 384,
+     "h": 28
+    },
+    {
+     "alt": "Floating Button",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fv3%2Fheadphone.svg&w=750&q=75",
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "svgCount": 2,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/flight",
+   "/signin",
+   "/signup",
+   "/profile/my-bookings",
+   "/",
+   "/profile",
+   "/profile/support",
+   "/terms-conditions",
+   "/privacy-policy",
+   "https://www.facebook.com/firsttrip.official/",
+   "https://x.com/firsttrip_offc",
+   "https://www.instagram.com/firsttrip.official/",
+   "https://www.linkedin.com/company/firsttripofficial",
+   "https://www.youtube.com/@firsttrip.official",
+   "https://www.tiktok.com/@firsttrip.official",
+   "/hotel",
+   "/holiday",
+   "/visa",
+   "/umrah",
+   "/firsttrip-offers",
+   "/business-class",
+   "/ft-club",
+   "https://blog.firsttrip.com/",
+   "/about-us",
+   "/about-us?id=contact_us",
+   "/media-center",
+   "/emi-policy",
+   "/faq"
+  ],
+  "stylesheetHosts": [
+   "firsttrip.com"
+  ],
+  "scriptHosts": [
+   "scripts.clarity.ms",
+   "www.clarity.ms",
+   "web.routing.firsttrip.com",
+   "connect.facebook.net",
+   "www.googletagmanager.com",
+   "firsttrip.com",
+   "googleads.g.doubleclick.net",
+   "appleid.cdn-apple.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": [
+   "POST https://q.clarity.ms/collect"
+  ]
+ }
+}

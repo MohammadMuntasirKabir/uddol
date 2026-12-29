@@ -1,0 +1,68 @@
+{
+ "clicked": "BUTTON|btn btn-primary",
+ "info": {
+  "url": "https://gozayaan.com/account/signin",
+  "dialogs": [
+   {
+    "tag": "DIV",
+    "cls": "user-auth",
+    "txt": "Support Sign In"
+   },
+   {
+    "tag": "DIV",
+    "cls": "row justify-content-center align-items-center auth-page",
+    "txt": "Login with Google Sign in with Google OR Sign In Email Password Forgot Password? Sign In Don't have an Account? Sign Up"
+   },
+   {
+    "tag": "DIV",
+    "cls": "auth-card",
+    "txt": "Login with Google Sign in with Google OR Sign In Email Password Forgot Password? Sign In Don't have an Account? Sign Up"
+   },
+   {
+    "tag": "DIV",
+    "cls": "social-login-container",
+    "txt": "Login with Google Sign in with Google OR"
+   },
+   {
+    "tag": "DIV",
+    "cls": "b-sidebar shadow b-sidebar-right bg-light text-dark",
+    "txt": ""
+   },
+   {
+    "tag": "DIV",
+    "cls": "has-avatar",
+    "txt": "GoZayaan × Hi! How can I help you? ●●● × × ‹ › Powered by Fastcom AI"
+   }
+  ],
+  "inputs": [
+   {
+    "type": "email",
+    "name": "",
+    "placeholder": "someone@example.com",
+    "id": "email"
+   },
+   {
+    "type": "password",
+    "name": "",
+    "placeholder": "some@pass#123",
+    "id": "password"
+   },
+   {
+    "type": "file",
+    "name": "",
+    "placeholder": "",
+    "id": "ascend-wc-file"
+   }
+  ],
+  "buttons": [
+   "×",
+   "×",
+   "",
+   "",
+   "×",
+   "‹",
+   "›"
+  ],
+  "bodyText": "Flight\nHotel\nTour\nVisa\nGift Card\nSupport\nSign In\n Login with Google\nSign in with Google\nOR\nSign In\nEmail\nPassword\nForgot Password?\nSign In\nDon't have an Account? Sign Up\nDiscover\nHome\nTerms\nTalent & Culture\nAbout Us\nRefund Policy\nEMI Policy\nPrivacy Policy\nCorporate Solutions\nPayment Methods\nNeed Help ?\nWe're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the support you need.\nExperience Center\nLocate a GoZayaan Experience Center near you\nContact\ninfo@gozayaan.com\n+88 09678 332211\n  \n© Copyright GoZayaan Ltd.\nWe use cookies and other site data to make your experience better. We advise you to go through the details.\nI Understand"
+ }
+}

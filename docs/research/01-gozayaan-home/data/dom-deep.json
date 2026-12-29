@@ -1,0 +1,969 @@
+{
+ "header": [
+  {
+   "d": 0,
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "top": 0,
+   "h": 80,
+   "w": 1440,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "container",
+   "top": 0,
+   "h": 80,
+   "w": 1140,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "row",
+   "top": 0,
+   "h": 80,
+   "w": 1140,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "header-column col-12",
+   "top": 0,
+   "h": 80,
+   "w": 1140,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "brand",
+   "top": 20,
+   "h": 40,
+   "w": 130,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "ul",
+   "id": "",
+   "cls": "nav brand-nav",
+   "top": 0,
+   "h": 80,
+   "w": 417,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "user-auth",
+   "top": 21,
+   "h": 38,
+   "w": 247,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 0,
+   "tag": "div",
+   "id": "",
+   "cls": "menu-container",
+   "top": 0,
+   "h": 900,
+   "w": 1440,
+   "text": ""
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "menu-wrapper",
+   "top": -292,
+   "h": 292,
+   "w": 1440,
+   "text": ""
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "container",
+   "top": -272,
+   "h": 252,
+   "w": 1140,
+   "text": ""
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "menu-header",
+   "top": -272,
+   "h": 61,
+   "w": 1112,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "brand",
+   "top": -272,
+   "h": 40,
+   "w": 130,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "button",
+   "id": "",
+   "cls": "btn p-0 btn-link",
+   "top": -262,
+   "h": 20,
+   "w": 20,
+   "text": ""
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "brand-nav-container",
+   "top": -191,
+   "h": 171,
+   "w": 1112,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "nav-section",
+   "top": -191,
+   "h": 171,
+   "w": 80,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "nav-section",
+   "top": -191,
+   "h": 171,
+   "w": 175,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "nav-section rewards",
+   "top": -191,
+   "h": 171,
+   "w": 136,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "status-card",
+   "top": -191,
+   "h": 171,
+   "w": 278,
+   "text": ""
+  }
+ ],
+ "main": [
+  {
+   "d": 0,
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "top": 0,
+   "h": 928,
+   "w": 1440,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Baza"
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "home-banner",
+   "top": 0,
+   "h": 650,
+   "w": 1440,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Baza"
+  },
+  {
+   "d": 2,
+   "tag": "picture",
+   "id": "",
+   "cls": "image-kit home-banner-bg",
+   "top": 0,
+   "h": 650,
+   "w": 1440,
+   "text": ""
+  },
+  {
+   "d": 3,
+   "tag": "img",
+   "id": "",
+   "cls": "image-kit",
+   "top": 0,
+   "h": 650,
+   "w": 1440,
+   "text": ""
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "searchbar-wrapper",
+   "top": 0,
+   "h": 393,
+   "w": 1440,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Baza"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "container",
+   "top": 200,
+   "h": 193,
+   "w": 1140,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Baza"
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "row",
+   "top": 200,
+   "h": 193,
+   "w": 1140,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Baza"
+  },
+  {
+   "d": 5,
+   "tag": "div",
+   "id": "",
+   "cls": "col-12",
+   "top": 200,
+   "h": 193,
+   "w": 1140,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Baza"
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "tutorials-container",
+   "top": 700,
+   "h": 22,
+   "w": 1440,
+   "text": ""
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "container",
+   "top": 700,
+   "h": 22,
+   "w": 1140,
+   "text": ""
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "brand-carousel-multiple",
+   "top": 700,
+   "h": 22,
+   "w": 1112,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "id": "",
+   "cls": "wrapper",
+   "top": 700,
+   "h": 22,
+   "w": 1112,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "div",
+   "id": "",
+   "cls": "inner-wrapper",
+   "top": 700,
+   "h": 22,
+   "w": 1520,
+   "text": ""
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "promotions",
+   "top": 772,
+   "h": 50,
+   "w": 1440,
+   "text": ""
+  }
+ ],
+ "footer": [
+  {
+   "d": 0,
+   "tag": "div",
+   "id": "",
+   "cls": "container",
+   "top": 949,
+   "h": 385,
+   "w": 1140,
+   "text": "Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions Payment Method"
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "row pt-4",
+   "top": 949,
+   "h": 269,
+   "w": 1140,
+   "text": "Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions Payment Method"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "col-md-3",
+   "top": 998,
+   "h": 220,
+   "w": 285,
+   "text": "Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions"
+  },
+  {
+   "d": 3,
+   "tag": "h6",
+   "id": "",
+   "cls": "",
+   "top": 998,
+   "h": 26,
+   "w": 257,
+   "text": "Discover"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "d-flex justify-content-between",
+   "top": 1031,
+   "h": 126,
+   "w": 257,
+   "text": "Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions"
+  },
+  {
+   "d": 4,
+   "tag": "ul",
+   "id": "",
+   "cls": "footer-links",
+   "top": 1031,
+   "h": 112,
+   "w": 102,
+   "text": "Home Terms Talent & Culture About Us"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1031,
+   "h": 22,
+   "w": 102,
+   "text": "Home"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1059,
+   "h": 22,
+   "w": 102,
+   "text": "Terms"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1087,
+   "h": 22,
+   "w": 102,
+   "text": "Talent & Culture"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1115,
+   "h": 22,
+   "w": 102,
+   "text": "About Us"
+  },
+  {
+   "d": 4,
+   "tag": "ul",
+   "id": "",
+   "cls": "footer-links",
+   "top": 1031,
+   "h": 112,
+   "w": 126,
+   "text": "Refund Policy EMI Policy Privacy Policy Corporate Solutions"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1031,
+   "h": 22,
+   "w": 126,
+   "text": "Refund Policy"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1059,
+   "h": 22,
+   "w": 126,
+   "text": "EMI Policy"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1087,
+   "h": 22,
+   "w": 126,
+   "text": "Privacy Policy"
+  },
+  {
+   "d": 5,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1115,
+   "h": 22,
+   "w": 126,
+   "text": "Corporate Solutions"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "mb-2 col-md-3",
+   "top": 998,
+   "h": 199,
+   "w": 285,
+   "text": "Payment Methods"
+  },
+  {
+   "d": 3,
+   "tag": "h6",
+   "id": "",
+   "cls": "",
+   "top": 998,
+   "h": 26,
+   "w": 257,
+   "text": "Payment Methods"
+  },
+  {
+   "d": 3,
+   "tag": "ul",
+   "id": "",
+   "cls": "payment-methods",
+   "top": 1031,
+   "h": 130,
+   "w": 257,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-visa",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-amex",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-mastercard",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-union",
+   "top": 1031,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-diners",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-dbbl",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-takapay",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-bkash",
+   "top": 1076,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1121,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-nagad",
+   "top": 1121,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1121,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-upay",
+   "top": 1121,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "payment-image",
+   "top": 1121,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "i",
+   "id": "",
+   "cls": "payment-icon icon-payment-tap",
+   "top": 1121,
+   "h": 40,
+   "w": 50,
+   "text": ""
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "mb-2 col-md-3",
+   "top": 998,
+   "h": 199,
+   "w": 285,
+   "text": "Need Help ? We're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the support yo"
+  },
+  {
+   "d": 3,
+   "tag": "h6",
+   "id": "",
+   "cls": "",
+   "top": 998,
+   "h": 26,
+   "w": 257,
+   "text": "Need Help ?"
+  },
+  {
+   "d": 3,
+   "tag": "p",
+   "id": "",
+   "cls": "text-small-regular",
+   "top": 1031,
+   "h": 63,
+   "w": 257,
+   "text": "We're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the support you need."
+  },
+  {
+   "d": 3,
+   "tag": "h6",
+   "id": "",
+   "cls": "",
+   "top": 1108,
+   "h": 26,
+   "w": 257,
+   "text": "Experience Center"
+  },
+  {
+   "d": 3,
+   "tag": "p",
+   "id": "",
+   "cls": "text-small-regular",
+   "top": 1141,
+   "h": 42,
+   "w": 257,
+   "text": "Locate a GoZayaan Experience Center near you"
+  },
+  {
+   "d": 4,
+   "tag": "a",
+   "id": "",
+   "cls": "",
+   "top": 1143,
+   "h": 37,
+   "w": 248,
+   "text": "Locate a GoZayaan Experience Center near you"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "col-md-3",
+   "top": 998,
+   "h": 220,
+   "w": 285,
+   "text": "Contact info@gozayaan.com +88 09678 332211"
+  },
+  {
+   "d": 3,
+   "tag": "h6",
+   "id": "",
+   "cls": "",
+   "top": 998,
+   "h": 26,
+   "w": 257,
+   "text": "Contact"
+  },
+  {
+   "d": 3,
+   "tag": "ul",
+   "id": "",
+   "cls": "footer-contact",
+   "top": 1031,
+   "h": 56,
+   "w": 257,
+   "text": "info@gozayaan.com +88 09678 332211"
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1031,
+   "h": 22,
+   "w": 257,
+   "text": "info@gozayaan.com"
+  },
+  {
+   "d": 5,
+   "tag": "a",
+   "id": "",
+   "cls": "",
+   "top": 1034,
+   "h": 16,
+   "w": 130,
+   "text": "info@gozayaan.com"
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "footer-link",
+   "top": 1059,
+   "h": 22,
+   "w": 257,
+   "text": "+88 09678 332211"
+  },
+  {
+   "d": 5,
+   "tag": "a",
+   "id": "",
+   "cls": "",
+   "top": 1062,
+   "h": 16,
+   "w": 118,
+   "text": "+88 09678 332211"
+  },
+  {
+   "d": 3,
+   "tag": "ul",
+   "id": "",
+   "cls": "social-icons",
+   "top": 1101,
+   "h": 41,
+   "w": 257,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "social-icon",
+   "top": 1101,
+   "h": 41,
+   "w": 40,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "a",
+   "id": "",
+   "cls": "",
+   "top": 1112,
+   "h": 17,
+   "w": 40,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "social-icon",
+   "top": 1101,
+   "h": 41,
+   "w": 40,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "a",
+   "id": "",
+   "cls": "",
+   "top": 1112,
+   "h": 17,
+   "w": 40,
+   "text": ""
+  },
+  {
+   "d": 4,
+   "tag": "li",
+   "id": "",
+   "cls": "social-icon",
+   "top": 1101,
+   "h": 41,
+   "w": 40,
+   "text": ""
+  },
+  {
+   "d": 5,
+   "tag": "a",
+   "id": "",
+   "cls": "",
+   "top": 1112,
+   "h": 17,
+   "w": 40,
+   "text": ""
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "row footer-copyright align-items-center",
+   "top": 1261,
+   "h": 73,
+   "w": 1140,
+   "text": "© Copyright GoZayaan Ltd."
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "col-sm-6",
+   "top": 1282,
+   "h": 52,
+   "w": 570,
+   "text": ""
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "col-sm-6",
+   "top": 1298,
+   "h": 21,
+   "w": 570,
+   "text": "© Copyright GoZayaan Ltd."
+  },
+  {
+   "d": 3,
+   "tag": "p",
+   "id": "",
+   "cls": "text-small-regular",
+   "top": 1298,
+   "h": 21,
+   "w": 542,
+   "text": "© Copyright GoZayaan Ltd."
+  }
+ ],
+ "mainHTML": 44038
+}

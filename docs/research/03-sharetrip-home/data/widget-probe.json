@@ -1,0 +1,5 @@
+{
+  "dhakaErr": "locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator('#auto-complete-wrapper').first().getByText('Dhaka', { exact: true })\n",
+  "classMenu": "Economy\n\nPremium Economy\n\nBusiness\n\nFirst Class",
+  "travelerAfterPlus": "Adults\n\n12 years & above\n\n7\n\nChildren\n\nFrom 5 to under 12\n\n0\n\nKids\n\nFrom 2 to under 5\n\n0\n\nInfants\n\nUnder 2 years\n\n0\n\nDone"
+}

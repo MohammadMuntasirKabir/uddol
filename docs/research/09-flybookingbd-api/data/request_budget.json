@@ -1,0 +1,20 @@
+{
+  "probe_gets": 35,
+  "probe_options": 6,
+  "followup_gets": {
+    "admin_loginassets_assets": 8,
+    "register_get": 3,
+    "account_process_get": 1,
+    "account_login_get": 1,
+    "cookie_attribute_rechecks": 3
+  },
+  "flyghuri_gets": {
+    "pages": 2,
+    "robots": 1,
+    "api_root": 1,
+    "api_docs": 1,
+    "chunks": 22
+  },
+  "posts": 0,
+  "notes": "No POST/PUT/DELETE anywhere. 7 screenshot page loads (1440x900 / 390x844)."
+}

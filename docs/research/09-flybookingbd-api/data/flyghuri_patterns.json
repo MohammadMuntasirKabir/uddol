@@ -1,0 +1,300 @@
+{
+  "status": "PATTERN REFERENCE ONLY - different backend",
+  "why_different": [
+    "api.flyghuri.com is a Django app (DEBUG=True technical 404 naming URLconf 'core.urls', patterns: admin/, api/v1/, ^media/...); Next.js front end on nginx/1.24.0",
+    "flybookingbd is Apache + PHP/CodeIgniter with a bool/int envelope; FlyGhuri uses a string status + numeric code envelope",
+    "No shared hosts, IPs, certificates or response shapes"
+  ],
+  "frontend": {
+    "framework": "Next.js (App Router, RSC, x-nextjs-cache HIT, X-Powered-By: Next.js)",
+    "pages": [
+      "/auth/signup",
+      "/auth/login"
+    ],
+    "session_notes": "Google One Tap / GSI loaded on the signup page; /country fetched anonymously on mount"
+  },
+  "api_base": "https://api.flyghuri.com/api/v1",
+  "transport": {
+    "auth_header": "Authorization: Bearer <token.access>",
+    "static_headers": {
+      "Content-Type": "application/json (omitted for FormData)",
+      "X-Portal-Type": "b2c"
+    },
+    "credentials": "include (cookies also sent)",
+    "token_shape": {
+      "access": "jwt-ish string",
+      "refresh": "string"
+    },
+    "token_storage": "Redux store persisted to localStorage; pinia-like theme keys and sessionStorage 'show_promo_popup' also used",
+    "refresh_flow": "no refresh-token interceptor found in the 22 inspected chunks"
+  },
+  "envelope": {
+    "success": {
+      "status": "success",
+      "code": 200,
+      "message": "string",
+      "data": "object"
+    },
+    "otp_challenge": {
+      "code": 201,
+      "meaning": "login accepted but OTP required"
+    },
+    "error_normaliser": "parses 'Details:' payload for keys message|errors|error|detail"
+  },
+  "endpoints": [
+    {
+      "path": "/auth/login",
+      "method": "POST",
+      "request": {
+        "email": "string",
+        "password": "string",
+        "rememberMe": "bool"
+      },
+      "response": "code 200 + data.user + data.token{access,refresh}; code 201 => OTP step"
+    },
+    {
+      "path": "/auth/validate-login-otp",
+      "method": "POST",
+      "request": {
+        "email": "string",
+        "otp": "string",
+        "remember_device": "bool"
+      },
+      "response": "data.user + data.token"
+    },
+    {
+      "path": "/auth/register",
+      "method": "POST",
+      "request": {
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "password": "string",
+        "phone_code": "string",
+        "phone_number": "string",
+        "email_verified_at": "string|nullable"
+      },
+      "note": "individual signup; email must be OTP-verified first via /auth/send-email-verification + /auth/verify-email-otp"
+    },
+    {
+      "path": "/auth/agency-register",
+      "method": "POST",
+      "request": {
+        "agency": {
+          "agency_name": "string",
+          "phone_code": "string",
+          "phone_number": "string",
+          "email": "string",
+          "city": 1,
+          "country": 1,
+          "address": "string",
+          "iata_number": "string",
+          "currency": 1,
+          "nid_front_copy": "path",
+          "trade_license_copy": "path",
+          "civilaviation_copy": "path",
+          "tin_copy": "path",
+          "incorporation_certificate_copy": "path",
+          "logo": "path",
+          "refcode": "string"
+        },
+        "user": {
+          "first_name": "string",
+          "last_name": "string",
+          "email": "string",
+          "password": "string",
+          "phone_code": "string",
+          "phone_number": "string",
+          "email_verified_at": "string"
+        },
+        "note": "nested agency/user objects; IDs as numbers; document fields are upload paths"
+      },
+      "response": "status=success -> toast + redirect /auth/login (manual approval implied)"
+    },
+    {
+      "path": "/auth/send-email-verification",
+      "method": "POST",
+      "request": "email (inferred)"
+    },
+    {
+      "path": "/auth/verify-email-otp",
+      "method": "POST",
+      "request": {
+        "email": "string",
+        "otp": "string"
+      },
+      "response": "data.email_verified_at"
+    },
+    {
+      "path": "/auth/verify-email",
+      "method": "POST",
+      "note": "url seen in bundle; payload not inspected"
+    },
+    {
+      "path": "/auth/verify-token",
+      "method": "POST",
+      "response": "data.valid + data.user"
+    },
+    {
+      "path": "/auth/logout",
+      "method": "POST"
+    },
+    {
+      "path": "/auth/forgot-password",
+      "method": "POST",
+      "request": "email (inferred)"
+    },
+    {
+      "path": "/auth/reset-password",
+      "method": "POST"
+    },
+    {
+      "path": "/auth/google/login",
+      "method": "POST",
+      "request": {
+        "access_token": "Google token"
+      }
+    },
+    {
+      "path": "/country",
+      "method": "GET",
+      "note": "public; fired anonymously on /auth/signup load -> 200 JSON"
+    },
+    {
+      "path": "/city",
+      "method": "GET",
+      "note": "referenced in signup page (linked to /country)"
+    },
+    {
+      "path": "/airline",
+      "method": "GET"
+    },
+    {
+      "path": "/airport",
+      "method": "GET"
+    },
+    {
+      "path": "/bank-list",
+      "method": "GET"
+    },
+    {
+      "path": "/supplier",
+      "method": "GET"
+    },
+    {
+      "path": "/flight/get-ssr/",
+      "method": "GET"
+    },
+    {
+      "path": "/flight/select-ssr/",
+      "method": "GET"
+    },
+    {
+      "path": "/booking/",
+      "method": "GET/POST"
+    },
+    {
+      "path": "/booking/add-manual-ssr/",
+      "method": "POST"
+    },
+    {
+      "path": "/booking/update/traveler/",
+      "method": "POST"
+    },
+    {
+      "path": "/booking/update/system-ticket-time-limit/",
+      "method": "POST"
+    },
+    {
+      "path": "/booking/upload-traveler-document",
+      "method": "POST"
+    },
+    {
+      "path": "/uploads/file",
+      "method": "POST"
+    },
+    {
+      "path": "/uploads/scan-passport",
+      "method": "POST"
+    },
+    {
+      "path": "/uploads/scan-ticket",
+      "method": "POST"
+    },
+    {
+      "path": "/uploads/download/?url=",
+      "method": "GET"
+    },
+    {
+      "path": "/profile",
+      "method": "GET"
+    },
+    {
+      "path": "/profile/agency",
+      "method": "GET/PATCH"
+    },
+    {
+      "path": "/profile/change-password",
+      "method": "POST"
+    },
+    {
+      "path": "/notifications/",
+      "method": "GET"
+    },
+    {
+      "path": "/notifications/read-all/",
+      "method": "POST"
+    },
+    {
+      "path": "/chat/conversations",
+      "method": "GET/POST"
+    },
+    {
+      "path": "/chat/conversations/",
+      "method": "GET"
+    },
+    {
+      "path": "/chat/messages/",
+      "method": "GET"
+    },
+    {
+      "path": "/chat/messages/search",
+      "method": "GET"
+    },
+    {
+      "path": "/chat/contacts",
+      "method": "GET"
+    },
+    {
+      "path": "/support-ticket",
+      "method": "GET/POST"
+    },
+    {
+      "path": "/support-ticket/",
+      "method": "GET"
+    },
+    {
+      "path": "/pnr-import",
+      "method": "POST"
+    },
+    {
+      "path": "/cache/clear",
+      "method": "POST"
+    }
+  ],
+  "client_validation_observed": {
+    "password": "min 8 chars + uppercase + lowercase + digit + special [@$!%*?&]",
+    "email": "regex ^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$",
+    "signup": "requires OTP-verified email; agency signup additionally requires agencyName, NID copy, trade licence copy",
+    "phone": "libphonenumber validation against /country phone codes"
+  },
+  "weaknesses_seen": [
+    "api.flyghuri.com runs Django DEBUG=True: technical 404 exposes URLconf module name and URL prefixes",
+    "X-Portal-Type: b2c is a client-set portal hint, not a security control"
+  ],
+  "sources": [
+    "data/flyghuri/chunks/*.js (22 chunks, 832 KB)",
+    "data/flyghuri/chunks_manifest.json",
+    "data/flyghuri/api_root_404.html"
+  ]
+}

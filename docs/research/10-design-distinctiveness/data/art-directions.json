@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "brief": "Three original art directions for Uddol, derived from the 2026-12-29 visual audit in this folder. None reuses reference assets, logos, copy or illustration.",
+    "constraint": "Each direction must be recognisable without its logo and must not read as any of gozayaan / ShareTrip / Firsttrip / TakeoffBD / Flyghuri.",
+    "recommended": "A — Kagoj & Kalam"
+  },
+  "directions": [
+    {
+      "id": "A",
+      "name": "Kagoj & Kalam",
+      "bangla": "কাগজ ও কলম",
+      "concept": "Paper & pen: Uddol as a well-set travel journal that happens to book flights. Warm paper canvas, deep ink, marigold and stamp-red. Serif display with humanist sans body; ticket-stub and route-line motifs treated as typographic furniture, not decoration. The antithesis of the cool-white OTA card, and a fit for the brief's 'warm editorial paper & ink' instinct.",
+      "why_it_fits_evidence": [
+        "0 of 5 references use a serif; all are sans-only and cool-toned. Serif + cream + ink changes the genre, not just the hue.",
+        "References compete on badge walls and coupon carousels; a new entrant cannot out-licence incumbents. Paper/ledger styling signals care and record-keeping instead.",
+        "Ticket, ledger and rubber-stamp language is native to Bangladeshi travel (rail/bus tickets, receipts) without copying any brand asset.",
+        "Search, itinerary and receipt all share one motif, so the system survives beyond the homepage."
+      ],
+      "palette": [
+        {"token": "paper", "hex": "#F6EFE2", "role": "page canvas"},
+        {"token": "paper-hi", "hex": "#FCF8EF", "role": "cards, search folio surface"},
+        {"token": "ink", "hex": "#15182B", "role": "primary text, primary button fill"},
+        {"token": "ink-soft", "hex": "#3C4158", "role": "secondary text"},
+        {"token": "marigold", "hex": "#D98A16", "role": "primary CTA fill (ship with ink text, not white)"},
+        {"token": "vermilion", "hex": "#B23A2A", "role": "stamps, active states, link hover"},
+        {"token": "deep-green", "hex": "#1F4D3F", "role": "success, confirmed, price accents"},
+        {"token": "rule", "hex": "#D9CDB8", "role": "hairline borders, dividers"},
+        {"token": "white", "hex": "#FFFFFF", "role": "input wells only — never a full card"}
+      ],
+      "contrast_notes": "ink on paper ≈ 13.5:1; ink on marigold ≈ 7.2:1 (use ink text on marigold CTA); paper on ink ≈ 13.5:1; vermilion on paper ≈ 4.9:1 (links/large text only).",
+      "fonts": {
+        "display": {"family": "Fraunces", "source": "Google Fonts", "weights": ["600", "700"], "axes": "opsz 144, SOFT 50, WONK 1"},
+        "body": {"family": "Karla", "source": "Google Fonts", "weights": ["400", "500", "700"]},
+        "bangla_companion": {"family": "Anek Bangla", "source": "Google Fonts", "weights": ["400", "600"]},
+        "scale": {"display_xl": "clamp(44px, 6vw, 80px)/0.98 Fraunces 600", "h2": "32px/1.1 Fraunces 600", "body": "16px/1.65 Karla 400", "label": "12px/1 uppercase Karla 700, letter-spacing .12em", "price": "20px/1.2 Fraunces 600 tabular"}
+      },
+      "layout": [
+        "Masthead bar: wordmark · edition line (city + date, bilingual) · 'Help' text link. No icon row.",
+        "Asymmetric 7/5 editorial grid; visible 1px rules between bands; content max 1240px, 12 columns.",
+        "Sections behave like a travel supplement: numbered folios ('01 Search', '02 Fares', '03 Stays') instead of pill filters.",
+        "Cards: 2px radius, paper-hi fill, 1px rule, 3px offset paper shadow; ticket-stub notches and perforation dashes on offers and itinerary rows."
+      ],
+      "motion": [
+        "Restrained, print-like: no fade-up for everything; headline fades in once over 180ms.",
+        "Hover: hairline underline draws; stamp button depresses 2px; offer card lifts to a 4px offset shadow (no blur).",
+        "On search: plane glyph travels along the dashed route arc (700ms ease-in-out); results arrive as ticket stubs that slide 8px and settle.",
+        "prefers-reduced-motion: arcs and stamps become instant."
+      ],
+      "hero": {
+        "treatment": "Editorial cover split: left 7 cols = oversized Fraunces headline (original line, 2–3 words + short deck), inline search folio beneath; right 5 cols = one tall 4:5 warm-graded photograph with a caption and a dashed route line stamped over the corner. No full-bleed neon photo, no centered floating card.",
+        "avoid": "Do not put text over a busy photo; no full-bleed hero image; no carousel."
+      },
+      "search_widget": {
+        "pattern": "Ticket folio: a single paper-hi strip with five cells (From | To | Depart | Return | Travellers) separated by dashed perforations, sitting in the editorial column rather than floating on a photo.",
+        "details": "Cells: 12px uppercase label, 24px Fraunces value, 13px Karla hint; circular stamp swap button; date as '29 DEC / 2026'; CTA is a marigold 'Find flights' block with ink text and a perforated right edge (mask), not a pill.",
+        "mobile": "Vertical ticket stack with perforation lines; sticky bottom CTA; tabs become a text underline row (Flights · Hotels · Visa)."
+      },
+      "auth": {
+        "concept": "Passport page / ledger.",
+        "layout": "Split 5/7: left ink panel with a single original route-arc illustration and 2-line editorial statement; right paper panel with Fraunces 'Welcome back', underlined ledger inputs, marigold CTA.",
+        "signup": "Steps as folio numbers (01 Who you are · 02 Verify · 03 Done); OTP as four stamp-sized boxes; trust line set in small caps with a simple seal mark (original, no badge mimicry).",
+        "avoid": "No drop caps in forms, no distressed paper texture over inputs, no fake passport stamps or copied seals."
+      },
+      "imagery": "Warm-graded editorial photography in 4:5 and 3:2 crops with generous margins and serif captions; no stock 'bank' creatives; no illustration except single-ink line diagrams and the route arc.",
+      "voice": "Quiet, precise, human. Short declaratives; prices stated plainly in BDT; no exclamation marks; no 'Unlock'/'Exclusive'.",
+      "do_not": [
+        "Don't let cream + serif drift into luxury-wedding or vintage-postcard pastiche; keep grid discipline and modern tables.",
+        "No marigold text on cream for body copy; no thin serifs under 18px.",
+        "No more than two type families on one screen (Fraunces + Karla; Bangla companion only where needed).",
+        "No literal ticket barcodes/QR clichés, no copied ticket layouts, no 'boarding pass' hero graphics.",
+        "Don't hide prices behind 'from' teasers; the paper style should feel honest."
+      ],
+      "risks": "Can read 'premium/expensive' or slow if over-ornamented; mitigate with a high-contrast CTA, visible BDT prices, a dense fare table and fast skeletons.",
+      "mood": ["editorial", "warm", "literate", "calm", "local-modern"]
+    },
+    {
+      "id": "B",
+      "name": "Raat",
+      "bangla": "রাত",
+      "concept": "The calm of a late-night flight: deep ink-indigo sky, glowing route arcs, departure-board data typography. Dark-glass panels, monospaced labels, lime and coral signals. Built for a generation that lives on mobile at night and expects a product to feel like 2026, not a bank microsite.",
+      "why_it_fits_evidence": [
+        "All five references are light-mode, white-card products; a dark, map-led system is instantly unconfusable in a screenshot.",
+        "GoZayaan owns navy+yellow, Flyghuri owns purple, ShareTrip owns azure — none owns a true dark canvas with lime signal.",
+        "Route-map-first hero can carry live fare rows without a white card, differentiating the primary conversion surface."
+      ],
+      "palette": [
+        {"token": "sky", "hex": "#070B16", "role": "canvas"},
+        {"token": "panel", "hex": "#0F1730", "role": "surface"},
+        {"token": "panel-hi", "hex": "#16213F", "role": "hover/raised"},
+        {"token": "text", "hex": "#F1F4FF", "role": "primary text"},
+        {"token": "muted", "hex": "#98A3C7", "role": "secondary text"},
+        {"token": "lime", "hex": "#D8FF5F", "role": "primary CTA fill with #070B16 text"},
+        {"token": "coral", "hex": "#FF6B4A", "role": "fare alerts / active route"},
+        {"token": "line", "hex": "#232E4F", "role": "borders, grid"},
+        {"token": "board", "hex": "#0A1024", "role": "departure board inset"}
+      ],
+      "contrast_notes": "text on sky ≈ 16:1; muted on panel ≈ 6.8:1; sky text on lime ≈ 15:1; coral on sky ≈ 6.1:1. Never use lime for body text.",
+      "fonts": {
+        "display": {"family": "Space Grotesk", "source": "Google Fonts", "weights": ["500", "700"]},
+        "body": {"family": "IBM Plex Sans", "source": "Google Fonts", "weights": ["400", "500", "600"]},
+        "data": {"family": "IBM Plex Mono", "source": "Google Fonts", "weights": ["400", "500"], "note": "airport codes, times, fares, labels only"},
+        "bangla_companion": {"family": "Hind Siliguri", "source": "Google Fonts", "weights": ["400", "600"]},
+        "scale": {"display_xl": "clamp(40px, 5.5vw, 72px)/1.02 Space Grotesk 500", "h2": "28px/1.15 Space Grotesk 500", "body": "15.5px/1.6 IBM Plex Sans 400", "data": "12px/1 IBM Plex Mono 500, letter-spacing .08em", "price": "22px/1 IBM Plex Mono 500"}
+      },
+      "layout": [
+        "Full-viewport hero canvas: dotted Asia map, DAC at centre, animated great-circle arcs; no photo required.",
+        "Departure-board search module pinned lower-left; top ticker strip of 3 real fare rows in mono.",
+        "Sections on a 12-col grid with 96px rhythm; cards are glass panels with 1px line borders, 8px radius, no drop shadows.",
+        "Fare results as board rows (not cards); filters as mono toggle chips."
+      ],
+      "motion": [
+        "Route arcs draw in over 1.2s on load; origin dot gets a slow radar pulse (4s, paused off-screen).",
+        "Search CTA emits a single 200ms lime sweep; date changes flip like a split-flap (180ms).",
+        "Fare numbers count up once when entering viewport; coral marks price drops with a 1px underline flash.",
+        "prefers-reduced-motion: all arcs static, no counters."
+      ],
+      "hero": {
+        "treatment": "'Night departure': a dark map canvas with a glass board module in the lower-left; headline in Space Grotesk beside the board, not centered. Real route rows (DAC→CXB, DAC→DXB, DAC→SIN) with BDT fares rendered from real API data only — placeholder skeleton rows if data is not loaded.",
+        "avoid": "No fake 'live' numbers; no glow blobs; no purple; no white card."
+      },
+      "search_widget": {
+        "pattern": "Command bar / departure board: one line `DAC → CXB · 29 Dec · 1 · Economy` with inline editable tokens; '/' focuses, Enter opens a boarding-pass confirmation sheet, not a results page jump.",
+        "details": "Mono micro-labels above underline fields; lime CTA 'Search' (board-style rectangular 6px). Trip type + fare type as small mono segmented switches.",
+        "mobile": "Persistent bottom 'Where to?' pill opens a bottom sheet with the board fields; route entered first, dates second; no page reload."
+      },
+      "auth": {
+        "concept": "Crew terminal.",
+        "layout": "Full dark screen, 50/50: left = quiet departure-board rows (skeleton placeholders, no fabricated schedules) with a mono security/benefits line; right = form panel with Space Grotesk title and underlined inputs.",
+        "signup": "OTP as four large mono cells with a 6-digit-ready layout; progress as '01 / 02'; Google button is a line-bordered row, not a white block.",
+        "avoid": "No low-contrast dark-on-dark inputs; no fake 'encrypted/256-bit' claims; no neon outlines everywhere."
+      },
+      "imagery": "Night airport / wing-view photography graded deep blue, used sparingly as section breaks; route maps and data are the main visual language. No stock lifestyle smiles, no coupon art.",
+      "voice": "Calm, exact, nocturnal. 'Fly the quiet hours.' Short mono labels; no hype; fare facts up front.",
+      "do_not": [
+        "Don't over-glow; max one luminous element per screen.",
+        "Don't put body copy in mono or all-caps.",
+        "No purple accent (Flyghuri), no navy+gold (GoZayaan), no white floating card.",
+        "Don't make the dark theme hide form errors or OTP states — use coral/mint with icons + text."
+      ],
+      "risks": "Dark UIs can feel less trustworthy to older/mass-market Bangladeshi travellers and can fail on cheap phone screens; offer a light 'dawn' variant later. Also heavier on motion — guard accessibility.",
+      "mood": ["nocturnal", "technical", "kinetic", "premium", "youthful"]
+    },
+    {
+      "id": "C",
+      "name": "Rickshaw Pop",
+      "bangla": "রিকশা পপ",
+      "concept": "Bengal poster pop: the confidence of Dhaka rickshaw-art and alpona translated into a flat-colour, thick-outline interface system. Cream paper, rickshaw red, peacock teal, marigold, indigo; chunky Anton headlines; hard offset shadows; sticker badges; scalloped counters. Memorable, social-first and unmistakably local — with a strict grid so it never becomes childish.",
+      "why_it_fits_evidence": [
+        "Every reference is corporate-clean with soft shadows and stock photos; a disciplined poster system is a completely different visual category.",
+        "The market's promotional language is loud (coupons, cashback, 'Save Big'), but the visual systems are muted corporate. Pop can absorb that energy without copying bank creatives.",
+        "Strong on mobile and social: flat shapes compress well and load cheap (no hero photo required)."
+      ],
+      "palette": [
+        {"token": "cream", "hex": "#FFF3DE", "role": "canvas"},
+        {"token": "ink", "hex": "#1B140E", "role": "text and 3px outlines"},
+        {"token": "red", "hex": "#E23D28", "role": "primary CTA, active ticket window"},
+        {"token": "teal", "hex": "#0E7C86", "role": "secondary buttons, links, panels"},
+        {"token": "marigold", "hex": "#F5B324", "role": "price stickers, highlights"},
+        {"token": "indigo", "hex": "#232F72", "role": "dark panels, footer"},
+        {"token": "paper-hi", "hex": "#FFFBF3", "role": "cards"}
+      ],
+      "contrast_notes": "ink on cream ≈ 15:1; cream on red ≈ 4.6:1 (large text/buttons only — button label 16px bold); cream on indigo ≈ 11:1; ink on marigold ≈ 12:1.",
+      "fonts": {
+        "display": {"family": "Anton", "source": "Google Fonts", "weights": ["400"], "note": "headlines only; tight 0.96 line-height"},
+        "body": {"family": "Work Sans", "source": "Google Fonts", "weights": ["400", "500", "600"]},
+        "bangla_companion": {"family": "Baloo Da 2", "source": "Google Fonts", "weights": ["600", "700"]},
+        "scale": {"display_xl": "clamp(48px, 7vw, 96px)/0.95 Anton", "h2": "36px/1 Anton", "body": "16px/1.6 Work Sans 400", "label": "13px/1 Work Sans 600 uppercase, letter-spacing .06em", "price": "28px/1 Anton"}
+      },
+      "layout": [
+        "Poster grid: 12 cols inside thick 3px ink frame; sections separated by diagonal colour bands or scalloped edges (CSS mask).",
+        "Cards: paper-hi, 3px ink border, 6px hard offset shadow (#1B140E), 14px radius; price as scalloped marigold sticker.",
+        "Numbered step chips ('1 Choose route', '2 Pick fare') in teal circles; badges as flat stamps.",
+        "Footer: indigo panel with cream type, scalloped top edge, payment logos in white boxes with 2px ink border."
+      ],
+      "motion": [
+        "Playful but cheap: buttons press 3px into their shadow; stickers tilt 2° on hover.",
+        "Plane loops once along a dashed route on hero load (800ms); destination ticker (Bangla district names) scrolls slowly at 40px/s, pausable.",
+        "Section headers slide in as cut-paper strips (200ms), not fades.",
+        "prefers-reduced-motion: no ticker autoplay, instant presses."
+      ],
+      "hero": {
+        "treatment": "Flat illustrated collage (original artwork: a small plane looping over a river, tea stall, launch boat, skyline — no rickshaw clichés copied from real artists) behind a huge Anton headline and a red 'ticket window' search frame. No photograph.",
+        "avoid": "No gradients, no soft shadows, no stock smiles, no more than four colours in one composition."
+      },
+      "search_widget": {
+        "pattern": "Ticket-window: a chunky bordered panel with a red header strip ('কোথায় যাচ্ছেন? / Where to?'), three window tabs (Flights / Hotels / Visa), thick 12px inputs, big marigold swap button, red 'Search' CTA with 6px offset shadow.",
+        "details": "Fare types as sticker chips; date fields as tear-off ticket halves; active window tab is red with cream text.",
+        "mobile": "Full-width window panel; two-line route block; CTA spans width with 6px shadow; offers below as horizontally snapping poster cards."
+      },
+      "auth": {
+        "concept": "Ticket booth.",
+        "layout": "50/50: left = original flat illustration panel with Anton line; right = cream form with 3px ink-bordered inputs, red CTA, sticker-style social buttons.",
+        "signup": "Three perforated 'ticket' steps (Who → Verify → Pack your bags) with a stamp progress strip; OTP cells as tear-off squares; errors in red with ink outline, not colour alone.",
+        "avoid": "No clip-art assortment, no more than one illustration style, no comic-sans energy in body copy."
+      },
+      "imagery": "Commissioned flat vector illustration set (original), flat colour blocks, halftone dots, thick outlines; destination cards use illustration/duotone rather than stock photography.",
+      "voice": "Warm, direct, a little cheeky; Bangla-first headlines with English UI. 'উড়াল দাও' energy without copying any existing line.",
+      "do_not": [
+        "Don't imitate specific rickshaw painters' motifs or alpona patterns line-for-line; commission original art with a written originality brief.",
+        "Don't use Anton for body/labels; don't exceed 4 colours per screen.",
+        "No soft drop shadows, no glassmorphism, no gradients.",
+        "Don't let offers become a coupon wall; pop styling needs editorial restraint in copy."
+      ],
+      "risks": "Can tip into 'cheap' or childish if illustration quality is low or colours multiply; needs a strong illustrator and strict spacing. Red/teal on cream must be checked for colour-blind safety (pair with icons/labels).",
+      "mood": ["bold", "joyful", "local", "poster-like", "social-first"]
+    }
+  ],
+  "recommendation": {
+    "direction": "A — Kagoj & Kalam",
+    "evidence": [
+      "The five references are 5/5 sans-serif, 5/5 cool-white cards, 4/5 blue-ish or purple primaries, 0/5 serif. A changes canvas, type genre, card geometry and accent temperature at once.",
+      "Brand trust in this category is currently paperwork (MoCAT/IATA/DBID numbers, bank co-brands). A newcomer cannot win that arms race; an editorial system earns trust through clarity and craft instead.",
+      "The ticket-stub motif is functional across search, itinerary, receipt and auth — it is a system, not a hero costume.",
+      "Cheapest to ship well: two Google fonts, CSS masks for perforations, no custom illustration needed before content arrives; photographs from the user drop into 4:5 and 3:2 editorial crops.",
+      "It is the brief's provisional direction, and the audit confirms the gap: nothing in the reference set looks like paper."
+    ],
+    "guardrails": [
+      "Keep the search module on a solid #FCF8EF surface with a strong ink border and offset shadow so it remains the clear primary object.",
+      "Use ink text on marigold CTAs (never white) to hold ≥4.5:1.",
+      "Body copy stays Karla 16px; Fraunces only for headings, prices, and the wordmark.",
+      "Add one 'safety' strip of concrete proof (real BDT fares, real support hours, real licence details once available) — paper aesthetics must not hide facts."
+    ],
+    "if_we_want_safer": "Direction B with a light 'dawn' variant; if we want maximum memorability and have illustration budget, Direction C."
+  }
+}

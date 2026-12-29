@@ -1,0 +1,120 @@
+{
+ "390": {
+  "url": "https://gozayaan.com/?search=flight",
+  "authCard": null,
+  "authPage": null,
+  "cardText": null,
+  "inputs": [],
+  "buttons": [],
+  "overlayBg": null
+ },
+ "1440": {
+  "url": "https://gozayaan.com/account/signin",
+  "authCard": {
+   "cls": "auth-card",
+   "bg": "#ffffff",
+   "color": "#6e6b7b",
+   "font": "\"Avenir Next\", Helvetica, Arial, serif",
+   "size": "14px",
+   "weight": "400",
+   "radius": "5px",
+   "shadow": "rgba(51, 65, 80, 0.06) 0px 1px 3px 0px, rgba(51, 65, 80, 0.11) 0px 5px 15px 0px",
+   "border": "0px rgb(110, 107, 123)",
+   "rect": [
+    449,
+    175,
+    542,
+    461
+   ]
+  },
+  "authPage": {
+   "cls": "row justify-content-center align-items-center auth-page",
+   "bg": "#000000",
+   "color": "#6e6b7b",
+   "font": "\"Avenir Next\", Helvetica, Arial, serif",
+   "size": "14px",
+   "weight": "400",
+   "radius": "0px",
+   "shadow": null,
+   "border": "0px rgb(110, 107, 123)",
+   "rect": [
+    150,
+    136,
+    1140,
+    540
+   ]
+  },
+  "cardText": "Login with Google\nOR\nSign In\nEmail\nPassword\nForgot Password?\nSign In\nDon't have an Account? Sign Up",
+  "inputs": [
+   {
+    "type": "email",
+    "id": "email",
+    "placeholder": "someone@example.com",
+    "cls": "bg-transparent border-0 p-0 m-0 rounded-0 form-control",
+    "style": {
+     "cls": "bg-transparent border-0 p-0 m-0 rounded-0 form-control",
+     "bg": "#000000",
+     "color": "#6e6b7b",
+     "font": "\"Avenir Next\", Helvetica, Arial, serif",
+     "size": "14px",
+     "weight": "400",
+     "radius": "0px",
+     "shadow": null,
+     "border": "0px rgb(110, 107, 123)",
+     "rect": [
+      528,
+      364,
+      428,
+      18
+     ]
+    }
+   },
+   {
+    "type": "password",
+    "id": "password",
+    "placeholder": "some@pass#123",
+    "cls": "bg-transparent border-0 p-0 m-0 rounded-0 form-control",
+    "style": {
+     "cls": "bg-transparent border-0 p-0 m-0 rounded-0 form-control",
+     "bg": "#000000",
+     "color": "#6e6b7b",
+     "font": "\"Avenir Next\", Helvetica, Arial, serif",
+     "size": "14px",
+     "weight": "400",
+     "radius": "0px",
+     "shadow": null,
+     "border": "0px rgb(110, 107, 123)",
+     "rect": [
+      526,
+      439,
+      384,
+      18
+     ]
+    }
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Sign In",
+    "style": {
+     "cls": "btn mt-1 btn-primary btn-lg btn-block",
+     "bg": "#00026e",
+     "color": "#ffffff",
+     "font": "\"Avenir Next\", Helvetica, Arial, serif",
+     "size": "17.5px",
+     "weight": "600",
+     "radius": "5.012px",
+     "shadow": null,
+     "border": "1px rgb(0, 2, 110)",
+     "rect": [
+      479,
+      523,
+      482,
+      46
+     ]
+    }
+   }
+  ],
+  "overlayBg": "#000000"
+ }
+}

@@ -1,0 +1,2763 @@
+{
+ "390": {
+  "url": "https://sharetrip.net/",
+  "title": "ShareTrip: Book Air Tickets, Hotels, Packages Online",
+  "metaDescription": "Bangladesh's leading online travel agency. Book air tickets, hotels, tour packages & more without any hassle at the most affordable rates with ShareTrip.",
+  "body": {
+   "tag": "body",
+   "cls": "",
+   "text": "BDT Welcome to ShareTrip! Find Flights, Hotels, Visa & Holidays Flight Hotel Holiday Umrah",
+   "color": "#1a2a3d",
+   "bg": "#ffffff",
+   "bgImage": null,
+   "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(26, 42, 61)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -221,
+    "w": 390,
+    "h": 6305
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 1052,
+   "background": [
+    [
+     "#f5f7fa",
+     18
+    ],
+    [
+     "#ffffff",
+     16
+    ],
+    [
+     "#e8f3ff",
+     5
+    ],
+    [
+     "#f27d00",
+     2
+    ],
+    [
+     "#d4e8ff",
+     2
+    ],
+    [
+     "#d8e1eb",
+     1
+    ],
+    [
+     "#fafbfc",
+     1
+    ],
+    [
+     "#1882ff",
+     1
+    ],
+    [
+     "#ebf0f5",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#1a2a3d",
+     445
+    ],
+    [
+     "#3e4957",
+     71
+    ],
+    [
+     "#ffffff",
+     71
+    ],
+    [
+     "#1a2b3d",
+     57
+    ],
+    [
+     "#5a6573",
+     44
+    ],
+    [
+     "#1882ff",
+     8
+    ],
+    [
+     "#77818c",
+     4
+    ],
+    [
+     "#000000",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "Murecho",
+     704
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     537
+    ],
+    [
+     "525",
+     89
+    ],
+    [
+     "475",
+     65
+    ],
+    [
+     "600",
+     11
+    ],
+    [
+     "500",
+     1
+    ],
+    [
+     "700",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     928
+    ],
+    [
+     "12px",
+     59
+    ],
+    [
+     "4px",
+     23
+    ],
+    [
+     "50%",
+     18
+    ],
+    [
+     "8px",
+     17
+    ],
+    [
+     "9px",
+     5
+    ],
+    [
+     "6px",
+     1
+    ],
+    [
+     "32px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0.12) 0px 16px 32px -16px",
+     11
+    ],
+    [
+     "rgba(16, 24, 40, 0.08) 0px 2px 12px 0px",
+     6
+    ],
+    [
+     "rgba(104, 111, 119, 0.16) 0px 3px 6px 0px",
+     1
+    ],
+    [
+     "rgba(26, 43, 61, 0.08) 0px 14px 40px 0px",
+     1
+    ],
+    [
+     "rgba(104, 111, 119, 0.16) 0px 4px 20px 0px",
+     1
+    ],
+    [
+     "rgba(104, 111, 119, 0.11) 0px 2px 12px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "div",
+     "cls": "header-navbar",
+     "text": "BDT",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 0,
+      "w": 366,
+      "h": 60
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "header-logo MuiBox-root mui-1hvlx8f",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "0px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 128,
+      "y": 12,
+      "w": 122,
+      "h": 34
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    }
+   ],
+   "h1": [
+    {
+     "tag": "h1",
+     "cls": "MuiTypography-root MuiTypography-h1 mui-rebw6x",
+     "text": "Welcome to ShareTrip!",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "-1px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": -137,
+      "w": 366,
+      "h": 28
+     }
+    }
+   ],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Exclusive Offers",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 116,
+      "y": 455,
+      "w": 159,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Hot Deals",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 147,
+      "y": 837,
+      "w": 97,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Best Hotels for Your Next Trip",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 1251,
+      "w": 366,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Search Top Airlines",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 1727,
+      "w": 366,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Most Popular Destinations",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 2259,
+      "w": 366,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Explore Bangladesh",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 2793,
+      "w": 366,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Our Tour Packages for You",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 3205,
+      "w": 366,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Grow Your Business with ShareTrip Shop",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "22px",
+     "fontWeight": "525",
+     "lineHeight": "28px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 3709,
+      "w": 366,
+      "h": 56
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-14sn4p3",
+     "text": "",
+     "color": "#1882ff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "24.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "4px",
+     "boxShadow": null,
+     "border": "0px none rgb(24, 130, 255)",
+     "textTransform": "uppercase",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 18,
+      "w": 24,
+      "h": 24
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary Mui-selected mui-473v1y",
+     "text": "Flight",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 64,
+      "y": -65,
+      "w": 56,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Hotel",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 120,
+      "y": -65,
+      "w": 56,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Holiday",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 176,
+      "y": -65,
+      "w": 65,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Umrah",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 241,
+      "y": -65,
+      "w": 61,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Lounge",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 302,
+      "y": -65,
+      "w": 64,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Visa",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 366,
+      "y": -65,
+      "w": 56,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "eSIM",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 422,
+      "y": -65,
+      "w": 56,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Shop",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 478,
+      "y": -65,
+      "w": 56,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Airport Transfer",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 534,
+      "y": -65,
+      "w": 109,
+      "h": 64
+     }
+    }
+   ],
+   "inputs": [],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "div",
+     "cls": "search-panel-wrapper MuiBox-root mui-19en7kl",
+     "text": "One Way Round Trip Multi City DAC Dhaka Bangladesh, Hazrat Shahjalal International Airport",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px 16px 16px",
+     "rect": {
+      "x": 12,
+      "y": 23,
+      "w": 366,
+      "h": 432
+     }
+    }
+   ],
+   "cards": [
+    {
+     "tag": "img",
+     "cls": "MuiCardMedia-root MuiCardMedia-media MuiCardMedia-img mui-qfqgqf",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": -161,
+      "w": 390,
+      "h": 280
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "swiper swiper-initialized swiper-horizontal offerSwiper",
+     "text": "Bangladesh's first ever lifestyle cards, Stellar Cards ShareTrip, in collaboration with Ea",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px 0px 48px",
+     "rect": {
+      "x": 12,
+      "y": 507,
+      "w": 366,
+      "h": 150
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "swiper swiper-initialized swiper-horizontal hotDealsSwiper swiper-backface-hidden",
+     "text": "GPStar গ্রাহকদের ফ্লাইট টিকেটে আকর্ষণীয় ছাড় Get exclusive deals on Domestic Hotels/Resorts",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "4px 4px 48px",
+     "rect": {
+      "x": 12,
+      "y": 889,
+      "w": 366,
+      "h": 250
+     }
+    },
+    {
+     "tag": "img",
+     "cls": "deal-image mui-e2u84l",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": -275,
+      "y": 894,
+      "w": 278,
+      "h": 116
+     }
+    },
+    {
+     "tag": "p",
+     "cls": "deal-title mui-1g2bfj4",
+     "text": "GPStar গ্রাহকদের ফ্লাইট টিকেটে আকর্ষণীয় ছাড়",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": -259,
+      "y": 1024,
+      "w": 246,
+      "h": 48
+     }
+    },
+    {
+     "tag": "img",
+     "cls": "deal-image mui-e2u84l",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 17,
+      "y": 894,
+      "w": 278,
+      "h": 116
+     }
+    },
+    {
+     "tag": "p",
+     "cls": "deal-title mui-1g2bfj4",
+     "text": "Get exclusive deals on Domestic Hotels/Resorts",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 33,
+      "y": 1024,
+      "w": 246,
+      "h": 48
+     }
+    },
+    {
+     "tag": "img",
+     "cls": "deal-image mui-e2u84l",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 309,
+      "y": 894,
+      "w": 278,
+      "h": 116
+     }
+    }
+   ],
+   "footer": [
+    {
+     "tag": "footer",
+     "cls": "",
+     "text": "MoCAT Certificate No.: 0012432 IATA Certificate No.: 42340012 DBID License No.: 402489389 ",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 4935,
+      "w": 390,
+      "h": 1149
+     }
+    }
+   ]
+  },
+  "content": {
+   "h1Text": [
+    "Welcome to ShareTrip!"
+   ],
+   "h2Text": [
+    "Exclusive Offers",
+    "Hot Deals",
+    "Best Hotels for Your Next Trip",
+    "Search Top Airlines",
+    "Most Popular Destinations",
+    "Explore Bangladesh",
+    "Our Tour Packages for You",
+    "Grow Your Business with ShareTrip Shop",
+    "Top Domestic & International Routes",
+    "Your all-in-one Travel App"
+   ],
+   "h3Text": [],
+   "buttonTexts": [
+    "Flight",
+    "Hotel",
+    "Holiday",
+    "Umrah",
+    "Lounge",
+    "Visa",
+    "eSIM",
+    "Shop",
+    "Airport Transfer",
+    "Medical",
+    "Recharge",
+    "Pay Bill",
+    "Search Flight",
+    "Load More",
+    "Domestic",
+    "International"
+   ],
+   "images": [
+    {
+     "alt": "country flag",
+     "src": "https://flagcdn.com/bd.svg",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "ShareTrip Hero Section Background",
+     "src": "https://assets.sharetrip.net/hero-bg-cover.jpg",
+     "w": 390,
+     "h": 280
+    },
+    {
+     "alt": "Bangladesh's first ever lifestyle cards, Stellar Cards image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/ST_X_EBL_Co_branded_Card_Home_Thumb.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Special rate on Domestic Hotels & Resorts with bKash image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1776587042_Homepage_thumbnail.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Year-End Flight Fest with Southeast Bank Cards image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1796302713_south_east_bank_Domestic_Offer_homepage_Thumbnail.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Every Saturday: Extra 8% OFF + FREE Delivery & Installation! image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1797506879_Super-deal-saturday-AD-Dec-home-page-thumbnail.jpg",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Special Savings on International Flights with Commercial Bank of Ceylon (CBC) image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1796062289_Commercial_Bank_of_Ceylon_x_ShareTrip_Campaign_Homepage_Thumbnail.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Sea, Sun & Serenity – Explore Saint Martin! image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1794462050_Saint_Martin_Package_Homepage_Thumbnail.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Pay with bKash & Get BDT 300 Cashback image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1795667835_B2C_Homepage_Thumbnail.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Fly Home with 10KG Extra – Standard Chartered x Singapore Airlines image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1792237741_SCBxSQxShareTrip_Campaign_Promotion_Home_Thumb.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Exclusive offers for IPDC Ucchash Cardholders'  image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1781611983_IPDC_Ucchash_Card_Promotion.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Best rate on the base fare of domestic flights with Nagad image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777788082_Flight_Promotion_with_Nagad_Home_Thumb.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "Best rate on the base fare of domestic flights image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1775972796_home_page_banner__Bkash_Flight_Promotion_Revised_KV_2026_.png",
+     "w": 220,
+     "h": 102
+    },
+    {
+     "alt": "d3-trophy-homepage-web",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/ad/banner/01M9VZTH0Z2NK1GX2J2Y622K7D.png",
+     "w": 366,
+     "h": 100
+    },
+    {
+     "alt": "GPStar গ্রাহকদের ফ্লাইট টিকেটে আকর্ষণীয় ছাড়",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1783326643_Flight_Offer_GP_April_2026_Home_Thumb.png",
+     "w": 278,
+     "h": 116
+    },
+    {
+     "alt": "Get exclusive deals on Domestic Hotels/Resorts",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777438651_Home__page_thumbnail_Domestic_Hotel_April_2026.png",
+     "w": 278,
+     "h": 116
+    },
+    {
+     "alt": "Get the special rate on flight bookings",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777362503_Domestic_flight_KV_April_Update_2026_Home_Thumb.png",
+     "w": 278,
+     "h": 116
+    },
+    {
+     "alt": "Elevate Your Experience with Flight Add-ons",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1776230648_TripAdd-Web-home-thumb2026.png",
+     "w": 278,
+     "h": 116
+    },
+    {
+     "alt": "0% EMI for 6 Months with exclusive discount for Meghna Bank credit cardholders",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1763272903_Meghna_bank_home_page_thumbnail.png",
+     "w": 278,
+     "h": 116
+    },
+    {
+     "alt": "Exclusive Air Fare Deals for International Students ",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/Student-fare-home-page-thumbnail.png",
+     "w": 278,
+     "h": 116
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/agoda-2564409-60592569-839740.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/bhawal-resort-spa-20210907174024.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/267736179_149939317369872_2872125975221274736_n.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/sayeman_-1.PNG",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/rsdtkfyguih.jpeg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/best-western-plus-heritage.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/343430076_915485859505434_797408506640452438_n.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/030420190232061855c7cf0965ad8a.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/369785529_305623735457322_3320508981205518508_n.jpg",
+     "w": 220,
+     "h": 160
+    },
+    {
+     "alt": "Biman Bangladesh Airlines",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BG.png",
+     "w": 36,
+     "h": 36
+    }
+   ],
+   "svgCount": 101,
+   "bgImageUrls": [
+    "linear-gradient(rgba(255, 255, 255, 0) 60.31%, rgb(255, 255, 255) 100%), url(\"https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/app-screen"
+   ]
+  },
+  "links": [
+   "/",
+   "/flight",
+   "/hotel",
+   "/shop",
+   "/holiday",
+   "/gift-card",
+   "https://d3trophy.com/",
+   "/login",
+   "/promotions/Stellar-Card",
+   "/promotions/Hotel-bkash",
+   "/promotions/SEB-Campaign-Offer-1226",
+   "/promotions/Super-deal-Saturday-shopping",
+   "/promotions/CBC-12-26",
+   "/promotions/Saint-Martin-2026",
+   "/promotions/Bkash-cashback-1126",
+   "/promotions/SCB-Singapore-ShareTrip10",
+   "/promotions/IPDC-Ucchash",
+   "/promotions/nagad-domestic",
+   "/promotions/bkash-domestic",
+   "/promotions/FLYGPSTAR",
+   "/promotions/Hotel-Campaign",
+   "/promotions/Flight-Campaign",
+   "/promotions/Flight-AddOns",
+   "/promotions/Meghna-Bank-EMI-Offer",
+   "/promotions/Exclusive-Student-Fare",
+   "/hotel-deals/sea-pearl-beach-resort-and-spa-coxs-bazar/HSTHC6f85bbc4edb74a4ca9f69b18aa8e02e7?request-origin=home_page",
+   "/hotel-deals/bhawal-resort-and-spa/HSTHC78827502770045d89677ddd4fc739577?request-origin=home_page",
+   "/hotel-deals/-grand-sylhet-hotel-and-resort/HSTHC664f64946adb4e7bbf36a06e42b74de1?request-origin=home_page",
+   "/hotel-deals/sayeman-beach-resort/HSTHCf4c57d3887974533b7a4ac5ada8dd453?request-origin=home_page",
+   "/hotel-deals/seagull-hotels-ltd/HSTHCbf614d5d3b894165a354bb817bcb4156?request-origin=home_page",
+   "/hotel-deals/best-western-heritage/HSTHCbdbe9c2477d74ea199dd56b11dc267be?request-origin=home_page",
+   "/hotel-deals/grand-sultan-tea-resort-and-golf/HSTHC79c254bc54f547cfb0f0bec47868d680?request-origin=home_page",
+   "/hotel-deals/ocean-paradise-hotel-and-resort/HSTHC4f5c2a854c294e38b11ad431b06e2c24?request-origin=home_page",
+   "/hotel-deals/dream-square-resort/HSTHC2af9b09dffee45ffa40afab34c3df7b0?request-origin=home_page",
+   "/airline/biman-bangladesh-airlines",
+   "/airline/us-bangla-airlines",
+   "/airline/novoair",
+   "/airline/air-astra",
+   "/airline/emirates",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Kolkata&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=792",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Chennai&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=2196",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Kathmandu&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=1938",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Bangkok&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=604",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Singapore&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=3168",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Kuala%20Lumpur&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=1951",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Maafushi&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=6058797",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Thimphu&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=180337",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Colombo&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=869",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Gazipur&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=R1",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Sreemangal&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=965837079",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Dhaka&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=973",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Chittagong&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=823",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Sylhet&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=4206",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Cox%27s%20Bazar&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=956",
+   "package-search?cityCodes=[\"14193\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"15854\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"11779\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"12592\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"13533\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"14432\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"12826\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"13494\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"10666\"]&offset=0&limit=10",
+   "https://partner.sharetrip.net/",
+   "/flight-routes/dhaka-to-coxs-bazar-air-ticket-price",
+   "/flight-routes/dhaka-to-jashore-air-ticket-price",
+   "/flight-routes/dhaka-to-chattogram-air-ticket-price",
+   "/flight-routes/dhaka-to-sylhet-air-ticket-price",
+   "/flight-routes/dhaka-to-barisal-air-ticket-price",
+   "https://apple.co/2Y0DdLx",
+   "https://tinyurl.com/y62lftzl",
+   "/about",
+   "/terms",
+   "/faq",
+   "/hotel-sitemap",
+   "/visa",
+   "mailto:ask@sharetrip.net",
+   "tel:13701",
+   "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0",
+   "https://www.facebook.com/sharetrip.net",
+   "http://m.me/sharetrip.net",
+   "https://twitter.com/ShareTripLtd",
+   "https://www.instagram.com/sharetripapp",
+   "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg",
+   "https://www.linkedin.com/company/sharetrip",
+   "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA",
+   "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+  ],
+  "stylesheetHosts": [
+   "cdn.sharetrip.net",
+   "accounts.google.com"
+  ],
+  "scriptHosts": [
+   "cdn.jsdelivr.net",
+   "scripts.clarity.ms",
+   "connect.facebook.net",
+   "www.clarity.ms",
+   "www.googletagmanager.com",
+   "cdn.sharetrip.net",
+   "googleads.g.doubleclick.net",
+   "my1health.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": [
+   "GET https://api.sharetrip.net/api/v1/global-currency-config",
+   "GET https://accounts.google.com/gsi/status?client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.apps.googleusercontent.com&cas=AXFhEOw5Zhmn8rJ7B2l%2FMhNPPnmWoX4H",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/top-selling-brands",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/items/top-selling-products",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/global-categories",
+   "GET https://api.sharetrip.net/api/v1/ads",
+   "GET https://api.sharetrip.net/api/v2/hotel/place-autocomplete?keyword=",
+   "GET https://api.sharetrip.net/api/v1/esim/country/list",
+   "GET https://api.sharetrip.net/api/v1/transfer/places/find-all?term=",
+   "POST https://u.clarity.ms/collect",
+   "POST https://u.clarity.ms/collect",
+   "POST https://u.clarity.ms/collect"
+  ]
+ },
+ "1440": {
+  "url": "https://sharetrip.net/",
+  "title": "ShareTrip: Book Air Tickets, Hotels, Packages Online",
+  "metaDescription": "Bangladesh's leading online travel agency. Book air tickets, hotels, tour packages & more without any hassle at the most affordable rates with ShareTrip.",
+  "body": {
+   "tag": "body",
+   "cls": "",
+   "text": "Flight Hotel Shop Holiday Gift Card Visa Others D3 Trophy BDT Login Welcome to ShareTrip! ",
+   "color": "#1a2a3d",
+   "bg": "#ffffff",
+   "bgImage": null,
+   "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(26, 42, 61)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -73,
+    "w": 1440,
+    "h": 7202
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 1293,
+   "background": [
+    [
+     "#ffffff",
+     14
+    ],
+    [
+     "#e8f3ff",
+     8
+    ],
+    [
+     "#f5f7fa",
+     7
+    ],
+    [
+     "#fafbfc",
+     7
+    ],
+    [
+     "#ebf0f5",
+     4
+    ],
+    [
+     "#1882ff",
+     3
+    ],
+    [
+     "#f27d00",
+     2
+    ]
+   ],
+   "text": [
+    [
+     "#1a2a3d",
+     536
+    ],
+    [
+     "#3e4957",
+     83
+    ],
+    [
+     "#ffffff",
+     78
+    ],
+    [
+     "#1a2b3d",
+     59
+    ],
+    [
+     "#5a6573",
+     54
+    ],
+    [
+     "#1882ff",
+     8
+    ],
+    [
+     "#77818c",
+     2
+    ],
+    [
+     "#000000",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "Murecho",
+     821
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     625
+    ],
+    [
+     "525",
+     87
+    ],
+    [
+     "475",
+     86
+    ],
+    [
+     "600",
+     19
+    ],
+    [
+     "500",
+     3
+    ],
+    [
+     "700",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     1152
+    ],
+    [
+     "12px",
+     60
+    ],
+    [
+     "4px",
+     22
+    ],
+    [
+     "50%",
+     20
+    ],
+    [
+     "9px",
+     20
+    ],
+    [
+     "8px",
+     16
+    ],
+    [
+     "32px",
+     2
+    ],
+    [
+     "6px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0.12) 0px 16px 32px -16px",
+     11
+    ],
+    [
+     "rgba(16, 24, 40, 0.08) 0px 2px 12px 0px",
+     6
+    ],
+    [
+     "rgba(104, 111, 119, 0.16) 0px 3px 6px 0px",
+     1
+    ],
+    [
+     "rgba(26, 43, 61, 0.08) 0px 14px 40px 0px",
+     1
+    ],
+    [
+     "rgb(226, 232, 240) 0px 0px 0px 1px",
+     1
+    ],
+    [
+     "rgba(0, 0, 0, 0.08) 0px 12px 16px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "div",
+     "cls": "header-navbar",
+     "text": "Flight Hotel Shop Holiday Gift Card Visa Others D3 Trophy BDT Login",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 0,
+      "w": 1112,
+      "h": 68
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "header-logo MuiBox-root mui-1hvlx8f",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "0px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 14,
+      "w": 144,
+      "h": 41
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeLarge MuiButton-colorPrimary header-sign-in-btn mui-",
+     "text": "Login",
+     "color": "#ffffff",
+     "bg": "#1882ff",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "525",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "32px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "8px 20px",
+     "rect": {
+      "x": 1196,
+      "y": 13,
+      "w": 80,
+      "h": 42
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Flight",
+     "href": "/flight",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Hotel",
+     "href": "/hotel",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Shop",
+     "href": "/shop",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Holiday",
+     "href": "/holiday",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Gift Card",
+     "href": "/gift-card",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "D3 Trophy",
+     "href": "https://d3trophy.com/",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Login",
+     "href": "/login",
+     "color": "#ffffff",
+     "weight": "525",
+     "size": "14px"
+    }
+   ],
+   "h1": [
+    {
+     "tag": "h1",
+     "cls": "MuiTypography-root MuiTypography-h1 mui-rebw6x",
+     "text": "Welcome to ShareTrip!",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "40px",
+     "fontWeight": "400",
+     "lineHeight": "48px",
+     "letterSpacing": "-1px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 95,
+      "w": 1112,
+      "h": 48
+     }
+    }
+   ],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Exclusive Offers",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 568,
+      "w": 231,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Hot Deals",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 1168,
+      "w": 141,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Best Hotels for Your Next Trip",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 1688,
+      "w": 620,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Search Top Airlines",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 410,
+      "y": 2386,
+      "w": 620,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Most Popular Destinations",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 410,
+      "y": 3050,
+      "w": 620,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Explore Bangladesh",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 3806,
+      "w": 620,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Our Tour Packages for You",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 4480,
+      "w": 620,
+      "h": 40
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "MuiTypography-root MuiTypography-h2 mui-1bm0v8t",
+     "text": "Grow Your Business with ShareTrip Shop",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 5158,
+      "w": 588,
+      "h": 40
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gs00r2",
+     "text": "Visa",
+     "color": "#1882ff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "24.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(24, 130, 255)",
+     "textTransform": "uppercase",
+     "padding": "4px 8px 2px",
+     "rect": {
+      "x": 769,
+      "y": 20,
+      "w": 64,
+      "h": 28
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gs00r2",
+     "text": "Others",
+     "color": "#1882ff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "24.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(24, 130, 255)",
+     "textTransform": "uppercase",
+     "padding": "4px 8px 2px",
+     "rect": {
+      "x": 833,
+      "y": 20,
+      "w": 81,
+      "h": 28
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeLarge MuiButton-colorPrimary header-sign-in-btn mui-",
+     "text": "Login",
+     "color": "#ffffff",
+     "bg": "#1882ff",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "525",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "32px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "8px 20px",
+     "rect": {
+      "x": 1196,
+      "y": 13,
+      "w": 80,
+      "h": 42
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary Mui-selected mui-473v1y",
+     "text": "Flight",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 232,
+      "y": 212,
+      "w": 107,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Hotel",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 339,
+      "y": 212,
+      "w": 105,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Holiday",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 444,
+      "y": 212,
+      "w": 117,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Umrah",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 561,
+      "y": 212,
+      "w": 105,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Lounge",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 666,
+      "y": 212,
+      "w": 116,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "Visa",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 782,
+      "y": 212,
+      "w": 98,
+      "h": 64
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiTab-root MuiTab-labelIcon MuiTab-textColorPrimary mui-473v1y",
+     "text": "eSIM",
+     "color": "#3e4957",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "475",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "none",
+     "padding": "16px",
+     "rect": {
+      "x": 880,
+      "y": 212,
+      "w": 102,
+      "h": 64
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "MuiInputBase-input MuiInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused mui-1juu494",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "23px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "textTransform": "none",
+     "padding": "4px 4px 4px 0px",
+     "rect": {
+      "x": 209,
+      "y": 421,
+      "w": 154,
+      "h": 31
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "MuiInputBase-input MuiInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused mui-1juu494",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "23px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "textTransform": "none",
+     "padding": "4px 4px 4px 0px",
+     "rect": {
+      "x": 457,
+      "y": 421,
+      "w": 154,
+      "h": 31
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "div",
+     "cls": "search-panel-wrapper MuiBox-root mui-19en7kl",
+     "text": "One Way Round Trip Multi City 1 Traveller Economy DAC Dhaka Bangladesh, Hazrat Shahjalal I",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "32px",
+     "rect": {
+      "x": 164,
+      "y": 276,
+      "w": 1112,
+      "h": 232
+     }
+    }
+   ],
+   "cards": [
+    {
+     "tag": "video",
+     "cls": "MuiCardMedia-root MuiCardMedia-media mui-37jmdx",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": -5,
+      "w": 1440,
+      "h": 280
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "swiper swiper-initialized swiper-horizontal offerSwiper",
+     "text": "Bangladesh's first ever lifestyle cards, Stellar Cards ShareTrip, in collaboration with Ea",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px 0px 68px",
+     "rect": {
+      "x": 164,
+      "y": 632,
+      "w": 1112,
+      "h": 236
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "swiper swiper-initialized swiper-horizontal hotDealsSwiper swiper-backface-hidden",
+     "text": "GPStar গ্রাহকদের ফ্লাইট টিকেটে আকর্ষণীয় ছাড় Get exclusive deals on Domestic Hotels/Resorts",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "4px 4px 68px",
+     "rect": {
+      "x": 164,
+      "y": 1232,
+      "w": 1112,
+      "h": 296
+     }
+    },
+    {
+     "tag": "img",
+     "cls": "deal-image mui-e2u84l",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 169,
+      "y": 1237,
+      "w": 353,
+      "h": 148
+     }
+    },
+    {
+     "tag": "p",
+     "cls": "deal-title mui-1g2bfj4",
+     "text": "GPStar গ্রাহকদের ফ্লাইট টিকেটে আকর্ষণীয় ছাড়",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 185,
+      "y": 1399,
+      "w": 321,
+      "h": 22
+     }
+    },
+    {
+     "tag": "img",
+     "cls": "deal-image mui-e2u84l",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 544,
+      "y": 1237,
+      "w": 353,
+      "h": 148
+     }
+    },
+    {
+     "tag": "p",
+     "cls": "deal-title mui-1g2bfj4",
+     "text": "Get exclusive deals on Domestic Hotels/Resorts",
+     "color": "#1a2b3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "22px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 43, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 560,
+      "y": 1399,
+      "w": 321,
+      "h": 44
+     }
+    },
+    {
+     "tag": "img",
+     "cls": "deal-image mui-e2u84l",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 918,
+      "y": 1237,
+      "w": 353,
+      "h": 148
+     }
+    }
+   ],
+   "footer": [
+    {
+     "tag": "footer",
+     "cls": "",
+     "text": "MoCAT Certificate No.: 0012432 IATA Certificate No.: 42340012 DBID License No.: 402489389 ",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 6408,
+      "w": 1440,
+      "h": 721
+     }
+    }
+   ]
+  },
+  "content": {
+   "h1Text": [
+    "Welcome to ShareTrip!"
+   ],
+   "h2Text": [
+    "Exclusive Offers",
+    "Hot Deals",
+    "Best Hotels for Your Next Trip",
+    "Search Top Airlines",
+    "Most Popular Destinations",
+    "Explore Bangladesh",
+    "Our Tour Packages for You",
+    "Grow Your Business with ShareTrip Shop",
+    "Top Domestic & International Routes",
+    "Your all-in-one Travel App"
+   ],
+   "h3Text": [],
+   "buttonTexts": [
+    "Visa",
+    "Others",
+    "Login",
+    "Flight",
+    "Hotel",
+    "Holiday",
+    "Umrah",
+    "Lounge",
+    "eSIM",
+    "Shop",
+    "Airport Transfer",
+    "Medical",
+    "Recharge",
+    "Pay Bill",
+    "1 Traveller",
+    "Economy",
+    "Domestic",
+    "International"
+   ],
+   "images": [
+    {
+     "alt": "country flag",
+     "src": "https://flagcdn.com/bd.svg",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Bangladesh's first ever lifestyle cards, Stellar Cards image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/ST_X_EBL_Co_branded_Card_Home_Thumb.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Special rate on Domestic Hotels & Resorts with bKash image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1776587042_Homepage_thumbnail.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Year-End Flight Fest with Southeast Bank Cards image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1796302713_south_east_bank_Domestic_Offer_homepage_Thumbnail.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Every Saturday: Extra 8% OFF + FREE Delivery & Installation! image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1797506879_Super-deal-saturday-AD-Dec-home-page-thumbnail.jpg",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Special Savings on International Flights with Commercial Bank of Ceylon (CBC) image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1796062289_Commercial_Bank_of_Ceylon_x_ShareTrip_Campaign_Homepage_Thumbnail.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Sea, Sun & Serenity – Explore Saint Martin! image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1794462050_Saint_Martin_Package_Homepage_Thumbnail.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Pay with bKash & Get BDT 300 Cashback image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1795667835_B2C_Homepage_Thumbnail.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Fly Home with 10KG Extra – Standard Chartered x Singapore Airlines image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1792237741_SCBxSQxShareTrip_Campaign_Promotion_Home_Thumb.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Exclusive offers for IPDC Ucchash Cardholders'  image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1781611983_IPDC_Ucchash_Card_Promotion.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Best rate on the base fare of domestic flights with Nagad image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777788082_Flight_Promotion_with_Nagad_Home_Thumb.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "Best rate on the base fare of domestic flights image",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1775972796_home_page_banner__Bkash_Flight_Promotion_Revised_KV_2026_.png",
+     "w": 357,
+     "h": 168
+    },
+    {
+     "alt": "d3-trophy-homepage-web",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/ad/banner/01M9VZTGVVRC7P8KT79GFZ2DNR.png",
+     "w": 1112,
+     "h": 140
+    },
+    {
+     "alt": "GPStar গ্রাহকদের ফ্লাইট টিকেটে আকর্ষণীয় ছাড়",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1783326643_Flight_Offer_GP_April_2026_Home_Thumb.png",
+     "w": 353,
+     "h": 148
+    },
+    {
+     "alt": "Get exclusive deals on Domestic Hotels/Resorts",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777438651_Home__page_thumbnail_Domestic_Hotel_April_2026.png",
+     "w": 353,
+     "h": 148
+    },
+    {
+     "alt": "Get the special rate on flight bookings",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777362503_Domestic_flight_KV_April_Update_2026_Home_Thumb.png",
+     "w": 353,
+     "h": 148
+    },
+    {
+     "alt": "Elevate Your Experience with Flight Add-ons",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1776230648_TripAdd-Web-home-thumb2026.png",
+     "w": 353,
+     "h": 148
+    },
+    {
+     "alt": "0% EMI for 6 Months with exclusive discount for Meghna Bank credit cardholders",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1763272903_Meghna_bank_home_page_thumbnail.png",
+     "w": 353,
+     "h": 148
+    },
+    {
+     "alt": "Exclusive Air Fare Deals for International Students ",
+     "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/Student-fare-home-page-thumbnail.png",
+     "w": 353,
+     "h": 148
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/agoda-2564409-60592569-839740.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/bhawal-resort-spa-20210907174024.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/267736179_149939317369872_2872125975221274736_n.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/sayeman_-1.PNG",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/rsdtkfyguih.jpeg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/best-western-plus-heritage.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/343430076_915485859505434_797408506640452438_n.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/030420190232061855c7cf0965ad8a.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "card-image",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/369785529_305623735457322_3320508981205518508_n.jpg",
+     "w": 263,
+     "h": 280
+    },
+    {
+     "alt": "Biman Bangladesh Airlines",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BG.png",
+     "w": 36,
+     "h": 36
+    },
+    {
+     "alt": "US-Bangla Airlines",
+     "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BS.png",
+     "w": 36,
+     "h": 36
+    }
+   ],
+   "svgCount": 141,
+   "bgImageUrls": [
+    "linear-gradient(rgba(255, 255, 255, 0) 60.31%, rgb(255, 255, 255) 100%), url(\"https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/app-screen"
+   ]
+  },
+  "links": [
+   "/",
+   "/flight",
+   "/hotel",
+   "/shop",
+   "/holiday",
+   "/gift-card",
+   "https://d3trophy.com/",
+   "/login",
+   "/promotions/Stellar-Card",
+   "/promotions/Hotel-bkash",
+   "/promotions/SEB-Campaign-Offer-1226",
+   "/promotions/Super-deal-Saturday-shopping",
+   "/promotions/CBC-12-26",
+   "/promotions/Saint-Martin-2026",
+   "/promotions/Bkash-cashback-1126",
+   "/promotions/SCB-Singapore-ShareTrip10",
+   "/promotions/IPDC-Ucchash",
+   "/promotions/nagad-domestic",
+   "/promotions/bkash-domestic",
+   "/promotions/FLYGPSTAR",
+   "/promotions/Hotel-Campaign",
+   "/promotions/Flight-Campaign",
+   "/promotions/Flight-AddOns",
+   "/promotions/Meghna-Bank-EMI-Offer",
+   "/promotions/Exclusive-Student-Fare",
+   "/hotel-deals/sea-pearl-beach-resort-and-spa-coxs-bazar/HSTHC6f85bbc4edb74a4ca9f69b18aa8e02e7?request-origin=home_page",
+   "/hotel-deals/bhawal-resort-and-spa/HSTHC78827502770045d89677ddd4fc739577?request-origin=home_page",
+   "/hotel-deals/-grand-sylhet-hotel-and-resort/HSTHC664f64946adb4e7bbf36a06e42b74de1?request-origin=home_page",
+   "/hotel-deals/sayeman-beach-resort/HSTHCf4c57d3887974533b7a4ac5ada8dd453?request-origin=home_page",
+   "/hotel-deals/seagull-hotels-ltd/HSTHCbf614d5d3b894165a354bb817bcb4156?request-origin=home_page",
+   "/hotel-deals/best-western-heritage/HSTHCbdbe9c2477d74ea199dd56b11dc267be?request-origin=home_page",
+   "/hotel-deals/grand-sultan-tea-resort-and-golf/HSTHC79c254bc54f547cfb0f0bec47868d680?request-origin=home_page",
+   "/hotel-deals/ocean-paradise-hotel-and-resort/HSTHC4f5c2a854c294e38b11ad431b06e2c24?request-origin=home_page",
+   "/hotel-deals/dream-square-resort/HSTHC2af9b09dffee45ffa40afab34c3df7b0?request-origin=home_page",
+   "/airline/biman-bangladesh-airlines",
+   "/airline/us-bangla-airlines",
+   "/airline/novoair",
+   "/airline/air-astra",
+   "/airline/emirates",
+   "/airline/singapore-airlines",
+   "/airline/malaysia-airlines",
+   "/airline/qatar-airways",
+   "/airline/saudia-airlines",
+   "/airline/air-india",
+   "/airline/gulf-air",
+   "/airline/turkish-airlines",
+   "/airline/thai-airways-international",
+   "/airline/cathay-pacific-airways",
+   "/airline/china-southern-airlines",
+   "/airline/srilankan-airlines",
+   "/airline/airasia",
+   "/airline/etihad-airways",
+   "/airline/indigo",
+   "/airline/air-arabia",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Colombo&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=869",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Kolkata&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=792",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Chennai&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=2196",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Kathmandu&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=1938",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Bangkok&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=604",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Singapore&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=3168",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Kuala%20Lumpur&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=1951",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Maafushi&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=6058797",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Thimphu&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=180337",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Gazipur&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=R1",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Sreemangal&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=965837079",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Dhaka&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=973",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Chittagong&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=823",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Sylhet&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=4206",
+   "/hotel-search?checkInDate=2027-01-05&checkOutDate=2027-01-08&cityName=Cox%27s%20Bazar&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=956",
+   "package-search?cityCodes=[\"14193\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"15854\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"11779\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"12592\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"13533\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"14432\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"12826\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"13494\"]&offset=0&limit=10",
+   "package-search?cityCodes=[\"10666\"]&offset=0&limit=10",
+   "https://partner.sharetrip.net/",
+   "/flight-routes/dhaka-to-coxs-bazar-air-ticket-price",
+   "/flight-routes/dhaka-to-jashore-air-ticket-price",
+   "/flight-routes/dhaka-to-chattogram-air-ticket-price",
+   "/flight-routes/dhaka-to-sylhet-air-ticket-price",
+   "/flight-routes/dhaka-to-barisal-air-ticket-price",
+   "/flight-routes/dhaka-to-saidpur-air-ticket-price",
+   "https://apple.co/2Y0DdLx",
+   "https://tinyurl.com/y62lftzl",
+   "/about",
+   "/terms",
+   "/faq",
+   "/hotel-sitemap",
+   "/visa",
+   "mailto:ask@sharetrip.net",
+   "tel:13701",
+   "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0",
+   "https://www.facebook.com/sharetrip.net",
+   "http://m.me/sharetrip.net",
+   "https://twitter.com/ShareTripLtd",
+   "https://www.instagram.com/sharetripapp",
+   "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg",
+   "https://www.linkedin.com/company/sharetrip",
+   "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA",
+   "https://goo.gl/maps/GhtpTrDWUCp9yFf37",
+   "https://www.google.com/partners/agency?id=9312910745",
+   "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+  ],
+  "stylesheetHosts": [
+   "cdn.sharetrip.net",
+   "accounts.google.com"
+  ],
+  "scriptHosts": [
+   "cdn.jsdelivr.net",
+   "scripts.clarity.ms",
+   "connect.facebook.net",
+   "www.clarity.ms",
+   "www.googletagmanager.com",
+   "cdn.sharetrip.net",
+   "googleads.g.doubleclick.net",
+   "my1health.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": [
+   "GET https://api.sharetrip.net/api/v1/global-currency-config",
+   "GET https://accounts.google.com/gsi/status?client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.apps.googleusercontent.com&cas=5CsL7kdLpt0zWVgnFhGKCbMu8QvluThlP6",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/top-selling-brands",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/items/top-selling-products",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/global-categories",
+   "GET https://api.sharetrip.net/api/v1/ads",
+   "GET https://api.sharetrip.net/api/v2/hotel/place-autocomplete?keyword=",
+   "GET https://api.sharetrip.net/api/v1/esim/country/list",
+   "GET https://api.sharetrip.net/api/v1/transfer/places/find-all?term="
+  ]
+ }
+}

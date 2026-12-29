@@ -1,0 +1,173 @@
+{
+ "signin": {
+  "url": "https://gozayaan.com/account/signin",
+  "title": "Sign In | GoZayaan",
+  "links": [
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "Flight",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "Hotel",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "Tour",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "Visa",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "Gift Card",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/corporatesolutions"
+   },
+   {
+    "t": "",
+    "h": "/club-limitless"
+   },
+   {
+    "t": "Home",
+    "h": "/"
+   },
+   {
+    "t": "Terms",
+    "h": "/terms"
+   },
+   {
+    "t": "Talent & Culture",
+    "h": "/talent"
+   },
+   {
+    "t": "About Us",
+    "h": "/about-us"
+   },
+   {
+    "t": "Refund Policy",
+    "h": "/refund-policy"
+   },
+   {
+    "t": "EMI Policy",
+    "h": "/emi-policy"
+   },
+   {
+    "t": "Privacy Policy",
+    "h": "/privacy-policy"
+   },
+   {
+    "t": "Corporate Solutions",
+    "h": "/corporatesolutions"
+   },
+   {
+    "t": "Locate a GoZayaan Experience Center near you",
+    "h": "/experience-centers"
+   },
+   {
+    "t": "info@gozayaan.com",
+    "h": "mailto:info@gozayaan.com"
+   },
+   {
+    "t": "+88 09678 332211",
+    "h": "tel:+8809678332211"
+   },
+   {
+    "t": "",
+    "h": "https://www.facebook.com/GoZayaanBD"
+   },
+   {
+    "t": "",
+    "h": "https://www.youtube.com/channel/UCPcc3SEA1Ig3QMqNaW91-Ng"
+   },
+   {
+    "t": "",
+    "h": "https://www.instagram.com/gozayaan/"
+   },
+   {
+    "t": "details.",
+    "h": "/terms"
+   }
+  ],
+  "inputs": [
+   {
+    "type": "email",
+    "name": "",
+    "placeholder": "someone@example.com",
+    "id": "email"
+   },
+   {
+    "type": "password",
+    "name": "",
+    "placeholder": "some@pass#123",
+    "id": "password"
+   },
+   {
+    "type": "file",
+    "name": "",
+    "placeholder": "",
+    "id": "ascend-wc-file"
+   }
+  ],
+  "buttons": [
+   "Support",
+   "Sign In",
+   "",
+   "",
+   "",
+   "Sign In",
+   "I Understand"
+  ],
+  "text": "Flight Hotel Tour Visa Gift Card Support Sign In Login with Google Sign in with Google OR Sign In Email Password Forgot Password? Sign In Don't have an Account? Sign Up Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions Payment Methods Need Help ? We're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the support you need. Experience Center Locate a GoZayaan Experience Center near you Contact info@gozayaan.com +88 09678 332211 © Copyright GoZayaan Ltd. We use cookies and other site data to make your experience better. We advise you to go through the details. I Understand",
+  "cards": [
+   {
+    "cls": "user-auth",
+    "text": "Support Sign In"
+   },
+   {
+    "cls": "signin-prompt",
+    "text": ""
+   },
+   {
+    "cls": "row justify-content-center align-items-center auth-page",
+    "text": "Login with Google Sign in with Google OR Sign In Email Password Forgot Password? Sign In Don't have an Account? Sign Up"
+   },
+   {
+    "cls": "auth-card",
+    "text": "Login with Google Sign in with Google OR Sign In Email Password Forgot Password? Sign In Don't have an Account? Sign Up"
+   },
+   {
+    "cls": "social-login-container",
+    "text": "Login with Google Sign in with Google OR"
+   }
+  ]
+ },
+ "forgot": null
+}

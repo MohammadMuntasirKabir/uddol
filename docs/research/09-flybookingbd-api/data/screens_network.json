@@ -1,0 +1,848 @@
+{
+  "flybookingbd-admin-login-1440": {
+    "url": "https://flybookingbd.com/",
+    "status": 200,
+    "final_url": "https://flybookingbd.com/",
+    "title": "Admin Login || FarhanTrip",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/vendor.min.css",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/app.min.css",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/assets/cloudflare-static/rocket-loader.min.js",
+        "t": "script",
+        "s": 404,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "console_error": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&amp;display=swap",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css; charset=utf-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/images/pattern-dark.png",
+        "t": "image",
+        "s": 200,
+        "ct": "image/png"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/images/cover-dark.jpg",
+        "t": "image",
+        "s": 200,
+        "ct": "image/jpeg"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeQI51R5_F.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeNIh1R5_F.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIf6MapbsEk7TDLdtEz1BwkWn6pg.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkebIl1R5_F.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/webfonts/fa-solid-900.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      }
+    ]
+  },
+  "api-flybookingbd-coming-soon-1440": {
+    "url": "https://api.flybookingbd.com/",
+    "status": 200,
+    "final_url": "https://api.flybookingbd.com/",
+    "title": "Farhantrip || Flight API",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://api.flybookingbd.com/",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/css/bootstrap.min.css",
+        "t": "stylesheet"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/css/fontawesome/all.min.css",
+        "t": "stylesheet"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/css/solidcolor-2.css",
+        "t": "stylesheet"
+      },
+      {
+        "m": "GET",
+        "u": "https://farhantrip.com/logo.png",
+        "t": "image"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery-3.5.1.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/particles.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/app.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery.plugin.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery.countdown.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery.ajaxchimp.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/validator.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/main.js",
+        "t": "script"
+      }
+    ]
+  },
+  "farhantrip-root-1440": {
+    "url": "https://farhantrip.com/",
+    "status": 200,
+    "final_url": "https://farhantrip.com/",
+    "title": "FarhanTrip",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://farhantrip.com/",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "console_error": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      }
+    ]
+  },
+  "api-farhantrip-index-1440": {
+    "url": "https://api.farhantrip.com/",
+    "status": 200,
+    "final_url": "https://api.farhantrip.com/",
+    "title": "Index of /",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html;charset=ISO-8859-1"
+      },
+      {
+        "console_error": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      }
+    ]
+  },
+  "flyghuri-signup-1440": {
+    "url": "https://flyghuri.com/auth/signup",
+    "status": 200,
+    "final_url": "https://flyghuri.com/auth/signup",
+    "title": "Flyghuri - Find Your Perfect Flight",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/auth/signup",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html; charset=utf-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/media/586e57b3d60ee73a-s.p.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/css/8f70e1cd0296d90a.css",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/css/7192c588edf58211.css",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/webpack-e9b4983209ce1fab.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/fd9d1056-3c44e28413fda3f5.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/2117-106abea385131b62.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/main-app-58264f1206bd702d.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/3557-b404e68e51fd8b65.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/1451-39008911e5cbe1e6.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/3145-ad70277baa991455.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/1867-f21517fe1afab66e.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/9425-e05deea55d831f6d.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/5372-287a1710867fd2f7.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/5813-5ab69db72f02e017.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/9741-1b609f2464ca8a7a.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/2871-fd41af6a9e4d6952.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/auth/signup/page-c52c365931b9ea97.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/825-b16e1a47f4e0c495.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/8208-ab767681c60ebbff.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/3997-8ecc9446e18946db.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/3598-20c429e2d67d2b63.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/layout-f0bd13214314f1ce.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/not-found-bb42d0d1cc018144.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://accounts.google.com/gsi/client",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=utf-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/assets/fg-logo-dark.png",
+        "t": "image",
+        "s": 200,
+        "ct": "image/png"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/assets/fg-logo.png",
+        "t": "image",
+        "s": 200,
+        "ct": "image/png"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/assets/partners/iata.png",
+        "t": "image",
+        "s": 200,
+        "ct": "image/png"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.flyghuri.com/api/v1/country",
+        "t": "fetch",
+        "s": 200,
+        "ct": "application/json"
+      },
+      {
+        "m": "GET",
+        "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg",
+        "t": "image",
+        "s": 200,
+        "ct": "image/svg+xml"
+      },
+      {
+        "m": "GET",
+        "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg",
+        "t": "image",
+        "s": 200,
+        "ct": "image/svg+xml"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpartners%2Fdnb.webp&w=96&q=75",
+        "t": "image",
+        "s": 200,
+        "ct": "image/webp"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fbkash.png&w=96&q=75",
+        "t": "image",
+        "s": 200,
+        "ct": "image/webp"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fnagad.webp&w=96&q=75",
+        "t": "image",
+        "s": 200,
+        "ct": "image/webp"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fvisa.png&w=128&q=75",
+        "t": "image",
+        "s": 200,
+        "ct": "image/webp"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fmastercard.png&w=96&q=75",
+        "t": "image",
+        "s": 200,
+        "ct": "image/webp"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Famex.webp&w=96&q=75",
+        "t": "image",
+        "s": 200,
+        "ct": "image/webp"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/auth/login?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/about-us?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/careers?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/press-media?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/2334-1145b0add4fd7338.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/8737-5301610e1e5d48e4.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/2038-c78723863c35cc24.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/9356-6f30ba9a42f61a51.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/3083-ab6a79b37b147e95.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/page-f107ab2b741dd77f.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/partners?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/auth/login/page-eee9c54fd4761e82.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/8256-477e9ca4ffb5dfbb.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/careers/page-76b5ba2c64d5e3c4.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/about-us/page-4851981b57dea281.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/press-media/page-e3a3cba2509ef43a.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/partners/page-b4a956f1dd967cf8.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/faq?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/privacy-policy?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/terms-and-conditions?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/faq/page-531350673404622e.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/cancellation-reissue-policy?_rsc=tkqtv",
+        "t": "fetch",
+        "s": 200,
+        "ct": "text/x-component"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/4866-b60ea5dac28ba468.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/privacy-policy/page-227b1094bff9b5bc.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/terms-and-conditions/page-2e2f8a9b8ffb644b.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/_next/static/chunks/app/cancellation-reissue-policy/page-63c18139bb076e5b.js",
+        "t": "script",
+        "s": 200,
+        "ct": "application/javascript; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.flyghuri.com/media/logo/countries/BD.svg",
+        "t": "image",
+        "s": 200,
+        "ct": "image/svg+xml"
+      },
+      {
+        "m": "GET",
+        "u": "https://flyghuri.com/assets/favicon.png",
+        "t": "other",
+        "s": 200,
+        "ct": "image/png"
+      }
+    ]
+  },
+  "flybookingbd-admin-login-390": {
+    "url": "https://flybookingbd.com/",
+    "status": 200,
+    "final_url": "https://flybookingbd.com/",
+    "title": "Admin Login || FarhanTrip",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/vendor.min.css",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/app.min.css",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/assets/cloudflare-static/rocket-loader.min.js",
+        "t": "script",
+        "s": 404,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "console_error": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&amp;display=swap",
+        "t": "stylesheet",
+        "s": 200,
+        "ct": "text/css; charset=utf-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/images/pattern-dark.png",
+        "t": "image",
+        "s": 200,
+        "ct": "image/png"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/css/images/cover-dark.jpg",
+        "t": "image",
+        "s": 200,
+        "ct": "image/jpeg"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeQI51R5_F_gUk0w.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeNIh1R5_F_gUk0w.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIf6MapbsEk7TDLdtEz1BwkWn6pgar3I1A.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkebIl1R5_F_gUk0w.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      },
+      {
+        "m": "GET",
+        "u": "https://flybookingbd.com/loginassets/webfonts/fa-solid-900.woff2",
+        "t": "font",
+        "s": 200,
+        "ct": "font/woff2"
+      }
+    ]
+  },
+  "api-flybookingbd-coming-soon-390": {
+    "url": "https://api.flybookingbd.com/",
+    "status": 200,
+    "final_url": "https://api.flybookingbd.com/",
+    "title": "Farhantrip || Flight API",
+    "requests": [
+      {
+        "m": "GET",
+        "u": "https://api.flybookingbd.com/",
+        "t": "document",
+        "s": 200,
+        "ct": "text/html; charset=UTF-8"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/css/bootstrap.min.css",
+        "t": "stylesheet"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/css/fontawesome/all.min.css",
+        "t": "stylesheet"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/css/solidcolor-2.css",
+        "t": "stylesheet"
+      },
+      {
+        "m": "GET",
+        "u": "https://farhantrip.com/logo.png",
+        "t": "image"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery-3.5.1.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/particles.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/app.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery.plugin.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery.countdown.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/jquery.ajaxchimp.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/validator.min.js",
+        "t": "script"
+      },
+      {
+        "m": "GET",
+        "u": "https://api.farhantrip.com/web/js/main.js",
+        "t": "script"
+      }
+    ]
+  }
+}

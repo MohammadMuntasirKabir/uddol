@@ -1,0 +1,272 @@
+{
+  "breaking_news": [
+    {
+      "text": "Tickets issued on SalamAir are non-voidable. Please verify all details before issuance.",
+      "from": "2026-09-03",
+      "to": "2026-12-31",
+      "active": true
+    },
+    {
+      "text": "Verify the fare before issuing the ticket. No complaints after issuance. Credit charges apply to IndiGo & Air Arabia credit tickets.",
+      "from": "2026-07-25",
+      "to": "2026-12-31",
+      "active": true
+    },
+    {
+      "text": "এয়ারলাইন্স আপডেট পেতে PNR-এ দেওয়া মোবাইল ও ইমেইল নিয়মিত চেক করুন। Regularly check the mobile and email provided in the PNR to receive airline updates.",
+      "from": "2026-07-20",
+      "to": "2026-12-31",
+      "active": true
+    },
+    {
+      "text": "পাসপোর্ট স্ক্যান করে বুকিং করার সময় যাত্রীর নাম ভালোভাবে চেক করে বুকিং করবেন । When booking by scanning the passport, check the passenger's name carefully before booking.",
+      "from": "2026-07-15",
+      "to": "2027-01-31",
+      "active": true
+    },
+    {
+      "text": "ভ্রমণের ২৪ ঘন্টা আগে যাত্রীর ফ্লাইটের তারিখ এবং সময় চেক করবেন  । Check the passenger's flight date and time 24 hours before travel.",
+      "from": "2026-07-15",
+      "to": "2026-12-31",
+      "active": true
+    }
+  ],
+  "promotions": [
+    {
+      "id": 43,
+      "title": "✈️ Senior Citizen Fare — Now Live on Flyghuri!",
+      "description_text": "✈️ Senior Citizen Fare — Now Live on Flyghuri! Every journey matters, at every age. 💜 Senior citizen fares are now available through Flyghuri. Contact us to check eligible flights and fare details for your next trip. 🌐 Website: flyghuri.com 📲 WhatsApp: +880 1304-006655 Eligibility, availability and airline fare rules apply. #Flyghuri #SeniorCitizenFare #FlightBooking #Travel",
+      "image": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2030%2C%202026%2C%2001_55_45%20PM_n1r3Co8.png",
+      "thumbnail": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2030%2C%202026%2C%2001_55_45%20PM.png"
+    },
+    {
+      "id": 39,
+      "title": "Thail visa",
+      "description_text": "🇹🇭 Thailand is calling! Planning your next getaway? Thai visa service is now available at ৳5,600 with Flyghuri. 📞 Contact: +880 1304 006655 🌐 flyghuri.com Message us to get started! ✈️ #Flyghuri #ThailandVisa #ThailandTravel",
+      "image": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2025%2C%202026%2C%2010_29_22%20AM_iZMQ3Xu.png",
+      "thumbnail": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2025%2C%202026%2C%2010_29_22%20AM.png"
+    },
+    {
+      "id": 32,
+      "title": "✈️ SalamAir (OV) — NOW LIVE ON FLYGHURI! 🎉",
+      "description_text": "✈️ SalamAir (OV) — NOW LIVE ON FLYGHURI! 🎉 Your journey to Oman and beyond just got easier! 🌍 Now you can search, book & issue SalamAir flights directly through Flyghuri. ✅ SalamAir (OV) Now Live ✅ Easy Flight Search & Booking ✅ Competitive Fares ✅ Fast Ticketing Support 🌐 Book Now: flyghuri.com 📲 Booking & Support: 01304006655 Flyghuri — Your Journey, Our Priority. ✈️",
+      "image": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2026%2C%202026%2C%2006_16_11%20PM_lpRXtKn.png",
+      "thumbnail": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2026%2C%202026%2C%2006_16_11%20PM.png"
+    }
+  ],
+  "ad_banners": [
+    {
+      "id": 3,
+      "title": "Visa",
+      "file_path": "https://ghuri.s3.amazonaws.com/uploads/files/Visa-001.jpg.jpeg",
+      "link_url": null,
+      "is_active": true,
+      "start_date": "2026-05-06T00:00:00",
+      "end_date": "2027-06-30T00:00:00",
+      "order": 0
+    },
+    {
+      "id": 2,
+      "title": "Standard Chartered debit and credit cards",
+      "file_path": "https://ghuri.s3.amazonaws.com/uploads/files/World-cup-0001.jpg%20%281%29.jpeg",
+      "link_url": null,
+      "is_active": true,
+      "start_date": "2026-05-05T00:00:00",
+      "end_date": "2027-06-30T00:00:00",
+      "order": 0
+    }
+  ],
+  "lowest_fare": [
+    {
+      "origin": "Manila (MNL)",
+      "destination": "Dubai (DXB)",
+      "departure_date": "31 Dec, 2026",
+      "return_date": null,
+      "airline": "Gulf Air",
+      "net_fare_bdt": "52699.00"
+    },
+    {
+      "origin": "Dhaka (DAC)",
+      "destination": "Kuala Lumpur (KUL)",
+      "departure_date": "30 Dec, 2026",
+      "return_date": "05 Jan, 2027",
+      "airline": "IndiGo",
+      "net_fare_bdt": "96110.00"
+    },
+    {
+      "origin": "Port Louis (MRU)",
+      "destination": "Johannesburg (JNB)",
+      "departure_date": "31 Dec, 2026",
+      "return_date": null,
+      "airline": "South African Airways",
+      "net_fare_bdt": "52870.00"
+    },
+    {
+      "origin": "Dhaka (DAC)",
+      "destination": "London (LHR)",
+      "departure_date": "06 Jan, 2027",
+      "return_date": null,
+      "airline": "Emirates",
+      "net_fare_bdt": "92894.00"
+    }
+  ],
+  "top_airlines": [
+    {
+      "iata": "BG",
+      "name": "Biman Bangladesh Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/BG.png"
+    },
+    {
+      "iata": "BS",
+      "name": "US-Bangla Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/BS.png"
+    },
+    {
+      "iata": "QR",
+      "name": "Qatar Airways",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/QR.png"
+    },
+    {
+      "iata": "6E",
+      "name": "IndiGo",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6E.png"
+    },
+    {
+      "iata": "G9",
+      "name": "Air Arabia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/G9.png"
+    },
+    {
+      "iata": "SV",
+      "name": "Saudi Arabian Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/SV.png"
+    },
+    {
+      "iata": "EK",
+      "name": "Emirates",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/EK.png"
+    },
+    {
+      "iata": "2A",
+      "name": "Air Astra",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2A.png"
+    },
+    {
+      "iata": "GF",
+      "name": "Gulf Air",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/GF.png"
+    },
+    {
+      "iata": "OD",
+      "name": "Batik Air",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/OD.png"
+    },
+    {
+      "iata": "WY",
+      "name": "Oman Air",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/WY.png"
+    },
+    {
+      "iata": "AI",
+      "name": "Air India",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/AI.png"
+    },
+    {
+      "iata": "KU",
+      "name": "Kuwait Airways",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/KU.png"
+    },
+    {
+      "iata": "CZ",
+      "name": "China Southern Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/CZ.png"
+    },
+    {
+      "iata": "TG",
+      "name": "Thai Airways",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/TG.png"
+    },
+    {
+      "iata": "SQ",
+      "name": "Singapore Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/SQ.png"
+    },
+    {
+      "iata": "UL",
+      "name": "SriLankan Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/UL.png"
+    },
+    {
+      "iata": "EY",
+      "name": "Etihad Airways",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/EY.png"
+    },
+    {
+      "iata": "ET",
+      "name": "Ethiopian Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/ET.png"
+    },
+    {
+      "iata": "TK",
+      "name": "Turkish Airlines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/TK.png"
+    },
+    {
+      "iata": "OV",
+      "name": "Salam Air",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/OV.png"
+    },
+    {
+      "iata": "FZ",
+      "name": "flydubai",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/FZ.png"
+    },
+    {
+      "iata": "X1",
+      "name": "Hahn Air",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/X1.png"
+    },
+    {
+      "iata": "3L",
+      "name": "Air Arabia Abu Dhabi",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3L.png"
+    }
+  ],
+  "popular_destinations": [
+    {
+      "name": "Dubai, UAE",
+      "price": "From $450",
+      "note": "Direct flights available",
+      "badge": "HOT",
+      "image": "unsplash photo-1512453979798-5ea266f8880c"
+    },
+    {
+      "name": "Tokyo, Japan",
+      "price": "From $620",
+      "note": "Fastest visa processing",
+      "badge": null,
+      "image": "unsplash photo-1528164344705-47542687000d"
+    },
+    {
+      "name": "Bangkok, Thailand",
+      "price": "From $320",
+      "note": "Most booked destination",
+      "badge": "POPULAR",
+      "image": "unsplash photo-1516483638261-f4dbaf036963"
+    },
+    {
+      "name": "Paris, France",
+      "price": "From $540",
+      "note": "Top-rated experience",
+      "badge": "NEW",
+      "image": "unsplash photo-1499856871958-5b9627545d1a"
+    },
+    {
+      "name": "Sydney, Australia",
+      "price": "From $780",
+      "note": "Best winter escape",
+      "badge": null,
+      "image": "unsplash photo-1518548419970-58e3b4079ab2"
+    }
+  ]
+}

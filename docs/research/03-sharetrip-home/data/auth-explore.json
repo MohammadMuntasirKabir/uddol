@@ -1,0 +1,660 @@
+{
+  "login": {
+    "fields": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "name": "email",
+        "id": "email",
+        "placeholder": "example@email.com",
+        "autocomplete": "new-password",
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "",
+        "near": "​"
+      },
+      {
+        "tag": "INPUT",
+        "type": "password",
+        "name": "password",
+        "id": "password",
+        "placeholder": "Your password",
+        "autocomplete": "new-password",
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "",
+        "near": "​"
+      }
+    ],
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Visa",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(24, 130, 255)",
+        "radius": "0px",
+        "w": 64,
+        "h": 28
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Others",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(24, 130, 255)",
+        "radius": "0px",
+        "w": 81,
+        "h": 28
+      },
+      {
+        "tag": "A",
+        "type": null,
+        "text": "Login",
+        "aria": null,
+        "href": "/login",
+        "bg": "rgb(24, 130, 255)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "32px",
+        "w": 80,
+        "h": 42
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Google",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(245, 247, 250)",
+        "color": "rgb(62, 73, 87)",
+        "radius": "8px",
+        "w": 169,
+        "h": 48
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Facebook",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(245, 247, 250)",
+        "color": "rgb(62, 73, 87)",
+        "radius": "8px",
+        "w": 187,
+        "h": 48
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Sign In",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(24, 130, 255)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "8px",
+        "w": 364,
+        "h": 48
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "D3 Trophy",
+        "href": "https://d3trophy.com/"
+      },
+      {
+        "text": "Login",
+        "href": "/login"
+      },
+      {
+        "text": "Forgot Password?",
+        "href": "/forgot-password"
+      },
+      {
+        "text": "Sign Up",
+        "href": "/signup"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Email: ask@sharetrip.net",
+        "href": "mailto:ask@sharetrip.net"
+      },
+      {
+        "text": "Hotline: 13701",
+        "href": "tel:13701"
+      },
+      {
+        "text": "WhatsApp: Message us",
+        "href": "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0"
+      },
+      {
+        "text": "",
+        "href": "https://www.facebook.com/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "http://m.me/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "https://twitter.com/ShareTripLtd"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/sharetripapp"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg"
+      },
+      {
+        "text": "",
+        "href": "https://www.linkedin.com/company/sharetrip"
+      },
+      {
+        "text": "View Map",
+        "href": "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA"
+      },
+      {
+        "text": "View Map",
+        "href": "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+      },
+      {
+        "text": "",
+        "href": "https://www.google.com/partners/agency?id=9312910745"
+      },
+      {
+        "text": "",
+        "href": "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+      },
+      {
+        "text": "ShareTrip",
+        "href": "/"
+      }
+    ],
+    "text": "Please Sign in\nYou need to Sign in first to continue\nGoogle\nFacebook\nOr Sign In with\nEmail\n​\nPassword\n​\nForgot Password?\nSign In\nDon't have an account ?\nSign Up"
+  },
+  "loginUrl": "https://sharetrip.net/login",
+  "loginAfterEmptySubmit": "Flight\nHotel\nShop\nHoliday\nGift Card\n\nVisa\n\nOthers\n\nD3 Trophy\nLogin\nPlease Sign in\nYou need to Sign in first to continue\nGoogle\nFacebook\nOr Sign In with\nEmail\n​\n\nEmail is required\n\nPassword\n​\n\nPassword is required\n\nForgot Password?\nSign In\nDon't have an account ?\nSign Up\n\nMoCAT Certificate No.: 0012432\nIATA Certificate No.: 42340012\nDBID License No.: 402489389\n\nExplore\nAbout Us\nTerms & Conditions\nFAQ\nHotel Sitemap\nServices\nFlight\nHotel\nShop\nHoliday\nVisa\nGift Card\nWe accept\nContact Us\nEmail:\n\nask@sharetrip.net\n\nHotline:\n\n13701\n\nWhatsApp:\n\nMessage us\n\nShareTrip Lounge (Dhaka)\n\n3rd Floor, House 1,\nRoad 17, Block C, Banani,\nDhaka 1213, Bangladesh\n\nView Map\nChattogram Office\n\nBM Height 5th Floor,\n318 Sheikh Mujib Road.\nChattogram 4100, Bangladesh\n\nView Map\nAccredited Member\nVerified by\nOur Partners\nAuthorised by\nRegistered at\nCertified By\nAwarded by\n\nCopyright © 2026. ShareTrip. All rights reserved.",
+  "loginEmailBlur": "Flight\nHotel\nShop\nHoliday\nGift Card\n\nVisa\n\nOthers\n\nD3 Trophy\nLogin\nPlease Sign in\nYou need to Sign in first to continue\nGoogle\nFacebook\nOr Sign In with\nEmail\n​\n\nInvalid email\n\nPassword\n​\n\nPassword is required\n\nForgot Password?\nSign In\nDon't have an account ?\nSign Up\n\nMoCAT Certificate No.: 0012432\nIATA Certificate No.: 42340012\nDBID License No.: 402489389\n\nExplore\nAbout Us\nTerms & Conditions\nFAQ\nHotel Sitemap\nServices\nFlight\nHotel\nShop\nHoliday\nVisa\nGift Card\nWe accept\nContact Us\nEmail:\n\nask@sharetrip.net\n\nHotline:\n\n13701\n\nWhatsApp:\n\nMessage us\n\nShareTrip Lounge (Dhaka)\n\n3rd Floor, House 1,\nRoad 17, Block C, Banani,\nDhaka 1213, Bangladesh\n\nView Map\nChattogram Office\n\nBM Height 5th Floor,\n318 Sheikh Mujib Road.\nChattogram 4100, Bangladesh\n\nView Map\nAccredited Member\nVerified by\nOur Partners\nAuthorised by\nRegistered at\nCertified By\nAwarded by\n\nCopyright © 2026. ShareTrip. All rights reserved.",
+  "pwToggleErr": "locator.getAttribute: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('input[type=password]').first()\n",
+  "loginLinks": [
+    {
+      "text": "",
+      "href": "/"
+    },
+    {
+      "text": "D3 Trophy",
+      "href": "https://d3trophy.com/"
+    },
+    {
+      "text": "Login",
+      "href": "/login"
+    },
+    {
+      "text": "Forgot Password?",
+      "href": "/forgot-password"
+    },
+    {
+      "text": "Sign Up",
+      "href": "/signup"
+    },
+    {
+      "text": "",
+      "href": "/"
+    },
+    {
+      "text": "Email: ask@sharetrip.net",
+      "href": "mailto:ask@sharetrip.net"
+    },
+    {
+      "text": "Hotline: 13701",
+      "href": "tel:13701"
+    },
+    {
+      "text": "WhatsApp: Message us",
+      "href": "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/sharetrip.net"
+    },
+    {
+      "text": "",
+      "href": "http://m.me/sharetrip.net"
+    },
+    {
+      "text": "",
+      "href": "https://twitter.com/ShareTripLtd"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/sharetripapp"
+    },
+    {
+      "text": "",
+      "href": "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/company/sharetrip"
+    },
+    {
+      "text": "View Map",
+      "href": "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA"
+    },
+    {
+      "text": "View Map",
+      "href": "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+    },
+    {
+      "text": "",
+      "href": "https://www.google.com/partners/agency?id=9312910745"
+    },
+    {
+      "text": "",
+      "href": "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+    },
+    {
+      "text": "ShareTrip",
+      "href": "/"
+    }
+  ],
+  "signup": {
+    "fields": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "name": "email",
+        "id": "email",
+        "placeholder": "example@email.com",
+        "autocomplete": "new-password",
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "",
+        "near": "​"
+      },
+      {
+        "tag": "INPUT",
+        "type": null,
+        "name": "mobile",
+        "id": "_R_ilahlaqkaadaklubqj6ltbH1_",
+        "placeholder": null,
+        "autocomplete": null,
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "+880_BD",
+        "near": "​ +880 ​"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "name": "mobile",
+        "id": "_R_akaadaklubqj6ltb_",
+        "placeholder": "01812-345678",
+        "autocomplete": "new-password",
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "",
+        "near": "​ +880 ​ ​"
+      },
+      {
+        "tag": "INPUT",
+        "type": "password",
+        "name": "password",
+        "id": "password",
+        "placeholder": "Your password",
+        "autocomplete": "new-password",
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "",
+        "near": "​"
+      }
+    ],
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Visa",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(24, 130, 255)",
+        "radius": "0px",
+        "w": 64,
+        "h": 28
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Others",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(24, 130, 255)",
+        "radius": "0px",
+        "w": 81,
+        "h": 28
+      },
+      {
+        "tag": "A",
+        "type": null,
+        "text": "Login",
+        "aria": null,
+        "href": "/login",
+        "bg": "rgb(24, 130, 255)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "32px",
+        "w": 80,
+        "h": 42
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Google",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(245, 247, 250)",
+        "color": "rgb(62, 73, 87)",
+        "radius": "8px",
+        "w": 169,
+        "h": 48
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Facebook",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(245, 247, 250)",
+        "color": "rgb(62, 73, 87)",
+        "radius": "8px",
+        "w": 187,
+        "h": 48
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Sign Up",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(24, 130, 255)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "8px",
+        "w": 364,
+        "h": 48
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "D3 Trophy",
+        "href": "https://d3trophy.com/"
+      },
+      {
+        "text": "Login",
+        "href": "/login"
+      },
+      {
+        "text": "Sign In",
+        "href": "/login"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Email: ask@sharetrip.net",
+        "href": "mailto:ask@sharetrip.net"
+      },
+      {
+        "text": "Hotline: 13701",
+        "href": "tel:13701"
+      },
+      {
+        "text": "WhatsApp: Message us",
+        "href": "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0"
+      },
+      {
+        "text": "",
+        "href": "https://www.facebook.com/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "http://m.me/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "https://twitter.com/ShareTripLtd"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/sharetripapp"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg"
+      },
+      {
+        "text": "",
+        "href": "https://www.linkedin.com/company/sharetrip"
+      },
+      {
+        "text": "View Map",
+        "href": "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA"
+      },
+      {
+        "text": "View Map",
+        "href": "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+      },
+      {
+        "text": "",
+        "href": "https://www.google.com/partners/agency?id=9312910745"
+      },
+      {
+        "text": "",
+        "href": "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+      },
+      {
+        "text": "ShareTrip",
+        "href": "/"
+      }
+    ],
+    "text": "Let’s Get Started\nCreate an account and get the Deals & Promotions news\nGoogle\nFacebook\nOr Sign Up with\nEmail\n​\nMobile Number\n​\n+880\n​\n​\nPassword\n​\nSign Up\nAlready have an account?\nSign In\nBy Signing up you agree to the\nTerms and Conditions"
+  },
+  "signupAfterEmptySubmit": "Flight\nHotel\nShop\nHoliday\nGift Card\n\nVisa\n\nOthers\n\nD3 Trophy\nLogin\nLet’s Get Started\nCreate an account and get the Deals & Promotions news\nGoogle\nFacebook\nOr Sign Up with\nEmail\n​\n\nEmail is required\n\nMobile Number\n​\n+880\n​\n​\nPassword\n​\n\nPassword is required\n\nSign Up\nAlready have an account?\nSign In\nBy Signing up you agree to the\nTerms and Conditions\n\nMoCAT Certificate No.: 0012432\nIATA Certificate No.: 42340012\nDBID License No.: 402489389\n\nExplore\nAbout Us\nTerms & Conditions\nFAQ\nHotel Sitemap\nServices\nFlight\nHotel\nShop\nHoliday\nVisa\nGift Card\nWe accept\nContact Us\nEmail:\n\nask@sharetrip.net\n\nHotline:\n\n13701\n\nWhatsApp:\n\nMessage us\n\nShareTrip Lounge (Dhaka)\n\n3rd Floor, House 1,\nRoad 17, Block C, Banani,\nDhaka 1213, Bangladesh\n\nView Map\nChattogram Office\n\nBM Height 5th Floor,\n318 Sheikh Mujib Road.\nChattogram 4100, Bangladesh\n\nView Map\nAccredited Member\nVerified by\nOur Partners\nAuthorised by\nRegistered at\nCertified By\nAwarded by\n\nCopyright © 2026. ShareTrip. All rights reserved.",
+  "signupPwHint_1": {
+    "val": "a",
+    "hint": "​\n\nPassword Must contain 1 uppercase letter"
+  },
+  "signupPwHint_6": {
+    "val": "abcdef",
+    "hint": "​\n\nPassword Must contain 1 uppercase letter"
+  },
+  "signupPwHint_8": {
+    "val": "Abcd1234",
+    "hint": "​"
+  },
+  "signupPwHint_9": {
+    "val": "Abcd1234!",
+    "hint": "​"
+  },
+  "forgot": {
+    "fields": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "name": "email",
+        "id": "email",
+        "placeholder": "example@email.com",
+        "autocomplete": "new-password",
+        "aria": null,
+        "ariaInvalid": "false",
+        "label": "",
+        "value": "",
+        "near": "​"
+      }
+    ],
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Visa",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(24, 130, 255)",
+        "radius": "0px",
+        "w": 64,
+        "h": 28
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Others",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(24, 130, 255)",
+        "radius": "0px",
+        "w": 81,
+        "h": 28
+      },
+      {
+        "tag": "A",
+        "type": null,
+        "text": "Login",
+        "aria": null,
+        "href": "/login",
+        "bg": "rgb(24, 130, 255)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "32px",
+        "w": 80,
+        "h": 42
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Send Mail",
+        "aria": null,
+        "disabled": false,
+        "href": null,
+        "bg": "rgb(24, 130, 255)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "8px",
+        "w": 364,
+        "h": 48
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "D3 Trophy",
+        "href": "https://d3trophy.com/"
+      },
+      {
+        "text": "Login",
+        "href": "/login"
+      },
+      {
+        "text": "Sign In",
+        "href": "/login"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Email: ask@sharetrip.net",
+        "href": "mailto:ask@sharetrip.net"
+      },
+      {
+        "text": "Hotline: 13701",
+        "href": "tel:13701"
+      },
+      {
+        "text": "WhatsApp: Message us",
+        "href": "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0"
+      },
+      {
+        "text": "",
+        "href": "https://www.facebook.com/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "http://m.me/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "https://twitter.com/ShareTripLtd"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/sharetripapp"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg"
+      },
+      {
+        "text": "",
+        "href": "https://www.linkedin.com/company/sharetrip"
+      },
+      {
+        "text": "View Map",
+        "href": "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA"
+      },
+      {
+        "text": "View Map",
+        "href": "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+      },
+      {
+        "text": "",
+        "href": "https://www.google.com/partners/agency?id=9312910745"
+      },
+      {
+        "text": "",
+        "href": "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+      },
+      {
+        "text": "ShareTrip",
+        "href": "/"
+      }
+    ],
+    "text": "Forgot Password\nNo problem. Just enter your email address below — we’ll send you a link to reset it.\nEmail\n​\nSend Mail\nRemembered your password?\nSign In"
+  }
+}

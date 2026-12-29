@@ -1,0 +1,114 @@
+{
+ "scrollY": 0,
+ "docH": 2615,
+ "bodyH": 2615,
+ "inner": [
+  1440,
+  900
+ ],
+ "nuxtChildren": 1,
+ "outline": [
+  {
+   "d": 0,
+   "tag": "div",
+   "id": "__layout",
+   "cls": "",
+   "top": 0,
+   "h": 2615,
+   "text": "Support Sign In Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Bazar CXB, Cox's B"
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "top": 0,
+   "h": 2615,
+   "text": "Support Sign In Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Bazar CXB, Cox's B"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "brand-header",
+   "cls": "w-100 transparent",
+   "top": 0,
+   "h": 80,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "top": 0,
+   "h": 80,
+   "text": "Support Sign In"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "menu-container",
+   "top": 0,
+   "h": 900,
+   "text": ""
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "",
+   "cls": "layout-wrapper",
+   "top": 0,
+   "h": 2188,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Bazar CXB, Cox's Bazar Airport DEP"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "top": 0,
+   "h": 2188,
+   "text": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Bazar CXB, Cox's Bazar Airport DEP"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "id": "footer",
+   "cls": "",
+   "top": 2188,
+   "h": 427,
+   "text": "Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions Payment Methods Need Help ? We're here for y"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "id": "",
+   "cls": "container",
+   "top": 2209,
+   "h": 385,
+   "text": "Discover Home Terms Talent & Culture About Us Refund Policy EMI Policy Privacy Policy Corporate Solutions Payment Methods Need Help ? We're here for y"
+  }
+ ],
+ "classHits": [
+  "DIV.header-column col-12",
+  "LI.nav-item text-center",
+  "A.nav-link active",
+  "A.nav-link",
+  "LI.nav-item d-inline-block text-center",
+  "DIV.menu-container",
+  "DIV.menu-wrapper",
+  "DIV.menu-header",
+  "DIV.brand-nav-container",
+  "DIV.nav-section",
+  "LI.nav-item",
+  "DIV.nav-section rewards",
+  "DIV.promotion-navbar",
+  "DIV.header",
+  "UL.footer-links",
+  "LI.footer-link",
+  "UL.footer-contact",
+  "DIV.row footer-copyright align-items-center"
+ ],
+ "cookieButtons": []
+}

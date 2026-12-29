@@ -1,0 +1,42 @@
+[
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/global-currency-config",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/lifestyle/shop/top-selling-brands",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/lifestyle/shop/items/top-selling-products",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/lifestyle/shop/global-categories",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/ads",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v2/hotel/place-autocomplete?keyword=",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/esim/country/list",
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/transfer/places/find-all?term=",
+    "body": null
+  }
+]

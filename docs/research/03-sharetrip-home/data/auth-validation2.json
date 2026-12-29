@@ -1,0 +1,37 @@
+{
+  "pw": [
+    {
+      "v": "a",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    },
+    {
+      "v": "ab",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    },
+    {
+      "v": "abcdef",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    },
+    {
+      "v": "abcdefg",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    },
+    {
+      "v": "abcdefgh",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    },
+    {
+      "v": "Abcd123",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    },
+    {
+      "v": "Abcd1234",
+      "typedBlock": "Email Mobile Number +880 Password PASSWORD REQUERMENTS: Must contain 1 uppercase letter Must contain 1 lowercase letter Must contain 1 number Must have at least 8 characters Sign Up Already have an account? Sign In"
+    }
+  ],
+  "emailHint": "Email Mobile Number +880 Password Sign Up Already have an account? Sign In",
+  "countryMenu": {
+    "count": 243,
+    "text": "Afghanistan\n\n(+93)\n\nAland Islands\n\n(+358)\n\nAlbania\n\n(+355)\n\nAlgeria\n\n(+213)\n\nAndorra\n\n(+376)\n\nAngola\n\n(+244)\n\nAnguilla\n\n(+1)\n\nAntigua And Barbuda\n\n(+1)\n\nArgentina\n\n(+54)\n\nArmenia\n\n(+374)\n\nAruba\n\n(+297)\n\nAscension Island/St. Helena\n\n(+290)\n\nAustralia\n\n(+61)\n\nAustria\n\n(+43)\n\nAzerbaijan\n\n(+994)\n\nBahamas\n\n(+1)\n\nBahrain\n\n(+973)\n\nBangladesh\n\n(+880)\n\nBarbados\n\n(+1)\n\nBelarus\n\n(+375)\n\nBelgium\n\n(+32)\n\nBelize\n\n(+501)\n\nBenin\n\n(+229)\n\nBermuda\n\n(+1)\n\nBhutan\n\n(+975)\n\nBolivia\n\n(+591)\n\nBonaire\n\n(+599)\n\nBosnia He"
+  }
+}

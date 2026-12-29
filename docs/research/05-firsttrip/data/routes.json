@@ -1,0 +1,179 @@
+{
+ "source": "homepage route link grids + https://firsttrip.com/sitemap.xml (24 route pages total, all Dhaka-origin)",
+ "homepage_grids": {
+  "domestic_title": "Top Domestic Routes from Bangladesh",
+  "international_title": "Top International Routes from Bangladesh",
+  "card_label_pattern": "<Origin> to <Destination> / Air Ticket Price"
+ },
+ "domestic": [
+  {
+   "origin": "Dhaka",
+   "destination": "Cox's Bazar",
+   "url": "/flight-routes/dhaka-to-coxs-bazar-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Sylhet",
+   "url": "/flight-routes/dhaka-to-sylhet-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Chattogram",
+   "url": "/flight-routes/dhaka-to-chattogram-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Barishal",
+   "url": "/flight-routes/dhaka-to-barisal-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Saidpur",
+   "url": "/flight-routes/dhaka-to-saidpur-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Rajshahi",
+   "url": "/flight-routes/dhaka-to-rajshahi-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Jashore",
+   "url": "/flight-routes/dhaka-to-jashore-air-ticket-price",
+   "featured_on_home": true
+  }
+ ],
+ "international": [
+  {
+   "origin": "Dhaka",
+   "destination": "Vancouver",
+   "url": "/flight-routes/dhaka-to-vancouver-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Bali",
+   "url": "/flight-routes/dhaka-to-bali-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Sydney",
+   "url": "/flight-routes/dhaka-to-sydney-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Colombo (Sri Lanka)",
+   "url": "/flight-routes/dhaka-to-sri-lanka-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "London",
+   "url": "/flight-routes/dhaka-to-london-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Dubai",
+   "url": "/flight-routes/dhaka-to-dubai-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Guangzhou (China)",
+   "url": "/flight-routes/dhaka-to-china-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Singapore",
+   "url": "/flight-routes/dhaka-to-singapore-air-ticket-price",
+   "featured_on_home": true
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Kuala Lumpur",
+   "url": "/flight-routes/dhaka-to-kuala-lumpur-air-ticket-price",
+   "featured_on_home": true
+  }
+ ],
+ "additional_in_sitemap": [
+  {
+   "origin": "Dhaka",
+   "destination": "Melbourne",
+   "url": "/flight-routes/dhaka-to-melbourne-air-ticket-price",
+   "featured_on_home": false
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Nepal",
+   "url": "/flight-routes/dhaka-to-nepal-air-ticket-price",
+   "featured_on_home": false
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Toronto",
+   "url": "/flight-routes/dhaka-to-toronto-air-ticket-price",
+   "featured_on_home": false
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Manchester",
+   "url": "/flight-routes/dhaka-to-manchester-air-ticket-price",
+   "featured_on_home": false
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Maldives",
+   "url": "/flight-routes/dhaka-to-maldives-air-ticket-price",
+   "featured_on_home": false
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Thailand",
+   "url": "/flight-routes/dhaka-to-thailand-air-ticket-price",
+   "featured_on_home": false
+  },
+  {
+   "origin": "Dhaka",
+   "destination": "Chennai",
+   "url": "/flight-routes/dhaka-to-chennai-air-ticket-price",
+   "featured_on_home": false
+  }
+ ],
+ "route_page_pattern": {
+  "url": "/flight-routes/dhaka-to-<dest>-air-ticket-price",
+  "title_example": "Dhaka to Cox's Bazar Flight Price from \u09f36,049 | Firsttrip",
+  "sections_observed": [
+   "H1 'Best Dhaka to Cox's Bazar Air Ticket Price with Firsttrip'",
+   "Destination blurb ('Cox's Bazar at a Glance')",
+   "Embedded flight search widget",
+   "Cheapest price per airline strip (Air Astra 6,149 / Novo Air 6,149 / Biman 6,049 / US-Bangla 6,149)",
+   "'Air ticket price & Flight Schedule Time' per-carrier tabs with flight count",
+   "Schedule table: Departure, Arrival, Duration, Weekly Schedule (S M T W T F letters)",
+   "Baggage table: airline / Cabin Baggage / Check-in Baggage (7 Kg / 20 Kg)",
+   "Monthly price comparison (Aug 4,328 / Sep 3,898 / Oct 4,349)",
+   "Real-time price table (airline, departure date, flight type, price from)",
+   "Weather widget for destination (current + 3-day, wind/humidity/sunrise)",
+   "Flight information box: cheapest one-way BDT 6,149, cheapest round-trip BDT 12,298, off-season June, peak December, distance 310 km, avg 1h 5m, popular airline US-Bangla",
+   "About the airport paragraph",
+   "Other top domestic routes grid"
+  ],
+  "observed_dac_cxb_stats": {
+   "cheapest_one_way_bdt": 6149,
+   "cheapest_roundtrip_bdt": 12298,
+   "distance_km": 310,
+   "avg_flight_time": "1h 5m",
+   "peak_season": "December",
+   "off_season": "June"
+  }
+ }
+}

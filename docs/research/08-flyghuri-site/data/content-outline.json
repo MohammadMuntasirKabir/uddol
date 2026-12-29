@@ -1,0 +1,184 @@
+{
+  "meta_note": "Every page shares the same <title> \"Flyghuri - Find Your Perfect Flight\", the same meta description \"Search, compare, and book flights to anywhere in the world\", and no per-page OG/Twitter tags were observed.",
+  "pages": {
+    "about-us": {
+      "url": "https://flyghuri.com/about-us",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "About FlyGhuri",
+      "headings": [
+        "H1: About FlyGhuri",
+        "H2: OUR STORY",
+        "H3: Our Mission",
+        "H3: Our Values",
+        "H3: Our Commitment",
+        "H2: WHAT WE OFFER",
+        "H2: WHY CHOOSE FLYGHURI",
+        "H2: GET IN TOUCH",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 2534
+    },
+    "careers": {
+      "url": "https://flyghuri.com/careers",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Careers at FlyGhuri",
+      "headings": [
+        "H1: Careers at FlyGhuri",
+        "H2: WHY JOIN US",
+        "H2: OPEN POSITIONS",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 1253
+    },
+    "press-media": {
+      "url": "https://flyghuri.com/press-media",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Press & Media",
+      "headings": [
+        "H1: Press & Media",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 739
+    },
+    "partners": {
+      "url": "https://flyghuri.com/partners",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Our Partners",
+      "headings": [
+        "H1: Our Partners",
+        "H2: WHY OUR PARTNERSHIPS MATTER",
+        "H2: MEET OUR PARTNERS",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 2968
+    },
+    "faq": {
+      "url": "https://flyghuri.com/faq",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Frequently Asked Questions",
+      "headings": [
+        "H1: Frequently Asked Questions",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 757
+    },
+    "privacy-policy": {
+      "url": "https://flyghuri.com/privacy-policy",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Privacy Policy",
+      "headings": [
+        "H1: Privacy Policy",
+        "H2: OVERVIEW",
+        "H3: Data Protection",
+        "H3: Transparency",
+        "H3: Your Rights",
+        "H2: INFORMATION WE COLLECT",
+        "H2: HOW WE USE YOUR INFORMATION",
+        "H2: COOKIES & TRACKING",
+        "H2: DATA SHARING & THIRD PARTIES",
+        "H2: POLICY UPDATES & CONTACT",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 4031
+    },
+    "terms-and-conditions": {
+      "url": "https://flyghuri.com/terms-and-conditions",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Terms & Conditions",
+      "headings": [
+        "H1: Terms & Conditions",
+        "H2: 1. Definitions",
+        "H2: 2. Acceptance of Terms",
+        "H2: 3. Eligibility",
+        "H2: 4. Booking and Payment",
+        "H2: 5. Cancellation, Refund, and Change Policies",
+        "H2: 6. User Responsibilities",
+        "H2: 7. Intellectual Property",
+        "H2: 8. Limitation of Liability",
+        "H2: 9. Third-Party Services",
+        "H2: 10. Privacy",
+        "H2: 11. Modifications to Terms",
+        "H2: 12. Governing Law and Jurisdiction",
+        "H2: 13. Web Security & User Responsibility",
+        "H2: 14. Service Response Time",
+        "H2: 15. Deleting Your Flyghuri Account",
+        "H2: 16. Flight Service Terms",
+        "H2: 17. Bank Transfer Terms",
+        "H2: 18. Changes to Terms",
+        "H2: 19. Contact Us",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 1224
+    },
+    "cancellation-reissue-policy": {
+      "url": "https://flyghuri.com/cancellation-reissue-policy",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Cancellation & Reissue Policy",
+      "headings": [
+        "H1: Cancellation & Reissue Policy",
+        "H2: GENERAL POLICY",
+        "H3: 48-Hour Rule",
+        "H3: User Confirmation Required",
+        "H3: Service Charges",
+        "H2: REFUND & PAYMENT DETAILS",
+        "H2: IMPORTANT NOTICE",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 2814
+    },
+    "hotel": {
+      "url": "https://flyghuri.com/hotel",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Hotel Bookings",
+      "headings": [
+        "H1: Hotel Bookings",
+        "H3: Feature Under Development",
+        "H2: Best Flight Deals",
+        "H2: Most Popular Places",
+        "H2: Top Airlines",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 1865
+    },
+    "booking": {
+      "url": "https://flyghuri.com/booking",
+      "title_tag": "Flyghuri - Find Your Perfect Flight",
+      "h1": "Missing search ID or sequence code",
+      "headings": [
+        "H2: ERROR",
+        "H1: Missing search ID or sequence code",
+        "H2: Age Calculator"
+      ],
+      "body_chars": 682
+    },
+    "terms-sections": [
+      "1. Definitions",
+      "2. Acceptance of Terms",
+      "3. Eligibility",
+      "4. Booking and Payment",
+      "5. Cancellation, Refund, and Change Policies",
+      "6. User Responsibilities",
+      "7. Intellectual Property",
+      "8. Limitation of Liability",
+      "9. Third-Party Services",
+      "10. Privacy",
+      "11. Modifications to Terms",
+      "12. Governing Law and Jurisdiction",
+      "13. Web Security & User Responsibility",
+      "14. Service Response Time",
+      "15. Deleting Your Flyghuri Account",
+      "16. Flight Service Terms",
+      "17. Bank Transfer Terms",
+      "18. Changes to Terms",
+      "19. Contact Us"
+    ]
+  },
+  "home_copy_themes": [
+    "Headline \"Find Your Perfect Flight\" / sub \"Search, compare, and book flights to anywhere in the world\"",
+    "Deals: \"Best Flight Deals — Top low-price flights picked for you — book before seats run out\"",
+    "Destinations: \"Most Popular Places — Top destinations our travelers love to visit\" (Dubai, Tokyo, Bangkok, Paris, Sydney with \"From $x\" prices, not linked)",
+    "Airlines: \"Top Airlines — Most booked airlines by our travelers\" (24 logos)",
+    "Promotions carousel: Senior Citizen Fare launch, Thai visa ৳5,600, SalamAir now live (contact numbers inside artwork/copy)",
+    "Ad banners: Visa; Standard Chartered debit/credit cards (no click-through URLs set)"
+  ]
+}

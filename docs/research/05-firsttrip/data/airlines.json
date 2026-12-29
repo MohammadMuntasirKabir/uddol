@@ -1,0 +1,124 @@
+{
+ "source": "homepage 'Trusted Airline Partners' strip (16) + https://firsttrip.com/sitemap.xml airline URLs",
+ "note": "US-Bangla Airlines (BS) is the parent/sister brand; Firsttrip Limited is 'a sister concern of US-Bangla Airlines'. Order below is the homepage carousel order.",
+ "airlines": [
+  {
+   "name": "US-Bangla Airlines",
+   "code": "BS",
+   "airline_page": "/airline/us-bangla-airlines-bs",
+   "relation": "sister concern (group airline)"
+  },
+  {
+   "name": "Air Astra",
+   "code": "2A",
+   "airline_page": "/airline/air-astra-2a"
+  },
+  {
+   "name": "Novo Air",
+   "code": "VQ",
+   "airline_page": "/airline/novo-air-vq"
+  },
+  {
+   "name": "Biman Bangladesh Airlines",
+   "code": "BG",
+   "airline_page": "/airline/biman-bangladesh-airlines-bg"
+  },
+  {
+   "name": "Qatar Airways",
+   "code": "QR",
+   "airline_page": "/airline/qatar-airways-qr"
+  },
+  {
+   "name": "Emirates",
+   "code": "EK",
+   "airline_page": "/airline/emirates-ek"
+  },
+  {
+   "name": "Singapore Airlines",
+   "code": "SQ",
+   "airline_page": "/airline/singapore-airlines-sq"
+  },
+  {
+   "name": "Malaysia Airlines",
+   "code": "MH",
+   "airline_page": "/airline/malaysia-airlines-mh"
+  },
+  {
+   "name": "Turkish Airlines",
+   "code": "TK",
+   "airline_page": "/airline/turkish-airlines-tk"
+  },
+  {
+   "name": "Air India",
+   "code": "AI",
+   "airline_page": "/airline/air-india-ai"
+  },
+  {
+   "name": "Cathay Pacific",
+   "code": "CX",
+   "airline_page": "/airline/cathay-pacific-cx"
+  },
+  {
+   "name": "IndiGo",
+   "code": "6E",
+   "airline_page": "/airline/indigo-6e"
+  },
+  {
+   "name": "Air Arabia",
+   "code": "G9",
+   "airline_page": "/airline/air-arabia-g9"
+  },
+  {
+   "name": "SriLankan Airlines",
+   "code": "UL",
+   "airline_page": "/airline/srilankan-airlines-ul"
+  },
+  {
+   "name": "China Southern Airline",
+   "code": "CZ",
+   "airline_page": "/airline/china-southern-airline-cz"
+  },
+  {
+   "name": "Etihad Airways",
+   "code": "EY",
+   "airline_page": "/airline/etihad-airways-ey"
+  }
+ ],
+ "search_result_carriers_domestic_dac_cxb": [
+  {
+   "code": "BS",
+   "name": "US-Bangla Airlines",
+   "min_fare_displayed_bdt": 8731,
+   "flights_in_result": 340
+  },
+  {
+   "code": "2A",
+   "name": "Air Astra",
+   "min_fare_displayed_bdt": 8731,
+   "flights_in_result": 331
+  },
+  {
+   "code": "VQ",
+   "name": "Novo Air",
+   "min_fare_displayed_bdt": 10698,
+   "flights_in_result": 25
+  },
+  {
+   "code": "BG",
+   "name": "Biman Bangladesh Airlines",
+   "min_fare_displayed_bdt": 11084,
+   "flights_in_result": 24
+  }
+ ],
+ "business_class_page_carriers": [
+  "Singapore Airlines",
+  "Qatar Airways",
+  "Turkish Airlines",
+  "Emirates",
+  "Etihad Airways",
+  "Cathay Pacific",
+  "Malaysia Airlines",
+  "Oman Air",
+  "Thai Airways"
+ ]
+}

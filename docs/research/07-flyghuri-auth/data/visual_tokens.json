@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "source": "computed styles measured in Chromium 1440x900 on /auth/signup and /auth/login; CSS custom properties read from _next/static/css/7192c588edf58211.css",
+    "captured_at": "2026-12-29T14:30Z",
+    "note": "Values are measurements, not design-token guesses. Hex conversions from the CSS rgb triples."
+  },
+  "typography": {
+    "font_family": "Inter via next/font (CSS var --font-inter), fallback sans-serif; body { font-family: var(--font-inter), sans-serif }",
+    "loaded_weights_observed": "body 400, labels/buttons 600-700, headings 700",
+    "body": { "size_px": 16, "color": "#000000", "background": "#F3F4F6 (Tailwind gray-100)" },
+    "page_heading": { "size_px": 24, "weight": 700, "line_height_px": 32, "letter_spacing_px": -0.6, "color_signup": "#361B70 (primary-800)", "color_login": "#111827 (gray-900)" },
+    "subheading": { "size_px": 14, "weight": 400, "color": "#6B7280" },
+    "input_text": { "size_px": 14, "color": "#111827" },
+    "floating_label": { "size_px": 14, "color": "#6B7280", "focus_color": "#572BB4", "background": "#FFFFFF" },
+    "button_label": { "size_px": 14, "weight": 700 },
+    "field_error": { "size_px": 12, "color": "#DC2626" },
+    "form_error_box": { "size_px": 12, "color": "#DC2626", "background": "#FEF2F2", "border": "#FEE2E2", "radius_px": 8, "padding_px": 12 },
+    "password_helper": { "size_px": 10, "color": "#6B7280", "icon": "green check-circle 12px" },
+    "trust_row": { "size_px": 10, "weight": 700, "letter_spacing_px": 1, "transform": "uppercase", "color": "#9CA3AF" },
+    "legal_line": { "size_px": 10, "weight": 500, "letter_spacing_px": 1, "transform": "uppercase", "color": "#9CA3AF" },
+    "tab_label": { "size_px": 14, "weight": 700 }
+  },
+  "colors": {
+    "brand_scale_default_theme": {
+      "50": "#F2EEF9", "100": "#E2DBF2", "200": "#C9BBE7", "300": "#AB95DA", "400": "#8666C9",
+      "500": "#6B44BD", "600": "#572BB4", "700": "#472394", "800": "#361B70", "900": "#25124C", "950": "#160B2D"
+    },
+    "primary_action": "#572BB4 (primary-600)", "primary_hover": "#472394 (primary-700)", "primary_tint_bg": "#F2EEF9 (primary-50)", "primary_tint_border": "#C9BBE7 (primary-200)",
+    "neutral": { "page_bg": "#F3F4F6", "card_bg": "#FFFFFF", "card_border": "#F3F4F6", "input_border": "#D1D5DB", "input_focus_border": "#572BB4", "icon_muted": "#9CA3AF", "helper_text": "#6B7280" },
+    "status": { "error": "#DC2626", "success_badge_text": "#15803D", "success_badge_bg": "#F0FDF4", "success_badge_border": "#BBF7D0", "verified_icon": "#22C55E" },
+    "accent_logo_orange_approx": "#F58220 (raster logo only, not in CSS)",
+    "header": { "background": "#572BB4", "text": "#FFFFFF", "signin_button": "transparent + white border pill", "signup_button": "white pill + primary text" }
+  },
+  "theme_system": {
+    "mechanism": "CSS vars --primary-50..950 + --primary-text-* set on :root; html[data-primary-tone=light|dark] tweaks white-text contrast; persisted in localStorage keys primary_theme_vars, primary_theme_hex, primary_theme_tone; pre-hydration inline script in <head> re-applies them.",
+    "default": { "name": "Royal Purple", "hex": "#572BB4" },
+    "selectable_themes": [
+      { "name": "Royal Purple", "hex": "#572bb4" }, { "name": "Ocean Blue", "hex": "#0b5fc4" }, { "name": "Emerald", "hex": "#0b7a54" },
+      { "name": "Crimson", "hex": "#c0264b" }, { "name": "Sunset Orange", "hex": "#c2410c" }, { "name": "Teal", "hex": "#0e7c86" }, { "name": "Slate", "hex": "#3d4a5c" }
+    ],
+    "note": "Auth pages simply consume bg-primary-* classes, so they inherit whichever theme the visitor picked elsewhere."
+  },
+  "layout": {
+    "signup_card": { "max_width_px": 768, "padding_px": 32, "radius_px": 16, "border": "1px #F3F4F6", "shadow": "0 1px 2px rgba(0,0,0,0.05)", "form_grid": "1 col mobile / 2 col from md (768px), gap 12px, vertical rhythm 16px", "page_min_height": "80vh, vertically centered, py-10, px-6" },
+    "login_card": { "max_width_px": 448, "padding_px": 32, "radius_px": 16, "same_shadow": true },
+    "tab_control": { "container": "#F3F4F6 rounded-xl p-1", "button": "40px tall, radius 8px, active = white bg + primary-700 text + shadow-sm" },
+    "inputs": { "height_px": 38, "radius_px": 8, "border_px": 1, "font_px": 14, "icon_left_px": 12, "text_padding_left_with_icon_px": 40 },
+    "buttons": { "primary_height_px": 44, "signup_primary_height_px": 48, "radius_px": 12, "google_height_px": 42, "google_radius_px": 12, "inline_pill": "11px bold, padding 4px 10px, radius 8px, bg primary-50, border primary-200, text primary-600" },
+    "otp_boxes": { "size_px": "44 x 52", "radius_px": 12, "gap_px": 8, "filled": "primary-400 border, primary-50 bg, primary-700 text" },
+    "modal": { "width_px": 384, "radius_px": 16, "backdrop": "rgba(0,0,0,0.45) + blur(4px)", "animation": "otpSlideUp 0.25s cubic-bezier(0.34,1.56,0.64,1)" }
+  },
+  "chrome": {
+    "logo": "/assets/fg-logo.png (wordmark: 'fly' orange + 'ghuri' purple, orange dot on the i); height 40px on cards",
+    "header": "64px purple bar; logo left; 'Sign In' outlined white pill + 'Sign Up' white pill right; auth pages show only these two",
+    "body_padding": "page bg gray-100; auth card centered under 64px header spacer",
+    "wide_site_widgets_overlapping_auth": ["floating 'Age calculator' tab fixed right edge (~56% viewport top), primary-600", "support chat bubble bottom-right, red-500 with beep/unread badge", "'Scroll to bottom' button"],
+    "footer": "marketing footer: tagline, Quick Links (About Us, Careers, Press & Media, Partners, Policies, FAQ, Privacy Policy, Terms & Conditions, Cancellation & Reissue Policy), Contact (support@flyghuri.com), Upcoming App, trust rows 'APPROVED BY', 'REGISTERED AT', 'WE ACCEPT', social icons (Facebook, X, Instagram, LinkedIn), '© 2026 FlyGhuri. All rights reserved.', 'flyghuri.com'"
+  },
+  "distinctiveness_notes": [
+    "Generic Tailwind gray + single purple accent; floating-label inputs with left icons; pill-shaped segmented tab; white 16px-radius card on gray page. Reads as a standard Tailwind OTA template, not a bespoke brand system.",
+    "Only the raster wordmark (orange 'fly' + purple 'ghuri') is distinctive; everything else is default Tailwind scale.",
+    "Auth pages carry trust microcopy in 10px uppercase (SECURE ENCRYPTION / INSTANT CONFIRMATION / 24/7 SUPPORT) below the signup card only."
+  ]
+}

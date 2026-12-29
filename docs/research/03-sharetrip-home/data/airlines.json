@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Biman Bangladesh Airlines",
+  "legal_name": "Biman Bangladesh Airlines Limited",
+  "iata": "BG",
+  "slug": "Biman-Bangladesh-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BG.png",
+  "page": "https://sharetrip.net/airline/biman-bangladesh-airlines"
+ },
+ {
+  "name": "US-Bangla Airlines",
+  "legal_name": "US-Bangla Airlines Limited",
+  "iata": "BS",
+  "slug": "US-Bangla-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BS.png",
+  "page": "https://sharetrip.net/airline/us-bangla-airlines"
+ },
+ {
+  "name": "NOVOAIR",
+  "legal_name": "Novoair Limited",
+  "iata": "VQ",
+  "slug": "NOVOAIR",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/VQ.png",
+  "page": "https://sharetrip.net/airline/novoair"
+ },
+ {
+  "name": "Air Astra",
+  "legal_name": "Air Astra",
+  "iata": "2A",
+  "slug": "Air-Astra",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/2A.png",
+  "page": "https://sharetrip.net/airline/air-astra"
+ },
+ {
+  "name": "Emirates",
+  "legal_name": "Emirates",
+  "iata": "EK",
+  "slug": "Emirates",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/EK.png",
+  "page": "https://sharetrip.net/airline/emirates"
+ },
+ {
+  "name": "Singapore Airlines",
+  "legal_name": "Singapore Airlines Limited",
+  "iata": "SQ",
+  "slug": "Singapore-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/SQ.png",
+  "page": "https://sharetrip.net/airline/singapore-airlines"
+ },
+ {
+  "name": "Malaysia Airlines",
+  "legal_name": "Malaysia Airlines Berhad / Malaysia Airline",
+  "iata": "MH",
+  "slug": "Malaysia-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/MH.png",
+  "page": "https://sharetrip.net/airline/malaysia-airlines"
+ },
+ {
+  "name": "Qatar Airways",
+  "legal_name": "Qatar Airways (Q.C.S.C.)",
+  "iata": "QR",
+  "slug": "Qatar-Airways",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/QR.png",
+  "page": "https://sharetrip.net/airline/qatar-airways"
+ },
+ {
+  "name": "Saudia Airlines",
+  "legal_name": "Saudi Arabian Airlines",
+  "iata": "SV",
+  "slug": "Saudia-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/SV.png",
+  "page": "https://sharetrip.net/airline/saudia-airlines"
+ },
+ {
+  "name": "Air India",
+  "legal_name": "Air India Limited",
+  "iata": "AI",
+  "slug": "air-india",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/AI.jpeg",
+  "page": "https://sharetrip.net/airline/air-india"
+ },
+ {
+  "name": "Gulf Air",
+  "legal_name": "Gulf Air B.S.C. (c)",
+  "iata": "GF",
+  "slug": "Gulf-Air",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/GF.jpg",
+  "page": "https://sharetrip.net/airline/gulf-air"
+ },
+ {
+  "name": "Turkish Airlines",
+  "legal_name": "Turkish Airlines Inc.",
+  "iata": "TK",
+  "slug": "Turkish-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/TK.png",
+  "page": "https://sharetrip.net/airline/turkish-airlines"
+ },
+ {
+  "name": "Thai Airways International",
+  "legal_name": "Thai Airways International Ltd.",
+  "iata": "TG",
+  "slug": "Thai-Airways-International",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/TG.png",
+  "page": "https://sharetrip.net/airline/thai-airways-international"
+ },
+ {
+  "name": "Cathay Pacific Airways",
+  "legal_name": "Cathay Pacific Airways, Ltd.",
+  "iata": "CX",
+  "slug": "Cathay-Pacific-Airways",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/CX.png",
+  "page": "https://sharetrip.net/airline/cathay-pacific-airways"
+ },
+ {
+  "name": "China Southern Airlines",
+  "legal_name": "China Southern Airlines",
+  "iata": "CZ",
+  "slug": "China-Southern-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/CZ.png",
+  "page": "https://sharetrip.net/airline/china-southern-airlines"
+ },
+ {
+  "name": "SriLankan Airlines",
+  "legal_name": "SriLankan Airlines Limited",
+  "iata": "UL",
+  "slug": "SriLankan-Airlines",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/UL.png",
+  "page": "https://sharetrip.net/airline/srilankan-airlines"
+ },
+ {
+  "name": "AirAsia",
+  "legal_name": "AirAsia Berhad / AirAsia",
+  "iata": "AK",
+  "slug": "AirAsia",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/AK.png",
+  "page": "https://sharetrip.net/airline/airasia"
+ },
+ {
+  "name": "Etihad Airways",
+  "legal_name": "Etihad Airways",
+  "iata": "EY",
+  "slug": "Etihad-Airways",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/EY.png",
+  "page": "https://sharetrip.net/airline/etihad-airways"
+ },
+ {
+  "name": "IndiGo",
+  "legal_name": "Interglobe Aviation Ltd. / Indigo",
+  "iata": "6E",
+  "slug": "IndiGo",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/6E.png",
+  "page": "https://sharetrip.net/airline/indigo"
+ },
+ {
+  "name": "Air Arabia",
+  "legal_name": "Air Arabia",
+  "iata": "G9",
+  "slug": "Air-Arabia",
+  "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/G9.png",
+  "page": "https://sharetrip.net/airline/air-arabia"
+ }
+]

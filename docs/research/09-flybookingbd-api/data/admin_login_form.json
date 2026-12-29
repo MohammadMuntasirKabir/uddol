@@ -1,0 +1,108 @@
+{
+  "page": "https://flybookingbd.com/ (also https://www.flybookingbd.com/ and /account/login?m=0355)",
+  "title": "Admin Login || FarhanTrip",
+  "form": {
+    "action": "https://flybookingbd.com/account/process",
+    "method": "POST",
+    "enctype": "application/x-www-form-urlencoded (default; none specified)",
+    "fields": [
+      {
+        "name": "bsUsername",
+        "type": "text",
+        "required_marker": true,
+        "autocomplete": null,
+        "note": "label 'Email Address'"
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "required_marker": true,
+        "autocomplete": null,
+        "note": "server-rendered value attribute is prefilled with the literal '12345678' - template demo value, not a real credential"
+      },
+      {
+        "name": "csrf_test_name",
+        "type": "hidden",
+        "note": "CodeIgniter CSRF token, 32 hex chars, rotates per request"
+      },
+      {
+        "name": "lOgin",
+        "type": "submit",
+        "value": "190",
+        "note": "note the mixed case 'lOgin' - must be sent as-is"
+      }
+    ],
+    "checkboxes": [
+      {
+        "label": "Remember me",
+        "name": null,
+        "note": "no name attribute -> not submitted"
+      }
+    ],
+    "links": [
+      {
+        "text": "Forgot password?",
+        "href": "#",
+        "note": "dead link"
+      }
+    ]
+  },
+  "csrf": {
+    "cookie": "csrf_cookie_name",
+    "token_field": "csrf_test_name",
+    "cookie_attrs": "Max-Age=7200; path=/ (no HttpOnly)"
+  },
+  "session_cookie": {
+    "name": "PHPSESSID",
+    "attrs": "Max-Age=7200; path=/; HttpOnly"
+  },
+  "after_post": {
+    "observed_without_session": "302 -> https://flybookingbd.com/account/login?m=0355"
+  },
+  "html_meta": {
+    "author": "Bhushan",
+    "generator": null,
+    "robots": "index,follow",
+    "og_title": "FarhanTrip Bangladesh | Admin Panel | Flight API | API | Low Fare Flight | Flight Destination"
+  },
+  "assets": [
+    {
+      "url": "https://flybookingbd.com/loginassets/css/vendor.min.css",
+      "status": 200
+    },
+    {
+      "url": "https://flybookingbd.com/loginassets/css/app.min.css",
+      "status": 200,
+      "bytes": 833760
+    },
+    {
+      "url": "https://flybookingbd.com/loginassets/js/vendor.min.js",
+      "status": 200,
+      "bytes": 1063193
+    },
+    {
+      "url": "https://flybookingbd.com/loginassets/js/app.min.js",
+      "status": 200,
+      "bytes": 27691
+    },
+    {
+      "url": "https://flybookingbd.com/loginassets/css/images/cover-dark.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://flybookingbd.com/loginassets/css/images/pattern-dark.png",
+      "status": 200
+    },
+    {
+      "url": "https://flybookingbd.com/loginassets/webfonts/fa-solid-900.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://flybookingbd.com/assets/cloudflare-static/rocket-loader.min.js",
+      "status": 404,
+      "note": "Cloudflare Rocket Loader reference, dead; suggests the site was once proxied by Cloudflare"
+    }
+  ],
+  "js_route_hints": "app.min.js is the Adminty theme bundle (no fetch/XHR/route strings). vendor.min.js is a stock vendor bundle. No API calls fire on page load; login is a classic form POST.",
+  "template": "Adminty admin template (data-bs-theme='dark', pace-top, loginassets paths, Chakra Petch font, 'For your protection, please verify your identity.' copy)"
+}

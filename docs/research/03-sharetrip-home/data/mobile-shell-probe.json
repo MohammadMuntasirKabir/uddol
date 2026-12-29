@@ -1,0 +1,202 @@
+{
+  "topEls": [
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "x": 12,
+      "y": 18,
+      "w": 24,
+      "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-s"
+    },
+    {
+      "tag": "svg",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "x": 12,
+      "y": 18,
+      "w": 24,
+      "cls": "[object SVGAnimatedString]"
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "aria": null,
+      "href": "/",
+      "x": 128,
+      "y": 12,
+      "w": 122,
+      "cls": ""
+    },
+    {
+      "tag": "svg",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "x": 128,
+      "y": 12,
+      "w": 122,
+      "cls": "[object SVGAnimatedString]"
+    },
+    {
+      "tag": "IMG",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "x": 317,
+      "y": 20,
+      "w": 20,
+      "cls": "mui-x183qt"
+    },
+    {
+      "tag": "IMG",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "x": 0,
+      "y": 60,
+      "w": 390,
+      "cls": "MuiCardMedia-root MuiCardMedia-media MuiCardMedia-img mui-qf"
+    }
+  ],
+  "fixedEls": [
+    {
+      "tag": "DIV",
+      "cls": "MuiBox-root mui-1tqlwd9",
+      "text": "BDT",
+      "y": 0
+    },
+    {
+      "tag": "DIV",
+      "cls": "MuiBox-root mui-1d3e1ug",
+      "text": "",
+      "y": 0
+    },
+    {
+      "tag": "DIV",
+      "cls": "MuiDialog-root MuiModal-root MuiModal-hidden mui-wtgyiq",
+      "text": "",
+      "y": 0
+    },
+    {
+      "tag": "DIV",
+      "cls": "MuiBackdrop-root MuiModal-backdrop MuiDialog-backdrop mui-14",
+      "text": "",
+      "y": 0
+    },
+    {
+      "tag": "IFRAME",
+      "cls": "L5Fo6c-PQbLGe",
+      "text": "",
+      "y": 588
+    }
+  ],
+  "buttonCount": 20,
+  "buttonTexts": [
+    {
+      "text": "Visa",
+      "aria": null,
+      "y": 0,
+      "w": 0
+    },
+    {
+      "text": "Others",
+      "aria": null,
+      "y": 0,
+      "w": 0
+    },
+    {
+      "text": "",
+      "aria": null,
+      "y": 18,
+      "w": 24
+    },
+    {
+      "text": "Flight",
+      "aria": null,
+      "y": 156,
+      "w": 56
+    },
+    {
+      "text": "Hotel",
+      "aria": null,
+      "y": 156,
+      "w": 56
+    },
+    {
+      "text": "Holiday",
+      "aria": null,
+      "y": 156,
+      "w": 65
+    },
+    {
+      "text": "Umrah",
+      "aria": null,
+      "y": 156,
+      "w": 61
+    },
+    {
+      "text": "Lounge",
+      "aria": null,
+      "y": 156,
+      "w": 64
+    },
+    {
+      "text": "Visa",
+      "aria": null,
+      "y": 156,
+      "w": 56
+    },
+    {
+      "text": "eSIM",
+      "aria": null,
+      "y": 156,
+      "w": 56
+    },
+    {
+      "text": "Shop",
+      "aria": null,
+      "y": 156,
+      "w": 56
+    },
+    {
+      "text": "Airport Transfer",
+      "aria": null,
+      "y": 156,
+      "w": 109
+    },
+    {
+      "text": "Medical",
+      "aria": null,
+      "y": 156,
+      "w": 66
+    },
+    {
+      "text": "Recharge",
+      "aria": null,
+      "y": 156,
+      "w": 74
+    },
+    {
+      "text": "Pay Bill",
+      "aria": null,
+      "y": 156,
+      "w": 62
+    }
+  ],
+  "afterTopBtnClick": {
+    "box": {
+      "x": 12,
+      "y": 18,
+      "width": 24,
+      "height": 24
+    },
+    "text": "BDT\n\nWelcome to ShareTrip!\n\nFind Flights, Hotels, Visa & Holidays\n\nFlight\nHotel\nHoliday\nUmrah\nLounge\nVisa\neSIM\nShop\nAirport Transfer\nMedical\nRecharge\nPay Bill\n\nOne Way\n\nRound Trip\n\nMulti City\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\n30\n\nDecember\n\nWed, 2026\n\n01\n\nJanuary\n\nFri, 2027\n\n01\n\nTraveller\n\n1 Adult\n\nEconomy\n\nSearch Flight\n\nRegular Fare\n\nStudent Fare\n\nUmrah Fare\n\nExclusive Offers\nBangladesh's first ever lifestyle cards, Stellar Cards\n\nShareTrip, in collaboration with Eastern Bank PLC and Visa, brings you Stellar Cards – your gateway to a world of exclusive lifestyle and travel privileges. Apply now to unlock exceptional rewards, premium deals, and seamless benefits that elevate your everyday experiences. Stellar Cards are designed to complement your dynamic lifestyle, making every swipe truly rewarding.\n\nView Details\nSpecial rate on Domestic Hotels & Resorts with bKash\n\nUse coupon code: BKASHSTAY to enjoy up to 80% discount on domestic hotels\n\nView Details\nYear-End Flight Fest with Southeast Bank Cards\n\nExtra BDT 500 savings on flights with Southeast Bank credit cards\n\nView Details\nEvery Satu"
+  },
+  "afterFromTap": {
+    "bodyTop": "BDT\n\nWelcome to ShareTrip!\n\nFind Flights, Hotels, Visa & Holidays\n\nFlight\nHotel\nHoliday\nUmrah\nLounge\nVisa\neSIM\nShop\nAirport Transfer\nMedical\nRecharge\nPay Bill\n\nOne Way\n\nRound Trip\n\nMulti City\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\n30\n\nDecember\n\nWed, 2026\n\n01\n\nJanuary\n\nFri, 2027\n\n01\n\nTraveller\n\n1 Adult\n\nEconomy\n\nSearch Flight\n\nDhaka - Cox's Bazar\n\nRound Trip\n\nClear\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\nJFK\n\nNew York\n\nU",
+    "dialog": "Dhaka - Cox's Bazar\n\nRound Trip\n\nClear\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\nJFK\n\nNew York\n\nUnited States, John F Kennedy International Airport (JFK)\n\nBKK\n\nBangkok\n\nThailand, Suvarnabhumi Airport (BKK)\n\nKUL\n\nKuala Lumpur\n\nMalaysia, Kuala Lumpur International Airport (KUL)\n\nCGP\n\nChittagong\n\nBangladesh, Shah Amanat International Airport (CGP)\n\nCCU\n\nKolkata\n\nIndia, Netaji Subhash Chandra Bose International Airport (CCU)\n\n7 Suggestions\n\nClear\n\n7 Suggestions"
+  }
+}

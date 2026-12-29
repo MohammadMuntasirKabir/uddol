@@ -1,0 +1,173 @@
+{
+  "widget": {
+    "tabs": [
+      "Flight",
+      "Hotel (links to /hotel placeholder)",
+      "AD (ad label)"
+    ],
+    "trip_types": [
+      "One Way",
+      "Round Trip (default)",
+      "Multi City"
+    ],
+    "cabin_classes": [
+      "Economy",
+      "Premium Economy",
+      "Business",
+      "First Class"
+    ],
+    "fields": [
+      "origin (default Dhaka DAC)",
+      "destination (default Cox's Bazar CXB)",
+      "swap button",
+      "departure date (default today 29 Dec 2026; hint \"Select Date to save extra\")",
+      "return date (default 31 Dec 2026)",
+      "travellers (default 1 Traveler / 1 Adult)",
+      "fare type chips: Regular, Student, Senior, Umrah",
+      "preferred airline select",
+      "SEARCH button"
+    ],
+    "traveler_segments_visible": [
+      "Adult",
+      "Child",
+      "Kid",
+      "Infant (from search query params adult/child/kid/infant; only Adult default visible)"
+    ],
+    "datepicker": "custom calendar popover: month header with chevrons, 7-col grid, day buttons h-9 rounded-lg; no native input",
+    "no_cabin_baggage_option_in_widget": true,
+    "age_calculator_drawer": "floating right tab on every page; DOB + optional departure date; shows years/months/days, total days, and \"Infant (under 2)\" label; not part of search"
+  },
+  "executed_search": {
+    "performed_at_utc": "2026-12-29T14:30Z",
+    "route": "DAC -> CXB",
+    "trip_type": "OneWay",
+    "departure_date": "2027-01-20",
+    "adult": 1,
+    "class": "Economy",
+    "fare_type": "Regular",
+    "results_url": "https://flyghuri.com/search-results?tripType=OneWay&adult=1&child=0&kid=0&infant=0&class=Economy&fareType=Regular&origin=DAC&destination=CXB&departureDate=2027-01-20",
+    "results_url_params": [
+      "tripType",
+      "adult",
+      "child",
+      "kid",
+      "infant",
+      "class",
+      "fareType",
+      "origin",
+      "destination",
+      "departureDate"
+    ]
+  },
+  "results_page": {
+    "header": "solid purple header with logo + Sign In / Sign Up",
+    "summary_bar": "back arrow, route \"DAC - CXB\", date \"Jan 20, 2027\", \"1 Passenger\", \"Modify Search\" dropdown",
+    "sidebar": [
+      {
+        "filter": "Time Remaining",
+        "detail": "countdown mm:ss from 20-minute search expiry (19:49 observed)"
+      },
+      {
+        "filter": "Price Range",
+        "detail": "range slider, shows \"Starts from BDT 4,590.00 - BDT 8,654.00 against your search. Price is subject to change.\""
+      },
+      {
+        "filter": "Search Flight Number",
+        "detail": "text input placeholder \"e.g. XX 238, XX 2355\", helper \"Separate multiple flights with commas\""
+      },
+      {
+        "filter": "Transit Hours",
+        "detail": "dual range slider 0h-1h (values 0 and 1 observed)"
+      },
+      {
+        "filter": "Flight Schedules",
+        "detail": "Departure / Arrival toggle; buckets 12 AM-06 AM, 06 AM-12 PM, 12 PM-06 PM, 06 PM-12 AM (\"Departure: Anytime\")"
+      },
+      {
+        "filter": "Baggage Allowance",
+        "detail": "checkbox \"1 Pc - 20 kg (28)\""
+      },
+      {
+        "filter": "Airlines",
+        "detail": "per-airline cheapest fares: BS BDT 4,590, 2A BDT 4,638, BG BDT 5,663 (with logos)"
+      }
+    ],
+    "sorts": [
+      "Cheapest (default)",
+      "All Airlines",
+      "Stopover",
+      "All Fare"
+    ],
+    "date_navigation": [
+      "Prev Day",
+      "Next Day"
+    ],
+    "card_anatomy": [
+      "airline logo + name",
+      "flight number",
+      "departure time/airport/date",
+      "Direct + duration + dotted flight path",
+      "arrival time/airport/date",
+      "price + orange strikethrough original price",
+      "badges: R (refundable), seats left, 20 KG baggage, RBD booking class",
+      "actions: View Detail dropdown, Change Class (some), Select (or View Fares for multi-fare options)"
+    ],
+    "result_count": 28,
+    "price_range_bdt": [
+      4590.0,
+      8654.0
+    ],
+    "carriers_in_results": [
+      "Air Astra",
+      "Biman Bangladesh Airlines",
+      "US-Bangla Airlines"
+    ],
+    "observed_fare_classes": [],
+    "notes": [
+      "\"View Detail\" opens a fare-details panel (accordion); some cards expose \"Change Class\" / \"View Fares\".",
+      "Clicking Select was NOT performed (stop before booking). Selecting route leads to /booking with searchId + sequenceCode (booking chunk reads those query params; /booking without them shows \"Missing search ID or sequence code\")."
+    ]
+  },
+  "fare_envelope": {
+    "results_ttl": "expire_at 20 minutes after search (2026-12-29 20:50:18 for search at 20:30:18)",
+    "api_total": 28,
+    "first_flight_fields": [
+      "providerCode",
+      "type",
+      "sequenceCode",
+      "departureDateTime",
+      "totalDuration",
+      "isRefundable",
+      "refundableMsg",
+      "currency",
+      "displayPrice",
+      "promotionalCoupon",
+      "legs",
+      "taxes",
+      "brandedFare",
+      "domestic",
+      "showFareOption",
+      "remarks"
+    ],
+    "leg_fields": [
+      "airlines",
+      "marketingAirline",
+      "operatingAirline",
+      "marketingAirlineDetail",
+      "operatingAirlineDetail",
+      "aircraft",
+      "aircraftCode",
+      "flightNumber",
+      "flightNumCode",
+      "origin",
+      "departureDateTime",
+      "destination",
+      "arrivalDateTime",
+      "duration",
+      "segmentCount",
+      "transits",
+      "totalTransitTime",
+      "segments"
+    ]
+  }
+}

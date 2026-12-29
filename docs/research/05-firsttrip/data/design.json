@@ -1,0 +1,110 @@
+{
+ "source": "https://firsttrip.com/ CSS custom properties (/_next/static/css/*.css) + computed styles",
+ "palette": {
+  "brand": {
+   "primary": "#D93C29",
+   "primary_hover": "#BF3322",
+   "soft": "#F9EFF0",
+   "shadow": "rgba(217,60,41,0.10)",
+   "gradient_muted": "#F8D9D4",
+   "gradient_anchor": "#8F281B (tw-gradient-from)"
+  },
+  "ink": {
+   "primary": "#333333",
+   "secondary": "#767676",
+   "soft": "#515356",
+   "strong": "#101828",
+   "deep": "#263340",
+   "detail": "#3D4C5C",
+   "subtle": "#475467",
+   "muted": "#667085",
+   "link": "#1565B8",
+   "disabled": "#DEDEDE",
+   "contact": "#272425"
+  },
+  "surface": {
+   "base": "#FFFFFF",
+   "muted": "#F6FAFE",
+   "subtle": "#F9FAFB",
+   "soft": "#F3F4F6",
+   "info": "#EEF4FA",
+   "hover": "#F8FBFE",
+   "page_body": "#EBEFF4"
+  },
+  "line": {
+   "muted": "#DEDEDE",
+   "default": "#D0D5DD",
+   "subtle": "#E2EBF3",
+   "strong": "#344054"
+  },
+  "state": {
+   "success": "#079455",
+   "success_fg": "#067647",
+   "success_surface": "#ECFDF3",
+   "danger": "#B2192C",
+   "danger_bright": "#FF3343",
+   "danger_surface": "#FFF1F2",
+   "warning": "#FFBB33",
+   "warning_fg": "#9A3412",
+   "warning_surface": "#FFF9F1",
+   "progress": "#049D70"
+  },
+  "feature": {
+   "loyalty_gold": "#FE9900",
+   "premium_accent": "#B6943E",
+   "premium_page": "#F8F9FA",
+   "promotion_surface": "#FFF3EA",
+   "contact_phone": "#00AB5E",
+   "contact_web": "#019EF6"
+  },
+  "overlay": {
+   "scrim": "rgba(12,20,29,0.5)",
+   "loyalty_hero": "rgba(31,34,35,0.8)",
+   "shadow_medium": "rgba(0,0,0,0.12)",
+   "shadow_heavy": "rgba(0,0,0,0.4)"
+  }
+ },
+ "typography": {
+  "body": {
+   "family": "Switzer (next/font local, CSS var --font-switzer)",
+   "usage": "all body, headings, buttons"
+  },
+  "secondary": {
+   "family": "Poppins (--font-poppins)",
+   "usage": "limited components (loaded but not global)"
+  },
+  "mono": {
+   "family": "Share Tech Mono (--font-share-tech-mono)",
+   "usage": "fare/booking codes, ticket-like numerics"
+  },
+  "observed_scale": {
+   "h1_hero": "48px/72px weight 700 (white over hero video)",
+   "h2_section": "30-32px weight 600-700",
+   "h3_card": "22px weight 600",
+   "body": "14-16px",
+   "micro": "12px"
+  },
+  "notes": "No serif anywhere; no uppercase display type. Headline copy is sentence-case with a Title Case 'Create A New Story With Every Trip'."
+ },
+ "shape": {
+  "buttons": "pill (border-radius 9999px) for Sign In / Sign Up / filter chips; 8px (rounded-lg) for primary Search/Modify buttons; 16px (rounded-2xl) for filter cards; 24px for modals",
+  "cards": "white rounded-2xl cards with soft shadow; flight cards are ticket-stub coupons with dashed perforation + semicircular notches",
+  "fields": "1px border-line-muted, rounded-8px, 76px tall, label above value (stacked, small grey label)"
+ },
+ "logo": {
+  "asset": "/brand/firsttrip/logo-v2.svg (wordmark 'Firsttrip.com' dark navy/teal + vermilion ribbon/loop mark above the letters)",
+  "lockup": "logo + red tagline 'A Concern of US-Bangla Airlines' directly beneath",
+  "footer_variant": "/brand/firsttrip/footer-logo.svg",
+  "og_image": "/brand/firsttrip/og-default.webp"
+ },
+ "signature_motifs": [
+  "Ticket-stub flight cards: vertical dashed perforation, notches cut into top/bottom card edges exposing page background",
+  "Dotted route line with tiny blue airplane between departure and arrival times",
+  "Red circular swap button between From/To fields",
+  "Pill badges in brand-soft/brand-primary for refundability and seats-left",
+  "Fare calendar inside date picker (calendar-fare-picker classes) + horizontal date-pair fare strip on results",
+  "Hero is a full-bleed video (home-hero.mp4) with scrubbed poster; slide dots labelled 'Firsttrip OVC'",
+  "Floating red circular support FAB (headset) bottom-right on every page",
+  "Mobile: 4-icon bottom tab bar (Search, Booking, Profile, Support)"
+ ]
+}

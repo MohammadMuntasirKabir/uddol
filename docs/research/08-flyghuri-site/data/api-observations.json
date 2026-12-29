@@ -1,0 +1,111 @@
+{
+  "site_hosts": [
+    "https://flyghuri.com (Next.js App Router behind nginx/1.24.0 Ubuntu; x-nextjs-cache HIT; X-Powered-By Next.js)"
+  ],
+  "api_hosts": [
+    "https://api.flyghuri.com (REST base /api/v1; media /media/...; WebSocket wss://api.flyghuri.com/ws/chat/inbox/?token=... for authenticated chat only)"
+  ],
+  "media_hosts": [
+    "https://api.flyghuri.com/media/logo/airlines/square/{IATA}.png",
+    "https://api.flyghuri.com/media/logo/countries/{ISO}.svg",
+    "https://ghuri.s3.amazonaws.com/uploads/files/... (promo/ad artwork)"
+  ],
+  "envelope": {
+    "success": {
+      "status": "success",
+      "message": "str",
+      "code": 200,
+      "data": "...",
+      "metaData": {
+        "info": {
+          "timestamp": "ISO",
+          "apiVersion": "v1",
+          "responseTime": "e.g. 43.03ms"
+        }
+      },
+      "links": {
+        "documentation": "https://docs.flyghuri.com/api"
+      }
+    }
+  },
+  "documentation_link": {
+    "url": "https://docs.flyghuri.com/api",
+    "status": "DNS does not resolve (could not resolve host) as of 2026-12-29"
+  },
+  "endpoints_observed": [
+    {
+      "method": "GET",
+      "path": "/api/v1/home",
+      "auth": "none",
+      "returns": "breaking_news[], top_airlines[24], promotions[3], ad_banners[2], lowest_fare[4]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/airline?page=1&limit=100",
+      "auth": "none",
+      "returns": "airline directory page; metaData.pagination total=817, numPage=9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/flight/search?tripType=OneWay&adult=1&child=0&kid=0&infant=0&class=Economy&fareType=Regular&origin=DAC&destination=CXB&departureDate=2027-01-20",
+      "auth": "none",
+      "returns": "{searchId (uuid), currency:{code:BDT, conversion_rate:1.0}}; \"Flight search initiated successfully.\""
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/flight/search/{searchId}",
+      "auth": "none",
+      "returns": "162KB: data.matchedFlights[28], data.searchId, data.params (16 keys incl. tripType, adult, child, kid, infant, class, fareType, origin, destination, departureDate, searchId), data.expire_at; flight: providerCode (1G), type (GDS), sequenceCode, departureDateTime, totalDuration (minutes), isRefundable, currency, displayPrice{perAdultBreakdown/.../totalFare: base_fare, tax_fare, ait, gross_fare, net_fare, commission_amount, yr_taxes[]}, legs[] (airlines, marketingAirline, operatingAirline, aircraft, flightNumber, origin/destination {code, airport, city, country}, departureDateTime, arrivalDateTime, duration, ...), taxes, brandedFare, domestic, showFareOption, remarks"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/flight/price/{searchId}/{sequenceCode}",
+      "auth": "none (client code)",
+      "source": "minified chunk 2038 (RTK Query getFlightPrice; supports outBond, inBond, ssrParams)"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/flight/fare-rules/{searchId}/{sequenceCode}?fareCode=",
+      "auth": "none (client code)",
+      "source": "chunk 2038"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/flight/available-class/{searchId}/{sequenceCode}",
+      "auth": "none (client code)",
+      "source": "chunk 2038"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/flight/get-ssr/{searchId}/{sequenceCode}",
+      "auth": "none (client code)",
+      "source": "chunk 2038"
+    }
+  ],
+  "auth_related_endpoints_seen_in_js": [
+    "/v1/agency/register",
+    "/v1/agency/list",
+    "/v1/agency/{id}",
+    "/v1/agency/{id}/api-access",
+    "/v1/agency/api-keys",
+    "/v1/notifications",
+    "/v1/chat",
+    "/v1/support-ticket",
+    "wss://api.flyghuri.com/ws/chat/inbox/?token="
+  ],
+  "auth_notes": [
+    "Google Identity Services client id present in layout chunk (accounts.google.com/gsi/client) \u2014 Google sign-in used on auth pages (see 07-flyghuri-auth).",
+    "Redux persist key \"persist:auth\" in localStorage; signals JWT/cookie auth for logged-in area under /terminal, /reservations, /wallet, /agency routes found in layout chunk (agency/admin portal shares the same Next app bundle)."
+  ],
+  "frontend_stack": [
+    "Next.js App Router with RSC (self.__next_f flight payloads), route prefetch via ?_rsc=",
+    "React + Redux Toolkit + RTK Query (providers ReduxProvider, ToastProvider, SidebarProvider)",
+    "Tailwind CSS v4-style utility output; CSS custom property theming with localStorage override (primary_theme_vars, primary_theme_tone)",
+    "lucide icons",
+    "Inter via next/font/google",
+    "Google Identity Services (GSI)",
+    "nginx/1.24.0 (Ubuntu)"
+  ],
+  "results_retrieval_note": "The results page rendered 28 flights without an observable browser fetch to /flight/search/{id}; the request log shows only /flight/search (init + one with searchId param). Direct GET /flight/search/{searchId} returns the full payload. Possible Next.js server-side/RSC fetch or bfcache; recorded as inference.",
+  "sample_ids_truncated": true
+}

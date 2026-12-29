@@ -1,0 +1,42 @@
+{
+  "pw": [
+    {
+      "v": "abc",
+      "hint": "​"
+    },
+    {
+      "v": "Abcd123",
+      "hint": "​"
+    },
+    {
+      "v": "Abcd1234",
+      "hint": "​"
+    },
+    {
+      "v": "abcd1234",
+      "hint": "​"
+    },
+    {
+      "v": "ABCD1234",
+      "hint": "​"
+    },
+    {
+      "v": "Abcd 1234",
+      "hint": "​"
+    },
+    {
+      "v": "Abcd1234!",
+      "hint": "​"
+    },
+    {
+      "v": "Abcdefghijklmnop1",
+      "hint": "​"
+    }
+  ],
+  "emailHint": "​",
+  "mobileHintShort": null,
+  "mobileBody": "Mobile Number\n​\n+880\n​\n​\n\nPhone number is not valid",
+  "termsHref": "/terms",
+  "countryErr": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('input[name=mobile]').first()\n    - locator resolved to <input tabindex=\"-1",
+  "pwFocusBlock": "Let’s Get Started\nCreate an account and get the Deals & Promotions news\nGoogle\nFacebook\nOr Sign Up with\nEmail\n​\nMobile Number\n​\n+880\n​\n​\n\nPhone number is not valid\n\nPassword\n​\nSign Up\nAlready have an account?\nSign In"
+}

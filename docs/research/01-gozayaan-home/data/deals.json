@@ -1,0 +1,421 @@
+{
+ "source": "GET https://production.gozayaan.com/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+ "captured": "2026-12-29",
+ "section_title": "Hot Deals",
+ "count": 23,
+ "tabs": [
+  {
+   "label": "All",
+   "ui_count": 23
+  },
+  {
+   "label": "Flight",
+   "ui_count": 15
+  },
+  {
+   "label": "Hotel",
+   "ui_count": 6
+  },
+  {
+   "label": "Tour",
+   "ui_count": 3
+  },
+  {
+   "label": "Others",
+   "ui_count": 1
+  }
+ ],
+ "ui_tab_order": [
+  "All",
+  "Flight",
+  "Hotel",
+  "Tour",
+  "Others"
+ ],
+ "ui_order_codes": {
+  "All": [
+   "AMEX0126",
+   "ABKASH27",
+   "EDOM1226",
+   "UCBF1226",
+   "FLYMC1126",
+   "AMEXU0926",
+   "STAYUMD0926",
+   "STAYUMI0926",
+   "STAYINT1126",
+   "INTSTAY1126",
+   "STAYB1126",
+   "TOURB1226",
+   "INTFLY1126",
+   "GOFLY1126",
+   "GPSTAR0126",
+   "VISA2026",
+   "TOURM1126",
+   "TOURC1126",
+   "FLYINT1126",
+   "DOMB1126",
+   "FLYDOM1126",
+   "DOMFLY1126",
+   "BTINT0926"
+  ],
+  "Flight": [
+   "AMEX0126",
+   "ABKASH27",
+   "EDOM1226",
+   "UCBF1226",
+   "FLYMC1126",
+   "AMEXU0926",
+   "INTFLY1126",
+   "GOFLY1126",
+   "GPSTAR0126",
+   "VISA2026",
+   "FLYINT1126",
+   "DOMB1126",
+   "FLYDOM1126",
+   "DOMFLY1126",
+   "BTINT0926"
+  ],
+  "Hotel": [
+   "STAYUMD0926",
+   "STAYUMI0926",
+   "STAYINT1126",
+   "INTSTAY1126",
+   "STAYB1126",
+   "GPSTAR0126"
+  ],
+  "Tour": [
+   "TOURB1226",
+   "TOURM1126",
+   "TOURC1126"
+  ],
+  "Others": [
+   "GPSTAR0126"
+  ]
+ },
+ "cards": [
+  {
+   "id": 644,
+   "code": "AMEX0126",
+   "title": "Up to 18% Discount on Int’l Flight Bookings",
+   "description": "On base fare, for City Bank American Express® Platinum & Gold credit cards. Till 31 Dec’26",
+   "validity_text": "Till 31 Dec’26",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/644",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_AMEX0126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 747,
+   "code": "ABKASH27",
+   "title": "On Int’l Flight Bookings",
+   "description": "On base fare, for bKash payment. Till 28 February 2027.",
+   "validity_text": "Till 28 February 2027.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/747",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_ABKASH27.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 749,
+   "code": "EDOM1226",
+   "title": "On Domestic Flight Bookings",
+   "description": "On base fare, for all EBL Visa credit cards. Till Jan 9 2027",
+   "validity_text": "Till Jan 9 2027",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/749",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_EDOM1226.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 746,
+   "code": "UCBF1226",
+   "title": "Up to BDT 10,000 Discount on Any Flight Bookings",
+   "description": "On total fare, for UCB credit cards. Min. purchase value has to be BDT 10,000. Till 31 Dec’26",
+   "validity_text": "Till 31 Dec’26",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/746",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_UCBF1226.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 753,
+   "code": "FLYMC1126",
+   "title": "On Domestic and Int’l Flight Bookings",
+   "description": "On base fare, for all Mastercard Debit & Credit Cards. Till 31 January 2027",
+   "validity_text": "Till 31 January 2027",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/753",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_FLYMC1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 724,
+   "code": "AMEXU0926",
+   "title": "Up to BDT 30,000 Discount on Int’l Flight Bookings",
+   "description": "On total fare, for City Bank American Express® Ultramarine credit cards. Min. purchase value has to be BDT 50,000. Till 30 Sept’27",
+   "validity_text": "Till 30 Sept’27",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/724",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_AMEXU0926.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 725,
+   "code": "STAYUMD0926",
+   "title": "On Domestic Hotel Bookings for AMEX Ultramarine Cardholders",
+   "description": "On room rate, for City Bank American Express® Ultramarine credit cards. Till 30 Sept’27.",
+   "validity_text": "Till 30 Sept’27.",
+   "tags": [
+    "Hotel"
+   ],
+   "link": "/campaign/id/725",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_67--hot-deal.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 726,
+   "code": "STAYUMI0926",
+   "title": "On Int’l Hotel Bookings for AMEX Ultramarine Cardholders",
+   "description": "On room rate,  for City Bank American Express® Ultramarine credit cards. Till 30 Sept’27.",
+   "validity_text": "Till 30 Sept’27.",
+   "tags": [
+    "Hotel"
+   ],
+   "link": "/campaign/id/726",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_STAYUMI0926-hd.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 736,
+   "code": "STAYINT1126",
+   "title": "On Int’l Hotel Bookings for Mobile Banking Payment",
+   "description": "On room rate, for any mobile banking payments. Till 31 Dec 2026",
+   "validity_text": "Till 31 Dec 2026",
+   "tags": [
+    "Hotel"
+   ],
+   "link": "/campaign/id/736",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_STAYINT1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 738,
+   "code": "INTSTAY1126",
+   "title": "On Int’l Hotel Bookings for Card Payment",
+   "description": "On room rate, for any card payment. Till 31 Dec’26",
+   "validity_text": "Till 31 Dec’26",
+   "tags": [
+    "Hotel"
+   ],
+   "link": "/campaign/id/738",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_INTSTAY1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 735,
+   "code": "STAYB1126",
+   "title": "On Domestic Hotel Bookings for bKash",
+   "description": "On room rate, for bKash payment.Till 31 December’26.",
+   "validity_text": "Till 31 December’26.",
+   "tags": [
+    "Hotel"
+   ],
+   "link": "/campaign/id/735",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_STAYB1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 750,
+   "code": "TOURB1226",
+   "title": "On Selected Saint Martin Cruises for bKash payment.",
+   "description": "On published rate, for bKash payment. Till 31 January'27.",
+   "validity_text": "Till 31 January'27.",
+   "tags": [
+    "Tour"
+   ],
+   "link": "/campaign/id/750",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_TOURB1226.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 739,
+   "code": "INTFLY1126",
+   "title": "On Int’l Flight Booking for Selected Cards",
+   "description": "On base fare, for BRAC, City AMEX, Commercial Bank of Ceylon, DBBL, EBL, LankaBangla, MTB, Prime Bank, StanChart, Trust Bank, Dhaka Bank & UCB cards. Till 31 December’26.",
+   "validity_text": "Till 31 December’26.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/739",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_INTFLY1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 734,
+   "code": "GOFLY1126",
+   "title": "On Domestic & International Flight Bookings",
+   "description": "On base fare, for any card payments. Till 31 Dec’26.",
+   "validity_text": "Till 31 Dec’26.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/734",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_GOFLY1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 652,
+   "code": "GPSTAR0126",
+   "title": "Special Deal for GP Star",
+   "description": "Up to 10% discount on flight bookings & up to 70% discount on hotel bookings",
+   "validity_text": null,
+   "tags": [
+    "Flight",
+    "Hotel",
+    "Others"
+   ],
+   "link": "/campaign/id/45",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_GPSTAR0126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 723,
+   "code": "VISA2026",
+   "title": "On Domestic and Int’l Flight Bookings",
+   "description": "On base fare, for all Visa cards. Till 30 September 2027.",
+   "validity_text": "Till 30 September 2027.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/723",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_Hot_Deal_Image_1.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 742,
+   "code": "TOURM1126",
+   "title": "On Domestic Tour Booking for Mobile Banking",
+   "description": "On base fare, for any mobile banking payments. Till 31 December 2026.",
+   "validity_text": "Till 31 December 2026.",
+   "tags": [
+    "Tour"
+   ],
+   "link": "/campaign/id/742",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_TOURM1126.png",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 743,
+   "code": "TOURC1126",
+   "title": "On domestic tours for card payments",
+   "description": "Applicable for selected tours, for any card payment. Till 31 December 2026.",
+   "validity_text": "Till 31 December 2026.",
+   "tags": [
+    "Tour"
+   ],
+   "link": "/campaign/id/743",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_TOURM1126.png",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 744,
+   "code": "FLYINT1126",
+   "title": "On Int’l Flight Booking for Mobile Banking",
+   "description": "On base fare, for Nagad, Tap, Upay and Rocket payments. Till 31 December’26",
+   "validity_text": "Till 31 December’26",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/744",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_FLYINT1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 732,
+   "code": "DOMB1126",
+   "title": "On Domestic Flight Booking",
+   "description": "On base fare, for bKash payment. Till 31 December’26.",
+   "validity_text": "Till 31 December’26.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/732",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_DOMB1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 731,
+   "code": "FLYDOM1126",
+   "title": "On Domestic Flight Booking for Mobile Banking",
+   "description": "On base fare, for Nagad, Tap, Upay & Rocket payments. Till 31 December’26.",
+   "validity_text": "Till 31 December’26.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/731",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_FLYDOM1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 730,
+   "code": "DOMFLY1126",
+   "title": "On Domestic Flight Booking for Selected Cards",
+   "description": "On base fare, for BRAC, City AMEX, Commercial Bank of Ceylon, DBBL, EBL, LankaBangla, MTB, Prime Bank, StanChart, Trust Bank, Dhaka Bank & UCB cards. Till 31 December'26.",
+   "validity_text": "Till 31 December'26.",
+   "tags": [
+    "Flight"
+   ],
+   "link": "/campaign/id/730",
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_DOMFLY1126.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  },
+  {
+   "id": 745,
+   "code": "BTINT0926",
+   "title": "On Int’l Flight Bookings",
+   "description": "On base fare, for Bank Transfer transactions (NPSB/RTGS) Till 31 Dec '26.",
+   "validity_text": "Till 31 Dec '26.",
+   "tags": [
+    "Flight"
+   ],
+   "link": null,
+   "image": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_BTINT0926.jpg",
+   "cta": "Learn More",
+   "cta_behavior": "target=_blank → /campaign/id/{id}"
+  }
+ ]
+}

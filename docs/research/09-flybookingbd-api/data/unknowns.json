@@ -1,0 +1,93 @@
+[
+  {
+    "id": "U1",
+    "topic": "Login endpoint",
+    "question": "What is the API login endpoint and payload for agency accounts (path, email/password field names, does it return a token, cookie or requires OTP)?",
+    "blocks": "Gateway login route + session strategy",
+    "why": "/v1/login 404s; the verify message only says login info is mailed after OTP"
+  },
+  {
+    "id": "U2",
+    "topic": "Auth scheme",
+    "question": "How are subsequent API calls authenticated - Authorization: Bearer, a static api key, session cookie, IP allow-list?",
+    "blocks": "Gateway auth dependency for all non-register calls",
+    "why": "no docs, no OPTIONS on anything but register"
+  },
+  {
+    "id": "U3",
+    "topic": "Token lifetime",
+    "question": "Access/refresh token lifetimes and refresh endpoint?",
+    "blocks": "Token storage + refresh design",
+    "why": "unobserved"
+  },
+  {
+    "id": "U4",
+    "topic": "Register semantics",
+    "question": "Does POST /v1/register always create the account before OTP, and is it agency-only? Can an individual register with blank company/licence fields?",
+    "blocks": "Request model optionality + duplicate handling",
+    "why": "all 16 fields in the sample; no field spec"
+  },
+  {
+    "id": "U5",
+    "topic": "Field rules",
+    "question": "Required vs optional fields, max lengths, mobile format (10 digits? 11 with leading 0? +880 allowed?), title enum, password policy, zip format, whether division/district/zone must match a canonical list.",
+    "blocks": "Pydantic validation rules",
+    "why": "sample values only"
+  },
+  {
+    "id": "U6",
+    "topic": "OTP rules",
+    "question": "OTP length (sample 4 digits), validity window, resend endpoint, attempt limit, lockout policy.",
+    "blocks": "OTP step state machine + rate limits",
+    "why": "only one 4-digit sample"
+  },
+  {
+    "id": "U7",
+    "topic": "Register response",
+    "question": "Exact JSON body of a successful POST /v1/register (does it include a reference id, masked email, expiry?)",
+    "blocks": "Response model + UI copy",
+    "why": "capture only present for verify"
+  },
+  {
+    "id": "U8",
+    "topic": "Error codes",
+    "question": "Full list of status_code values and messages (validation errors, duplicate e-mail, duplicate mobile, expired OTP, wrong OTP, throttled).",
+    "blocks": "Error-envelope mapping",
+    "why": "only status_code 4 and 200 observed"
+  },
+  {
+    "id": "U9",
+    "topic": "Search/booking endpoints",
+    "question": "Flight search (one-way/return/multi-city), fare rules, SSR, booking, payment/issuance, cancellation endpoints and payloads.",
+    "blocks": "All post-registration product scope",
+    "why": "all probed guesses 404; provider has no public docs"
+  },
+  {
+    "id": "U10",
+    "topic": "Sandbox",
+    "question": "Is there a staging/sandbox base URL, test agency account, or mocked search data for development?",
+    "blocks": "Building search UI before a real booking path exists",
+    "why": "none found"
+  },
+  {
+    "id": "U11",
+    "topic": "Rate limits & retries",
+    "question": "Are there provider rate limits or idempotency guarantees on /v1/register and OTP verify? Is it safe to retry after a timeout?",
+    "blocks": "Gateway retry policy",
+    "why": "no headers seen"
+  },
+  {
+    "id": "U12",
+    "topic": "Admin/panel access",
+    "question": "Does the user receive agency-panel (flybookingbd.com admin) credentials by mail, and is Uddol expected to surface that panel or only its own UI?",
+    "blocks": "Onboarding UX after registration",
+    "why": "OTP message says login info is mailed"
+  },
+  {
+    "id": "U13",
+    "topic": "Whitelisting",
+    "question": "Must Uddol's server IP be whitelisted at the provider before API calls work?",
+    "blocks": "Deployment checklist",
+    "why": "typical for BD travel wholesalers; unverified"
+  }
+]

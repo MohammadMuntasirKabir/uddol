@@ -1,0 +1,50 @@
+[
+ {
+  "text": "",
+  "href": "/",
+  "cls": "brand-logo nuxt-link-active",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/?search=flight",
+  "cls": "nav-link",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/?search=hotel",
+  "cls": "nav-link",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/?search=tour",
+  "cls": "nav-link",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/?search=visa",
+  "cls": "nav-link",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/giftcard",
+  "cls": "nav-link",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/corporatesolutions",
+  "cls": "nav-link",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "/club-limitless",
+  "cls": "nav-link",
+  "title": null
+ }
+]

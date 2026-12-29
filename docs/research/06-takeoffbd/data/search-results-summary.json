@@ -1,0 +1,1119 @@
+{
+ "endpoint": "POST https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+ "envelope": "SSE-style: response text contains one or more lines \"data: {json}\"; each event is an independent envelope {\"statusCode\":200,\"message\":null,\"data\":{\"airSearchResponseWithFilters\":{...}}}",
+ "events": [
+  {
+   "event": 0,
+   "totalFlights": 10,
+   "flightsInBatch": 10,
+   "totalSuppliers": 6,
+   "minMaxPrice": {
+    "minPrice": 4849.0,
+    "maxPrice": 5349.0
+   },
+   "airlineFilters": [
+    {
+     "marketingCarrierCode": "2A",
+     "marketingCarrierName": "Air Astra",
+     "totalFlights": 10,
+     "minPrice": 4849.0,
+     "isComboFirstLeg": false
+    }
+   ],
+   "stops": [],
+   "currency": null,
+   "flights": [
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "441",
+     "dep": "2027-01-20T07:10:00",
+     "arr": "2027-01-20T08:15:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zfFFET01PfC0x...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "443",
+     "dep": "2027-01-20T08:00:00",
+     "arr": "2027-01-20T09:05:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl83fFFET01PfC0x...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "459",
+     "dep": "2027-01-20T10:05:00",
+     "arr": "2027-01-20T11:10:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "KDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "K",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 5349.0,
+     "priceWithCoupon": 5349.0,
+     "base": 3724.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 297.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8xMXxLRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "445",
+     "dep": "2027-01-20T10:30:00",
+     "arr": "2027-01-20T11:35:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8xNXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "447",
+     "dep": "2027-01-20T11:15:00",
+     "arr": "2027-01-20T12:20:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8xOXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "457",
+     "dep": "2027-01-20T13:20:00",
+     "arr": "2027-01-20T14:25:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8yM3xRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "449",
+     "dep": "2027-01-20T13:45:00",
+     "arr": "2027-01-20T14:50:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8yN3xRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "451",
+     "dep": "2027-01-20T16:35:00",
+     "arr": "2027-01-20T17:40:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zMXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "463",
+     "dep": "2027-01-20T17:00:00",
+     "arr": "2027-01-20T18:05:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zNXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "Air Astra",
+     "carrierCode": "2A",
+     "flightNo": "455",
+     "dep": "2027-01-20T19:50:00",
+     "arr": "2027-01-20T20:55:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 5,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4849.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTDOM2A",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR AIR ASTRA DOMESTIC FLIGHTS",
+     "dynamicDiscountAmount": 257.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zOXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 1,
+   "totalFlights": 20,
+   "flightsInBatch": 10,
+   "totalSuppliers": 6,
+   "minMaxPrice": {
+    "minPrice": 4527.0,
+    "maxPrice": 5349.0
+   },
+   "airlineFilters": [
+    {
+     "marketingCarrierCode": "BS",
+     "marketingCarrierName": "US Bangla Airlines",
+     "totalFlights": 10,
+     "minPrice": 4527.0,
+     "isComboFirstLeg": false
+    },
+    {
+     "marketingCarrierCode": "2A",
+     "marketingCarrierName": "Air Astra",
+     "totalFlights": 10,
+     "minPrice": 4849.0,
+     "isComboFirstLeg": false
+    }
+   ],
+   "stops": [],
+   "currency": null,
+   "flights": [
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "141",
+     "dep": "2027-01-20T07:10:00",
+     "arr": "2027-01-20T08:15:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72 - 600",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zfFFET01PfC0x...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "143",
+     "dep": "2027-01-20T07:50:00",
+     "arr": "2027-01-20T08:55:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72 - 600",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl83fFFET01PfC0x...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "145",
+     "dep": "2027-01-20T08:50:00",
+     "arr": "2027-01-20T09:55:00",
+     "duration": "1h 5m",
+     "aircraft": "Boeing 737-800",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8xMXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "147",
+     "dep": "2027-01-20T10:25:00",
+     "arr": "2027-01-20T11:20:00",
+     "duration": "55m",
+     "aircraft": "Boeing 737-800",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8xNXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "149",
+     "dep": "2027-01-20T12:40:00",
+     "arr": "2027-01-20T13:45:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72 - 600",
+     "fareBasis": "KDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "K",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 5349.0,
+     "priceWithCoupon": 4977.0,
+     "base": 3724.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 372.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8xOXxLRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "151",
+     "dep": "2027-01-20T14:00:00",
+     "arr": "2027-01-20T15:05:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72 - 600",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8yM3xRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "153",
+     "dep": "2027-01-20T15:10:00",
+     "arr": "2027-01-20T16:15:00",
+     "duration": "1h 5m",
+     "aircraft": "Boeing 737-800",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8yN3xRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "155",
+     "dep": "2027-01-20T16:10:00",
+     "arr": "2027-01-20T17:15:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72 - 600",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zMXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "157",
+     "dep": "2027-01-20T18:30:00",
+     "arr": "2027-01-20T19:35:00",
+     "duration": "1h 5m",
+     "aircraft": "ATR 72 - 600",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zNXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    },
+    {
+     "carrier": "US Bangla Airlines",
+     "carrierCode": "BS",
+     "flightNo": "159",
+     "dep": "2027-01-20T19:20:00",
+     "arr": "2027-01-20T20:25:00",
+     "duration": "1h 5m",
+     "aircraft": "Boeing 737-800",
+     "fareBasis": "QDOMO",
+     "cabin": "Economy",
+     "bookingClassRBD": "Q",
+     "seats": 9,
+     "bookingCount": null,
+     "price": 4849.0,
+     "priceWithCoupon": 4527.0,
+     "base": 3224.0,
+     "tax": 1625.0,
+     "couponCode": null,
+     "dynamicDiscountCode": "TOTINTBS",
+     "dynamicDiscountDesc": "DISCOUNTS APPLIED FOR US BANGLA AIRLINE'S INTERNATIONAL FLIGHTS",
+     "dynamicDiscountAmount": 322.0,
+     "refundable": true,
+     "isBrandedFareSearch": true,
+     "brandedFareLevel": null,
+     "uniqueTransID": "UT2612BW2908KW345801",
+     "itemCodeRef": "VVQyNjEyQlcyOTA4S1czNDU4...",
+     "segmentCodeRef": "SXRpbl8zOXxRRE9NT3wt...",
+     "baggages": [
+      {
+       "checkInUnit": "KG",
+       "checkInAmount": "7",
+       "checkInFreeText": null,
+       "dimension": null,
+       "cargoUnit": "KG",
+       "cargoAmount": 20.0,
+       "cargoFreeText": null,
+       "passengerTypeCode": "ADT"
+      }
+     ],
+     "passengerBaggages": [
+      {
+       "passengerTypeCode": "ADT",
+       "checkInBaggageInKg": 20.0,
+       "checkInBaggageInPieces": null,
+       "checkInBaggageDimension": null,
+       "checkInBaggageFreeText": null,
+       "carryOnBaggageInKg": 7.0,
+       "carryOnBaggageInPieces": null,
+       "carryOnBaggageDimension": null,
+       "carryOnBaggageFreeText": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

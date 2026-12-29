@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "note": "Client-side DTOs and validation rules extracted from minified chunks (no zod/yup/react-hook-form — hand-written useState + validate() functions). Field names below are exactly as serialized on the wire unless marked UI-only.",
+    "conventions": "API payloads are snake_case. UI state is camelCase and mapped at the call site (see mappings).",
+    "sources": ["9741-1b609f2464ca8a7a.js module 29741", "page-c52c365931b9ea97.js modules 66779 / 51933 / 14016", "page-eee9c54fd4761e82.js module 34151?", "page-f2d7e594859d5871.js", "page-4946bc059e8ae3b6.js"]
+  },
+  "validation_engine": {
+    "library": "none — regex + imperative validate() on submit; no zod/yup/rhf; no HTML constraint validation (form has noValidate, inputs lack required/pattern/name)",
+    "email_regex": "/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/",
+    "name_regex": "/^[a-zA-Z\\s'-]+$/",
+    "password_rules": {
+      "min_length": 8,
+      "required_classes": "lowercase, uppercase, digit, one of @$!%*?&",
+      "regex": "/(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])/ (used with .test on length>=8 branch; no ^...$ anchors)",
+      "messages": { "empty": "Password is required", "short": "Password must be at least 8 characters", "classes": "Must contain uppercase, lowercase, number, and special character" },
+      "notable": "Only @$!%*?& count as special characters; e.g. '#', '!', '_' are rejected while the message says 'special character'."
+    },
+    "phone_validation": {
+      "rule": "digits only; length between per-ISO min/max from a 197-entry table in chunk 2871 (module 91752)",
+      "bd": "min 10 max 10; leading zeros stripped for BD; prefix dial code stripped if pasted",
+      "messages": "min===max -> 'Must be {N} digits for {Country}'; else 'Must be {min}–{max} digits for {Country}'",
+      "empty": "Phone number is required"
+    },
+    "error_presentation": "per-field inline <p class='mt-1 text-xs text-red-600'>; errors cleared per-keystroke on that field; no aria-invalid/aria-describedby, no focus move to first error, no error summary"
+  },
+  "individual_signup_dto": {
+    "endpoint": "POST /auth/register",
+    "mapping": {
+      "first_name": "state.firstName", "last_name": "state.lastName", "email": "state.email", "password": "state.password",
+      "phone_code": "state.phoneCode (+880)", "phone_number": "state.phoneNumber", "email_verified_at": "state.emailVerifiedAt"
+    },
+    "example_keys": ["first_name", "last_name", "email", "password", "phone_code", "phone_number", "email_verified_at"],
+    "ui_only_fields": ["confirmPassword", "emailVerifiedAt (state)", "otp"]
+  },
+  "agency_signup_dto": {
+    "endpoint": "POST /auth/agency-register",
+    "shape": { "agency": "AgencyDTO", "user": "AgencyUserDTO" },
+    "AgencyDTO": {
+      "agency_name": "state.agencyName (required: 'Agency name is required')",
+      "phone_code": "state.agencyPhoneCode (optional)",
+      "phone_number": "state.agencyPhoneNumber (optional)",
+      "email": "state.agencyEmail (optional, no format validation)",
+      "city": "Number(state.city) | omitted",
+      "country": "Number(state.country) | omitted",
+      "address": "state.address | omitted",
+      "iata_number": "state.iataNumber | omitted",
+      "currency": "Number(state.currency) | omitted (auto BDT)",
+      "nid_front_copy": "url | omitted (required in UI step 3)",
+      "trade_license_copy": "url | omitted (required in UI step 3)",
+      "civilaviation_copy": "url | omitted",
+      "tin_copy": "url | omitted",
+      "incorporation_certificate_copy": "url | omitted",
+      "logo": "url | omitted",
+      "refcode": "?refcode query param | omitted"
+    },
+    "AgencyUserDTO": {
+      "first_name": "state.firstName",
+      "last_name": "state.lastName",
+      "email": "state.userEmail (must be verified)",
+      "password": "state.password",
+      "phone_code": "state.userPhoneCode (+880)",
+      "phone_number": "state.userPhoneNumber",
+      "email_verified_at": "state.emailVerifiedAt (set by verify-email-otp)"
+    },
+    "ui_only_fields": ["confirmPassword", "otp", "agencyLogo (maps to logo)", "nidCopy/tradeLicenseCopy/civilaviationCopy/tinCopy/incorporationCertificateCopy (map to *_copy)"]
+  },
+  "individual_vs_agency": {
+    "same_user_core": ["first_name", "last_name", "email", "password", "phone_code", "phone_number", "email_verified_at"],
+    "agency_adds": ["nested agency object with 14 possible keys", "refcode passthrough", "5 document uploads + logo"],
+    "different_endpoints": ["/auth/register (flat)", "/auth/agency-register (nested)"],
+    "client_verification": "both require email_verified_at before submit ('Please verify your email address')",
+    "labels": "business tab shows asterisks on required labels; individual tab does not",
+    "field_ids": "individual uses id=email; business uses id=userEmail (duplicate component trees, not shared)"
+  },
+  "login_dto": {
+    "endpoint": "POST /auth/login",
+    "request": { "email": "string", "password": "string", "rememberMe": "boolean (checkbox, default false)" },
+    "responses": {
+      "otp_required": "HTTP 201 (client checks e.code === 201)",
+      "success": "e.code === 200 && e.status === 'success' && e.data.user && e.data.token",
+      "token": { "access": "string", "refresh": "string" }
+    }
+  },
+  "login_otp_dto": {
+    "endpoint": "POST /auth/validate-login-otp",
+    "request": { "email": "string", "otp": "string (6 digits)", "remember_device": "boolean (default false)" }
+  },
+  "email_otp_dto": {
+    "send": { "endpoint": "POST /auth/send-email-verification", "request": { "email": "string" } },
+    "verify": { "endpoint": "POST /auth/verify-email-otp", "request": { "email": "string", "otp": "string (6 digits)" }, "response_used": "data.email_verified_at" }
+  },
+  "forgot_password_dto": { "endpoint": "POST /auth/forgot-password", "request": { "email": "string" } },
+  "reset_password_dto": { "endpoint": "POST /auth/reset-password", "request": { "token": "string query param", "password": "string", "confirm_password": "string" } },
+  "google_dto": {
+    "endpoint": "POST /auth/google/login",
+    "variants": [{ "access_token": "string (implicit flow)" }, { "id_token": "string (One Tap)" }]
+  },
+  "session_dto": {
+    "token": { "access": "string", "refresh": "string" },
+    "user": "object returned by API (first_name, last_name, email, user_type observed in UI usage: user_type in ADMIN|AGENCY|B2C)",
+    "persisted_at": "localStorage['persist:auth'] via redux-persist key 'auth'"
+  }
+}

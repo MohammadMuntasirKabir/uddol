@@ -1,0 +1,62 @@
+{
+ "initial": {
+  "scrollH": 3449,
+  "vw": 390,
+  "headerText": "Sign In",
+  "headerLinks": [
+   {
+    "t": "",
+    "h": "/",
+    "cls": "brand-logo nuxt-link-active"
+   }
+  ],
+  "buttons": [
+   {
+    "t": "",
+    "cls": "btn chat btn-link"
+   },
+   {
+    "t": "Sign In",
+    "cls": "btn btn-primary"
+   },
+   {
+    "t": "",
+    "cls": "btn p-0 btn-link"
+   }
+  ],
+  "appBanner": {
+   "top": 0,
+   "h": 59,
+   "text": "GoZayaan Get the app for a smoother experience Use App"
+  },
+  "mobileBottomBar": [
+   {
+    "cls": "Vue-Toastification__container bottom-left",
+    "text": ""
+   },
+   {
+    "cls": "Vue-Toastification__container bottom-center",
+    "text": ""
+   },
+   {
+    "cls": "Vue-Toastification__container bottom-right",
+    "text": ""
+   }
+  ],
+  "heroText": "Flight Hotel Tour Visa One Way Round Way Multi City FROM Dhaka DAC, Hazrat Shahjalal International Airport TO Cox's Bazar CXB, Cox's Bazar Airport DEPARTURE DATE 03 Jan'27 Sunday RETURN DATE Save more on return flight TRAVELER, CLASS 1 Traveler Economy Search"
+ },
+ "positions": {
+  "tutorials": 944,
+  "campaigns": 1094,
+  "deals": 1264,
+  "offers": 1843,
+  "third": 2375,
+  "footer": 2603
+ },
+ "menu": {
+  "top": 0,
+  "h": 844,
+  "text": "Travel Flight Hotel Tour Visa Extras Gift Card Corporate Solutions Rewards Club Limitless Hello, Traveler Get exclusive deals & plan your trips! Sign In"
+ },
+ "menuAlt": []
+}

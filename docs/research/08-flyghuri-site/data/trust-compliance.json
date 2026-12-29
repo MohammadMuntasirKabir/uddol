@@ -1,0 +1,84 @@
+{
+  "certifications_badges": [
+    {
+      "label": "APPROVED BY",
+      "mark": "IATA",
+      "asset": "/assets/partners/iata.png",
+      "evidence": "footer, all pages"
+    },
+    {
+      "label": "REGISTERED AT",
+      "mark": "Dun & Bradstreet (D&B)",
+      "asset": "/assets/partners/dnb.webp",
+      "link": "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html"
+    }
+  ],
+  "claims": [
+    "About: \"one of Bangladesh's most trusted travel platforms\"; \"next-generation online travel platform\"; services: Flight Bookings, Hotel Reservations, Holiday Packages, Visa Services, Umrah & Hajj, Corporate Travel.",
+    "Partners: \"All our airline partners are IATA-accredited carriers\"; GDS/NDC partners: Sabre, Galileo (Travelport), TPConnects; airline partners: Air Arabia, AirAstra, Emirates, Oman Air, Ethiopian Airlines.",
+    "Footer: 24/7 support implied by About (\"24/7 Customer Support\"); footer tagline \"Your trusted travel partner for flights, visas, and unforgettable journeys\".",
+    "Terms: 18+ eligibility; governed by laws of Bangladesh; exclusive jurisdiction Dhaka courts; account deletion via Profile > Manage Data > Delete Account, completed within 72 hours."
+  ],
+  "contacts": {
+    "support_email": "support@flyghuri.com",
+    "general_email": "info@flyghuri.com",
+    "phone_about_privacy": "09609-006288",
+    "phone_terms": "+880 1977 799 922",
+    "whatsapp_promos": "+880 1304-006655 / 01304006655",
+    "address_about": "2 Naya Paltan, Rupayan FPAB Tower, Level-8, Suite-C8, Dhaka, Bangladesh",
+    "address_terms": "02 Naya Paltan, Rupayan FPAB Tower, Level-8, Suite-C8, Dhaka-1000, Bangladesh",
+    "social": [
+      "facebook.com/flyghuri",
+      "linkedin.com/company/flyghuri"
+    ]
+  },
+  "payments_ui": [
+    "bKash",
+    "Nagad",
+    "Visa",
+    "Mastercard",
+    "Amex"
+  ],
+  "payments_terms_mentions": [
+    "card",
+    "mobile banking",
+    "EMI (EMI charge deducted from refund)",
+    "bank transfer",
+    "approved payment methods"
+  ],
+  "fees_bdt": {
+    "domestic": {
+      "refund": 300,
+      "reissue": 200,
+      "void": 300,
+      "note": "Adult/Child"
+    },
+    "international": {
+      "refund": 1500,
+      "reissue": 500,
+      "void": 1000,
+      "note": "Adult/Child"
+    },
+    "refund_timeline": "10–12 bank working weeks minimum after deducting Flyghuri service fee; service charges non-refundable",
+    "ticket_actions": {
+      "void": "cancellation on same calendar day (select airlines only)",
+      "refund": "voluntary/involuntary after purchase date",
+      "reissue": "date/time change (fee + fare difference)"
+    }
+  },
+  "policy_rules": {
+    "cancellation_reissue": [
+      "Requests must be confirmed/executed at least 48h before departure; later may incur no-show charge",
+      "All requests processed only on explicit user confirmation",
+      "Standard service charge may apply; EMI charge deducted on EMI bookings",
+      "Refunds to original payment method (card, mobile banking); convenience charge on additional reissue payments"
+    ],
+    "bank_transfer": "Available 10:00 AM–11:59 PM daily; complete transfer within 20 minutes; verification 1–2 business hours; include booking ID in remarks",
+    "privacy": [
+      "Collects: name, email, phone, passport details, payment info, travel preferences, IP, device/browser data, booking history",
+      "Shares with airlines/hotels/suppliers and payment gateways; \"We do not sell, rent, or trade\" personal data",
+      "Cookie categories: Essential, Analytics, Preference, Marketing",
+      "Contact for privacy: info@flyghuri.com / 09609-006288"
+    ]
+  }
+}

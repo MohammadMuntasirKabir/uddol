@@ -1,0 +1,1407 @@
+{
+ "captured": "2026-12-29",
+ "palette": {
+  "brand_navy": "#00026E (rgb 0,2,110) — primary text, buttons, footer, logo",
+  "brand_navy_light": "#1D4DA2 — logo gradient end / secondary blue",
+  "accent_yellow": "#FDCC02 (rgb 253,204,2) — Search CTA, Learn More buttons, active tab underline",
+  "tint_blue": "#ECF3FE (rgb 236,243,254) — tab pills, code chip background",
+  "page_bg": "#EBF0F4 (rgb 235,240,244) — body background",
+  "text_primary": "#00026E",
+  "text_body": "#6E6B7B (rgb 110,107,123)",
+  "text_dark": "#22292F (rgb 34,41,47) — card subtext",
+  "text_slate": "#3A4856 / #546378 / #5D6974 — secondary labels",
+  "border": "#DBDDE0 (rgb 219,221,224) — input borders",
+  "white": "#FFFFFF",
+  "extra_blue": "#118CBE (single occurrence — graph/icon accent)"
+ },
+ "fonts": {
+  "body": "\"Avenir Next\", Helvetica, Arial, serif",
+  "headings_and_forms": "Gilroy, Helvetica, Arial, serif (weights 400/500/600/700 loaded; 300/800/900 available)",
+  "icons": "Font Awesome 5 Free / Brands (5.15.4 via cdnjs)",
+  "font_css": "https://cdn.gozayaan.com/fonts/stylesheet-v1.0.0.css",
+  "base_css": "https://cdn.gozayaan.com/css/base-v1.1.0.css",
+  "body_size_lineheight": "14px / 22px",
+  "headings_sizes": {
+   "section_h4": "24px/30px 600 Gilroy",
+   "card_title": "18px/22px 600 Gilroy",
+   "field_label": "12px/14px",
+   "field_value": "18px/24px 700"
+  }
+ },
+ "radii": {
+  "searchbar": "20px",
+  "search_type_tab_strip": "10px",
+  "input_box": "10px",
+  "search_btn": "10px",
+  "deal_card": "5px",
+  "header_buttons": "5px",
+  "brand_btn": "8px",
+  "code_chip": "4px",
+  "tab_pills": "100px",
+  "swap_button": "50%",
+  "drawer/other": "15px"
+ },
+ "shadows": {
+  "searchbar": "rgba(24,33,77,0.05) 0 20px 100px 10px",
+  "search_type_strip": "rgba(0,117,255,0.09) 0 4px 10px 0",
+  "deal_cards": "rgba(0,0,0,0.04) 0 10px 10px 3px",
+  "header_scrolled": "rgba(51,65,80,0.08) 0 1px 3px 0",
+  "popover": "rgb(75,88,101) 0 0 10px -4px",
+  "small": "rgba(0,0,0,0.16) 0 1.5px 3px 0"
+ },
+ "buttons": {
+  "search_cta": {
+   "bg": "#FDCC02",
+   "color": "#00026E",
+   "radius": "10px",
+   "padding": "15px 50px",
+   "font": "Gilroy 18px 700",
+   "width": "~ 300px centered, overlaps bottom edge of search card"
+  },
+  "learn_more": {
+   "bg": "#FDCC02",
+   "color": "#00026E",
+   "radius": "8px",
+   "padding": "12px 15px",
+   "font": "Gilroy 14px 600",
+   "icon": "fa-arrow-up rotated? (class fas fa-arrow-up)"
+  },
+  "header_signin": {
+   "bg": "#00026E",
+   "color": "#fff",
+   "radius": "5px",
+   "padding": "11px 21px",
+   "font": "Avenir Next 14px 600"
+  },
+  "search_type_active": {
+   "color": "#00026E",
+   "element": "yellow underline (#FDCC02) under active tab"
+  }
+ },
+ "logo": {
+  "type": "SVG inline",
+  "size": "130 × 40",
+  "viewBox": "0 0 130 42",
+  "paths": 2,
+  "description": "Stylized origami/hummingbird-like bird mark on the left + lowercase sans wordmark \"gozayaan\" with custom \"g\"; both filled with linear gradient #01026E → #1D4DA2 (bird left→right, wordmark reversed); compact geometric sans (Gilroy-like), no tagline.",
+  "favicon": "/gz-favicon.svg",
+  "gradient": [
+   "#01026E",
+   "#1D4DA2"
+  ]
+ },
+ "layout": {
+  "container_width": "1140px (Bootstrap custom; padding 14px)",
+  "desktop_sections": [
+   {
+    "name": "app-banner",
+    "top": 0,
+    "height": 0,
+    "note": "hidden desktop"
+   },
+   {
+    "name": "home-banner (hero)",
+    "top": 0,
+    "height": 650
+   },
+   {
+    "name": "tutorials-container (how-to carousel)",
+    "top": 700,
+    "height": 133
+   },
+   {
+    "name": "hero-campaign-banner",
+    "top": 883,
+    "height": 171
+   },
+   {
+    "name": "Hot Deals (.promotion-wrapper #1)",
+    "top": 1104,
+    "height": 287
+   },
+   {
+    "name": "Special Offers (.promotion-wrapper #2)",
+    "top": 1441,
+    "height": 441
+   },
+   {
+    "name": "Featured ads strip (.promotion-wrapper #3)",
+    "top": 1932,
+    "height": 150
+   },
+   {
+    "name": "Footer #footer",
+    "top": 2188,
+    "height": 427
+   }
+  ],
+  "hero_background": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/homepage-background.jpg?tr=f-auto,pr-true (full-bleed aerial tropical island/sea photo, no dark overlay)",
+  "motifs": [
+   "Floating white search card overlapping hero with raised tab strip",
+   "yellow + navy contrast",
+   "rounded soft cards on pale blue-gray canvas",
+   "carousel rows with circular white arrow buttons",
+   "dark navy footer with white text"
+  ],
+  "recognizable_traits": [
+   "#00026E + #FDCC02 palette",
+   "GoZayaan bird mark",
+   "warm-less tropical sea hero photo",
+   "Gilroy/Avenir Next pairing",
+   "Search bar with yellow full-width CTA sticking out bottom"
+  ]
+ },
+ "raw_computed": {
+  "cssVars": {
+   "--ascend-wc-offset-x": "24px",
+   "--ascend-wc-offset-y": "24px",
+   "--ascend-wc-size": "79px",
+   "--ascend-wc-panel-width": "360px",
+   "--ascend-wc-panel-height": "520px",
+   "--ascend-wc-primary": "#00026e",
+   "--ascend-wc-on-primary": "#fff"
+  },
+  "fonts": {
+   "loaded": [
+    {
+     "family": "Font Awesome 5 Brands",
+     "weight": "400",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Font Awesome 5 Free",
+     "weight": "400",
+     "style": "normal",
+     "status": "unloaded"
+    },
+    {
+     "family": "Font Awesome 5 Free",
+     "weight": "900",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Gilroy",
+     "weight": "normal",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Gilroy",
+     "weight": "300",
+     "style": "normal",
+     "status": "unloaded"
+    },
+    {
+     "family": "Gilroy",
+     "weight": "500",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Gilroy",
+     "weight": "bold",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Gilroy",
+     "weight": "800",
+     "style": "normal",
+     "status": "unloaded"
+    },
+    {
+     "family": "Gilroy",
+     "weight": "900",
+     "style": "normal",
+     "status": "unloaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "bold",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "bold",
+     "style": "italic",
+     "status": "unloaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "600",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "600",
+     "style": "italic",
+     "status": "unloaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "500",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "500",
+     "style": "italic",
+     "status": "unloaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "normal",
+     "style": "normal",
+     "status": "loaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "normal",
+     "style": "italic",
+     "status": "unloaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "200",
+     "style": "normal",
+     "status": "unloaded"
+    },
+    {
+     "family": "Avenir Next",
+     "weight": "200",
+     "style": "italic",
+     "status": "unloaded"
+    }
+   ],
+   "body": "\"Avenir Next\", Helvetica, Arial, serif",
+   "html": "sans-serif"
+  },
+  "elements": {
+   "body": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgb(235, 240, 244)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "900px",
+    "width": "1440px",
+    "textTransform": "none",
+    "__cls": "",
+    "__text": "Support Sign In Flight Hotel Tour Visa O"
+   },
+   "header": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "80px",
+    "width": "1440px",
+    "textTransform": "none",
+    "__cls": "w-100 transparent",
+    "__text": "Support Sign In"
+   },
+   "headerContainer": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px 14px",
+    "height": "80px",
+    "width": "1140px",
+    "textTransform": "none",
+    "__cls": "container",
+    "__text": "Support Sign In"
+   },
+   "logo": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "auto",
+    "width": "auto",
+    "textTransform": "none",
+    "__cls": "brand-logo nuxt-link-active",
+    "__text": ""
+   },
+   "navLink": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "600",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "",
+    "borderColor": "rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(253, 204, 2)",
+    "boxShadow": "none",
+    "padding": "16px",
+    "height": "80px",
+    "width": "80px",
+    "textTransform": "none",
+    "__cls": "nav-link active",
+    "__text": ""
+   },
+   "support": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "14px",
+    "letterSpacing": "normal",
+    "borderRadius": "5.012px",
+    "border": "1px solid rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "30px",
+    "width": "95.1875px",
+    "textTransform": "none",
+    "__cls": "btn chat btn-link",
+    "__text": "Support"
+   },
+   "supportTitle": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy, Helvetica, Arial, serif",
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "26px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "26px",
+    "width": "60.1875px",
+    "textTransform": "none",
+    "__cls": "title",
+    "__text": "Support"
+   },
+   "signInBtn": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(0, 2, 110)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "600",
+    "lineHeight": "14px",
+    "letterSpacing": "normal",
+    "borderRadius": "5.012px",
+    "border": "1px solid rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "11.004px 21px",
+    "height": "38px",
+    "width": "88.3906px",
+    "textTransform": "none",
+    "__cls": "btn btn-primary",
+    "__text": "Sign In"
+   },
+   "burger": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "14px",
+    "letterSpacing": "normal",
+    "borderRadius": "5.012px",
+    "border": "1px solid rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "30px",
+    "width": "30px",
+    "textTransform": "none",
+    "__cls": "btn p-0 btn-link",
+    "__text": ""
+   },
+   "hero": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "650px",
+    "width": "1440px",
+    "textTransform": "none",
+    "__cls": "home-banner",
+    "__text": "Flight Hotel Tour Visa One Way Round Way"
+   },
+   "searchbar": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "20px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "rgba(24, 33, 77, 0.05) 0px 20px 100px 10px",
+    "padding": "50px 30px 40px",
+    "height": "192.984px",
+    "width": "1112px",
+    "textTransform": "none",
+    "__cls": "full searchbar-visible",
+    "__text": "Flight Hotel Tour Visa One Way Round Way"
+   },
+   "searchTypes": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "10px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "rgba(0, 117, 255, 0.09) 0px 4px 10px 0px",
+    "padding": "0px 60px",
+    "height": "68px",
+    "width": "600px",
+    "textTransform": "none",
+    "__cls": "search-type",
+    "__text": "Flight Hotel Tour Visa"
+   },
+   "searchTypeActive": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "26px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "",
+    "borderColor": "rgb(0, 2, 110) rgb(0, 2, 110) rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "padding": "20px",
+    "height": "68px",
+    "width": "120px",
+    "textTransform": "none",
+    "__cls": "search-type-tab active",
+    "__text": "Flight"
+   },
+   "searchTypeInactive": {
+    "color": "rgb(58, 72, 86)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "26px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "",
+    "borderColor": "rgb(58, 72, 86) rgb(58, 72, 86) rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "padding": "20px",
+    "height": "68px",
+    "width": "120px",
+    "textTransform": "none",
+    "__cls": "search-type-tab",
+    "__text": "Hotel"
+   },
+   "radioLabel": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "11.998px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "24px",
+    "width": "112.766px",
+    "textTransform": "none",
+    "__cls": "radio",
+    "__text": "One Way"
+   },
+   "radioBtn": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none'%3E%3Crect width='14' height='14' x='1' y='1' stroke='%231C3C6B' stroke-width='2' rx='7'/%3E%3Crect width='8' height='8' x='4' y='4' fill='%231C3C6B' rx='4'/%3E%3C/svg%3E\")",
+    "fontFamily": "Gilroy",
+    "fontSize": "11.998px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "20px",
+    "width": "20px",
+    "textTransform": "none",
+    "__cls": "radio-btn",
+    "__text": ""
+   },
+   "box": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "10px",
+    "border": "1px solid rgb(219, 221, 224)",
+    "borderColor": "rgb(219, 221, 224)",
+    "boxShadow": "none",
+    "padding": "8px 15px",
+    "height": "75px",
+    "width": "253px",
+    "textTransform": "none",
+    "__cls": "box location from",
+    "__text": "FROM Dhaka DAC, Hazrat Shahjalal Interna"
+   },
+   "boxLabel": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "lineHeight": "14px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "14px",
+    "width": "221px",
+    "textTransform": "uppercase",
+    "__cls": "label",
+    "__text": "FROM"
+   },
+   "boxValue": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "24px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "24px",
+    "width": "221px",
+    "textTransform": "none",
+    "__cls": "value",
+    "__text": "Dhaka"
+   },
+   "boxSub": {
+    "color": "rgb(93, 105, 116)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "lineHeight": "14px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(93, 105, 116)",
+    "borderColor": "rgb(93, 105, 116)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "14px",
+    "width": "221px",
+    "textTransform": "none",
+    "__cls": "sub-value",
+    "__text": "DAC, Hazrat Shahjalal International Airp"
+   },
+   "swap": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='45' fill='none'%3E%3Cpath fill='%23fff' stroke='%23DADCDF' d='M45.5 22.5c0 12.14-10.063 22-22.5 22S.5 34.64.5 22.5 10.563.5 23 .5s22.5 9.86 22.5 22Z'/%3E%3Cpath fill='%231C3C6B' d='m26.038 22.038 3.712 3.712-3.712 3.712-1.061-1.06 1.902-1.903L17 26.5V25h9.879l-1.902-1.902 1.06-1.06Zm-6.076-7.5 1.061 1.06-1.902 1.902H29V19h-9.879l1.902 1.902-1.06 1.06-3.713-3.712 3.712-3.713Z'/%3E%3C/svg%3E\")",
+    "fontFamily": "Gilroy",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "50%",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "40px",
+    "width": "40px",
+    "textTransform": "none",
+    "__cls": "swapper",
+    "__text": ""
+   },
+   "searchBtn": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgb(253, 204, 2)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "22px",
+    "letterSpacing": "normal",
+    "borderRadius": "10px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "15px 50px",
+    "height": "52px",
+    "width": "158.438px",
+    "textTransform": "none",
+    "__cls": "search-btn",
+    "__text": "Search"
+   },
+   "dealsWrap": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "287px",
+    "width": "1440px",
+    "textTransform": "none",
+    "__cls": "promotion-wrapper",
+    "__text": "Hot Deals All Flight Hotel Tour Others U"
+   },
+   "dealsTitle": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy, Helvetica, Arial, serif",
+    "fontSize": "24px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "30px",
+    "width": "109.438px",
+    "textTransform": "none",
+    "__cls": "",
+    "__text": "Hot Deals"
+   },
+   "dealTab": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgb(236, 243, 254)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "100px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px 20px",
+    "height": "22px",
+    "width": "57.2812px",
+    "textTransform": "none",
+    "__cls": "active",
+    "__text": "All"
+   },
+   "dealTabActive": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgb(236, 243, 254)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "100px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px 20px",
+    "height": "22px",
+    "width": "57.2812px",
+    "textTransform": "none",
+    "__cls": "active",
+    "__text": "All"
+   },
+   "dealCard": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "5px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "rgba(0, 0, 0, 0.04) 0px 10px 10px 3px",
+    "padding": "12px",
+    "height": "208px",
+    "width": "425px",
+    "textTransform": "none",
+    "__cls": "promotion-content",
+    "__text": "Up to 18% Discount on Int’l Flight Booki"
+   },
+   "dealImg": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "120px",
+    "width": "160px",
+    "textTransform": "none",
+    "__cls": "img-placeholder",
+    "__text": ""
+   },
+   "dealTitle": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "18px",
+    "fontWeight": "600",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "44px",
+    "width": "240.594px",
+    "textTransform": "none",
+    "__cls": "promotion-title",
+    "__text": "Up to 18% Discount on Int’l Flight Booki"
+   },
+   "dealSub": {
+    "color": "rgb(34, 41, 47)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(34, 41, 47)",
+    "borderColor": "rgb(34, 41, 47)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "60px",
+    "width": "240.594px",
+    "textTransform": "none",
+    "__cls": "promotion-subtext",
+    "__text": "On base fare, for City Bank American Exp"
+   },
+   "codeTag": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "20px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "0px 0px 0px 5px",
+    "height": "auto",
+    "width": "auto",
+    "textTransform": "none",
+    "__cls": "code-tag",
+    "__text": "AMEX0126"
+   },
+   "codeWrap": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgb(236, 243, 254)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "4px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "4px 10px",
+    "height": "30px",
+    "width": "113.484px",
+    "textTransform": "none",
+    "__cls": "code-wrapper",
+    "__text": "AMEX0126"
+   },
+   "brandBtn": {
+    "color": "rgb(0, 2, 110)",
+    "backgroundColor": "rgb(253, 204, 2)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy",
+    "fontSize": "14px",
+    "fontWeight": "600",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "8px",
+    "border": "0px none rgb(0, 2, 110)",
+    "borderColor": "rgb(0, 2, 110)",
+    "boxShadow": "none",
+    "padding": "12px 15px",
+    "height": "auto",
+    "width": "auto",
+    "textTransform": "none",
+    "__cls": "brand-btn",
+    "__text": "Learn More"
+   },
+   "offerCard": null,
+   "offerTitle": null,
+   "tutorialImg": {
+    "color": "rgb(110, 107, 123)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(110, 107, 123)",
+    "borderColor": "rgb(110, 107, 123)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "133.031px",
+    "width": "360px",
+    "textTransform": "none",
+    "__cls": "tutorial",
+    "__text": ""
+   },
+   "footer": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(0, 2, 110)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "padding": "21px 0px",
+    "height": "427px",
+    "width": "1440px",
+    "textTransform": "none",
+    "__cls": "",
+    "__text": "Discover Home Terms Talent & Culture Abo"
+   },
+   "footerHeading": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "Gilroy, Helvetica, Arial, serif",
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "26px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "26px",
+    "width": "257px",
+    "textTransform": "none",
+    "__cls": "",
+    "__text": "Discover"
+   },
+   "footerLink": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "auto",
+    "width": "auto",
+    "textTransform": "none",
+    "__cls": "nuxt-link-active",
+    "__text": "Home"
+   },
+   "footerCopy": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "22px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "padding": "21px 0px 0px",
+    "height": "73px",
+    "width": "1140px",
+    "textTransform": "none",
+    "__cls": "row footer-copyright align-items-center",
+    "__text": "© Copyright GoZayaan Ltd."
+   },
+   "smallText": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "21px",
+    "letterSpacing": "0.14px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "padding": "0px",
+    "height": "63px",
+    "width": "257px",
+    "textTransform": "none",
+    "__cls": "text-small-regular",
+    "__text": "We're here for you 24/7! Reach out to us"
+   },
+   "cookieBar": null
+  },
+  "freq": {
+   "color": [
+    [
+     "rgb(110, 107, 123)",
+     440
+    ],
+    [
+     "rgb(0, 2, 110)",
+     440
+    ],
+    [
+     "rgb(255, 255, 255)",
+     88
+    ],
+    [
+     "rgb(84, 99, 120)",
+     85
+    ],
+    [
+     "rgb(58, 72, 86)",
+     45
+    ],
+    [
+     "rgb(34, 41, 47)",
+     23
+    ],
+    [
+     "rgb(2, 39, 56)",
+     7
+    ],
+    [
+     "rgb(93, 105, 116)",
+     5
+    ],
+    [
+     "rgb(235, 240, 244)",
+     3
+    ],
+    [
+     "rgb(128, 128, 128)",
+     1
+    ]
+   ],
+   "bg": [
+    [
+     "rgb(255, 255, 255)",
+     72
+    ],
+    [
+     "rgb(253, 204, 2)",
+     60
+    ],
+    [
+     "rgb(236, 243, 254)",
+     25
+    ],
+    [
+     "rgb(0, 2, 110)",
+     4
+    ],
+    [
+     "rgba(255, 255, 255, 0.2)",
+     3
+    ],
+    [
+     "rgba(34, 41, 47, 0.4)",
+     1
+    ],
+    [
+     "rgb(17, 140, 190)",
+     1
+    ]
+   ],
+   "border": [
+    [
+     "rgb(110, 107, 123)",
+     435
+    ],
+    [
+     "rgb(0, 2, 110)",
+     431
+    ],
+    [
+     "rgb(255, 255, 255)",
+     87
+    ],
+    [
+     "rgb(84, 99, 120)",
+     85
+    ],
+    [
+     "rgb(58, 72, 86)",
+     45
+    ],
+    [
+     "rgb(34, 41, 47)",
+     23
+    ],
+    [
+     "rgb(2, 39, 56)",
+     7
+    ],
+    [
+     "rgb(219, 221, 224)",
+     6
+    ],
+    [
+     "rgb(93, 105, 116)",
+     5
+    ],
+    [
+     "rgb(235, 240, 244)",
+     3
+    ],
+    [
+     "rgb(253, 204, 2)",
+     2
+    ]
+   ],
+   "radius": [
+    [
+     "0px",
+     877
+    ],
+    [
+     "10px",
+     73
+    ],
+    [
+     "5px",
+     63
+    ],
+    [
+     "8px",
+     57
+    ],
+    [
+     "4px",
+     23
+    ],
+    [
+     "100px",
+     15
+    ],
+    [
+     "5.012px",
+     6
+    ],
+    [
+     "50%",
+     6
+    ],
+    [
+     "15px",
+     6
+    ],
+    [
+     "3.5px",
+     4
+    ],
+    [
+     "100%",
+     3
+    ],
+    [
+     "20px",
+     1
+    ],
+    [
+     "10px 0px 0px 10px",
+     1
+    ],
+    [
+     "0px 10px 10px 0px",
+     1
+    ]
+   ],
+   "shadow": [
+    [
+     "rgba(0, 0, 0, 0.04) 0px 10px 10px 3px",
+     58
+    ],
+    [
+     "rgb(75, 88, 101) 0px 0px 10px -4px",
+     4
+    ],
+    [
+     "rgba(0, 0, 0, 0.16) 0px 1.5px 3px 0px",
+     4
+    ],
+    [
+     "rgba(24, 33, 77, 0.05) 0px 20px 100px 10px",
+     1
+    ],
+    [
+     "rgba(0, 117, 255, 0.09) 0px 4px 10px 0px",
+     1
+    ],
+    [
+     "rgba(34, 41, 47, 0.1) 0px 4px 24px 0px",
+     1
+    ]
+   ],
+   "font": [
+    [
+     "\"Avenir Next\", Helvetica, Arial, serif",
+     741
+    ],
+    [
+     "Gilroy",
+     231
+    ],
+    [
+     "Gilroy, Helvetica, Arial, serif",
+     104
+    ],
+    [
+     "\"Font Awesome 5 Free\"",
+     58
+    ],
+    [
+     "\"Font Awesome 5 Brands\"",
+     3
+    ]
+   ],
+   "fontSize": [
+    [
+     "14px",
+     889
+    ],
+    [
+     "16px",
+     162
+    ],
+    [
+     "18px",
+     63
+    ],
+    [
+     "12px",
+     14
+    ],
+    [
+     "11.998px",
+     6
+    ],
+    [
+     "24px",
+     2
+    ],
+    [
+     "21px",
+     1
+    ]
+   ]
+  },
+  "logo": {
+   "w": "130",
+   "h": "40",
+   "viewBox": "0 0 130 42",
+   "paths": 2,
+   "html": "<svg width=\"130\" height=\"40\" viewBox=\"0 0 130 42\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"logo\"><path d=\"M40.4531 11.8372C39.5882 9.96414 38.147 8.41917 36.3416 7.42969C35.2996 6.85817 34.1598 6.48812 32.9817 6.33877C31.6548 6.1705 30.3076 6.28105 29.0255 6.66338L28.8964 6.70254C26.1617 7.56371 23.6257 8.96361 21.4367 10.8203L21.3454 10.8559C20.8924 10.8845 20.4359 10.9006 19.9754 10.9006C12.5735 10.9006 6.04563 7.15872 2.15894 1.45782C2.33257 9.43179 6.79635 16.3438 13.3254 19.9643C11.7526 22.4107 10.4494 25.0213 9.43873 27.7503C9.39737 27.8619 9.35562 27.9731 9.31543 28.0851C7.8885 32.0469 7.0911 36.2092 6.95243 40.4196C8.18743 36.3071 10.6109 32.6548 13.9158 29.9255C14.1065 29.7673 14.3 29.6124 14.4964 29.4607C15.2066 29.5426 15.9209 29.5838 16.6358 29.584C21.1202 29.5908 25.4554 27.9678 28.8398 25.0152L28.8952 25.0191L28.8515 25.005C30.0698 23.9424 31.1461 22.7263 32.0538 21.3869C32.3483 20.9522 32.6247 20.5048 32.883 20.0446C33.1829 19.5105 33.456 18.9603 33.7024 18.3941C34.1254 17.6463 34.5009 16.8724 34.8269 16.0772C35.9718 14.965 37.4847 14.3148 39.0768 14.2506C40.669 14.1864 42.2289 14.7127 43.4591 15.7291C43.0035 14.0868 41.9242 12.6895 40.4531 11.8372Z\" fill=\"url(#paint0_linear_347_424)\"></path> <path d=\"M36.6 20.4557C35.6534 20.8995 34.9687 21.6188 34.546 22.6137C34.1233 23.6085 33.9114 24.9366 33.9104 26.5979C33.9104 28.3503 34.1264 29.7613 34.5585 30.8308C34.9906 31.9003 35.6752 32.6797 36.6125 33.1689C37.5489 33.6576 38.7895 33.9019 40.3341 33.9019C40.6853 33.9019 41.0294 33.8886 41.3654 33.8647C41.276 34.9646 40.7938 35.7333 39.9108 36.247C38.9271 36.8183 37.3086 37.0873 35.0111 37.0873L35.0131 40.5422C38.5053 40.5422 41.0785 39.9472 42.7326 38.7574C44.3868 37.5675 45.2138 35.7185 45.2138 33.2104V20.6773C43.8719 20.0869 42.2545 19.7917 40.3618 19.792C38.7995 19.792 37.5456 20.0132 36.6 20.4557ZM41.4056 23.3768L41.3888 30.4251C41.2643 30.4506 41.1469 30.4737 41.0376 30.4933C40.7056 30.5554 40.3687 30.5876 40.0309 30.5896C39.4242 30.5896 38.9755 30.4901 38.6446 30.2591C38.3137 30.0281 38.0593 29.658 37.922 29.0773C37.7846 28.4966 37.7152 27.6986 37.7152 26.6841C37.7152 25.762 37.7794 25.0427 37.9079 24.5261C38.0364 24.0095 38.2575 23.6452 38.5712 23.4332C38.8834 23.2215 39.3153 23.1154 39.8671 23.1149C40.2106 23.1186 40.5526 23.1604 40.887 23.2394C41.0419 23.2715 41.216 23.3185 41.4056 23.3768ZM52.6579 19.7936C50.6177 19.7936 49.1198 20.3514 48.1641 21.4671C47.2084 22.5829 46.7304 24.3306 46.7301 26.7103V27.8169C46.7301 30.1961 47.2081 31.9436 48.1641 33.0596C49.1201 34.1756 50.618 34.7332 52.6579 34.7324C54.6978 34.7324 56.1958 34.1744 57.1517 33.0584C58.1077 31.9425 58.5856 30.1949 58.5853 27.8157V26.7087C58.5853 24.3293 58.1075 22.5816 57.1517 21.4656C56.196 20.3496 54.6981 19.7917 52.6579 19.792V19.7936ZM54.7259 27.54C54.7259 28.9424 54.5699 29.9293 54.2577 30.5007C53.9455 31.0724 53.4122 31.3199 52.6579 31.3199C51.9037 31.3199 51.3949 31.0458 51.0823 30.4749C50.7698 29.9039 50.5899 28.9422 50.5899 27.5381L50.6137 26.9899C50.6137 25.5884 50.7487 24.7282 51.0613 24.1561C51.3738 23.584 51.9041 23.2692 52.6579 23.2692C53.4118 23.2692 53.969 23.5456 54.2815 24.1169C54.594 24.6882 54.7255 25.5822 54.7255 26.9836L54.7259 27.54ZM59.4535 19.9756H69.1029V21.9178L62.0174 32.408V32.5189H69.1029V34.4818H59.4535V32.5189L66.539 22.0247V21.9124H59.4535V19.9756ZM80.2351 21.9088C79.9409 21.1437 79.3899 20.7067 78.6743 20.3927C77.9587 20.0786 77.0238 19.9772 75.7752 19.9772C74.9026 19.975 74.0312 20.0444 73.1699 20.1847C72.3333 20.3228 71.5935 20.5211 70.9505 20.7795V22.6329C71.4742 22.4419 72.0084 22.2809 72.5503 22.1504C73.0303 22.037 73.5171 21.9547 74.0076 21.9041C74.517 21.8484 75.0291 21.821 75.5415 21.8223C76.3683 21.8223 77.0019 21.9092 77.4339 22.0843C77.8658 22.2593 78.1635 22.5412 78.3106 23.0393C78.4577 23.5374 78.5315 24.1639 78.5315 25.1045V25.4725L77.0979 25.4819C74.8184 25.4819 73.0954 25.8614 71.9283 26.6363C70.7612 27.4112 70.2017 28.4743 70.2017 30.0038C70.2017 31.4612 70.7015 32.5529 71.7492 33.3921C72.7969 34.2312 74.2008 34.6412 76.039 34.6412C76.8838 34.639 77.7268 34.5603 78.5576 34.4062C79.4028 34.2496 80.1371 34.0358 80.7072 33.759L80.6818 25.0481C80.6822 23.7022 80.5289 22.6744 80.2351 21.9088ZM75.9953 32.8783C74.8738 32.8783 73.9916 32.6201 73.3486 32.1038C72.7056 31.5874 72.3839 30.8865 72.3836 30.0011C72.3836 29.0613 72.7738 28.3604 73.5542 27.8983C74.3346 27.4363 75.5247 27.2056 77.1245 27.2064H78.5292V32.3849C78.2646 32.495 77.9927 32.5866 77.7156 32.659C77.1539 32.8059 76.5757 32.8796 75.9953 32.8783V32.8783ZM91.1487 19.7889H93.4926L88.3471 35.2559C87.9614 36.3811 87.4882 37.3403 86.9276 38.1336C86.3671 38.9269 85.6777 39.5264 84.8596 39.9321C84.0418 40.3372 83.0533 40.5401 81.8942 40.5406V38.4939C82.7577 38.4939 83.4885 38.3435 84.0859 38.0212C84.6832 37.699 85.1839 37.2036 85.5885 36.5031C85.956 35.8648 86.2108 35.1267 86.434 34.165L81.0818 19.7889H83.4257L87.3966 31.2353H87.4915L91.1487 19.7889ZM102.366 20.3547C101.649 20.0414 100.666 19.8848 99.4157 19.8848"
+  },
+  "heroImage": {
+   "src": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/homepage-background.jpg?tr=f-auto,pr-true",
+   "darkOverlay": "none"
+  },
+  "sections": [
+   {
+    "cls": "app-banner",
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "cls": "home-banner",
+    "top": 0,
+    "h": 650,
+    "w": 1440
+   },
+   {
+    "cls": "tutorials-container",
+    "top": 700,
+    "h": 133,
+    "w": 1440
+   },
+   {
+    "cls": "hero-campaign-banner",
+    "top": 883,
+    "h": 171,
+    "w": 1440
+   },
+   {
+    "cls": "promotion-wrapper",
+    "top": 1104,
+    "h": 287,
+    "w": 1440
+   },
+   {
+    "cls": "promotion-wrapper",
+    "top": 1441,
+    "h": 441,
+    "w": 1440
+   },
+   {
+    "cls": "promotion-wrapper",
+    "top": 1932,
+    "h": 150,
+    "w": 1440
+   },
+   {
+    "cls": "",
+    "top": 2188,
+    "h": 427,
+    "w": 1440
+   }
+  ],
+  "container": {
+   "color": "rgb(110, 107, 123)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "backgroundImage": "none",
+   "fontFamily": "\"Avenir Next\", Helvetica, Arial, serif",
+   "fontSize": "14px",
+   "fontWeight": "400",
+   "lineHeight": "22px",
+   "letterSpacing": "0.14px",
+   "borderRadius": "0px",
+   "border": "0px none rgb(110, 107, 123)",
+   "borderColor": "rgb(110, 107, 123)",
+   "boxShadow": "none",
+   "padding": "0px 14px",
+   "height": "80px",
+   "width": "1140px",
+   "textTransform": "none",
+   "__cls": "container",
+   "__text": "Support Sign In"
+  }
+ }
+}

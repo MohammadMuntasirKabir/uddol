@@ -1,0 +1,151 @@
+{
+ "captured": "2026-12-29",
+ "header": {
+  "desktop": {
+   "height_px": 80,
+   "position": "sticky",
+   "state_top": {
+    "class": "w-100 transparent",
+    "background": "transparent (over hero image)",
+    "nav_labels_visible": false
+   },
+   "state_scrolled": {
+    "class": "w-100 default",
+    "background": "#FFFFFF",
+    "shadow": "rgba(51,65,80,0.08) 0 1px 3px 0",
+    "nav_labels_visible": true
+   },
+   "brand_nav": [
+    {
+     "label": "Flight",
+     "href": "/?search=flight"
+    },
+    {
+     "label": "Hotel",
+     "href": "/?search=hotel"
+    },
+    {
+     "label": "Tour",
+     "href": "/?search=tour"
+    },
+    {
+     "label": "Visa",
+     "href": "/?search=visa"
+    },
+    {
+     "label": "Gift Card",
+     "href": "/giftcard"
+    }
+   ],
+   "utility": [
+    {
+     "label": "Support",
+     "type": "button (headset icon + text)",
+     "observed_anonymous_click": "navigates to /account/signin (chat gated behind auth)"
+    },
+    {
+     "label": "Sign In",
+     "href": "/account/signin",
+     "style": "navy filled button"
+    },
+    {
+     "label": "Hamburger",
+     "type": "button",
+     "opens": ".menu-container .menu-wrapper"
+    }
+   ]
+  },
+  "mobile_390": {
+   "app_banner_above_header": true,
+   "visible_controls": [
+    "logo",
+    "support icon button (no text)",
+    "Sign In",
+    "hamburger"
+   ],
+   "hero_height_px": 850
+  }
+ },
+ "menu_drawer": {
+  "desktop_panel_height_px": 292,
+  "mobile_panel_height_px": 844,
+  "sections": [
+   {
+    "heading": "Travel",
+    "links": [
+     [
+      "Flight",
+      "/?search=flight"
+     ],
+     [
+      "Hotel",
+      "/?search=hotel"
+     ],
+     [
+      "Tour",
+      "/?search=tour"
+     ],
+     [
+      "Visa",
+      "/?search=visa"
+     ]
+    ]
+   },
+   {
+    "heading": "Extras",
+    "links": [
+     [
+      "Gift Card",
+      "/giftcard"
+     ],
+     [
+      "Corporate Solutions",
+      "/corporatesolutions",
+      "target=_blank"
+     ]
+    ]
+   },
+   {
+    "heading": "Rewards",
+    "links": [
+     [
+      "Club Limitless",
+      "/club-limitless"
+     ]
+    ]
+   }
+  ],
+  "status_card": {
+   "heading": "Hello, Traveler",
+   "text": "Get exclusive deals & plan your trips!",
+   "cta": "Sign In"
+  }
+ },
+ "auth_routes": {
+  "signin": "/account/signin",
+  "signup": "/account/signup",
+  "forgot_password": "/account/forgot-password",
+  "signin_fields": [
+   "Google login (GIS button)",
+   "Email (id=email)",
+   "Password (id=password)"
+  ],
+  "signup_fields": [
+   "Email",
+   "Mobile (+880 prefix, placeholder 1XXX XXXXXX)",
+   "Password",
+   "Terms & Conditions checkbox",
+   "Sign Up button"
+  ],
+  "forgot_fields": [
+   "Email",
+   "Send Mail button"
+  ],
+  "copyright_note": "These routes observed via public page navigation only; no credentials entered."
+ },
+ "hidden_dom_blocks_not_visible_on_home": [
+  "Popular Hotels (10 items)",
+  "Popular Destinations (Cox's Bazar, Sajek, Dhaka, Sylhet)",
+  "Popular Tours (4 items)"
+ ]
+}

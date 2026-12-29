@@ -1,0 +1,924 @@
+{
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "meta": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1, maximum-scale=1"
+    },
+    {
+      "name": "description",
+      "content": "Search, compare, and book flights to anywhere in the world"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    }
+  ],
+  "bodyText": "Sign In\nSign Up\nFind Your Perfect Flight\n\nSearch, compare, and book flights to anywhere in the world\n\nFlight\nHotel\nOne Way\nRound Trip\nMulti City\n\nEconomy\n\nDhaka\n\nDAC, Dhaka Shahjalal Int. Airport\n\nCox's Bazar\n\nCXB, Cox's Bazar Airport\n\n29\nDecember 2026\n31\nDecember 2026\n1 Traveler\n\n1 Adult\n\nFare Type :\nRegular\nStudent\nSenior\nUmrah\nSelect...\nPreferred Airline\nSEARCH\nAD\n‹\n›\nBest Flight Deals\n\nTop low-price flights picked for you — book before seats run out\n\nGulf Air\n\nNinoy Aquino\n(MNL)\nDubai\n(DXB)\n\nThu, Dec 31, 2026\n\nBDT 52,699.00\n\nOne Way\n\nIndiGo\n\nDhaka Shahjalal\n(DAC)\nKuala Lumpur\n(KUL)\n\nWed, Dec 30, 2026 — Tue, Jan 5, 2027\n\nBDT 96,110.00\n\nRound Trip\n\nSouth African Airways\n\nSir Seewoosagur Ramgoolam\n(MRU)\nJohannesburg airport\n(JNB)\n\nThu, Dec 31, 2026\n\nBDT 52,870.00\n\nOne Way\n\nEmirates\n\nDhaka Shahjalal\n(DAC)\nHeathrow\n(LHR)\n\nWed, Jan 6, 2027\n\nBDT 92,894.00\n\nOne Way\n\nMost Popular Places\n\nTop destinations our travelers love to visit\n\nDubai, UAE\n\nFrom $450\n\nDirect flights available\nHOT\nTokyo, Japan\n\nFrom $620\n\nFastest visa processing\nBangkok, Thailand\n\nFrom $320\n\nMost booked destination\nPOPULAR\nParis, France\n\nFrom $540\n\nTop-rated experience\nNEW\nSydney, Australia\n\nFrom $780\n\nBest winter escape\nTop Airlines\n\nMost booked airlines by our travelers\n\nBiman Bangladesh Airlines\nUS-Bangla Airlines\nQatar Airways\nIndiGo\nAir Arabia\nSaudi Arabian Airlines\nEmirates\nAir Astra\nGulf Air\nBatik Air\nOman Air\nAir India\nKuwait Airways\nChina Southern Airlines\nThai Airways\nSingapore Airlines\nSriLankan Airlines\nEtihad Airways\nEthiopian Airlines\nTurkish Airlines\nSalam Air\nflydubai\nHahn Air\nAir Arabia Abu Dhabi\n\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\n\nQuick Links\nAbout Us\nCareers\nPress & Media\nPartners\nPolicies\nFAQ\nPrivacy Policy\nTerms & Conditions\nCancellation & Reissue Policy\nContact\nsupport@flyghuri.com\nUpcoming App\n\nAPPROVED BY\n\nREGISTERED AT\n\nWE ACCEPT\n\n© 2026 FlyGhuri. All rights reserved.\n\nflyghuri.com\nAge Calculator\nDate of Birth\nDeparture Date (optional)\n\nPick a date of birth to see the exact age — as of today, or on the departure date if you add one.",
+  "links": [
+    {
+      "text": "",
+      "href": "/",
+      "visible": true,
+      "cls": "flex items-center"
+    },
+    {
+      "text": "Sign In",
+      "href": "/auth/login",
+      "visible": true,
+      "cls": "flex items-center gap-2 px-3 py-2 border-2 rounded-lg text-sm font-bold transition-all border-primary-600 text-primary-7"
+    },
+    {
+      "text": "Sign Up",
+      "href": "/auth/signup",
+      "visible": true,
+      "cls": "flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-bold transition-all shadow-sm bg-primary-600 text-white hover:"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/flyghuri",
+      "visible": true,
+      "cls": "bg-primary-100 hover:bg-primary-200 text-primary-700 w-10 h-10 rounded-full flex items-center justify-center transition-"
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true,
+      "cls": "bg-primary-100 hover:bg-primary-200 text-primary-700 w-10 h-10 rounded-full flex items-center justify-center transition-"
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true,
+      "cls": "bg-primary-100 hover:bg-primary-200 text-primary-700 w-10 h-10 rounded-full flex items-center justify-center transition-"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/company/flyghuri/posts/?feedView=all",
+      "visible": true,
+      "cls": "bg-primary-100 hover:bg-primary-200 text-primary-700 w-10 h-10 rounded-full flex items-center justify-center transition-"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "Careers",
+      "href": "/careers",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "Press & Media",
+      "href": "/press-media",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "Partners",
+      "href": "/partners",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "FAQ",
+      "href": "/faq",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-and-conditions",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "Cancellation & Reissue Policy",
+      "href": "/cancellation-reissue-policy",
+      "visible": true,
+      "cls": "text-gray-600 hover:text-primary-700 transition-colors flex items-center gap-2"
+    },
+    {
+      "text": "support@flyghuri.com",
+      "href": "mailto:support@flyghuri.com",
+      "visible": true,
+      "cls": "hover:text-primary-700 transition-colors"
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true,
+      "cls": ""
+    },
+    {
+      "text": "",
+      "href": "#",
+      "visible": true,
+      "cls": ""
+    },
+    {
+      "text": "",
+      "href": "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html",
+      "visible": true,
+      "cls": ""
+    },
+    {
+      "text": "flyghuri.com",
+      "href": "https://flyghuri.com",
+      "visible": true,
+      "cls": "text-gray-500 text-xs hover:text-primary-700 transition-colors"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Flight",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Hotel",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "One Way",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Round Trip",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Multi City",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Regular",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Student",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Senior",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Umrah",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "SEARCH",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "‹",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "›",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Gulf Air Ninoy Aquino (MNL) Dubai (DXB) Thu, Dec 31, 2026 BDT 52,699.00 One Way",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "IndiGo Dhaka Shahjalal (DAC) Kuala Lumpur (KUL) Wed, Dec 30, 2026 — Tue, Jan 5, ",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "South African Airways Sir Seewoosagur Ramgoolam (MRU) Johannesburg airport (JNB)",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Emirates Dhaka Shahjalal (DAC) Heathrow (LHR) Wed, Jan 6, 2027 BDT 92,894.00 One",
+      "aria": null,
+      "visible": true
+    },
+    {
+      "text": "Scroll to bottom",
+      "aria": "Scroll to bottom",
+      "visible": true
+    },
+    {
+      "text": "Open age calculator",
+      "aria": "Open age calculator",
+      "visible": true
+    },
+    {
+      "text": "Close age calculator",
+      "aria": "Close age calculator",
+      "visible": true
+    }
+  ],
+  "images": [
+    {
+      "src": "https://flyghuri.com/assets/fg-logo.png",
+      "alt": "FlyGhuri",
+      "w": 1200,
+      "h": 349
+    },
+    {
+      "src": "https://flyghuri.com/assets/bg/bg-brand.jpg",
+      "alt": "Background",
+      "w": 1672,
+      "h": 941
+    },
+    {
+      "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2030%2C%202026%2C%2001_55_45%20PM_n1r3Co8.png",
+      "alt": "✈️ Senior Citizen Fare — Now Live on Flyghuri!",
+      "w": 1672,
+      "h": 941
+    },
+    {
+      "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2025%2C%202026%2C%2010_29_22%20AM_iZMQ3Xu.png",
+      "alt": "Thail visa",
+      "w": 1672,
+      "h": 941
+    },
+    {
+      "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2026%2C%202026%2C%2006_16_11%20PM_lpRXtKn.png",
+      "alt": "✈️ SalamAir (OV) — NOW LIVE ON FLYGHURI! 🎉",
+      "w": 1672,
+      "h": 941
+    },
+    {
+      "src": "https://ghuri.s3.amazonaws.com/uploads/files/Visa-001.jpg.jpeg",
+      "alt": "Visa",
+      "w": 2560,
+      "h": 352
+    },
+    {
+      "src": "https://ghuri.s3.amazonaws.com/uploads/files/World-cup-0001.jpg%20%281%29.jpeg",
+      "alt": "Standard Chartered debit and credit cards",
+      "w": 2560,
+      "h": 352
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+      "alt": "Gulf Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+      "alt": "Gulf Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+      "alt": "IndiGo",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+      "alt": "IndiGo",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/SA.png",
+      "alt": "South African Airways",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/SA.png",
+      "alt": "South African Airways",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+      "alt": "Emirates",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+      "alt": "Emirates",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://flyghuri.com/assets/business-banner.jpg",
+      "alt": "Qatar Airways Business Class Special Offer - Book now with Flyghuri",
+      "w": 2222,
+      "h": 708
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1512453979798-5ea266f8880c%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+      "alt": "Dubai, UAE",
+      "w": 337,
+      "h": 225
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1528164344705-47542687000d%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+      "alt": "Tokyo, Japan",
+      "w": 337,
+      "h": 219
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1516483638261-f4dbaf036963%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=384&q=75",
+      "alt": "Bangkok, Thailand",
+      "w": 359,
+      "h": 541
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1499856871958-5b9627545d1a%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+      "alt": "Paris, France",
+      "w": 337,
+      "h": 238
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1518548419970-58e3b4079ab2%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+      "alt": "Sydney, Australia",
+      "w": 337,
+      "h": 225
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/BG.png",
+      "alt": "Biman Bangladesh Airlines",
+      "w": 60,
+      "h": 60
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/BS.png",
+      "alt": "US-Bangla Airlines",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/QR.png",
+      "alt": "Qatar Airways",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+      "alt": "IndiGo",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/G9.png",
+      "alt": "Air Arabia",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/SV.png",
+      "alt": "Saudi Arabian Airlines",
+      "w": 102,
+      "h": 102
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+      "alt": "Emirates",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/2A.png",
+      "alt": "Air Astra",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+      "alt": "Gulf Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/OD.png",
+      "alt": "Batik Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/WY.png",
+      "alt": "Oman Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/AI.png",
+      "alt": "Air India",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/KU.png",
+      "alt": "Kuwait Airways",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/CZ.png",
+      "alt": "China Southern Airlines",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/TG.png",
+      "alt": "Thai Airways",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/SQ.png",
+      "alt": "Singapore Airlines",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/UL.png",
+      "alt": "SriLankan Airlines",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/EY.png",
+      "alt": "Etihad Airways",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/ET.png",
+      "alt": "Ethiopian Airlines",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/TK.png",
+      "alt": "Turkish Airlines",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/OV.png",
+      "alt": "Salam Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/FZ.png",
+      "alt": "flydubai",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/X1.png",
+      "alt": "Hahn Air",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "src": "https://api.flyghuri.com/media/logo/airlines/square/3L.png",
+      "alt": "Air Arabia Abu Dhabi",
+      "w": 60,
+      "h": 60
+    },
+    {
+      "src": "https://flyghuri.com/assets/fg-logo.png",
+      "alt": "FlyGhuri",
+      "w": 1200,
+      "h": 349
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg",
+      "alt": "Google Play",
+      "w": 180,
+      "h": 53
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg",
+      "alt": "App Store",
+      "w": 135,
+      "h": 40
+    },
+    {
+      "src": "https://flyghuri.com/assets/partners/iata.png",
+      "alt": "IATA",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpartners%2Fdnb.webp&w=96&q=75",
+      "alt": "D&B",
+      "w": 96,
+      "h": 82
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fbkash.png&w=96&q=75",
+      "alt": "bKash",
+      "w": 96,
+      "h": 96
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fnagad.webp&w=96&q=75",
+      "alt": "Nagad",
+      "w": 96,
+      "h": 96
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fvisa.png&w=128&q=75",
+      "alt": "Visa",
+      "w": 128,
+      "h": 72
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fmastercard.png&w=96&q=75",
+      "alt": "Mastercard",
+      "w": 96,
+      "h": 58
+    },
+    {
+      "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Famex.webp&w=96&q=75",
+      "alt": "Amex",
+      "w": 96,
+      "h": 60
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Find Your Perfect Flight",
+      "cls": "text-xl sm:text-2xl md:text-3xl font-black text-primary-800 mb-1 md:mb-2"
+    },
+    {
+      "tag": "H3",
+      "text": "Dhaka",
+      "cls": "text-md font-bold text-primary-900 group-hover:text-primary-700 transition-colors"
+    },
+    {
+      "tag": "H3",
+      "text": "Cox's Bazar",
+      "cls": "text-md font-bold text-primary-900 group-hover:text-primary-700 transition-colors"
+    },
+    {
+      "tag": "H3",
+      "text": "1 Traveler",
+      "cls": "text-base font-bold text-primary-900 leading-tight"
+    },
+    {
+      "tag": "H3",
+      "text": "Dhaka",
+      "cls": "text-md font-bold text-primary-900 group-hover:text-primary-700 transition-colors"
+    },
+    {
+      "tag": "H3",
+      "text": "Cox's Bazar",
+      "cls": "text-md font-bold text-primary-900 group-hover:text-primary-700 transition-colors"
+    },
+    {
+      "tag": "H3",
+      "text": "1 Traveler",
+      "cls": "text-base font-bold text-primary-900 leading-tight"
+    },
+    {
+      "tag": "H2",
+      "text": "Best Flight Deals",
+      "cls": "text-xl md:text-2xl font-black text-primary-700 tracking-tight mb-2"
+    },
+    {
+      "tag": "H2",
+      "text": "Most Popular Places",
+      "cls": "text-2xl md:text-3xl font-black text-primary-700 tracking-tight mb-2"
+    },
+    {
+      "tag": "H4",
+      "text": "Dubai, UAE",
+      "cls": "text-white text-base md:text-lg font-bold mb-0.5"
+    },
+    {
+      "tag": "H4",
+      "text": "Tokyo, Japan",
+      "cls": "text-white text-base md:text-lg font-bold mb-0.5"
+    },
+    {
+      "tag": "H4",
+      "text": "Bangkok, Thailand",
+      "cls": "text-white text-base md:text-lg font-bold mb-0.5"
+    },
+    {
+      "tag": "H4",
+      "text": "Paris, France",
+      "cls": "text-white text-base md:text-lg font-bold mb-0.5"
+    },
+    {
+      "tag": "H4",
+      "text": "Sydney, Australia",
+      "cls": "text-white text-base md:text-lg font-bold mb-0.5"
+    },
+    {
+      "tag": "H2",
+      "text": "Top Airlines",
+      "cls": "text-2xl md:text-3xl font-black text-primary-700 tracking-tight mb-2"
+    },
+    {
+      "tag": "H3",
+      "text": "Quick Links",
+      "cls": "text-base font-bold mb-4"
+    },
+    {
+      "tag": "H3",
+      "text": "Policies",
+      "cls": "text-base font-bold mb-4"
+    },
+    {
+      "tag": "H3",
+      "text": "Contact",
+      "cls": "text-base font-bold mb-4"
+    },
+    {
+      "tag": "H4",
+      "text": "Upcoming App",
+      "cls": "text-sm font-bold mb-2"
+    },
+    {
+      "tag": "H2",
+      "text": "Age Calculator",
+      "cls": "text-sm font-bold text-gray-900"
+    }
+  ],
+  "inputs": [
+    {
+      "type": "text",
+      "name": "",
+      "placeholder": "01-01-2000",
+      "aria": null,
+      "id": "",
+      "label": null,
+      "visible": true
+    },
+    {
+      "type": "text",
+      "name": "",
+      "placeholder": "01-01-2027",
+      "aria": null,
+      "id": "",
+      "label": null,
+      "visible": true
+    }
+  ],
+  "bodyFont": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+  "bodyBg": "rgb(243, 244, 246)",
+  "vars": {
+    "--primary-800": "54 27 112",
+    "--primary-300": "171 149 218",
+    "--primary-600": "87 43 180",
+    "--font-inter": "\"__Inter_7c7bf3\",\"__Inter_Fallback_7c7bf3\"",
+    "--primary-500": "107 68 189",
+    "--primary-400": "134 102 201",
+    "--primary-950": "22 11 45",
+    "--primary-100": "226 219 242",
+    "--primary-700": "71 35 148",
+    "--primary-900": "37 18 76",
+    "--primary-50": "242 238 249",
+    "--primary-200": "201 187 231"
+  },
+  "htmlClass": "__variable_7c7bf3",
+  "localStorage": {},
+  "localStorageKeys": [
+    "persist:auth"
+  ],
+  "classNameSamples": [
+    "rounded-lg",
+    "bg-primary-600/10",
+    "hover:bg-primary-600/20",
+    "font-bold",
+    "border-primary-600",
+    "text-primary-700",
+    "hover:bg-primary-600/10",
+    "bg-primary-600",
+    "hover:bg-primary-700",
+    "font-black",
+    "text-primary-800",
+    "font-medium",
+    "rounded-xl",
+    "sm:rounded-2xl",
+    "border-primary-100",
+    "sm:rounded-xl",
+    "font-semibold",
+    "hover:bg-primary-50",
+    "rounded-full",
+    "from-primary-50",
+    "to-primary-100/50",
+    "border-primary-200",
+    "hover:from-primary-100",
+    "hover:to-primary-100",
+    "hover:from-primary-50/50",
+    "text-primary-900",
+    "group-hover:text-primary-700",
+    "from-primary-600",
+    "to-primary-700",
+    "bg-primary-50",
+    "focus:border-primary-600",
+    "hover:from-primary-600",
+    "hover:to-primary-700",
+    "rounded-md",
+    "rounded",
+    "rounded-2xl",
+    "text-primary-600"
+  ],
+  "net": [
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/",
+      "rt": "document",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/",
+      "rt": "document"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://api.flyghuri.com/api/v1/airline?page=1&limit=100",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://api.flyghuri.com/api/v1/home",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/auth/login?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/auth/signup?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/auth/login?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/auth/signup?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://api.flyghuri.com/api/v1/home",
+      "rt": "fetch",
+      "json": "{\"status\":\"success\",\"message\":\"Home retrieve successfully\",\"code\":200,\"data\":{\"breaking_news\":[{\"id\":19,\"text\":\"Tickets issued on SalamAir are non-voidable. Please verify all details before issuance.\",\"from_date\":\"2026-09-03\",\"to_date\":\"2026-12-31\",\"is_active\":true,\"created_by\":\"Shohel Rana\",\"updated_by\":\"Shohel Rana\",\"created_at\":\"03 Sep, 2026 19:21\",\"updated_at\":\"03 Sep, 2026 19:21\"},{\"id\":14,\"text\":\"Verify the fare before issuing the ticket. No complaints after issuance. Credit charges apply to IndiGo & Air Arabia credit tickets.\",\"from_date\":\"2026-07-25\",\"to_date\":\"2026-12-31\",\"is_active\":true,\"created_by\":\"Shohel Rana\",\"updated_by\":\"Shohel Rana\",\"created_at\":\"26 Jul, 2026 12:24\",\"updated_at\":\"26 Jul, 2026 12:24\"},{\"id\":10,\"text\":\"এয়ারলাইন্স আপডেট পেতে PNR-এ দেওয়া মোবাইল ও ইমেইল নিয়মিত চেক করুন। Regularly check the mobile and email provided in the PNR to receive airline updates.\",\"from_date\":\"2026-07-20\",\"to_date\":\"2026-12-31\",\"is_active\":true,\"created_by\":\"Shohel Rana\",\"updated_by\":\"Shohel Rana\",\"created_at\":\"21 Jul, 2026 12:07\",\"updated_at\":\"21 Jul, 2026 12:07\"},{\"id\":7,\"text\":\"পাসপোর্ট স্ক্যান করে বুকিং করার সময় যাত্রীর নাম ভালোভাবে চেক করে বুকিং করবেন । When booking by scanning the passport, check the passenger's name carefully before booking.\",\"from_date\":\"2026-07-15\",\"to_date\":\"2027-01-31\",\"is_active\":true,\"created_by\":\"Shohel Rana\",\"updated_by\":\"Joton Sutradhar\",\"created_at\":\"16 Jul, 2026 17:42\",\"updated_at\":\"15 Sep, 2026 15:23\"},{\"id\":6,\"text\":\"ভ্রমণের ২৪ ঘন্টা আগে যাত্রীর ফ্লাইটের তারিখ এবং সময় চেক করবেন  । Check the passenger's flight date and time 24 hours before travel.\",\"from_date\":\"2026-07-15\",\"to_date\":\"2026-12-31\",\"is_active\":true,\"created_by\":\"Shohel Rana\",\"updated_by\":\"Shohel Rana\",\"created_at\":\"16 Jul, 2026 11:16\",\"updated_at\":\"16 Jul, 2026 16:12\"}],\"top_airlines\":[{\"iata\":\"BG\",\"name\":\"Biman Bangladesh Airlines\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/BG.png\"},{\"iata\":\"BS\",\"name\":\"US-Bangla Airlines\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/BS.png\"},{\"iata\":\"QR\",\"name\":\"Qatar Airways\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/QR.png\"},{\"iata\":\"6E\",\"name\":\"IndiGo\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/6E.png\"},{\"iata\":\"G9\",\"name\":\"Air Arabia\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/G9.png\"},{\"iata\":\"SV\",\"name\":\"Saudi Arabian Airlines\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/SV.png\"},{\"iata\":\"EK\",\"name\":\"Emirates\","
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://api.flyghuri.com/api/v1/airline?page=1&limit=100",
+      "rt": "fetch",
+      "json": "{\"status\":\"success\",\"message\":\"Airline retrieve successfully\",\"code\":200,\"data\":[{\"id\":160,\"name\":\"Blue Air\",\"iata\":\"0B\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/0B.png\",\"country\":{\"id\":141,\"name\":\"Romania\",\"iso\":\"RO\",\"iso3\":\"ROU\",\"flag\":\"https://api.flyghuri.com/media/logo/countries/RO.svg\",\"phone_code\":\"40\"},\"date_change_code\":null,\"no_show_charge_code\":null,\"sales_person\":null,\"sales_person_contact_no\":null,\"reservation_contact_no\":null,\"email\":null,\"address\":null},{\"id\":696,\"name\":\"IBL Aviation\",\"iata\":\"0C\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/0C.png\",\"country\":{\"id\":159,\"name\":\"South Africa\",\"iso\":\"ZA\",\"iso3\":\"ZAF\",\"flag\":\"https://api.flyghuri.com/media/logo/countries/ZA.svg\",\"phone_code\":\"27\"},\"date_change_code\":null,\"no_show_charge_code\":null,\"sales_person\":null,\"sales_person_contact_no\":null,\"reservation_contact_no\":null,\"email\":null,\"address\":null},{\"id\":706,\"name\":\"Jetclub\",\"iata\":\"0J\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/0J.png\",\"country\":{\"id\":167,\"name\":\"Switzerland\",\"iso\":\"CH\",\"iso3\":\"CHE\",\"flag\":\"https://api.flyghuri.com/media/logo/countries/CH.svg\",\"phone_code\":\"41\"},\"date_change_code\":null,\"no_show_charge_code\":null,\"sales_person\":null,\"sales_person_contact_no\":null,\"reservation_contact_no\":null,\"email\":null,\"address\":null},{\"id\":725,\"name\":\"Radixx Solutions International\",\"iata\":\"1D\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/1D.png\",\"country\":{\"id\":185,\"name\":\"United States\",\"iso\":\"US\",\"iso3\":\"USA\",\"flag\":\"https://api.flyghuri.com/media/logo/countries/US.svg\",\"phone_code\":\"1201\"},\"date_change_code\":null,\"no_show_charge_code\":null,\"sales_person\":null,\"sales_person_contact_no\":null,\"reservation_contact_no\":null,\"email\":null,\"address\":null},{\"id\":670,\"name\":\"Electronic Data Systems\",\"iata\":\"1Y\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/1Y.png\",\"country\":{\"id\":185,\"name\":\"United States\",\"iso\":\"US\",\"iso3\":\"USA\",\"flag\":\"https://api.flyghuri.com/media/logo/countries/US.svg\",\"phone_code\":\"1201\"},\"date_change_code\":null,\"no_show_charge_code\":null,\"sales_person\":null,\"sales_person_contact_no\":null,\"reservation_contact_no\":null,\"email\":null,\"address\":null},{\"id\":669,\"name\":\"Air Astra\",\"iata\":\"2A\",\"logo\":\"https://api.flyghuri.com/media/logo/airlines/square/2A.png\",\"country\":{\"id\":14,\"name\":\"Bangladesh\",\"iso\":\"BD\",\"iso3\":\"BGD\",\"flag\":\"https://api.flyghuri.com/media/logo/countries/BD.svg\",\"phone_code\":\"880\"},\"date_change_code\":null,\"no_show_charge_code\""
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/about-us?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/careers?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/press-media?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/partners?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/faq?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/about-us?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/faq?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/careers?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/privacy-policy?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/partners?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/privacy-policy?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/press-media?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/terms-and-conditions?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/terms-and-conditions?_rsc=19zvn",
+      "rt": "fetch"
+    },
+    {
+      "t": "req",
+      "method": "GET",
+      "url": "https://flyghuri.com/cancellation-reissue-policy?_rsc=19zvn",
+      "rt": "fetch",
+      "post": null
+    },
+    {
+      "t": "res",
+      "status": 200,
+      "url": "https://flyghuri.com/cancellation-reissue-policy?_rsc=19zvn",
+      "rt": "fetch"
+    }
+  ]
+}

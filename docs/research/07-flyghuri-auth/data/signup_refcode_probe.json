@@ -1,0 +1,40 @@
+{
+  "with_refcode": {
+    "activeTab": [
+      {
+        "t": "Individual",
+        "active": false
+      },
+      {
+        "t": "Business",
+        "active": true
+      }
+    ],
+    "firstNameVisible": true,
+    "agencyNameVisible": false,
+    "headerButtons": [
+      "Sign In",
+      "Sign Up"
+    ],
+    "headerHTML": "Sign In\nSign Up"
+  },
+  "plain": {
+    "activeTab": [
+      {
+        "t": "Individual",
+        "active": true
+      },
+      {
+        "t": "Business",
+        "active": false
+      }
+    ],
+    "firstNameVisible": true,
+    "agencyNameVisible": false,
+    "headerButtons": [
+      "Sign In",
+      "Sign Up"
+    ],
+    "headerHTML": "Sign In\nSign Up"
+  }
+}

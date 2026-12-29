@@ -1,0 +1,232 @@
+{
+  "pages": {
+    "signup": {
+      "url": "https://flyghuri.com/auth/signup",
+      "status": 200,
+      "bytes": 16720
+    },
+    "login": {
+      "url": "https://flyghuri.com/auth/login",
+      "status": 200,
+      "bytes": 16246
+    }
+  },
+  "chunks": [
+    {
+      "path": "/_next/static/chunks/1451-39008911e5cbe1e6.js",
+      "file": "1451-39008911e5cbe1e6.js",
+      "status": 200,
+      "bytes": 26963,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/1867-f21517fe1afab66e.js",
+      "file": "1867-f21517fe1afab66e.js",
+      "status": 200,
+      "bytes": 8571,
+      "seen_on": [
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/2117-106abea385131b62.js",
+      "file": "2117-106abea385131b62.js",
+      "status": 200,
+      "bytes": 124727,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/2871-fd41af6a9e4d6952.js",
+      "file": "2871-fd41af6a9e4d6952.js",
+      "status": 200,
+      "bytes": 9291,
+      "seen_on": [
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/3145-ad70277baa991455.js",
+      "file": "3145-ad70277baa991455.js",
+      "status": 200,
+      "bytes": 14043,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/3557-b404e68e51fd8b65.js",
+      "file": "3557-b404e68e51fd8b65.js",
+      "status": 200,
+      "bytes": 81941,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/3598-20c429e2d67d2b63.js",
+      "file": "3598-20c429e2d67d2b63.js",
+      "status": 200,
+      "bytes": 9748,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/3997-8ecc9446e18946db.js",
+      "file": "3997-8ecc9446e18946db.js",
+      "status": 200,
+      "bytes": 9529,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/5372-287a1710867fd2f7.js",
+      "file": "5372-287a1710867fd2f7.js",
+      "status": 200,
+      "bytes": 8778,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/5813-5ab69db72f02e017.js",
+      "file": "5813-5ab69db72f02e017.js",
+      "status": 200,
+      "bytes": 8674,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/8208-ab767681c60ebbff.js",
+      "file": "8208-ab767681c60ebbff.js",
+      "status": 200,
+      "bytes": 32918,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/825-b16e1a47f4e0c495.js",
+      "file": "825-b16e1a47f4e0c495.js",
+      "status": 200,
+      "bytes": 7871,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/9425-e05deea55d831f6d.js",
+      "file": "9425-e05deea55d831f6d.js",
+      "status": 200,
+      "bytes": 9001,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/9741-1b609f2464ca8a7a.js",
+      "file": "9741-1b609f2464ca8a7a.js",
+      "status": 200,
+      "bytes": 9117,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/app/auth/login/page-eee9c54fd4761e82.js",
+      "file": "page-eee9c54fd4761e82.js",
+      "status": 200,
+      "bytes": 22637,
+      "seen_on": [
+        "login"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/app/auth/signup/page-c52c365931b9ea97.js",
+      "file": "page-c52c365931b9ea97.js",
+      "status": 200,
+      "bytes": 46968,
+      "seen_on": [
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/app/layout-f0bd13214314f1ce.js",
+      "file": "layout-f0bd13214314f1ce.js",
+      "status": 200,
+      "bytes": 107643,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/app/not-found-bb42d0d1cc018144.js",
+      "file": "not-found-bb42d0d1cc018144.js",
+      "status": 200,
+      "bytes": 4208,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/fd9d1056-3c44e28413fda3f5.js",
+      "file": "fd9d1056-3c44e28413fda3f5.js",
+      "status": 200,
+      "bytes": 172837,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/main-app-58264f1206bd702d.js",
+      "file": "main-app-58264f1206bd702d.js",
+      "status": 200,
+      "bytes": 471,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "file": "polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "bytes": 112594,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    },
+    {
+      "path": "/_next/static/chunks/webpack-e9b4983209ce1fab.js",
+      "file": "webpack-e9b4983209ce1fab.js",
+      "status": 200,
+      "bytes": 3847,
+      "seen_on": [
+        "login",
+        "signup"
+      ]
+    }
+  ]
+}

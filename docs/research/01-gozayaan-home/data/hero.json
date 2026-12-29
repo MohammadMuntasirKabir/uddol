@@ -1,0 +1,363 @@
+{
+ "captured": "2026-12-29",
+ "service_tabs": [
+  "Flight",
+  "Hotel",
+  "Tour",
+  "Visa"
+ ],
+ "default_tab": "Flight",
+ "defaults_on_load": {
+  "from": "Dhaka (DAC, Hazrat Shahjalal International Airport)",
+  "to": "Cox's Bazar (CXB, Cox's Bazar Airport)",
+  "departure": "03 Jan'27 (Sunday)",
+  "return": null,
+  "travellers": "1 Traveler",
+  "class": "Economy"
+ },
+ "flight": {
+  "trip_types": [
+   "One Way",
+   "Round Way",
+   "Multi City"
+  ],
+  "trip_type_default": "One Way",
+  "fields": [
+   "From (airport picker)",
+   "To (airport picker)",
+   "Departure Date (datepicker)",
+   "Return Date (datepicker; shows \"Save more on return flight\" placeholder until trip type = Round Way)",
+   "Traveller, Class (popover)"
+  ],
+  "round_way_behavior": "return date field fills with default 04 Jan'27 (Monday)",
+  "multi_city_behavior": "adds second From/To/Departure segment + add/remove control; text: FROM, TO, DEPARTURE DATE, TRAVELER, CLASS; supports >=2 segments",
+  "fare_types_on_home": null,
+  "airport_picker": {
+   "input_placeholder": "Type to search",
+   "empty_query_default_list": [
+    "DAC — Hazrat Shahjalal International Airport, Dhaka, Bangladesh",
+    "CXB — Cox's Bazar Airport, Cox's Bazar, Bangladesh",
+    "JSR — Jessore Airport, Jessore, Bangladesh",
+    "CGP — Shah Amanat International Airport, Chittagong, Bangladesh",
+    "SPD — Saidpur Airport, Saidpur, Bangladesh",
+    "ZYL — Osmany International Airport, Sylhet Osmani, Bangladesh",
+    "LHR — London Heathrow Airport, London, United Kingdom",
+    "JFK — John F Kennedy International Airport, New York, United States"
+   ],
+   "default_count": 8,
+   "api": "https://search.gozayaan.com/airport/suggestion/v1/?region=BD  (+ &q=<query>)",
+   "api_item_fields": [
+    "city",
+    "country",
+    "country_code",
+    "iata_code",
+    "index",
+    "is_selectable",
+    "name",
+    "node_count",
+    "nodes",
+    "type"
+   ],
+   "sample_search_syl": "q=syl → Sylhet ZYL (city group, 1 node), Westerland Sylt GWT, Ust-Tsylma UTS, State College SCE",
+   "layout": "title = airport name + IATA code chip; subtitle = City, Country"
+  },
+  "datepicker": {
+   "popup_class": "datepicker flight-datepicker center",
+   "title": "Select journey date",
+   "layout": "dual-month calendar (Jan 2027 + Feb 2027 at capture), 7-col grid, Su Mo Tu We Th Fr Sa",
+   "day_cell": "day (selected|disabled) with sub-text highlighted-text showing per-day fare abbreviated (e.g. 4.8K)",
+   "min_date_observed": "2027-01-01 (past days rendered .day.disabled)",
+   "fares_source": "POST https://production.gozayaan.com/api/flight/trip-wise-min-fare/ (data_type CALENDAR_VIEW)",
+   "footer": "Fare is indicative · From BDT 4,849 Per Adult",
+   "navigation": ".navigate-month.prev / .navigate-month.next spans",
+   "mobile": "\"Done\" button (.picker-mb-btn) instead of hover-outside close",
+   "fares_shown": "lowest fare per day in green (.highlighted-text) — all 4.8K for DAC–CXB in capture"
+  },
+  "traveller_class_popover": {
+   "title": "Edit Traveler",
+   "counters": [
+    {
+     "label": "Adult",
+     "age": "12 years and above",
+     "min": 1
+    },
+    {
+     "label": "Children",
+     "age": "2-11 years",
+     "min": 0
+    },
+    {
+     "label": "Infant",
+     "age": "Below 2 years",
+     "min": 0
+    }
+   ],
+   "class_options": [
+    "Economy",
+    "Business"
+   ],
+   "cta": "Done"
+  },
+  "submit": {
+   "url_pattern": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-03",
+   "query_keys": [
+    "adult",
+    "child",
+    "child_age",
+    "infant",
+    "cabin_class",
+    "trips (origin,origin_type,destination,destination_type,YYYY-MM-DD per segment)"
+   ],
+   "result_page_title": "Flight Search | GoZayaan",
+   "result_page_note": "Renders shell then \"Hang tight! We're finding the best flight options for you.\" — results covered by 02-gozayaan-search."
+  }
+ },
+ "hotel": {
+  "fields": [
+   "CITY/HOTEL/RESORT/AREA",
+   "CHECK IN",
+   "CHECK OUT",
+   "ROOMS & GUESTS"
+  ],
+  "defaults": {
+   "location": "Cox's Bazar, Bangladesh",
+   "checkin": "03 Jan'27",
+   "checkout": "04 Jan'27",
+   "guests": "1 Room, 2 Guests (2 Adults)"
+  },
+  "preference_chips": [
+   "Search for Business",
+   "Couples",
+   "Families",
+   "Friends",
+   "Solo"
+  ],
+  "input_names": "hotel-pre-filter checkboxes (for_business, for_couples, for_families, for_friends, for_solo)",
+  "submit_url": "https://gozayaan.com/hotel/list?checkin=2027-01-03&checkout=2027-01-04&search=&location=529185&rooms=1,2,0&child_ages=",
+  "submit_pattern": "/hotel/list?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&search=&location={city_id}&rooms=1,2,0&child_ages=",
+  "result_title": "Hotel List | GoZayaan"
+ },
+ "tour": {
+  "fields": [
+   "LOCATION/TOUR"
+  ],
+  "default": "Cox's Bazar",
+  "submit_url": "https://gozayaan.com/tour/list?location=3",
+  "submit_pattern": "/tour/list?location={location_id}",
+  "result_title": "Cox's Bazar | GoZayaan"
+ },
+ "visa": {
+  "fields": [
+   "COUNTRY",
+   "VISA TYPE"
+  ],
+  "defaults": {
+   "country": "Singapore",
+   "visa_type": "Tourist"
+  },
+  "submit_url": "https://gozayaan.com/visa?country=SG",
+  "submit_pattern": "/visa?country=SG (ISO-2)",
+  "result_title": "Singapore | GoZayaan",
+  "result_note": "Visa landing page shows visa type, processing time, GoZayaan processing fee (BDT 6,500) and Experience Center addresses."
+ },
+ "tab_dumps": {
+  "Hotel": {
+   "url": "https://gozayaan.com/?search=hotel",
+   "activeTab": "Hotel",
+   "tabs": [
+    "Flight",
+    "Hotel",
+    "Tour",
+    "Visa"
+   ],
+   "bodyText": "Flight Hotel Tour Visa CITY/HOTEL/RESORT/AREA Cox's Bazar Bangladesh CHECK IN 03 Jan'27 Sunday CHECK OUT 04 Jan'27 Monday ROOMS & GUESTS 1 Room, 2 Guests 2 Adults Search for Business Couples Families Friends Solo Search",
+   "formHTML": "<div data-v-0c495d48=\"\" class=\"hotel\"><div data-v-0c495d48=\"\" class=\"hotel-search bar\"><div data-v-69bee1b4=\"\" data-v-0c495d48=\"\" class=\"box location\"> <span data-v-69bee1b4=\"\" class=\"label\">City/Hotel/Resort/Area</span> <div data-v-69bee1b4=\"\" class=\"value\">\n        Cox's Bazar\n      </div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    Bangladesh\n  </span> <div data-v-6f4d0889=\"\" data-v-a0c8567a=\"\" data-v-0c495d48=\"\" class=\"suggestion-dropdown location-suggestion\" data-v-69bee1b4=\"\" style=\"display: none;\"><div data-v-6f4d0889=\"\" class=\"input-wrapper\"><span data-v-6f4d0889=\"\" data-testid=\"close\" class=\"close\"></span> <input data-v-6f4d0889=\"\" id=\"search-input\" type=\"text\" autocomplete=\"off\" placeholder=\"Type to search\"> <span data-v-6f4d0889=\"\" data-testid=\"clear\" class=\"clear\"></span></div> <!----></div></div> <div data-v-69bee1b4=\"\" data-v-0c495d48=\"\" class=\"box checkin\"> <span data-v-69bee1b4=\"\" class=\"label\">Check In</span> <div data-v-69bee1b4=\"\" class=\"value\">\n        03\n        <span data-v-0c495d48=\"\" data-v-69bee1b4=\"\">Jan'27</span></div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    Sunday\n  </span> <!----></div> <div data-v-69bee1b4=\"\" data-v-0c495d48=\"\" class=\"box checkout\"> <span data-v-69bee1b4=\"\" class=\"label\">Check Out</span> <div data-v-69bee1b4=\"\" class=\"value\">\n        04\n        <span data-v-0c495d48=\"\" data-v-69bee1b4=\"\">Jan'27</span></div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    Monday\n  </span> </div> <div data-v-69bee1b4=\"\" data-v-0c495d48=\"\" class=\"box guests\"> <span data-v-69bee1b4=\"\" class=\"label\">Rooms &amp; Guests</span> <div data-v-69bee1b4=\"\" class=\"value\">\n        1\n        <span data-v-0c495d48=\"\" data-v-69bee1b4=\"\">Room,</span>\n        2\n        <span data-v-0c495d48=\"\" data-v-69bee1b4=\"\">\n          Guests\n        </span></div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    2 Adults\n  </span> <!----></div> <!----></div> <div data-v-0c495d48=\"\" class=\"hotel-pre-filter d-flex align-items-center flex-wrap\"><span data-v-0c495d48=\"\" class=\"font-weight-bolder text-primary mr-1\">Search for</span> <div data-v-0c495d48=\"\" class=\"mr-1 trip-checkbox custom-control custom-checkbox\"><input type=\"checkbox\" name=\"hotel-pre-filter\" class=\"custom-control-input\" value=\"for_business\" id=\"__BVID__280\"><label class=\"custom-control-label\" for=\"__BVID__280\">\n      Business\n    </label></div><div data-v-0c495d48=\"\" class=\"mr-1 trip-checkbox custom-control custom-checkbox\"><input type=\"checkbox\" name=\"hotel-pre-filter\" class=\"custom-control-input\" value=\"for_couples\" id=\"__BVID__281\"><label class=\"custom-control-label\" for=\"__BVID__281\">\n      Couples\n    </label></div><div data-v-0c495d48=\"\" class=\"mr-1 trip-checkbox custom-control custom-checkbox\"><input type=\"checkbox\" name=\"hotel-pre-filter\" class=\"custom-control-input\" value=\"for_families\" id=\"__BVID__282\"><label class=\"custom-control-label\" for=\"__BVID__282\">\n      Families\n    </label></div><div data-v-0c495d48=\"\" class=\"mr-1 trip-checkbox custom-control custom-checkbox\"><input type=\"checkbox\" name=\"hotel-pre-filter\" class=\"custom-control-input\" value=\"for_friends\" id=\"__BVID__283\"><label class=\"custom-control-label\" for=\"__BVID__283\">\n      Friends\n    </label></div><div data-v-0c495d48=\"\" class=\"mr-1 trip-checkbox custom-control custom-checkbox\"><input type=\"checkbox\" name=\"hotel-pre-filter\" class=\"custom-control-input\" value=\"for_solo\" id=\"__BVID__284\"><label class=\"custom-control-label\" for=\"__BVID__284\">\n      Solo\n    </label></div></div></div>\n<div class=\"search-btn-container\"><button type=\"button\" class=\"search-btn\">\n          Search\n        </button></div>",
+   "inputs": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "",
+     "id": "search-input",
+     "placeholder": "Type to search",
+     "value": "",
+     "cls": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "checkbox",
+     "name": "hotel-pre-filter",
+     "id": "__BVID__280",
+     "placeholder": "",
+     "value": "for_business",
+     "cls": "custom-control-input"
+    },
+    {
+     "tag": "INPUT",
+     "type": "checkbox",
+     "name": "hotel-pre-filter",
+     "id": "__BVID__281",
+     "placeholder": "",
+     "value": "for_couples",
+     "cls": "custom-control-input"
+    },
+    {
+     "tag": "INPUT",
+     "type": "checkbox",
+     "name": "hotel-pre-filter",
+     "id": "__BVID__282",
+     "placeholder": "",
+     "value": "for_families",
+     "cls": "custom-control-input"
+    },
+    {
+     "tag": "INPUT",
+     "type": "checkbox",
+     "name": "hotel-pre-filter",
+     "id": "__BVID__283",
+     "placeholder": "",
+     "value": "for_friends",
+     "cls": "custom-control-input"
+    },
+    {
+     "tag": "INPUT",
+     "type": "checkbox",
+     "name": "hotel-pre-filter",
+     "id": "__BVID__284",
+     "placeholder": "",
+     "value": "for_solo",
+     "cls": "custom-control-input"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Search",
+     "cls": "search-btn"
+    }
+   ],
+   "boxes": [
+    {
+     "cls": "box location",
+     "text": "CITY/HOTEL/RESORT/AREA Cox's Bazar Bangladesh"
+    },
+    {
+     "cls": "input-wrapper",
+     "text": ""
+    },
+    {
+     "cls": "box checkin",
+     "text": "CHECK IN 03 Jan'27 Sunday"
+    },
+    {
+     "cls": "box checkout",
+     "text": "CHECK OUT 04 Jan'27 Monday"
+    },
+    {
+     "cls": "box guests",
+     "text": "ROOMS & GUESTS 1 Room, 2 Guests 2 Adults"
+    },
+    {
+     "cls": "custom-control-input",
+     "text": ""
+    },
+    {
+     "cls": "custom-control-input",
+     "text": ""
+    },
+    {
+     "cls": "custom-control-input",
+     "text": ""
+    },
+    {
+     "cls": "custom-control-input",
+     "text": ""
+    },
+    {
+     "cls": "custom-control-input",
+     "text": ""
+    }
+   ]
+  },
+  "Tour": {
+   "url": "https://gozayaan.com/?search=tour",
+   "activeTab": "Tour",
+   "tabs": [
+    "Flight",
+    "Hotel",
+    "Tour",
+    "Visa"
+   ],
+   "bodyText": "Flight Hotel Tour Visa LOCATION/TOUR Cox's Bazar Search",
+   "formHTML": "<div data-v-98b7d51e=\"\" class=\"tour\"><div data-v-98b7d51e=\"\" class=\"tour-search bar\"><div data-v-69bee1b4=\"\" data-v-98b7d51e=\"\" class=\"box location\"> <span data-v-69bee1b4=\"\" class=\"label\">Location/Tour</span> <div data-v-69bee1b4=\"\" class=\"value\">\n        Cox's Bazar\n      </div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    &nbsp;\n  </span> <div data-v-6f4d0889=\"\" data-v-43d905e6=\"\" data-v-98b7d51e=\"\" class=\"suggestion-dropdown location-suggestion\" data-v-69bee1b4=\"\" style=\"display: none;\"><div data-v-6f4d0889=\"\" class=\"input-wrapper\"><span data-v-6f4d0889=\"\" data-testid=\"close\" class=\"close\"></span> <input data-v-6f4d0889=\"\" id=\"search-input\" type=\"text\" autocomplete=\"off\" placeholder=\"Type to search\"> <span data-v-6f4d0889=\"\" data-testid=\"clear\" class=\"clear\"></span></div> <!----></div></div> <!----></div></div>\n<div class=\"search-btn-container\"><button type=\"button\" class=\"search-btn\">\n          Search\n        </button></div>",
+   "inputs": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "",
+     "id": "search-input",
+     "placeholder": "Type to search",
+     "value": "",
+     "cls": ""
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Search",
+     "cls": "search-btn"
+    }
+   ],
+   "boxes": [
+    {
+     "cls": "box location",
+     "text": "LOCATION/TOUR Cox's Bazar"
+    },
+    {
+     "cls": "input-wrapper",
+     "text": ""
+    }
+   ]
+  },
+  "Visa": {
+   "url": "https://gozayaan.com/?search=visa",
+   "activeTab": "Visa",
+   "tabs": [
+    "Flight",
+    "Hotel",
+    "Tour",
+    "Visa"
+   ],
+   "bodyText": "Flight Hotel Tour Visa COUNTRY Singapore VISA TYPE Tourist Search",
+   "formHTML": "<div data-v-2b4fa0e8=\"\" class=\"visa-search bar\"><div data-v-69bee1b4=\"\" data-v-2b4fa0e8=\"\" class=\"box country\"> <span data-v-69bee1b4=\"\" class=\"label\">Country</span> <div data-v-69bee1b4=\"\" class=\"value\">\n      Singapore\n    </div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    &nbsp;\n  </span> <div data-v-6f4d0889=\"\" data-v-1822eab9=\"\" data-v-2b4fa0e8=\"\" class=\"suggestion-dropdown country-suggestion\" data-v-69bee1b4=\"\" style=\"display: none;\"><div data-v-6f4d0889=\"\" class=\"input-wrapper\"><span data-v-6f4d0889=\"\" data-testid=\"close\" class=\"close\"></span> <input data-v-6f4d0889=\"\" id=\"search-input\" type=\"text\" autocomplete=\"off\" placeholder=\"Type to search\"> <span data-v-6f4d0889=\"\" data-testid=\"clear\" class=\"clear\"></span></div> <ul data-v-6f4d0889=\"\" class=\"suggestion-list\"><li data-v-6f4d0889=\"\" class=\"suggestion\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text-wrapper\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text\"><i data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"icon icon-map-marker-grey\"></i> <span data-v-1822eab9=\"\" data-v-6f4d0889=\"\">\n          Sri Lanka\n        </span></div></div></li><li data-v-6f4d0889=\"\" class=\"suggestion\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text-wrapper\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text\"><i data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"icon icon-map-marker-grey\"></i> <span data-v-1822eab9=\"\" data-v-6f4d0889=\"\">\n          China\n        </span></div></div></li><li data-v-6f4d0889=\"\" class=\"suggestion\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text-wrapper\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text\"><i data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"icon icon-map-marker-grey\"></i> <span data-v-1822eab9=\"\" data-v-6f4d0889=\"\">\n          Thailand\n        </span></div></div></li><li data-v-6f4d0889=\"\" class=\"suggestion\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text-wrapper\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text\"><i data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"icon icon-map-marker-grey\"></i> <span data-v-1822eab9=\"\" data-v-6f4d0889=\"\">\n          Malaysia\n        </span></div></div></li><li data-v-6f4d0889=\"\" class=\"suggestion\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text-wrapper\"><div data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"suggestion-text\"><i data-v-1822eab9=\"\" data-v-6f4d0889=\"\" class=\"icon icon-map-marker-grey\"></i> <span data-v-1822eab9=\"\" data-v-6f4d0889=\"\">\n          Singapore\n        </span></div></div></li></ul></div></div> <div data-v-69bee1b4=\"\" data-v-2b4fa0e8=\"\" class=\"box type\"> <span data-v-69bee1b4=\"\" class=\"label\">Visa Type</span> <div data-v-69bee1b4=\"\" class=\"value\">\n      Tourist\n    </div> <span data-v-69bee1b4=\"\" class=\"sub-value\">\n    &nbsp;\n  </span> </div></div>\n<div class=\"search-btn-container\"><button type=\"button\" class=\"search-btn\">\n          Search\n        </button></div>",
+   "inputs": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "",
+     "id": "search-input",
+     "placeholder": "Type to search",
+     "value": "",
+     "cls": ""
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Search",
+     "cls": "search-btn"
+    }
+   ],
+   "boxes": [
+    {
+     "cls": "box country",
+     "text": "COUNTRY Singapore"
+    },
+    {
+     "cls": "input-wrapper",
+     "text": ""
+    },
+    {
+     "cls": "box type",
+     "text": "VISA TYPE Tourist"
+    }
+   ]
+  }
+ }
+}

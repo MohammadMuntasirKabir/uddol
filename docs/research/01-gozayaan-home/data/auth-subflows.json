@@ -1,0 +1,79 @@
+{
+ "signup": {
+  "url": "https://gozayaan.com/account/signup",
+  "title": "Sign Up | GoZayaan",
+  "text": "Sign Up Create an account to easily use gozayaan.com services. Email Mobile +880 Password By creating an account you agree to our Terms & Conditions Sign Up Already have an Account? Sign In",
+  "inputs": [
+   {
+    "type": "email",
+    "id": "email",
+    "placeholder": "someone@example.com"
+   },
+   {
+    "type": "text",
+    "id": "",
+    "placeholder": "1XXX XXXXXX"
+   },
+   {
+    "type": "password",
+    "id": "password",
+    "placeholder": "some@pass#123"
+   },
+   {
+    "type": "checkbox",
+    "id": "__BVID__150",
+    "placeholder": ""
+   },
+   {
+    "type": "file",
+    "id": "ascend-wc-file",
+    "placeholder": ""
+   }
+  ],
+  "buttons": [
+   "Sign Up"
+  ],
+  "links": [
+   {
+    "t": "Terms & Conditions",
+    "h": "/terms"
+   },
+   {
+    "t": "Terms",
+    "h": "/terms"
+   },
+   {
+    "t": "Refund Policy",
+    "h": "/refund-policy"
+   },
+   {
+    "t": "EMI Policy",
+    "h": "/emi-policy"
+   },
+   {
+    "t": "Privacy Policy",
+    "h": "/privacy-policy"
+   },
+   {
+    "t": "details.",
+    "h": "/terms"
+   }
+  ]
+ },
+ "forgot": {
+  "url": "https://gozayaan.com/account/forgot-password",
+  "cardText": "Forgot Password? Please enter your email address and we'll send you a link to reset your password. Email Send Mail",
+  "inputs": [
+   {
+    "type": "email",
+    "id": "email",
+    "placeholder": "someone@example.com"
+   },
+   {
+    "type": "file",
+    "id": "ascend-wc-file",
+    "placeholder": ""
+   }
+  ]
+ }
+}

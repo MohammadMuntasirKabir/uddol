@@ -1,0 +1,72 @@
+{
+  "palette": {
+    "primary": {
+      "50": "#F2EEF9",
+      "100": "#E2DBF2",
+      "200": "#C9BBE7",
+      "300": "#AB95DA",
+      "400": "#8666C9",
+      "500": "#6B44BD",
+      "600": "#572BB4",
+      "700": "#472394",
+      "800": "#361B70",
+      "900": "#25124C",
+      "950": "#160B2D",
+      "source": "CSS custom properties --primary-50..950 (rgb triplets) on :root; also overridable via localStorage keys primary_theme_vars / primary_theme_tone"
+    },
+    "accent_orange": {
+      "500": "#F97316",
+      "600": "#EA580C",
+      "400": "#FB923C",
+      "source": "Tailwind orange scale classes (text-orange-500/600, bg-orange-500); logo \"fly\" is orange"
+    },
+    "neutrals": {
+      "page_bg": "rgb(243,244,246) gray-100 on homepage; near-white/very light cool gray on inner pages and results",
+      "card": "#FFFFFF",
+      "text": "gray-900/800 headings, gray-500/600 body"
+    },
+    "gradients": [
+      "primary-600 -> primary-700 buttons",
+      "primary-50 -> primary-100/50 chips",
+      "hero background image /assets/bg/bg-brand.jpg (peach-to-lavender gradient with orange & purple road/ribbon graphics, dotted world map, skyline silhouettes, flight arcs)"
+    ]
+  },
+  "typography": {
+    "font": "Inter (next/font google, variable __Inter_7c7bf3; --font-inter)",
+    "weights_used": [
+      "font-medium",
+      "font-semibold",
+      "font-bold",
+      "font-black"
+    ],
+    "style": "Geometric/humanist sans throughout; heavy black headings (font-black), small uppercase section eyebrows, pill labels. No serif.",
+    "sizes_observed": {
+      "home_h1": "text-xl sm:text-2xl md:text-3xl font-black",
+      "home_h2": "text-2xl md:text-3xl font-black",
+      "body": "text-sm / text-base"
+    }
+  },
+  "logo": {
+    "file": "https://flyghuri.com/assets/fg-logo.png",
+    "dimensions": "1200x349 (displayed h-9/h-10)",
+    "design": "lowercase wordmark \"flyghuri\": \"fly\" orange, \"ghuri\" deep purple, orange dot over i; white version used over purple header/hero artwork"
+  },
+  "brand_assets": [
+    "/assets/bg/bg-brand.jpg (hero background, 1672x941)",
+    "/assets/business-banner.jpg (Qatar Business Class banner)",
+    "/assets/fg-logo.png",
+    "/assets/favicon.png",
+    "ghuri.s3.amazonaws.com promotional images generated with ChatGPT-style artwork"
+  ],
+  "layout_motifs": [
+    "Centered white search card floating over full-bleed illustrated hero; Flight/Hotel pill tabs overlapping the card top edge",
+    "Dotted world map + curved flight-path arcs with two airplane silhouettes (orange left, purple right)",
+    "Rounded-2xl cards with very light borders and soft shadows; pill chips and pill buttons; 2xl radii",
+    "Purple gradient primary buttons (from-primary-600 to-primary-700, hover:scale-105)",
+    "Orange accent for logo + strikethrough original prices + ad labels",
+    "Deal/destination cards with image backgrounds and white overlay text (Bangkok card has 359x541 portrait aspect)",
+    "Floating right-edge age-calculator tab (purple) with drawer, plus floating bottom-right airplane/quick-action button on all pages",
+    "24-airline logo wall in 6-col x 4-row white cards"
+  ],
+  "recognizability": "Purple (#572BB4) + orange identity, orange \"fly\" wordmark, illustrated gradient hero with world-map motif, pill-tabbed white search card, dense rounded-card results page, and constant purple gradient CTAs."
+}

@@ -1,0 +1,1326 @@
+{
+ "390": {
+  "url": "https://sharetrip.net/login",
+  "title": "Sign in",
+  "metaDescription": "ShareTrip is the best travel agency in Bangladesh. We provide amazing travel services including air tickets, tour packages, hotel booking and visa processing.",
+  "body": {
+   "tag": "body",
+   "cls": "",
+   "text": "Please Sign in You need to Sign in first to continue Google Facebook Or Sign In with Email",
+   "color": "#1a2a3d",
+   "bg": "#ffffff",
+   "bgImage": null,
+   "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(26, 42, 61)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -17,
+    "w": 390,
+    "h": 1839
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 162,
+   "background": [
+    [
+     "#f5f7fa",
+     5
+    ],
+    [
+     "#ffffff",
+     2
+    ],
+    [
+     "#1882ff",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#1a2a3d",
+     50
+    ],
+    [
+     "#3e4957",
+     26
+    ],
+    [
+     "#1a2b3d",
+     8
+    ],
+    [
+     "#1882ff",
+     6
+    ],
+    [
+     "#000000",
+     4
+    ],
+    [
+     "#5a6573",
+     3
+    ],
+    [
+     "#ffffff",
+     2
+    ]
+   ],
+   "fonts": [
+    [
+     "Murecho",
+     99
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     80
+    ],
+    [
+     "475",
+     11
+    ],
+    [
+     "525",
+     8
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     141
+    ],
+    [
+     "4px",
+     13
+    ],
+    [
+     "8px",
+     7
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(104, 111, 119, 0.16) 0px 3px 6px 0px",
+     1
+    ],
+    [
+     "rgba(0, 0, 0, 0.04) 0px 12px 32px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "div",
+     "cls": "header-navbar",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 0,
+      "w": 366,
+      "h": 60
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "header-logo MuiBox-root mui-1hvlx8f",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "0px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 128,
+      "y": 12,
+      "w": 122,
+      "h": 34
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    }
+   ],
+   "h1": [],
+   "h2": [],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-14sn4p3",
+     "text": "",
+     "color": "#1882ff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "24.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "4px",
+     "boxShadow": null,
+     "border": "0px none rgb(24, 130, 255)",
+     "textTransform": "uppercase",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 18,
+      "w": 24,
+      "h": 24
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gyzbya",
+     "text": "Google",
+     "color": "#3e4957",
+     "bg": "#f5f7fa",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "475",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "capitalize",
+     "padding": "12px",
+     "rect": {
+      "x": 32,
+      "y": 187,
+      "w": 150,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gyzbya",
+     "text": "Facebook",
+     "color": "#3e4957",
+     "bg": "#f5f7fa",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "475",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "capitalize",
+     "padding": "12px",
+     "rect": {
+      "x": 190,
+      "y": 187,
+      "w": 168,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeXLarge MuiButton-colorPrimary MuiButton-fullWidth mu",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#1882ff",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "525",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "12px 24px",
+     "rect": {
+      "x": 32,
+      "y": 517,
+      "w": 326,
+      "h": 48
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "MuiInputBase-input MuiOutlinedInput-input mui-1pk1fka",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "textTransform": "none",
+     "padding": "13px 12px",
+     "rect": {
+      "x": 32,
+      "y": 325,
+      "w": 326,
+      "h": 49
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "MuiInputBase-input MuiOutlinedInput-input mui-1pk1fka",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "textTransform": "none",
+     "padding": "13px 12px",
+     "rect": {
+      "x": 32,
+      "y": 416,
+      "w": 326,
+      "h": 49
+     }
+    }
+   ],
+   "forms": [
+    {
+     "tag": "form",
+     "cls": "",
+     "text": "Please Sign in You need to Sign in first to continue Google Facebook Or Sign In with Email",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 12,
+      "y": 75,
+      "w": 366,
+      "h": 566
+     }
+    }
+   ],
+   "heroLike": [
+    {
+     "tag": "section",
+     "cls": "mui-o3ttf2",
+     "text": "Please Sign in You need to Sign in first to continue Google Facebook Or Sign In with Email",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": "url(\"https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/AuthArea.jpg\")",
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 43,
+      "w": 390,
+      "h": 630
+     }
+    }
+   ],
+   "cards": [],
+   "footer": [
+    {
+     "tag": "footer",
+     "cls": "",
+     "text": "MoCAT Certificate No.: 0012432 IATA Certificate No.: 42340012 DBID License No.: 402489389 ",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 673,
+      "w": 390,
+      "h": 1149
+     }
+    }
+   ]
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [],
+   "h3Text": [],
+   "buttonTexts": [
+    "Google",
+    "Facebook",
+    "Sign In"
+   ],
+   "images": [
+    {
+     "alt": "stPay",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/stPay.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "amexCard",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/amexCard.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "visaCard",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/visaCard.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "masterCard",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/masterCard.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "bkash",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/bkash.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "dbbl",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dbbl.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "nagad",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/nagad.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "upay",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/upay.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "tap",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/tap.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "okWallet",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/ok.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "dinners-club",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dinners-club.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "union-pay",
+     "src": "https://assets.sharetrip.net/union-pay.svg",
+     "w": 48,
+     "h": 28
+    }
+   ],
+   "svgCount": 16,
+   "bgImageUrls": [
+    "url(\"https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/AuthArea.jpg\")"
+   ]
+  },
+  "links": [
+   "/",
+   "/flight",
+   "/hotel",
+   "/shop",
+   "/holiday",
+   "/gift-card",
+   "https://d3trophy.com/",
+   "/login",
+   "/forgot-password",
+   "/signup",
+   "/about",
+   "/terms",
+   "/faq",
+   "/hotel-sitemap",
+   "/visa",
+   "mailto:ask@sharetrip.net",
+   "tel:13701",
+   "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0",
+   "https://www.facebook.com/sharetrip.net",
+   "http://m.me/sharetrip.net",
+   "https://twitter.com/ShareTripLtd",
+   "https://www.instagram.com/sharetripapp",
+   "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg",
+   "https://www.linkedin.com/company/sharetrip",
+   "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA",
+   "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+  ],
+  "stylesheetHosts": [
+   "cdn.sharetrip.net",
+   "accounts.google.com"
+  ],
+  "scriptHosts": [
+   "scripts.clarity.ms",
+   "cdn.jsdelivr.net",
+   "connect.facebook.net",
+   "www.clarity.ms",
+   "apis.google.com",
+   "www.googletagmanager.com",
+   "cdn.sharetrip.net",
+   "googleads.g.doubleclick.net",
+   "my1health.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": [
+   "GET https://api.sharetrip.net/api/v1/global-currency-config",
+   "GET https://accounts.google.com/gsi/status?client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.apps.googleusercontent.com&cas=7TI%2FKlFHAcAL4KO68A99PqBssCgKcsYp",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/top-selling-brands",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/items/top-selling-products",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/global-categories",
+   "GET https://api.sharetrip.net/api/v1/country",
+   "GET https://api.sharetrip.net/api/v1/ads",
+   "GET https://accounts.google.com/o/oauth2/iframerpc?action=checkOrigin&origin=https%3A%2F%2Fsharetrip.net&client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.app",
+   "POST https://i.clarity.ms/collect"
+  ]
+ },
+ "1440": {
+  "url": "https://sharetrip.net/login",
+  "title": "Sign in",
+  "metaDescription": "ShareTrip is the best travel agency in Bangladesh. We provide amazing travel services including air tickets, tour packages, hotel booking and visa processing.",
+  "body": {
+   "tag": "body",
+   "cls": "",
+   "text": "Flight Hotel Shop Holiday Gift Card Visa Others D3 Trophy Login Please Sign in You need to",
+   "color": "#1a2a3d",
+   "bg": "#ffffff",
+   "bgImage": null,
+   "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(26, 42, 61)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -8,
+    "w": 1440,
+    "h": 1559
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 246,
+   "background": [
+    [
+     "#f5f7fa",
+     4
+    ],
+    [
+     "#ffffff",
+     2
+    ],
+    [
+     "#1882ff",
+     2
+    ]
+   ],
+   "text": [
+    [
+     "#1a2a3d",
+     91
+    ],
+    [
+     "#3e4957",
+     26
+    ],
+    [
+     "#1a2b3d",
+     16
+    ],
+    [
+     "#5a6573",
+     11
+    ],
+    [
+     "#1882ff",
+     8
+    ],
+    [
+     "#ffffff",
+     4
+    ],
+    [
+     "#000000",
+     4
+    ]
+   ],
+   "fonts": [
+    [
+     "Murecho",
+     160
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     121
+    ],
+    [
+     "475",
+     19
+    ],
+    [
+     "525",
+     18
+    ],
+    [
+     "500",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     225
+    ],
+    [
+     "4px",
+     12
+    ],
+    [
+     "8px",
+     7
+    ],
+    [
+     "32px",
+     1
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(104, 111, 119, 0.16) 0px 3px 6px 0px",
+     1
+    ],
+    [
+     "rgba(0, 0, 0, 0.04) 0px 12px 32px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "div",
+     "cls": "header-navbar",
+     "text": "Flight Hotel Shop Holiday Gift Card Visa Others D3 Trophy Login",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 0,
+      "w": 1112,
+      "h": 68
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "header-logo MuiBox-root mui-1hvlx8f",
+     "text": "",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "0px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 164,
+      "y": 14,
+      "w": 144,
+      "h": 41
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeLarge MuiButton-colorPrimary header-sign-in-btn mui-",
+     "text": "Login",
+     "color": "#ffffff",
+     "bg": "#1882ff",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "525",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "32px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "8px 20px",
+     "rect": {
+      "x": 1196,
+      "y": 13,
+      "w": 80,
+      "h": 42
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Flight",
+     "href": "/flight",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Hotel",
+     "href": "/hotel",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Shop",
+     "href": "/shop",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Holiday",
+     "href": "/holiday",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Gift Card",
+     "href": "/gift-card",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "D3 Trophy",
+     "href": "https://d3trophy.com/",
+     "color": "#1a2a3d",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Login",
+     "href": "/login",
+     "color": "#ffffff",
+     "weight": "525",
+     "size": "14px"
+    }
+   ],
+   "h1": [],
+   "h2": [],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gs00r2",
+     "text": "Visa",
+     "color": "#1882ff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "24.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(24, 130, 255)",
+     "textTransform": "uppercase",
+     "padding": "4px 8px 2px",
+     "rect": {
+      "x": 813,
+      "y": 20,
+      "w": 64,
+      "h": 28
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gs00r2",
+     "text": "Others",
+     "color": "#1882ff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "lineHeight": "24.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgb(24, 130, 255)",
+     "textTransform": "uppercase",
+     "padding": "4px 8px 2px",
+     "rect": {
+      "x": 877,
+      "y": 20,
+      "w": 81,
+      "h": 28
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeLarge MuiButton-colorPrimary header-sign-in-btn mui-",
+     "text": "Login",
+     "color": "#ffffff",
+     "bg": "#1882ff",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "525",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "32px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "8px 20px",
+     "rect": {
+      "x": 1196,
+      "y": 13,
+      "w": 80,
+      "h": 42
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gyzbya",
+     "text": "Google",
+     "color": "#3e4957",
+     "bg": "#f5f7fa",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "475",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "capitalize",
+     "padding": "12px",
+     "rect": {
+      "x": 538,
+      "y": 288,
+      "w": 169,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary mui-1gyzbya",
+     "text": "Facebook",
+     "color": "#3e4957",
+     "bg": "#f5f7fa",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "475",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(62, 73, 87)",
+     "textTransform": "capitalize",
+     "padding": "12px",
+     "rect": {
+      "x": 715,
+      "y": 288,
+      "w": 187,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeXLarge MuiButton-colorPrimary MuiButton-fullWidth mu",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#1882ff",
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "525",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px none rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "12px 24px",
+     "rect": {
+      "x": 538,
+      "y": 618,
+      "w": 364,
+      "h": 48
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "MuiInputBase-input MuiOutlinedInput-input mui-1pk1fka",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "textTransform": "none",
+     "padding": "13px 12px",
+     "rect": {
+      "x": 538,
+      "y": 426,
+      "w": 364,
+      "h": 49
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "MuiInputBase-input MuiOutlinedInput-input mui-1pk1fka",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Poppins, \"Helvetica Neue\", Arial, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "textTransform": "none",
+     "padding": "13px 12px",
+     "rect": {
+      "x": 538,
+      "y": 517,
+      "w": 364,
+      "h": 49
+     }
+    }
+   ],
+   "forms": [
+    {
+     "tag": "form",
+     "cls": "",
+     "text": "Please Sign in You need to Sign in first to continue Google Facebook Or Sign In with Email",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 490,
+      "y": 140,
+      "w": 460,
+      "h": 610
+     }
+    }
+   ],
+   "heroLike": [
+    {
+     "tag": "section",
+     "cls": "mui-o3ttf2",
+     "text": "Please Sign in You need to Sign in first to continue Google Facebook Or Sign In with Email",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": "url(\"https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/AuthArea.jpg\")",
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 60,
+      "w": 1440,
+      "h": 770
+     }
+    }
+   ],
+   "cards": [],
+   "footer": [
+    {
+     "tag": "footer",
+     "cls": "",
+     "text": "MoCAT Certificate No.: 0012432 IATA Certificate No.: 42340012 DBID License No.: 402489389 ",
+     "color": "#1a2a3d",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "Murecho, \"-apple-system BlinkMacSystemFont Segoe UI Roboto Poppins Helvetica Neue Arial sans-serif\"",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(26, 42, 61)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 830,
+      "w": 1440,
+      "h": 721
+     }
+    }
+   ]
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [],
+   "h3Text": [],
+   "buttonTexts": [
+    "Visa",
+    "Others",
+    "Login",
+    "Google",
+    "Facebook",
+    "Sign In"
+   ],
+   "images": [
+    {
+     "alt": "stPay",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/stPay.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "amexCard",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/amexCard.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "visaCard",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/visaCard.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "masterCard",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/masterCard.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "bkash",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/bkash.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "dbbl",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dbbl.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "nagad",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/nagad.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "upay",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/upay.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "tap",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/tap.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "okWallet",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/ok.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "dinners-club",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dinners-club.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "union-pay",
+     "src": "https://assets.sharetrip.net/union-pay.svg",
+     "w": 48,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/basis.svg",
+     "w": 57,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/e-cab.svg",
+     "w": 40,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/pata.svg",
+     "w": 43,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/verified-by/comodo.svg",
+     "w": 53,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/our-partners/google.svg",
+     "w": 59,
+     "h": 20
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/authorised-by/iata.svg",
+     "w": 45,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/registered-at/dun.svg",
+     "w": 33,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/certified-by/iso-certification.svg",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/pci-dss.svg",
+     "w": 32,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/awarded-by/superbrandlogo.svg",
+     "w": 31,
+     "h": 28
+    }
+   ],
+   "svgCount": 16,
+   "bgImageUrls": [
+    "url(\"https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/AuthArea.jpg\")"
+   ]
+  },
+  "links": [
+   "/",
+   "/flight",
+   "/hotel",
+   "/shop",
+   "/holiday",
+   "/gift-card",
+   "https://d3trophy.com/",
+   "/login",
+   "/forgot-password",
+   "/signup",
+   "/about",
+   "/terms",
+   "/faq",
+   "/hotel-sitemap",
+   "/visa",
+   "mailto:ask@sharetrip.net",
+   "tel:13701",
+   "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0",
+   "https://www.facebook.com/sharetrip.net",
+   "http://m.me/sharetrip.net",
+   "https://twitter.com/ShareTripLtd",
+   "https://www.instagram.com/sharetripapp",
+   "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg",
+   "https://www.linkedin.com/company/sharetrip",
+   "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA",
+   "https://goo.gl/maps/GhtpTrDWUCp9yFf37",
+   "https://www.google.com/partners/agency?id=9312910745",
+   "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+  ],
+  "stylesheetHosts": [
+   "cdn.sharetrip.net",
+   "accounts.google.com"
+  ],
+  "scriptHosts": [
+   "scripts.clarity.ms",
+   "cdn.jsdelivr.net",
+   "connect.facebook.net",
+   "www.clarity.ms",
+   "apis.google.com",
+   "www.googletagmanager.com",
+   "cdn.sharetrip.net",
+   "googleads.g.doubleclick.net",
+   "my1health.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": [
+   "GET https://api.sharetrip.net/api/v1/global-currency-config",
+   "GET https://accounts.google.com/gsi/status?client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.apps.googleusercontent.com&cas=BIGOnEWuApi%2B6VctD0D7NXwTccf4Fd%2",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/top-selling-brands",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/items/top-selling-products",
+   "GET https://api.sharetrip.net/api/v1/lifestyle/shop/global-categories",
+   "GET https://api.sharetrip.net/api/v1/country",
+   "GET https://api.sharetrip.net/api/v1/ads",
+   "GET https://accounts.google.com/o/oauth2/iframerpc?action=checkOrigin&origin=https%3A%2F%2Fsharetrip.net&client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.app",
+   "POST https://q.clarity.ms/collect"
+  ]
+ }
+}

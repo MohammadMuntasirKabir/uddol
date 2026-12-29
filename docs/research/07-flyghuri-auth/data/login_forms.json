@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "captured_at": "2026-12-29T14:37:05.566Z",
+    "note": "All POSTs intercepted and mocked; no credential was submitted to the live API."
+  },
+  "login": {
+    "url": "/auth/login",
+    "heading": "Welcome back",
+    "subheading": "Sign in to continue your journey",
+    "fields": [
+      {
+        "id": "email",
+        "type": "email",
+        "label": "Email Address",
+        "autocomplete_attr": "new-password",
+        "rules": [
+          "\"Email is required\"",
+          "\"Enter a valid email address\""
+        ]
+      },
+      {
+        "id": "password",
+        "type": "password",
+        "label": "Password",
+        "inline_actions": [
+          "eye toggle"
+        ],
+        "rules": [
+          "\"Password is required\""
+        ]
+      },
+      {
+        "type": "checkbox",
+        "label": "Remember me",
+        "id": null,
+        "name": null,
+        "default": "unchecked",
+        "sent_as": "rememberMe (boolean) in POST /auth/login body"
+      }
+    ],
+    "buttons": [
+      "Sign In (submit, \"Signing in...\" while loading)",
+      "Continue with Google"
+    ],
+    "links": [
+      "Forgot password? -> /auth/forgot-password",
+      "Create a new travel profile -> /auth/signup"
+    ],
+    "legal": "\"By continuing, you agree to our Terms and Privacy.\" (10px uppercase, gray-400); links to /terms-and-conditions (single link, new tab)",
+    "divider": "OR",
+    "error_ui": "red-50 box above form, text-xs red-600: joins data.errors object values with newline, else data.message, else \"An error occurred. Please try again.\"",
+    "observed_errors_empty": [
+      "Email is required",
+      "Password is required"
+    ],
+    "observed_errors_invalid_email": [
+      "Enter a valid email address"
+    ],
+    "post_success": "sessionStorage.setItem(\"show_promo_popup\",\"1\") then router.replace(\"/\")"
+  },
+  "login_2fa": {
+    "trigger": "HTTP 201 response from POST /auth/login (not 200) -> open 6-digit OTP modal; code 201 is checked on the unwrapped response body",
+    "modal": {
+      "title": "Verify your email",
+      "subtitle": "We've sent a 6-digit code to {email}",
+      "inputs": "6 x text input, inputMode numeric, each maxLength 6, 44x52px, auto-advance, paste splits 6 digits, Enter submits, Backspace moves back",
+      "checkbox": "Do not ask for OTP for the next 12 hours (default unchecked) -> sent as remember_device:false",
+      "button": "Verify & Sign In (disabled until 6 digits; spinner \"Verifying...\")",
+      "resend": "countdown \"Resend in 02:00\" then \"Resend OTP\"; re-calls POST /auth/login with same email/password/rememberMe",
+      "error": "field errors joined; else data.message; else \"Invalid OTP. Please try again.\"; clears inputs and refocuses first box",
+      "close": "X button / backdrop; modal body scroll locked"
+    },
+    "submit_endpoint": "POST /auth/validate-login-otp {email, otp, remember_device}",
+    "success": "sets sessionStorage show_promo_popup=1, closes modal, router.replace(\"/\")",
+    "observed_modal_state": {
+      "otp_inputs": 6,
+      "checkbox_labels": [
+        "Date of Birth",
+        "Departure Date (optional)",
+        "Do not ask for OTP for the next 12 hours"
+      ],
+      "checkbox_checked": [
+        false
+      ],
+      "verify_button": [
+        {
+          "text": "Verify & Sign In",
+          "disabled": true
+        }
+      ],
+      "resend_text": [
+        "Didn't receive the code? Resend in 02:00"
+      ]
+    }
+  },
+  "google_oauth": {
+    "provider": "Google Identity Services (accounts.google.com/gsi/client) via @react-oauth/google",
+    "client_id": "553745449595-95ab02rtj7hhtb17lpqgk4fkljhnel3b.apps.googleusercontent.com",
+    "button": "Continue with Google (white, 42px, border gray-200, Google G logo from svgrepo CDN) - only on /auth/login, not signup",
+    "flow": "useGoogleLogin default implicit flow -> scope \"openid profile email\" -> access_token -> POST /auth/google/login {access_token}",
+    "one_tap": "GoogleOneTap auto-prompt on mount -> POST /auth/google/login {id_token}",
+    "error_ui": "inline \"Google login popup failed.\" / \"Google One Tap failed.\" (red text under button); API errors surface via same message helper",
+    "errors_logged_to_console": [
+      "Google login failed:",
+      "One Tap login failed:"
+    ]
+  },
+  "forgot_password": {
+    "url": "/auth/forgot-password",
+    "heading": "Forgot password?",
+    "subheading": "Enter your email and we'll send you a reset link",
+    "fields": [
+      {
+        "id": "email",
+        "type": "email",
+        "label": "Email Address"
+      }
+    ],
+    "button": "Send Reset Link (arrow icon)",
+    "endpoint": "POST /auth/forgot-password {email}",
+    "success_state": {
+      "heading": "Check your inbox",
+      "body": "If {email} is registered, you'll receive a password reset link shortly.",
+      "button": "Back to Sign In -> /auth/login",
+      "note": "anti-enumeration wording; no token/link shown"
+    },
+    "error_mapping": "errors.email || errors.error || message || \"Something went wrong. Please try again.\" (shown under email field)",
+    "observed_empty_error": [
+      "Email is required"
+    ],
+    "observed_success_text": "Forgot password?\n\nEnter your email and we'll send you a reset link\n\nCheck your inbox\n\nIf uddol.recon@example.com is registered, you'll receive a password reset link shortly.\n\nBack to Sign In\n\nBY CONTINUING, YOU AGREE TO OUR TERMS AND PRIVACY.\n\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\n\nQuick Links\nAbout Us\nCareers\nPress"
+  },
+  "reset_password": {
+    "url": "/auth/reset-password?token=<token>",
+    "heading": "Reset your password",
+    "subheading": "Choose a new password for your account",
+    "token_source": "query param \"token\"; missing token shows inline error box \"Invalid or missing reset token. Please request a new link.\" (link to /auth/forgot-password) and disables submit",
+    "fields": [
+      {
+        "id": "password",
+        "type": "password",
+        "label": "New Password",
+        "inline_actions": [
+          "eye"
+        ]
+      },
+      {
+        "id": "confirmPassword",
+        "type": "password",
+        "label": "Confirm New Password",
+        "inline_actions": [
+          "eye"
+        ],
+        "helper": "same static password hint"
+      }
+    ],
+    "button": "Reset Password",
+    "endpoint": "POST /auth/reset-password {token, password, confirm_password}",
+    "success_state": {
+      "heading": "Password reset successful!",
+      "body": "Your password has been updated. You can now sign in with your new password.",
+      "button": "Sign In -> /auth/login"
+    },
+    "error_mapping": "errors.token || errors.password || errors.error || message || \"Something went wrong. Please try again.\"",
+    "observed_errors": {
+      "empty": [
+        "Password is required",
+        "Please confirm your password"
+      ],
+      "invalid": [
+        "Password must be at least 8 characters",
+        "Passwords do not match"
+      ]
+    }
+  },
+  "notes": {
+    "auth_pages_noindex": true,
+    "auth_state_redirect": "If already authenticated, /auth/login, /auth/signup, /auth/forgot-password, /auth/reset-password useEffect redirect to \"/\".",
+    "resend_timers": "OTP modal: 120s countdown before resend is enabled (both signup-email modal and login-OTP modal)."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "note": "Observed public copy and inventory, harvested 2026-12-29. Quoted for analysis only — never reuse verbatim in Uddol.",
+    "sources": ["computed-*-home.json", "computed-*-auth*.json", "auth-forms.json", "footers.json", "screens/*"]
+  },
+  "gozayaan": {
+    "nav_desktop": ["Support", "Sign In", "hamburger"],
+    "nav_mobile": ["Get the app for a smoother experience", "Use App", "Sign In", "hamburger"],
+    "section_headings": ["Hot Deals", "Special Offers", "GO LIMITLESS", "INTRODUCING GIFT CARDS", "Welcome to Club Limitless"],
+    "search_copy": ["One Way", "Round Way", "Multi City", "FROM", "TO", "DEPARTURE DATE", "RETURN DATE", "TRAVELER, CLASS", "Search", "Save more on return flight"],
+    "offer_examples": [
+      "Up to 18% Discount on Int'l Flight Bookings — AMEX0126",
+      "On Int'l Flight Bookings (bKash) — ABKASH27",
+      "On Domestic Flight Bookings (EBL Visa) — EDOM1226"
+    ],
+    "trust": ["payment logo grid in footer", "Experience Center locator", "24/7 support copy", "Club Limitless loyalty"],
+    "licences": [],
+    "payments_observed": ["Visa", "American Express", "Mastercard", "UnionPay", "Nexus", "DBBL", "bKash", "Nagad", "upay", "Bangla QR", "Google Pay"],
+    "contacts": ["info@gozayaan.com", "+88 09678 332211"],
+    "auth_copy": ["Login with Google", "Sign in with Google", "OR", "Sign In", "Email", "Password", "Forgot Password?", "Don't have an Account? Sign Up"],
+    "tone_words": ["practical", "service-led", "loyalty-upsell", "bilingual how-to"]
+  },
+  "sharetrip": {
+    "nav_desktop": ["Flight", "Hotel", "Shop", "Holiday", "Gift Card", "Visa", "Others", "D3 Trophy", "BDT", "Login"],
+    "section_headings": ["Exclusive Offers", "Hot Deals", "Best Hotels for Your Next Trip", "Search Top Airlines", "Most Popular Destinations", "Explore Bangladesh", "Our Tour Packages for You", "Grow Your Business with ShareTrip Shop", "Top Domestic & International Routes", "Your all-in-one Travel App"],
+    "search_copy": ["Welcome to ShareTrip!", "Find Flights, Hotels, Visa & Holidays", "One Way", "Round Trip", "Multi City", "1 Traveller", "Economy", "Regular Fare", "Student Fare", "Umrah Fare", "Search Flight"],
+    "offer_examples": ["Stellar Cards (ShareTrip x Eastern Bank x Visa)", "bKash domestic hotels — BKASHSTAY", "Southeast Bank BDT 500 off", "10KG extra baggage — Standard Chartered x Singapore Airlines"],
+    "trust": ["MoCAT Certificate No.: 0012432", "IATA Certificate No.: 42340012", "DBID License No.: 402489389", "badge row: Accredited Member / Verified by / Our Partners / Authorised by / Registered at / Certified By / Awarded by", "Dhaka + Chattogram offices", "Hotline 12301", "WhatsApp"],
+    "licences": ["MoCAT 0012432", "IATA 42340012", "DBID 402489389"],
+    "contacts": ["ask@sharetrip.net", "Hotline 12301", "Banani, Dhaka", "Sheikh Mujib Road, Chattogram"],
+    "auth_copy": ["Please Sign in", "You need to Sign in first to continue", "Google", "Facebook", "Or Sign In with", "Email", "Password", "Forgot Password?", "Don't have an account ? Sign Up", "Let's Get Started", "Create an account and get the Deals & Promotions news", "Mobile Number", "By Signing up you agree to the Terms and Conditions"],
+    "tone_words": ["promotional", "e-commerce", "coupon-led", "loyalty (D3 Trophy)"]
+  },
+  "firsttrip": {
+    "nav_desktop": ["Flight", "Hotel", "Holiday", "Visa", "Umrah", "Promotions", "Business Class", "FT Club", "Sign In", "Sign Up"],
+    "section_headings": ["Create A New Story With Every Trip", "Save Big with Limited-Time Travel Offers", "Popular Holiday Packages", "Travel Beyond Expectations with Our Trusted Airline Partners", "Your Ultimate Travel App", "Top Domestic Routes from Bangladesh", "Top International Routes from Bangladesh", "Start Exploring the World with Us!"],
+    "search_copy": ["One Way", "Round Trip", "Multi City", "From", "To", "Departure", "Return", "Traveller, Class", "Regular Fare", "Student Fare", "Search"],
+    "packages": ["Male from BDT 13,500", "Kuala Lumpur from BDT 11,999", "Bangkok from BDT 9,000", "Singapore from BDT 18,900"],
+    "airlines": ["US-Bangla Airlines", "Air Astra", "Novo Air", "Biman Bangladesh Airlines", "Qatar Airways", "Emirates", "Singapore Airlines", "Malaysia Airlines", "Turkish Airlines", "Air India", "Cathay Pacific", "IndiGo", "Air Arabia", "SriLankan Airlines", "China Southern Airlines", "Etihad Airways"],
+    "trust": ["A Concern of US-Bangla Airlines", "MoCAT Certificate No: 0013925", "IATA Certificate No: 42343383", "DBID License No: 815634356", "Authorized by / Verified by", "Payment Method logos", "Banani office + map"],
+    "licences": ["MoCAT 0013925", "IATA 42343383", "DBID 815634356"],
+    "contacts": ["ask@firsttrip.com", "09613131415", "Sharif Plaza, Kemal Ataturk Avenue, Banani, Dhaka-1213"],
+    "auth_copy": ["Sign In", "Sign in to your account", "Email Address", "Mobile Number", "Or Sign In with", "Don't have an account? Sign up!", "Sign up", "Create an account", "Email*", "Mobile Number", "Send OTP", "Or Sign up with", "Already have an account? Sign in", "By signing up you agree to our Terms & Conditions and Privacy Policy."],
+    "tone_words": ["warm", "story-led", "family", "deal-driven", "bilingual campaign"]
+  },
+  "takeoffbd": {
+    "nav_desktop": ["Flight", "Promotions", "Business Class", "Sign In", "Sign Up"],
+    "section_headings": ["It's Time to Take Off", "Explore The World", "Save Big with Limited-Time Travel Offers"],
+    "search_copy": ["One Way", "Round Trip", "Multi City", "From", "To", "Departure", "Return", "Traveller, Class", "Regular Fare", "Student Fare", "Search"],
+    "airlines": ["US Bangla Airlines", "Air Astra", "Novo Air", "Biman Bangladesh Airlines", "Qatar Airways", "Singapore Airlines", "Emirates Airlines", "Malaysia Airlines", "Turkish Airline", "Cathay Pacific Airways"],
+    "trust": ["MoCAT Certificate No: 0000972", "IATA Certificate No: 42310273", "DBID License No: 476189542", "Authorized by / Verified by / Partner by / Accredited Member", "Pay with logos", "Office Hours: 24/7"],
+    "licences": ["MoCAT 0000972", "IATA 42310273", "DBID 476189542"],
+    "contacts": ["support@takeoffbd.com", "+88 01779999938", "+88 09647778899", "Alam Bhaban, House #51, Road No. 17, Banani C/A, Dhaka-1213"],
+    "auth_copy": ["Sign In", "Sign in to your account", "Email Address", "Mobile Number", "Or Sign In with", "Don't have an account? Sign up!", "Sign up", "Create an account", "Email*", "Mobile Number", "Send OTP", "Or Sign up with", "Already have an account? Sign in", "By signing up you agree to our Terms & Conditions and Privacy Policy."],
+    "tone_words": ["aspirational", "concise", "deal-led", "airline-corporate"]
+  },
+  "flyghuri": {
+    "nav_desktop": ["Sign In", "Sign Up"],
+    "nav_mobile": ["hamburger", "wordmark", "two account icon buttons"],
+    "section_headings": ["Find Your Perfect Flight", "Best Flight Deals", "Most Popular Places", "Top Airlines", "Age Calculator"],
+    "search_copy": ["One Way", "Round Trip", "Multi City", "Fare Type :", "Regular", "Student", "Senior", "Umrah", "Preferred Airline", "SEARCH", "Search, compare, and book flights to anywhere in the world"],
+    "deals": ["Gulf Air MNL→DXB BDT 52,699 one way", "IndiGo DAC→KUL BDT 96,110 round trip", "South African Airways MRU→JNB BDT 52,870", "Emirates DAC→LHR BDT 92,894"],
+    "destinations": ["Dubai, UAE", "Tokyo, Japan", "Bangkok, Thailand", "Paris, France", "Sydney, Australia"],
+    "airlines": ["Biman Bangladesh Airlines", "US-Bangla Airlines", "Qatar Airways", "IndiGo", "Air Arabia", "Saudi Arabian Airlines", "Emirates", "Air Astra", "Gulf Air", "Batik Air", "Oman Air", "Air India", "Kuwait Airways", "China Southern Airlines", "Thai Airways", "Singapore Airlines", "SriLankan Airlines", "Etihad Airways", "Ethiopian Airlines", "Turkish Airlines", "Salam Air", "flydubai", "Nok Air", "Air Arabia Abu Dhabi"],
+    "trust": ["partner/member badges", "payment logos", "support@flyghuri.com", "Upcoming App: Google Play + App Store", "SECURE ENCRYPTION / INSTANT CONFIRMATION / 24/7 SUPPORT (signup)"],
+    "licences": [],
+    "contacts": ["support@flyghuri.com"],
+    "auth_copy": ["Welcome back", "Sign in to continue your journey", "Email Address", "Password", "Remember me", "Forgot password?", "Sign In", "OR", "Continue with Google", "Don't have an account? Create a new travel profile", "BY CONTINUING, YOU AGREE TO OUR TERMS AND PRIVACY.", "Create your account", "Individual", "Business", "First Name", "Last Name", "Create Password", "Auto Generate", "Confirm Password", "Must be at least 8 characters with uppercase, lowercase, number & special character", "Create My Account", "Already have an account? Sign In"],
+    "tone_words": ["plain-language", "friendly", "niche fare types", "quietly premium"]
+  }
+}

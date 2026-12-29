@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f6f0e4;
+  --color-paper-soft: #fbf7ee;
+  --color-paper-deep: #ece1cc;
+  --color-ink: #142019;
+  --color-ink-soft: #47544c;
+  --color-ink-mute: #7a847d;
+  --color-line: #cfc1a8;
+  --color-line-soft: #e4d8c3;
+  --color-marigold: #e8922e;
+  --color-marigold-soft: #f7d9a8;
+  --color-clay: #b04e2a;
+  --color-moss: #2c5a43;
+  --color-moss-soft: #dbe7dd;
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-instrument), ui-serif, Georgia, "Times New Roman", serif;
+  --font-bengali: var(--font-noto-bengali), var(--font-manrope), sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background: var(--color-marigold);
+    color: var(--color-ink);
+  }
+
+  input[type="date"] {
+    position: relative;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 78rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@utility ticket-edge {
+  border: 1px solid color-mix(in srgb, var(--color-ink) 82%, transparent);
+  box-shadow: 6px 6px 0 0 var(--color-ink);
+}
+
+@utility dashed-rule {
+  background-image: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--color-line) 95%, transparent) 0 6px,
+    transparent 6px 12px
+  );
+  background-size: 12px 1px;
+  background-repeat: repeat-x;
+  background-position: center;
+  height: 1px;
+}
+
+@keyframes uddol-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes uddol-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.rise {
+  animation: uddol-rise 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.drift {
+  animation: uddol-drift 38s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise,
+  .drift {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

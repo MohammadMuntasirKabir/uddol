@@ -1,0 +1,608 @@
+{
+  "source": "GET https://api.flyghuri.com/api/v1/airline?page=1&limit=100",
+  "total": 817,
+  "pages": 9,
+  "page1_count": 100,
+  "page1": [
+    {
+      "iata": "0B",
+      "name": "Blue Air",
+      "country": "Romania",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/0B.png"
+    },
+    {
+      "iata": "0C",
+      "name": "IBL Aviation",
+      "country": "South Africa",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/0C.png"
+    },
+    {
+      "iata": "0J",
+      "name": "Jetclub",
+      "country": "Switzerland",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/0J.png"
+    },
+    {
+      "iata": "1D",
+      "name": "Radixx Solutions International",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/1D.png"
+    },
+    {
+      "iata": "1Y",
+      "name": "Electronic Data Systems",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/1Y.png"
+    },
+    {
+      "iata": "2A",
+      "name": "Air Astra",
+      "country": "Bangladesh",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2A.png"
+    },
+    {
+      "iata": "2B",
+      "name": "Albawings",
+      "country": "Albania",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2B.png"
+    },
+    {
+      "iata": "2I",
+      "name": "Star Up S.A. dba Star Peru",
+      "country": "Peru",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2I.png"
+    },
+    {
+      "iata": "2J",
+      "name": "Air Burkina",
+      "country": "Burkina Faso",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2J.png"
+    },
+    {
+      "iata": "2K",
+      "name": "Avianca Ecuador",
+      "country": "Ecuador",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2K.png"
+    },
+    {
+      "iata": "2L",
+      "name": "Helvetic Airways",
+      "country": "Switzerland",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2L.png"
+    },
+    {
+      "iata": "2M",
+      "name": "Maya Island Air",
+      "country": "Belize",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2M.png"
+    },
+    {
+      "iata": "2N",
+      "name": "Yuzhmashavia",
+      "country": "Nigeria",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2N.png"
+    },
+    {
+      "iata": "2P",
+      "name": "PAL Express",
+      "country": "Philippines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2P.png"
+    },
+    {
+      "iata": "2Q",
+      "name": "Air Cargo Carriers",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2Q.png"
+    },
+    {
+      "iata": "2S",
+      "name": "Satgur Air Transport",
+      "country": "Turkey",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2S.png"
+    },
+    {
+      "iata": "2T",
+      "name": "BermudAir",
+      "country": "Bermuda",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2T.png"
+    },
+    {
+      "iata": "2U",
+      "name": "Air Guinee Express",
+      "country": "Uzbekistan",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2U.png"
+    },
+    {
+      "iata": "2Z",
+      "name": "Voepass Linhas Aéreas",
+      "country": "Brazil",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/2Z.png"
+    },
+    {
+      "iata": "3C",
+      "name": "Air Chathams",
+      "country": "New Zealand",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3C.png"
+    },
+    {
+      "iata": "3E",
+      "name": "Multi-Aero, Inc. dba Air Choice One",
+      "country": "Bulgaria",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3E.png"
+    },
+    {
+      "iata": "3F",
+      "name": "FLYONE Armenia",
+      "country": "Armenia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3F.png"
+    },
+    {
+      "iata": "3H",
+      "name": "Air Inuit",
+      "country": "Canada",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3H.png"
+    },
+    {
+      "iata": "3K",
+      "name": "Jetstar Asia",
+      "country": "Singapore",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3K.png"
+    },
+    {
+      "iata": "3L",
+      "name": "Air Arabia Abu Dhabi",
+      "country": "Malta",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3L.png"
+    },
+    {
+      "iata": "3M",
+      "name": "Silver Airways",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3M.png"
+    },
+    {
+      "iata": "3O",
+      "name": "Air Arabia Maroc",
+      "country": "Morocco",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3O.png"
+    },
+    {
+      "iata": "3S",
+      "name": "Aerologic",
+      "country": "Germany",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3S.png"
+    },
+    {
+      "iata": "3T",
+      "name": "Tarco Aviation Co.LTD",
+      "country": "Sudan",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3T.png"
+    },
+    {
+      "iata": "3U",
+      "name": "Sichuan Airlines",
+      "country": "China",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3U.png"
+    },
+    {
+      "iata": "3V",
+      "name": "TNT Airways",
+      "country": "Belgium",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3V.png"
+    },
+    {
+      "iata": "3Z",
+      "name": "Smartwings Polska Sp. z.o.o.",
+      "country": "Poland",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/3Z.png"
+    },
+    {
+      "iata": "4A",
+      "name": "ATSA AIRLINES",
+      "country": "Peru",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4A.png"
+    },
+    {
+      "iata": "4B",
+      "name": "Boutique Air",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4B.png"
+    },
+    {
+      "iata": "4C",
+      "name": "LATAM Airlines Colombia",
+      "country": "Colombia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4C.png"
+    },
+    {
+      "iata": "4D",
+      "name": "Aerro Direkt S.R.L.",
+      "country": "Egypt",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4D.png"
+    },
+    {
+      "iata": "4E",
+      "name": "Stabo Air Limited",
+      "country": "Netherlands",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4E.png"
+    },
+    {
+      "iata": "4K",
+      "name": "Askari Aviation",
+      "country": "Somalia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4K.png"
+    },
+    {
+      "iata": "4M",
+      "name": "Mavi Gok Havacilik AS",
+      "country": "Turkey",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4M.png"
+    },
+    {
+      "iata": "4N",
+      "name": "Air North",
+      "country": "Canada",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4N.png"
+    },
+    {
+      "iata": "4O",
+      "name": "Interjet",
+      "country": "Montenegro",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4O.png"
+    },
+    {
+      "iata": "4S",
+      "name": "Finalair Congo",
+      "country": "Egypt",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4S.png"
+    },
+    {
+      "iata": "4T",
+      "name": "Rise Air",
+      "country": "Canada",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4T.png"
+    },
+    {
+      "iata": "4U",
+      "name": "Germanwings",
+      "country": "Nigeria",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4U.png"
+    },
+    {
+      "iata": "4V",
+      "name": "SkyUp Nistru",
+      "country": "Moldova",
+      "logo": null
+    },
+    {
+      "iata": "4W",
+      "name": "Warbelow's Air Ventures, Inc.",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4W.png"
+    },
+    {
+      "iata": "4X",
+      "name": "Avion Express Malta",
+      "country": "Malta",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4X.png"
+    },
+    {
+      "iata": "4Y",
+      "name": "Discover Airlines",
+      "country": "Germany",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4Y.png"
+    },
+    {
+      "iata": "4Z",
+      "name": "Airlink",
+      "country": "South Africa",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/4Z.png"
+    },
+    {
+      "iata": "5C",
+      "name": "C.A.L Cargo Airlines",
+      "country": "Israel",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5C.png"
+    },
+    {
+      "iata": "5D",
+      "name": "Aeromexico Connect",
+      "country": "Mexico",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5D.png"
+    },
+    {
+      "iata": "5F",
+      "name": "Fly One",
+      "country": "Moldova",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5F.png"
+    },
+    {
+      "iata": "5H",
+      "name": "Fly540",
+      "country": "Ireland",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5H.png"
+    },
+    {
+      "iata": "5J",
+      "name": "Cebu Pacific",
+      "country": "Philippines",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5J.png"
+    },
+    {
+      "iata": "5L",
+      "name": "Aerosur",
+      "country": "Antigua and Barbuda",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5L.png"
+    },
+    {
+      "iata": "5N",
+      "name": "Smartavia",
+      "country": "Russia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5N.png"
+    },
+    {
+      "iata": "5O",
+      "name": "ASL Airlines France",
+      "country": "France",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5O.png"
+    },
+    {
+      "iata": "5P",
+      "name": "Panorama Airways Limited Liability Company",
+      "country": "Uzbekistan",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5P.png"
+    },
+    {
+      "iata": "5R",
+      "name": "Rutas Aereas, C.A. d/b/a Rutaca Airlines",
+      "country": "Venezuela",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5R.png"
+    },
+    {
+      "iata": "5S",
+      "name": "Global Aviation Services Group",
+      "country": "Libya",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5S.png"
+    },
+    {
+      "iata": "5T",
+      "name": "Canadian North",
+      "country": "Canada",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5T.png"
+    },
+    {
+      "iata": "5U",
+      "name": "TAG Airlines",
+      "country": "Guatemala",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5U.png"
+    },
+    {
+      "iata": "5V",
+      "name": "Lviv Airlines",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5V.png"
+    },
+    {
+      "iata": "5X",
+      "name": "United Parcel Service",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5X.png"
+    },
+    {
+      "iata": "5Y",
+      "name": "Atlas Air",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5Y.png"
+    },
+    {
+      "iata": "5Z",
+      "name": "CemAir",
+      "country": "South Africa",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/5Z.png"
+    },
+    {
+      "iata": "6A",
+      "name": "Armenia Airways Air Company CJSC",
+      "country": "Armenia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6A.png"
+    },
+    {
+      "iata": "6D",
+      "name": "Smartwings Slovensko s.r.o.",
+      "country": "Slovakia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6D.png"
+    },
+    {
+      "iata": "6E",
+      "name": "IndiGo",
+      "country": "India",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6E.png"
+    },
+    {
+      "iata": "6G",
+      "name": "Aeroregional",
+      "country": "Ecuador",
+      "logo": null
+    },
+    {
+      "iata": "6H",
+      "name": "Israir",
+      "country": "Israel",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6H.png"
+    },
+    {
+      "iata": "6I",
+      "name": "Air Alsie",
+      "country": "Denmark",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6I.png"
+    },
+    {
+      "iata": "6J",
+      "name": "Solaseed Air",
+      "country": "Japan",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6J.png"
+    },
+    {
+      "iata": "6M",
+      "name": "Maximus Airlines",
+      "country": "Ukraine",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6M.png"
+    },
+    {
+      "iata": "6N",
+      "name": "Nordic Regional",
+      "country": "Niger",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6N.png"
+    },
+    {
+      "iata": "6O",
+      "name": "Orbest",
+      "country": "Portugal",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6O.png"
+    },
+    {
+      "iata": "6Q",
+      "name": "Cham Wings Airlines",
+      "country": "China",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6Q.png"
+    },
+    {
+      "iata": "6R",
+      "name": "Aerounion",
+      "country": "Mexico",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6R.png"
+    },
+    {
+      "iata": "6Y",
+      "name": "SmartLynx Airlines",
+      "country": "Latvia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/6Y.png"
+    },
+    {
+      "iata": "7A",
+      "name": "Express Air Cargo",
+      "country": "Tunisia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7A.png"
+    },
+    {
+      "iata": "7C",
+      "name": "JEJU AIR CO LTD",
+      "country": "South Korea",
+      "logo": null
+    },
+    {
+      "iata": "7E",
+      "name": "Sylt Air",
+      "country": "Germany",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7E.png"
+    },
+    {
+      "iata": "7F",
+      "name": "First Air",
+      "country": "Kenya",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7F.png"
+    },
+    {
+      "iata": "7H",
+      "name": "Northern Pacific Airways",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7H.png"
+    },
+    {
+      "iata": "7I",
+      "name": "Air Libya Airline Company d/b/a Air Libya",
+      "country": "Libya",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7I.png"
+    },
+    {
+      "iata": "7J",
+      "name": "OJSC \"Tajik Air\"",
+      "country": "Tajikistan",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7J.png"
+    },
+    {
+      "iata": "7M",
+      "name": "MAP Linhas Aereas",
+      "country": "Brazil",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7M.png"
+    },
+    {
+      "iata": "7N",
+      "name": "PAWA Dominicana",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7N.png"
+    },
+    {
+      "iata": "7O",
+      "name": "Galaxy Air",
+      "country": "Hungary",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7O.png"
+    },
+    {
+      "iata": "7P",
+      "name": "Air Panama",
+      "country": "Panama",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7P.png"
+    },
+    {
+      "iata": "7R",
+      "name": "BRA-Transportes Aéreos",
+      "country": "Russia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7R.png"
+    },
+    {
+      "iata": "7T",
+      "name": "Aero Express del Ecuador - Trans A",
+      "country": "Ecuador",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7T.png"
+    },
+    {
+      "iata": "7U",
+      "name": "Alpha Air Transport d/b/a Commercial Aviation Services",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7U.png"
+    },
+    {
+      "iata": "7V",
+      "name": "Federal Air",
+      "country": "South Africa",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7V.png"
+    },
+    {
+      "iata": "7W",
+      "name": "Windrose Airlines",
+      "country": "Ukraine",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7W.png"
+    },
+    {
+      "iata": "7Y",
+      "name": "Mann Yadanarpon Airlines",
+      "country": "Myanmar",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/7Y.png"
+    },
+    {
+      "iata": "8A",
+      "name": "Atlas Blue",
+      "country": "Panama",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/8A.png"
+    },
+    {
+      "iata": "8B",
+      "name": "Caribbean Star Airlines",
+      "country": "Indonesia",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/8B.png"
+    },
+    {
+      "iata": "8C",
+      "name": "Shanxi Airlines",
+      "country": "United States",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/8C.png"
+    },
+    {
+      "iata": "8D",
+      "name": "Fits Air",
+      "country": "Sri Lanka",
+      "logo": "https://api.flyghuri.com/media/logo/airlines/square/8D.png"
+    }
+  ]
+}

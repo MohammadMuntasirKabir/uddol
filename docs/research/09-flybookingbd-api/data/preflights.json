@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://api.flybookingbd.com/v1/register",
+    "request_method": "POST",
+    "status": 200,
+    "cors": {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS, PUT, DELETE",
+      "Access-Control-Allow-Headers": "Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With"
+    },
+    "has_allow_header": false,
+    "body_snippet": ""
+  },
+  {
+    "url": "https://api.flybookingbd.com/v1/register/register_otp_verify",
+    "request_method": "POST",
+    "status": 200,
+    "cors": {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS, PUT, DELETE",
+      "Access-Control-Allow-Headers": "Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With"
+    },
+    "has_allow_header": false,
+    "body_snippet": ""
+  },
+  {
+    "url": "https://api.flybookingbd.com/v1/login",
+    "request_method": "POST",
+    "status": 404,
+    "cors": {},
+    "has_allow_header": false,
+    "body_snippet": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>404 Page Not Found</title>\n<style type=\"text/css\">\n\n::selection { background-color: #E1330"
+  },
+  {
+    "url": "https://api.flybookingbd.com/v1/airports",
+    "request_method": "GET",
+    "status": 404,
+    "cors": {},
+    "has_allow_header": false,
+    "body_snippet": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>404 Page Not Found</title>\n<style type=\"text/css\">\n\n::selection { background-color: #E1330"
+  },
+  {
+    "url": "https://flybookingbd.com/",
+    "request_method": "GET",
+    "status": 200,
+    "cors": {},
+    "has_allow_header": false,
+    "body_snippet": "<!DOCTYPE html>\r\n<html lang=\"en\" data-bs-theme=\"dark\">\r\n<head>\r\n\t<!-- meta tags -->\r\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"\" />\r\n    <meta name=\"viewp"
+  },
+  {
+    "url": "https://flybookingbd.com/account/process",
+    "request_method": "POST",
+    "status": 302,
+    "cors": {},
+    "has_allow_header": false,
+    "body_snippet": ""
+  }
+]

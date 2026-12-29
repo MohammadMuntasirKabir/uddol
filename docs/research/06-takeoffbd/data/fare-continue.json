@@ -1,0 +1,55 @@
+{
+  "beforeContinue": {
+    "url": "https://takeoffbd.com/flights?type=2&departure_id=DAC&arrival_id=CXB&outbound_date=2027-01-20&return_date=&adults=1&travel_class=1&fare_type=1",
+    "hasContinue": 0
+  },
+  "err": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: /^Continue$/ }).first()\n",
+  "blocked": [],
+  "api": [
+    {
+      "m": "POST",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+      "post": "{\"tripTypeId\":1,\"routes\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"departureDate\":\"2027-01-20\"}],\"adults\":1,\"childs\":0,\"infants\":0,\"cabinClass\":1,\"preferredCarriers\":[],\"prohibitedCarriers\":[],\"childrenAges\":[],\"promoCode\":\"\",\"fareType\":1,\"isComboFare\":false}"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+      "post": ""
+    },
+    {
+      "m": "POST",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/Search",
+      "post": "{\"tripTypeId\":1,\"routes\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"departureDate\":\"2027-01-20\"}],\"adults\":1,\"childs\":0,\"infants\":0,\"cabinClass\":1,\"preferredCarriers\":[],\"prohibitedCarriers\":[],\"childrenAges\":[],\"promoCode\":\"\",\"fareType\":1,\"isComboFare\":false}"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/SetUrlData?data=undefined&uid=undefined&searchDate=2026-12-29T20:46:23.957",
+      "post": ""
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetUrlData?key=B2C_Url_f07e1f9d-6fbb-4fb9-9d61-2bc5c1652976",
+      "post": ""
+    },
+    {
+      "m": "POST",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/BrandedFare",
+      "post": "{\"itemCodeRef\":\"VVQyNjEyQ1cyOTA4SUc0NjIwNTN8U1hScGJsOHhOU00zWW1RMU4ySmxaaTFqTlRNeExUUmhaVEF0WW1Jek9DMWtNRFEzWkRobVlUVmpPREY4TVh3eEl6QWpNQ013fDF8NjM5MzQxNzM5ODA2MDg3MzAyJExZ\",\"uniqueTransID\":\"UT2612CW2908IG462053\",\"segmentCodeRefs\":[\"SXRpbl8xNXxRRE9NT3wtMTU0NDA0Ng==\"]}"
+    }
+  ]
+}

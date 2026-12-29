@@ -1,0 +1,129 @@
+{
+ "source": "homepage sections via Playwright after hydration; hotdeal links point to /blog/<slug>",
+ "section_titles": [
+  "Save Big with Limited-Time Travel Offers",
+  "Popular Holiday Packages",
+  "Travel Beyond Expectations with Our Trusted Airline Partners",
+  "Your Ultimate Travel App",
+  "Top Domestic Routes from Bangladesh",
+  "Top International Routes from Bangladesh",
+  "Start Exploring the World with Us! (footer CTA band)"
+ ],
+ "hotdeal_tabs": [
+  "All",
+  "Flight",
+  "Hotel"
+ ],
+ "hotdeal_cards": [
+  {
+   "title": "EBL x Firsttrip (International)",
+   "slug": "/blog/ebl-x-firsttrip-international-783c7d40"
+  },
+  {
+   "title": "EBL x Firsttrip Super Saver Campaign",
+   "slug": "/blog/ebl-x-firsttrip-super-saver-campaign-8772d25c"
+  },
+  {
+   "title": "Citytouch x Firsttrip Campaign",
+   "slug": "/blog/citytouch-x-firsttrip-campaign-9ad43a87"
+  },
+  {
+   "title": "Fly Smart with Firsttrip \u00d7 GP Star",
+   "slug": "/blog/fly-smart-with-firsttrip--gpstar-19dd8b22"
+  },
+  {
+   "title": "Seamless Travel with Banglalink Orange Club",
+   "slug": "/blog/seamless-travel-with-banglalink-orange-club-6e033c95"
+  },
+  {
+   "title": "Seamless Flights with Elite Benefits",
+   "slug": "/blog/seamless-flights-with-elite-benefits-2a31c0f3"
+  },
+  {
+   "title": "Up to 70% Discount on Domestic Hotels",
+   "slug": "/blog/up-to-70-discount-on-domestic-hotels-eb0fac71"
+  },
+  {
+   "title": "Firsttrip Online EMI",
+   "slug": "/blog/firsttrip-online-emi-46fc22e7"
+  },
+  {
+   "title": "Exclusive Air Fare Deals for International Students",
+   "slug": "/blog/exclusive-air-fare-deals-for-international-students-80fc44ae"
+  },
+  {
+   "title": "Balaka Executive Lounge",
+   "slug": "/blog/balaka-executive-lounge-11d40048"
+  },
+  {
+   "title": "EBL SkyLounge",
+   "slug": "/blog/ebl-skylounge-7efb195e"
+  },
+  {
+   "title": "Refund Protection for Flight Cancellation",
+   "slug": "/blog/refund-protection-for-flight-cancellation-82bdbd22"
+  }
+ ],
+ "hotdeal_theme": "Bank/fintech/telecom co-marketing campaigns (EBL, Citytouch, GP Star, Banglalink) + EMI + student fares + lounge access + refund protection",
+ "popular_holiday_packages": [
+  {
+   "destination": "Male",
+   "starts_from_bdt": 13500
+  },
+  {
+   "destination": "Kuala Lumpur",
+   "starts_from_bdt": 11999
+  },
+  {
+   "destination": "Bangkok",
+   "starts_from_bdt": 9000
+  },
+  {
+   "destination": "Singapore",
+   "starts_from_bdt": 18900
+  }
+ ],
+ "third_party_ads_observed": [
+  {
+   "label": "Sponsored",
+   "target": "facebook.com/waltonliftofficial"
+  },
+  {
+   "label": "Ad",
+   "target": "foodibd.go.link"
+  }
+ ],
+ "app_promo": {
+  "headline": "Your Ultimate Travel App",
+  "copy": "With our app, our finest deals are always right at your fingertips. Book in just a few clicks and get offers on your upcoming travel.",
+  "disclaimer": "*T&C Apply",
+  "cta": "Download app",
+  "assets": [
+   "/brand/firsttrip/app-mockup.webp",
+   "/brand/firsttrip/app-badge.svg",
+   "/images/icons/ic-download-v2.svg"
+  ],
+  "app_ids": {
+   "ios_app_store_id": "6462388200",
+   "android_package": "com.firsttrip.user",
+   "deep_link_scheme": "firsttrip://"
+  }
+ },
+ "hero": {
+  "h1": "Create A New Story With Every Trip",
+  "sub": "Flight, Hotel, Holiday, Visa & Umrah at your fingertips",
+  "media": "full-bleed video /brand/firsttrip/home-hero.mp4 with poster /brand/firsttrip/home-hero-poster.webp; carousel slides labelled 'Firsttrip OVC'",
+  "promo_banner": "video promo card with Bengali copy '\u09ae\u09be\u09b2\u09c7' + 'WATCH HERE' play button (Maldives campaign)"
+ },
+ "search_widget_fare_types": {
+  "Regular Fare": {
+   "selected_by_default": true,
+   "tooltip": null,
+   "url_param": "fare_type=1"
+  },
+  "Student Fare": {
+   "tooltip": "Only students above 12 years of age are eligible for special fares and/or additional baggage allowances. Carrying valid student ID cards and student visas (where applicable) is mandatory. else the passenger may be denied boarding or asked to pay for extra baggage.",
+   "notes": "exact text captured from DOM (note lowercase 'else'); tooltip is a small card in brand-soft background with brand-primary text; on mobile the tooltip is hidden"
+  }
+ }
+}

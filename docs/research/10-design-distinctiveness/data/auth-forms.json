@@ -1,0 +1,657 @@
+{
+ "flyghuri-login": {
+  "url": "https://flyghuri.com/auth/login",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "bodyBg": "rgb(243, 244, 246)",
+  "headings": [
+   "Welcome back",
+   "Quick Links",
+   "Policies",
+   "Contact",
+   "Age Calculator"
+  ],
+  "fields": [
+   {
+    "tag": "input",
+    "type": "email",
+    "name": null,
+    "id": "email",
+    "placeholder": " ",
+    "autocomplete": "new-password",
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "name": null,
+    "id": "password",
+    "placeholder": " ",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "name": null,
+    "id": "",
+    "placeholder": null,
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "",
+    "placeholder": "01-01-2000",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "",
+    "placeholder": "01-01-2027",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   }
+  ],
+  "labels": [
+   "Email Address",
+   "Password",
+   "Remember me",
+   "Date of Birth",
+   "Departure Date (optional)"
+  ],
+  "buttons": [
+   "Sign In",
+   "Continue with Google",
+   "Scroll to bottom",
+   "Open age calculator",
+   "Close age calculator"
+  ],
+  "links": [
+   "Sign In",
+   "Sign Up",
+   "Forgot password?",
+   "Create a new travel profile",
+   "TERMS AND PRIVACY.",
+   "About Us",
+   "Careers",
+   "Press & Media",
+   "Partners",
+   "FAQ",
+   "Privacy Policy",
+   "Terms & Conditions",
+   "Cancellation & Reissue Policy",
+   "support@flyghuri.com",
+   "flyghuri.com"
+  ],
+  "social": [],
+  "tabs": [],
+  "checkboxes": [
+   {
+    "type": "checkbox",
+    "label": "Remember me",
+    "checked": false
+   }
+  ],
+  "cardText": "Email Address\nPassword\nRemember me\nForgot password?\nSign In",
+  "fullTextSample": "Sign In\nSign Up\nWelcome back\nSign in to continue your journey\nEmail Address\nPassword\nRemember me\nForgot password?\nSign In\nOR\nContinue with Google\nDon't have an account? Create a new travel profile\nBY CONTINUING, YOU AGREE TO OUR TERMS AND PRIVACY.\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\nQuick Links\nAbout Us\nCareers\nPress & Media\nPartners\nPolicies\nFAQ\nPrivacy Policy\nTerms & Conditions\nCancellation & Reissue Policy\nContact\nsupport@flyghuri.com\nUpcoming App\nAPPROVED BY\nREGISTERED AT\nWE ACCEPT\n© 2026 FlyGhuri. All rights reserved.\nflyghuri.com\nAge Calculator\nDate of Birth\nDeparture Date (optional)\nPick a date of birth to see the exact age — as of today, or on the departure date if you add one."
+ },
+ "flyghuri-signup": {
+  "url": "https://flyghuri.com/auth/signup",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "bodyBg": "rgb(243, 244, 246)",
+  "headings": [
+   "Create your account",
+   "Quick Links",
+   "Policies",
+   "Contact",
+   "Age Calculator"
+  ],
+  "fields": [
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "firstName",
+    "placeholder": " ",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "lastName",
+    "placeholder": " ",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "email",
+    "name": null,
+    "id": "email",
+    "placeholder": " ",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "",
+    "placeholder": "10 digits",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "name": null,
+    "id": "password",
+    "placeholder": " ",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "name": null,
+    "id": "confirmPassword",
+    "placeholder": " ",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "",
+    "placeholder": "01-01-2000",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": null,
+    "id": "",
+    "placeholder": "01-01-2027",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   }
+  ],
+  "labels": [
+   "First Name",
+   "Last Name",
+   "Email Address",
+   "Create Password",
+   "Confirm Password",
+   "Date of Birth",
+   "Departure Date (optional)"
+  ],
+  "buttons": [
+   "Individual",
+   "Business",
+   "Verify",
+   "+880",
+   "Auto Generate",
+   "Create My Account",
+   "Scroll to bottom",
+   "Open age calculator",
+   "Close age calculator"
+  ],
+  "links": [
+   "Sign In",
+   "Sign Up",
+   "Sign In",
+   "About Us",
+   "Careers",
+   "Press & Media",
+   "Partners",
+   "FAQ",
+   "Privacy Policy",
+   "Terms & Conditions",
+   "Cancellation & Reissue Policy",
+   "support@flyghuri.com",
+   "flyghuri.com"
+  ],
+  "social": [],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "First Name\nLast Name\nEmail Address\nVerify\n+880\nCreate Password\nAuto Generate\nConfirm Password\nMust be at least 8 characters with uppercase, lowercase, number & special character\nCreate My Account",
+  "fullTextSample": "Sign In\nSign Up\nCreate your account\nJoin to manage bookings and get faster checkout.\nIndividual\nBusiness\nFirst Name\nLast Name\nEmail Address\nVerify\n+880\nCreate Password\nAuto Generate\nConfirm Password\nMust be at least 8 characters with uppercase, lowercase, number & special character\nCreate My Account\nAlready have an account? Sign In\nSECURE ENCRYPTION\nINSTANT CONFIRMATION\n24/7 SUPPORT\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\nQuick Links\nAbout Us\nCareers\nPress & Media\nPartners\nPolicies\nFAQ\nPrivacy Policy\nTerms & Conditions\nCancellation & Reissue Policy\nContact\nsupport@flyghuri.com\nUpcoming App\nAPPROVED BY\nREGISTERED AT\nWE ACCEPT\n© 2026 FlyGhuri. All rights reserved.\nflyghuri.com\nAge Calculator\nDate of Birth\nDeparture Date (optional)\nPick a date of birth to see the exact age — as of today, or on the departure date if you add one."
+ },
+ "sharetrip-login": {
+  "url": "https://sharetrip.net/login",
+  "title": "Sign in",
+  "bodyBg": "rgb(255, 255, 255)",
+  "headings": [],
+  "fields": [
+   {
+    "tag": "input",
+    "type": "text",
+    "name": "email",
+    "id": "email",
+    "placeholder": "example@email.com",
+    "autocomplete": "new-password",
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "name": "password",
+    "id": "password",
+    "placeholder": "Your password",
+    "autocomplete": "new-password",
+    "ariaLabel": null,
+    "required": false
+   }
+  ],
+  "labels": [
+   "Email",
+   "Password"
+  ],
+  "buttons": [
+   "Visa",
+   "Others",
+   "Google",
+   "Facebook",
+   "Sign In"
+  ],
+  "links": [
+   "Flight",
+   "Hotel",
+   "Shop",
+   "Holiday",
+   "Gift Card",
+   "D3 Trophy",
+   "Login",
+   "Forgot Password?",
+   "Sign Up",
+   "About Us",
+   "Terms & Conditions",
+   "FAQ",
+   "Hotel Sitemap",
+   "Flight",
+   "Hotel",
+   "Shop",
+   "Holiday",
+   "Visa",
+   "Gift Card",
+   "Email: ask@sharetrip.net",
+   "Hotline: 13701",
+   "WhatsApp: Message us",
+   "View Map",
+   "View Map",
+   "ShareTrip"
+  ],
+  "social": [
+   {
+    "tag": "IFRAME",
+    "cls": "",
+    "txt": "",
+    "src": ""
+   },
+   {
+    "tag": "IFRAME",
+    "cls": "",
+    "txt": "",
+    "src": "https://accounts.google.com/o/oauth2/iframe#origin=https%3A%2F%2Fsharetrip.net&rpcToken=361060167.56"
+   }
+  ],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "Please Sign in\nYou need to Sign in first to continue\nGoogle\nFacebook\nOr Sign In with\nEmail\n​\nPassword\n​\nForgot Password?\nSign In\nDon't have an account ?\nSign Up",
+  "fullTextSample": "Flight\nHotel\nShop\nHoliday\nGift Card\nVisa\nOthers\nD3 Trophy\nLogin\nPlease Sign in\nYou need to Sign in first to continue\nGoogle\nFacebook\nOr Sign In with\nEmail\n​\nPassword\n​\nForgot Password?\nSign In\nDon't have an account ?\nSign Up\nMoCAT Certificate No.: 0012432\nIATA Certificate No.: 42340012\nDBID License No.: 402489389\nExplore\nAbout Us\nTerms & Conditions\nFAQ\nHotel Sitemap\nServices\nFlight\nHotel\nShop\nHoliday\nVisa\nGift Card\nWe accept\nContact Us\nEmail:\nask@sharetrip.net\nHotline:\n13701\nWhatsApp:\nMessage us\nShareTrip Lounge (Dhaka)\n3rd Floor, House 1,\nRoad 17, Block C, Banani,\nDhaka 1213, Bangladesh\nView Map\nChattogram Office\nBM Height 5th Floor,\n318 Sheikh Mujib Road.\nChattogram 4100, Bangladesh\nView Map\nAccredited Member\nVerified by\nOur Partners\nAuthorised by\nRegistered at\nCertified By\nAwarded by\nCopyright © 2026. ShareTrip. All rights reserved."
+ },
+ "sharetrip-signup": {
+  "url": "https://sharetrip.net/signup",
+  "title": "Sign Up",
+  "bodyBg": "rgb(255, 255, 255)",
+  "headings": [],
+  "fields": [
+   {
+    "tag": "input",
+    "type": "text",
+    "name": "email",
+    "id": "email",
+    "placeholder": "example@email.com",
+    "autocomplete": "new-password",
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": null,
+    "name": "mobile",
+    "id": "_R_ilahlaqkaadaklubqj6ltbH1_",
+    "placeholder": null,
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "name": "mobile",
+    "id": "_R_akaadaklubqj6ltb_",
+    "placeholder": "01812-345678",
+    "autocomplete": "new-password",
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "name": "password",
+    "id": "password",
+    "placeholder": "Your password",
+    "autocomplete": "new-password",
+    "ariaLabel": null,
+    "required": false
+   }
+  ],
+  "labels": [
+   "Email",
+   "Mobile Number",
+   "Password"
+  ],
+  "buttons": [
+   "Visa",
+   "Others",
+   "Google",
+   "Facebook",
+   "Sign Up"
+  ],
+  "links": [
+   "Flight",
+   "Hotel",
+   "Shop",
+   "Holiday",
+   "Gift Card",
+   "D3 Trophy",
+   "Login",
+   "Sign In",
+   "Terms and Conditions",
+   "About Us",
+   "Terms & Conditions",
+   "FAQ",
+   "Hotel Sitemap",
+   "Flight",
+   "Hotel",
+   "Shop",
+   "Holiday",
+   "Visa",
+   "Gift Card",
+   "Email: ask@sharetrip.net",
+   "Hotline: 13701",
+   "WhatsApp: Message us",
+   "View Map",
+   "View Map",
+   "ShareTrip"
+  ],
+  "social": [
+   {
+    "tag": "IFRAME",
+    "cls": "",
+    "txt": "",
+    "src": ""
+   },
+   {
+    "tag": "IFRAME",
+    "cls": "",
+    "txt": "",
+    "src": "https://accounts.google.com/o/oauth2/iframe#origin=https%3A%2F%2Fsharetrip.net&rpcToken=574888710.25"
+   }
+  ],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "Let’s Get Started\nCreate an account and get the Deals & Promotions news\nGoogle\nFacebook\nOr Sign Up with\nEmail\n​\nMobile Number\n​\n+880\n​\n​\nPassword\n​\nSign Up\nAlready have an account?\nSign In\nBy Signing up you agree to the\nTerms and Conditions",
+  "fullTextSample": "Flight\nHotel\nShop\nHoliday\nGift Card\nVisa\nOthers\nD3 Trophy\nLogin\nLet’s Get Started\nCreate an account and get the Deals & Promotions news\nGoogle\nFacebook\nOr Sign Up with\nEmail\n​\nMobile Number\n​\n+880\n​\n​\nPassword\n​\nSign Up\nAlready have an account?\nSign In\nBy Signing up you agree to the\nTerms and Conditions\nMoCAT Certificate No.: 0012432\nIATA Certificate No.: 42340012\nDBID License No.: 402489389\nExplore\nAbout Us\nTerms & Conditions\nFAQ\nHotel Sitemap\nServices\nFlight\nHotel\nShop\nHoliday\nVisa\nGift Card\nWe accept\nContact Us\nEmail:\nask@sharetrip.net\nHotline:\n13701\nWhatsApp:\nMessage us\nShareTrip Lounge (Dhaka)\n3rd Floor, House 1,\nRoad 17, Block C, Banani,\nDhaka 1213, Bangladesh\nView Map\nChattogram Office\nBM Height 5th Floor,\n318 Sheikh Mujib Road.\nChattogram 4100, Bangladesh\nView Map\nAccredited Member\nVerified by\nOur Partners\nAuthorised by\nRegistered at\nCertified By\nAwarded by\nCopyright © 2026. ShareTrip. All rights reserved."
+ },
+ "firsttrip-signin": {
+  "url": "https://firsttrip.com/signin",
+  "title": "Sign In | Firsttrip Account Login & Booking Access",
+  "bodyBg": "rgb(235, 239, 244)",
+  "headings": [
+   "Sign In",
+   "Start Exploring the World with Us!"
+  ],
+  "fields": [],
+  "labels": [],
+  "buttons": [
+   "Sign In",
+   "Sign Up",
+   "Get Started →"
+  ],
+  "links": [
+   "Sign In",
+   "Sign Up",
+   "Sign up!",
+   "Flight",
+   "Hotel",
+   "Holiday",
+   "Visa",
+   "Umrah",
+   "Promotions",
+   "Business Class",
+   "FT Club",
+   "Travel Guide",
+   "About Us",
+   "Contact Us",
+   "Terms & Conditions",
+   "Privacy Policy",
+   "Media Center",
+   "EMI Policy",
+   "FAQ’s"
+  ],
+  "social": [],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "Sign In\nSign Up\nSign In\nSign in to your account\nEmail Address\nMobile Number\nOr Sign In with\nDon't have an account?   Sign up!\nStart Exploring the World with Us!\nGet Started\n→\nMoCAT Certificate No: 0013925\nIATA Certificate No: 42343383\nDBID License No: 815634356\nLet us be your trusted travel companion every step of the way.\nExplore\nFlight\nHotel\nHoliday\nVisa\nUmrah\nPromotions\nBusiness Class\nFT Club\nTravel Guide\nUseful Links\nAbout Us\nContact Us\nTerms & Conditions\nPrivacy Policy\nMedia Center\nContact Us\n3rd floor, Sharif Plaza, 39 Kemal Ataturk Avenue, Banani, Dhaka-1213\nask@firsttrip.com\n09613131415\nView Map\nAuthorized by\nVerified by\nPayment Method\n© 2026 Firsttrip Limited, a sister concern of US-Bangla Airlines. All rights reserved.\nFirsttrip and the Firsttrip logo are trademarks or registered trademarks of Firsttrip Limited.\nEMI Policy\nFAQ’s",
+  "fullTextSample": "Sign In\nSign Up\nSign In\nSign in to your account\nEmail Address\nMobile Number\nOr Sign In with\nDon't have an account?   Sign up!\nStart Exploring the World with Us!\nGet Started\n→\nMoCAT Certificate No: 0013925\nIATA Certificate No: 42343383\nDBID License No: 815634356\nLet us be your trusted travel companion every step of the way.\nExplore\nFlight\nHotel\nHoliday\nVisa\nUmrah\nPromotions\nBusiness Class\nFT Club\nTravel Guide\nUseful Links\nAbout Us\nContact Us\nTerms & Conditions\nPrivacy Policy\nMedia Center\nContact Us\n3rd floor, Sharif Plaza, 39 Kemal Ataturk Avenue, Banani, Dhaka-1213\nask@firsttrip.com\n09613131415\nView Map\nAuthorized by\nVerified by\nPayment Method\n© 2026 Firsttrip Limited, a sister concern of US-Bangla Airlines. All rights reserved.\nFirsttrip and the Firsttrip logo are trademarks or registered trademarks of Firsttrip Limited.\nEMI Policy\nFAQ’s"
+ },
+ "firsttrip-signup": {
+  "url": "https://firsttrip.com/signup",
+  "title": "Sign Up | Firsttrip Account Registration",
+  "bodyBg": "rgb(235, 239, 244)",
+  "headings": [
+   "Sign up",
+   "Start Exploring the World with Us!"
+  ],
+  "fields": [
+   {
+    "tag": "input",
+    "type": "email",
+    "name": "email",
+    "id": "",
+    "placeholder": "youremail@email.com",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "number",
+    "name": "phoneNo",
+    "id": "",
+    "placeholder": "xxxx-xxxxxxx",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   }
+  ],
+  "labels": [
+   "Email",
+   "Mobile Number"
+  ],
+  "buttons": [
+   "Sign In",
+   "Sign Up",
+   "Send OTP",
+   "Get Started →"
+  ],
+  "links": [
+   "Sign In",
+   "Sign Up",
+   "Sign in",
+   "Terms & Conditions",
+   "Privacy Policy.",
+   "Flight",
+   "Hotel",
+   "Holiday",
+   "Visa",
+   "Umrah",
+   "Promotions",
+   "Business Class",
+   "FT Club",
+   "Travel Guide",
+   "About Us",
+   "Contact Us",
+   "Terms & Conditions",
+   "Privacy Policy",
+   "Media Center",
+   "EMI Policy",
+   "FAQ’s"
+  ],
+  "social": [],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "Sign In\nSign Up\nSign up\nCreate an account\nEmail*\nMobile Number\n+880\nSend OTP\nAlready have an account?\nSign in\nOr Sign up with\nBy signing up you agree to our Terms &\nConditions andPrivacy Policy.\nStart Exploring the World with Us!\nGet Started\n→\nMoCAT Certificate No: 0013925\nIATA Certificate No: 42343383\nDBID License No: 815634356\nLet us be your trusted travel companion every step of the way.\nExplore\nFlight\nHotel\nHoliday\nVisa\nUmrah\nPromotions\nBusiness Class\nFT Club\nTravel Guide\nUseful Links\nAbout Us\nContact Us\nTerms & Conditions\nPrivacy Policy\nMedia Center\nContact Us\n3rd floor, Sharif Plaza, 39 Kemal Ataturk Avenue, Banani, Dhaka-1213\nask@firsttrip.com\n09613131415\nView Map\nAuthorized by\nVerified by\nPayment Method\n© 2026 Firsttrip Limited, a sister concern of US-Bangla Airlines. All rights reserved.\nFirsttrip and the Firsttrip logo are trademarks or registered trademarks of Firsttrip Limited.\nEMI Policy\nFAQ’s",
+  "fullTextSample": "Sign In\nSign Up\nSign up\nCreate an account\nEmail*\nMobile Number\n+880\nSend OTP\nAlready have an account?\nSign in\nOr Sign up with\nBy signing up you agree to our Terms &\nConditions andPrivacy Policy.\nStart Exploring the World with Us!\nGet Started\n→\nMoCAT Certificate No: 0013925\nIATA Certificate No: 42343383\nDBID License No: 815634356\nLet us be your trusted travel companion every step of the way.\nExplore\nFlight\nHotel\nHoliday\nVisa\nUmrah\nPromotions\nBusiness Class\nFT Club\nTravel Guide\nUseful Links\nAbout Us\nContact Us\nTerms & Conditions\nPrivacy Policy\nMedia Center\nContact Us\n3rd floor, Sharif Plaza, 39 Kemal Ataturk Avenue, Banani, Dhaka-1213\nask@firsttrip.com\n09613131415\nView Map\nAuthorized by\nVerified by\nPayment Method\n© 2026 Firsttrip Limited, a sister concern of US-Bangla Airlines. All rights reserved.\nFirsttrip and the Firsttrip logo are trademarks or registered trademarks of Firsttrip Limited.\nEMI Policy\nFAQ’s"
+ },
+ "takeoffbd-signin": {
+  "url": "https://takeoffbd.com/signin",
+  "title": "Takeoff | Flights",
+  "bodyBg": "rgb(234, 242, 250)",
+  "headings": [
+   "Sign In"
+  ],
+  "fields": [],
+  "labels": [],
+  "buttons": [
+   "Sign In",
+   "Sign Up"
+  ],
+  "links": [
+   "Sign In",
+   "Sign Up",
+   "Sign up!",
+   "MoCAT Certificate No: 0000972",
+   "IATA Certificate No: 42310273",
+   "DBID License No: 476189542",
+   "Alam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A",
+   "Dhaka-1213, Bangladesh",
+   "support@takeoffbd.com",
+   "+88 01779999938",
+   "+88 09647778899",
+   "Office Hours : 24/7",
+   "Flight",
+   "About Us",
+   "Contact Us",
+   "Promotions",
+   "Business Class",
+   "FAQ",
+   "Privacy Policy",
+   "Refund & Cancellation",
+   "Rescheduling Policy",
+   "EMI Policy",
+   "Terms & Conditions"
+  ],
+  "social": [],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "Sign In\nSign Up\nSign In\nSign in to your account\nEmail Address\nMobile Number\nOr Sign In with\nDon't have an account?   Sign up!\nMoCAT Certificate No: 0000972\nIATA Certificate No: 42310273\nDBID License No: 476189542\nContact Us\nAlam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A\nDhaka-1213, Bangladesh\nsupport@takeoffbd.com\n+88 01779999938\n+88 09647778899\nOffice Hours : 24/7\nView Map\nDiscover\nFlight\nAbout Us\nContact Us\nPromotions\nBusiness Class\nHelp & Support\nFAQ\nPrivacy Policy\nRefund & Cancellation\nRescheduling Policy\nEMI Policy\nTerms & Conditions\nAuthorized by\nVerified by\nPartner by\nAccredited Member\nPay with\nCopyright © 2025 Takeoff Travels. All rights reserved",
+  "fullTextSample": "Sign In\nSign Up\nSign In\nSign in to your account\nEmail Address\nMobile Number\nOr Sign In with\nDon't have an account?   Sign up!\nMoCAT Certificate No: 0000972\nIATA Certificate No: 42310273\nDBID License No: 476189542\nContact Us\nAlam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A\nDhaka-1213, Bangladesh\nsupport@takeoffbd.com\n+88 01779999938\n+88 09647778899\nOffice Hours : 24/7\nView Map\nDiscover\nFlight\nAbout Us\nContact Us\nPromotions\nBusiness Class\nHelp & Support\nFAQ\nPrivacy Policy\nRefund & Cancellation\nRescheduling Policy\nEMI Policy\nTerms & Conditions\nAuthorized by\nVerified by\nPartner by\nAccredited Member\nPay with\nCopyright © 2025 Takeoff Travels. All rights reserved"
+ },
+ "takeoffbd-signup": {
+  "url": "https://takeoffbd.com/signup",
+  "title": "Takeoff | Flights",
+  "bodyBg": "rgb(234, 242, 250)",
+  "headings": [
+   "Sign up"
+  ],
+  "fields": [
+   {
+    "tag": "input",
+    "type": "email",
+    "name": "email",
+    "id": "",
+    "placeholder": "youremail@email.com",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   },
+   {
+    "tag": "input",
+    "type": "number",
+    "name": "phoneNo",
+    "id": "",
+    "placeholder": "xxxx-xxxxxxx",
+    "autocomplete": null,
+    "ariaLabel": null,
+    "required": false
+   }
+  ],
+  "labels": [
+   "Email",
+   "Mobile Number"
+  ],
+  "buttons": [
+   "Sign In",
+   "Sign Up",
+   "Send OTP"
+  ],
+  "links": [
+   "Sign In",
+   "Sign Up",
+   "Sign in",
+   "Terms & Conditions",
+   "Privacy Policy.",
+   "MoCAT Certificate No: 0000972",
+   "IATA Certificate No: 42310273",
+   "DBID License No: 476189542",
+   "Alam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A",
+   "Dhaka-1213, Bangladesh",
+   "support@takeoffbd.com",
+   "+88 01779999938",
+   "+88 09647778899",
+   "Office Hours : 24/7",
+   "Flight",
+   "About Us",
+   "Contact Us",
+   "Promotions",
+   "Business Class",
+   "FAQ",
+   "Privacy Policy",
+   "Refund & Cancellation",
+   "Rescheduling Policy",
+   "EMI Policy",
+   "Terms & Conditions"
+  ],
+  "social": [],
+  "tabs": [],
+  "checkboxes": [],
+  "cardText": "Sign In\nSign Up\nSign up\nCreate an account\nEmail*\nMobile Number\n+880\nSend OTP\nAlready have an account?\nSign in\nOr Sign up with\nBy signing up you agree to our Terms &\nConditions andPrivacy Policy.\nMoCAT Certificate No: 0000972\nIATA Certificate No: 42310273\nDBID License No: 476189542\nContact Us\nAlam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A\nDhaka-1213, Bangladesh\nsupport@takeoffbd.com\n+88 01779999938\n+88 09647778899\nOffice Hours : 24/7\nView Map\nDiscover\nFlight\nAbout Us\nContact Us\nPromotions\nBusiness Class\nHelp & Support\nFAQ\nPrivacy Policy\nRefund & Cancellation\nRescheduling Policy\nEMI Policy\nTerms & Conditions\nAuthorized by\nVerified by\nPartner by\nAccredited Member\nPay with\nCopyright © 2025 Takeoff Travels. All rights reserved",
+  "fullTextSample": "Sign In\nSign Up\nSign up\nCreate an account\nEmail*\nMobile Number\n+880\nSend OTP\nAlready have an account?\nSign in\nOr Sign up with\nBy signing up you agree to our Terms &\nConditions andPrivacy Policy.\nMoCAT Certificate No: 0000972\nIATA Certificate No: 42310273\nDBID License No: 476189542\nContact Us\nAlam Bhaban, House #51, 1st floor, Road No. 17, Banani C/A\nDhaka-1213, Bangladesh\nsupport@takeoffbd.com\n+88 01779999938\n+88 09647778899\nOffice Hours : 24/7\nView Map\nDiscover\nFlight\nAbout Us\nContact Us\nPromotions\nBusiness Class\nHelp & Support\nFAQ\nPrivacy Policy\nRefund & Cancellation\nRescheduling Policy\nEMI Policy\nTerms & Conditions\nAuthorized by\nVerified by\nPartner by\nAccredited Member\nPay with\nCopyright © 2025 Takeoff Travels. All rights reserved"
+ }
+}

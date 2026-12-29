@@ -1,0 +1,262 @@
+{
+ "hotel_deals": [
+  {
+   "code": "HSTHC6f85bbc4edb74a4ca9f69b18aa8e02e7",
+   "name": "Sea Pearl Beach Resort & Spa Cox's Bazar",
+   "starRatting": 5,
+   "userRating": 5,
+   "totalUserReviews": 431,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/agoda-2564409-60592569-839740.jpg"
+  },
+  {
+   "code": "HSTHC78827502770045d89677ddd4fc739577",
+   "name": "Bhawal Resort & Spa",
+   "starRatting": 4,
+   "userRating": 4,
+   "totalUserReviews": 264,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/bhawal-resort-spa-20210907174024.jpg"
+  },
+  {
+   "code": "HSTHC664f64946adb4e7bbf36a06e42b74de1",
+   "name": " Grand Sylhet Hotel & Resort",
+   "starRatting": 5,
+   "userRating": 5,
+   "totalUserReviews": 159,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/267736179_149939317369872_2872125975221274736_n.jpg"
+  },
+  {
+   "code": "HSTHCf4c57d3887974533b7a4ac5ada8dd453",
+   "name": "Sayeman Beach Resort",
+   "starRatting": 5,
+   "userRating": 5,
+   "totalUserReviews": 453,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/sayeman_-1.PNG"
+  },
+  {
+   "code": "HSTHCbf614d5d3b894165a354bb817bcb4156",
+   "name": "Seagull Hotels Ltd.",
+   "starRatting": 5,
+   "userRating": 5,
+   "totalUserReviews": 335,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/rsdtkfyguih.jpeg"
+  },
+  {
+   "code": "HSTHCbdbe9c2477d74ea199dd56b11dc267be",
+   "name": "Best Western Heritage",
+   "starRatting": 4,
+   "userRating": 4,
+   "totalUserReviews": 288,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/best-western-plus-heritage.jpg"
+  },
+  {
+   "code": "HSTHC79c254bc54f547cfb0f0bec47868d680",
+   "name": "Grand Sultan Tea Resort & Golf",
+   "starRatting": 5,
+   "userRating": 5,
+   "totalUserReviews": 378,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/343430076_915485859505434_797408506640452438_n.jpg"
+  },
+  {
+   "code": "HSTHC4f5c2a854c294e38b11ad431b06e2c24",
+   "name": "Ocean Paradise Hotel & Resort",
+   "starRatting": 4,
+   "userRating": 4,
+   "totalUserReviews": 345,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/030420190232061855c7cf0965ad8a.jpg"
+  },
+  {
+   "code": "HSTHC2af9b09dffee45ffa40afab34c3df7b0",
+   "name": "Dream Square Resort",
+   "starRatting": 4,
+   "userRating": 4,
+   "totalUserReviews": 324,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/369785529_305623735457322_3320508981205518508_n.jpg"
+  }
+ ],
+ "tour_packages": [
+  {
+   "cityName": "Bangkok",
+   "cityCode": "14193",
+   "rating": 5,
+   "reviews": 57,
+   "minPrice": 2750,
+   "currency": "BDT",
+   "count": 12,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Bangkok.jpg"
+  },
+  {
+   "cityName": "MAAFUSHI ISLANDS",
+   "cityCode": "15854",
+   "rating": 5,
+   "reviews": 29,
+   "minPrice": 0,
+   "currency": "BDT",
+   "count": 0,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Maafushi.jpg"
+  },
+  {
+   "cityName": "Kolkata ",
+   "cityCode": "11779",
+   "rating": 4.5,
+   "reviews": 97,
+   "minPrice": 0,
+   "currency": "BDT",
+   "count": 0,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Kolkata.jpg"
+  },
+  {
+   "cityName": "Kuala Lumpur ",
+   "cityCode": "12592",
+   "rating": 5,
+   "reviews": 68,
+   "minPrice": 3146,
+   "currency": "BDT",
+   "count": 13,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Kuala_Lumpur.jpg"
+  },
+  {
+   "cityName": "Singapore",
+   "cityCode": "13533",
+   "rating": 5,
+   "reviews": 33,
+   "minPrice": 5099,
+   "currency": "BDT",
+   "count": 11,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Singapore.jpg"
+  },
+  {
+   "cityName": "Dubai",
+   "cityCode": "14432",
+   "rating": 5,
+   "reviews": 36,
+   "minPrice": 0,
+   "currency": "BDT",
+   "count": 0,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Dubai.jpg"
+  },
+  {
+   "cityName": "Kathmandu",
+   "cityCode": "12826",
+   "rating": 4,
+   "reviews": 44,
+   "minPrice": 4510,
+   "currency": "BDT",
+   "count": 5,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Kathamandu.jpg"
+  },
+  {
+   "cityName": "Riyadh",
+   "cityCode": "13494",
+   "rating": 5,
+   "reviews": 77,
+   "minPrice": 0,
+   "currency": "BDT",
+   "count": 0,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Riyad1.jpg"
+  },
+  {
+   "cityName": "Toronto ",
+   "cityCode": "10666",
+   "rating": 5,
+   "reviews": 16,
+   "minPrice": 0,
+   "currency": "BDT",
+   "count": 0,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Canada.jpg"
+  }
+ ],
+ "destinations_bangladesh": [
+  {
+   "code": "R1",
+   "name": "Gazipur",
+   "numberOfProperties": 12,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/ysVtj7GiRdKkxl4ByCRPjv0qNIR0bi.png"
+  },
+  {
+   "code": "965837079",
+   "name": "Sreemangal",
+   "numberOfProperties": 6,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/DodCAgjX61x1NXHPbiZhGomgvJfuXn.png"
+  },
+  {
+   "code": "973",
+   "name": "Dhaka",
+   "numberOfProperties": 43,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/fPKrD58JuwHoA1slJ55EFjC1QwdBgE.png"
+  },
+  {
+   "code": "823",
+   "name": "Chittagong",
+   "numberOfProperties": 36,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/CEQUxaqJXVw3DdgVMgtJ32OMyF8npc.gif"
+  },
+  {
+   "code": "4206",
+   "name": "Sylhet",
+   "numberOfProperties": 44,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/GPb6GTDkTYlO9S2Yb8hre7jSZAJoO0.png"
+  },
+  {
+   "code": "956",
+   "name": "Cox's Bazar",
+   "numberOfProperties": 97,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/vmwVQhyoeRfDjrDfWD1IkroRnt7toU.jpg"
+  }
+ ],
+ "destinations_popular": [
+  {
+   "code": "792",
+   "name": "Kolkata",
+   "numberOfProperties": 1319,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Kolkata.jpg"
+  },
+  {
+   "code": "2196",
+   "name": "Chennai",
+   "numberOfProperties": 1497,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Chennai.jpg"
+  },
+  {
+   "code": "1938",
+   "name": "Kathmandu",
+   "numberOfProperties": 1152,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Kathamandu.jpg"
+  },
+  {
+   "code": "604",
+   "name": "Bangkok",
+   "numberOfProperties": 4351,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Bangkok.jpg"
+  },
+  {
+   "code": "3168",
+   "name": "Singapore",
+   "numberOfProperties": 813,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Singapore.jpg"
+  },
+  {
+   "code": "1951",
+   "name": "Kuala Lumpur",
+   "numberOfProperties": 2464,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Kuala_Lumpur.jpg"
+  },
+  {
+   "code": "6058797",
+   "name": "Maafushi",
+   "numberOfProperties": 36,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Maafushi.jpg"
+  },
+  {
+   "code": "180337",
+   "name": "Thimphu",
+   "numberOfProperties": 7,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Gn51pa9Mr4qiNkUIbVlbLZNcBKOfXg.png"
+  },
+  {
+   "code": "869",
+   "name": "Colombo",
+   "numberOfProperties": 63,
+   "image": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/UDMqYqb4zo5bzf8MIHb1heqH3J96tP.png"
+  }
+ ]
+}

@@ -1,0 +1,1489 @@
+{
+ "390": {
+  "url": "https://takeoffbd.com/",
+  "title": "Takeoff | Flights",
+  "metaDescription": "Takeoff: Seamlessly book flights in one place. Your next adventure starts here!",
+  "body": {
+   "tag": "body",
+   "cls": "bg-brand-14",
+   "text": "✕ Flight Promotions Business Class Sign In Sign Up One Way Round Trip Multi City From Dhak",
+   "color": "#000000",
+   "bg": "#eaf2fa",
+   "bgImage": null,
+   "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(0, 0, 0)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -167,
+    "w": 390,
+    "h": 3668
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 404,
+   "background": [
+    [
+     "#e5f0fa",
+     16
+    ],
+    [
+     "#ffffff",
+     12
+    ],
+    [
+     "#eaf2fa",
+     1
+    ],
+    [
+     "#064888",
+     1
+    ],
+    [
+     "#d39f0a",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     213
+    ],
+    [
+     "#767676",
+     14
+    ],
+    [
+     "#0c141d",
+     12
+    ],
+    [
+     "#333333",
+     7
+    ],
+    [
+     "#ffffff",
+     6
+    ],
+    [
+     "#263340",
+     4
+    ],
+    [
+     "#b91c1c",
+     1
+    ],
+    [
+     "#d39f0a",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__switzer_3ea765",
+     263
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     222
+    ],
+    [
+     "500",
+     31
+    ],
+    [
+     "600",
+     10
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     352
+    ],
+    [
+     "8px",
+     19
+    ],
+    [
+     "16px",
+     16
+    ],
+    [
+     "6px",
+     11
+    ],
+    [
+     "9999px",
+     5
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     19
+    ],
+    [
+     "rgba(23, 54, 83, 0.06) 0px 8px 40px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [],
+   "nav": [],
+   "navLinks": [],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-brand-1-2 font-semibold text-brand-16",
+     "text": "Save Big with Limited-Time Travel Offers",
+     "color": "#263340",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(38, 51, 64)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 13,
+      "y": 597,
+      "w": 364,
+      "h": 72
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "p-2 text-gray-700",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "8px",
+     "rect": {
+      "x": 5,
+      "y": 6,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "text-gray-700 hover:bg-gray-100 mb-4 rounded-full p-2 text-md text-red-700 transition-colors duration-200",
+     "text": "✕",
+     "color": "#b91c1c",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "18px",
+     "fontWeight": "400",
+     "lineHeight": "27px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(185, 28, 28)",
+     "textTransform": "none",
+     "padding": "8px",
+     "rect": {
+      "x": -43,
+      "y": 26,
+      "w": 27,
+      "h": 43
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-1 bg-brand-1 font-semib",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#d39f0a",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(211, 159, 10)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 217,
+      "y": 8,
+      "w": 80,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-1 bg-brand-3 font-semib",
+     "text": "Sign Up",
+     "color": "#d39f0a",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(211, 159, 10)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 305,
+      "y": 8,
+      "w": 80,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full justify-center pl-2.5   ",
+     "text": "Departure 31 Dec, 2026 Thursday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 38,
+      "y": 190,
+      "w": 156,
+      "h": 74
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative h-full w-full   ",
+     "text": "Return 3 Jan, 2027 Sunday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 195,
+      "y": 190,
+      "w": 157,
+      "h": 74
+     }
+    },
+    {
+     "tag": "button",
+     "cls": " rounded-lg bg-brand-gradient px-4 py-3 hover:opacity-75 md:px-10 md:py-4  lg:h-full lg:w-full lg:px-0 lg:py-0 cursor-po",
+     "text": "Search",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": "linear-gradient(90deg, rgb(252, 186, 25), rgb(248, 150, 33))",
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "12px 16px",
+     "rect": {
+      "x": 139,
+      "y": 425,
+      "w": 113,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "h-fit w-fit cursor-pointer rounded-full px-4 py-2 text-center text-base font-medium transition-colors\n                  ",
+     "text": "All",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": "linear-gradient(90deg, rgb(252, 186, 25), rgb(248, 150, 33))",
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "500",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "8px 16px",
+     "rect": {
+      "x": 170,
+      "y": 677,
+      "w": 51,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "",
+     "text": "",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "50%",
+     "boxShadow": null,
+     "border": "0px none rgb(51, 51, 51)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 151,
+      "y": 964,
+      "w": 5,
+      "h": 5
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "",
+     "text": "",
+     "color": "#333333",
+     "bg": "#ffb000",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "50%",
+     "boxShadow": null,
+     "border": "0px none rgb(51, 51, 51)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 168,
+      "y": 963,
+      "w": 8,
+      "h": 8
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 text-sm font-normal text-brand-7 placeholder",
+     "text": "",
+     "color": "#767676",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(118, 118, 118)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 38,
+      "y": 2,
+      "w": 314,
+      "h": 76
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 md:pl-4 text-sm font-normal text-brand-7 pla",
+     "text": "",
+     "color": "#767676",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(118, 118, 118)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 38,
+      "y": 96,
+      "w": 314,
+      "h": 76
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Save Big with Limited-Time Travel Offers"
+   ],
+   "h3Text": [],
+   "buttonTexts": [
+    "✕",
+    "Sign In",
+    "Sign Up",
+    "Departure 31 Dec, 2026 Thursday",
+    "Return 3 Jan, 2027 Sunday",
+    "Search",
+    "All"
+   ],
+   "images": [
+    {
+     "alt": "logo",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Flogos%2FLogo.svg&w=96&q=75",
+     "w": 88,
+     "h": 40
+    },
+    {
+     "alt": "logo",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Flogos%2FLogo.svg&w=96&q=75",
+     "w": 88,
+     "h": 40
+    },
+    {
+     "alt": "icon",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FB2CService%2F02-Dec-2025%2F04eb162b-f93d-4b04-915f-8f4380b43af8.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FPromotions.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FBusiness_class.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fradio.svg&w=32&q=75",
+     "w": 20,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FradioActive.svg&w=32&q=75",
+     "w": 20,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fradio.svg&w=32&q=75",
+     "w": 20,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fswap_arrow.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FgrayCross.svg&w=32&q=75",
+     "w": 18,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FradioActive.svg&w=32&q=75",
+     "w": 20,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fradio.svg&w=32&q=75",
+     "w": 20,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fmain-search.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2Fe65ee58e35dc4ae1b43ce4e92dd8d62b5996826febf5416e8b1eb9054650459e.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2F11196702ebdf4335b73f3edd96b5358915a953ad29a84beaa2cd78d9524767fe.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F6110b39e8a2f47a1b3195abfa4630dda4bb93b3c098c42208b2552b7628b5f2d.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2Fd452136bf8bc42f18531069fb53b63d3d6c6b46dc42447fea1adf1b2f3accaae.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F1cd45076d2e740cca6bad8bff952bfce9d30ba8a62a446219162e7c7afd1cd58.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F15-Sep-2026%2F0952be96b70a4ee58552c861d449e0a002120dc77b04496b982e8b3764723776.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F16-Sep-2026%2F64dc87cfe759448d9ad09b564f606c51cf9c52a592c34fe8bc73e0439ac3aecb.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F20-Sep-2026%2Fb4c3b7cc85374e81935e87089a0d1292cf4a816a3426467a9ef7d973feb11f7b.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2Fe65ee58e35dc4ae1b43ce4e92dd8d62b5996826febf5416e8b1eb9054650459e.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2F11196702ebdf4335b73f3edd96b5358915a953ad29a84beaa2cd78d9524767fe.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F6110b39e8a2f47a1b3195abfa4630dda4bb93b3c098c42208b2552b7628b5f2d.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2Fd452136bf8bc42f18531069fb53b63d3d6c6b46dc42447fea1adf1b2f3accaae.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F1cd45076d2e740cca6bad8bff952bfce9d30ba8a62a446219162e7c7afd1cd58.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F15-Sep-2026%2F0952be96b70a4ee58552c861d449e0a002120dc77b04496b982e8b3764723776.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F16-Sep-2026%2F64dc87cfe759448d9ad09b564f606c51cf9c52a592c34fe8bc73e0439ac3aecb.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F20-Sep-2026%2Fb4c3b7cc85374e81935e87089a0d1292cf4a816a3426467a9ef7d973feb11f7b.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "top_airline_img_0",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FTopAirline%2F02-Dec-2025%2F86e11c25-34ec-41a6-8a2f-608eed90d897.svg&w=400&q=75",
+     "w": 64,
+     "h": 64
+    }
+   ],
+   "svgCount": 1,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/signin",
+   "/signup",
+   "/profile/my-bookings",
+   "/",
+   "/profile",
+   "/profile/support",
+   "/blog/book-your-flight-at-the-best-rates-with-takeoff-travels-8db978e3",
+   "/blog/best-deal-in-air-astra-8d6e19e9",
+   "/blog/fly-air-astra-at-exclusive-fares-with-takeoff-travels-c312affc",
+   "/blog/enjoy-up-to-16-off-with-china-southern-airlines-1a1db89c",
+   "/blog/canton-fair-is-calling--starts-october-15-2026-f99cfcb3",
+   "/blog/international-student-deal-3228765f",
+   "/blog/qatar-airways-premium-class-fare-10-discount-24aeca68",
+   "/blog/qatar-airways-special-discount-in-business-class-5ce537af",
+   "https://www.facebook.com/takeofftravelbd/",
+   "https://www.instagram.com/takeofftravelsbd/",
+   "https://www.youtube.com/@takeofftravels9509",
+   "/flight",
+   "/about-us",
+   "/about-us?id=contact_us",
+   "/takeoff-offers",
+   "/business-class",
+   "/faq",
+   "/privacy-policy",
+   "/refund-policy",
+   "/rescheduling-policy",
+   "/emi-policy",
+   "/terms-conditions"
+  ],
+  "stylesheetHosts": [
+   "takeoffbd.com"
+  ],
+  "scriptHosts": [
+   "www.googletagmanager.com",
+   "takeoffbd.com",
+   "static.cloudflareinsights.com",
+   "livechat.takeoffbd.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": [
+   "POST https://takeoffbd.com/cdn-cgi/rum?"
+  ]
+ },
+ "1440": {
+  "url": "https://takeoffbd.com/",
+  "title": "Takeoff | Flights",
+  "metaDescription": "Takeoff: Seamlessly book flights in one place. Your next adventure starts here!",
+  "body": {
+   "tag": "body",
+   "cls": "bg-brand-14",
+   "text": "Flight Promotions Business Class Sign In Sign Up It's Time to Take Off Explore The World O",
+   "color": "#000000",
+   "bg": "#eaf2fa",
+   "bgImage": null,
+   "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(0, 0, 0)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -7,
+    "w": 1440,
+    "h": 1940
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 414,
+   "background": [
+    [
+     "#e5f0fa",
+     16
+    ],
+    [
+     "#ffffff",
+     11
+    ],
+    [
+     "#eaf2fa",
+     1
+    ],
+    [
+     "#064888",
+     1
+    ],
+    [
+     "#d39f0a",
+     1
+    ],
+    [
+     "#fffcf5",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     205
+    ],
+    [
+     "#767676",
+     14
+    ],
+    [
+     "#0c141d",
+     12
+    ],
+    [
+     "#333333",
+     7
+    ],
+    [
+     "#ffffff",
+     4
+    ],
+    [
+     "#263340",
+     4
+    ],
+    [
+     "#5b2900",
+     3
+    ],
+    [
+     "#f3f3f3",
+     2
+    ],
+    [
+     "#ffb000",
+     1
+    ],
+    [
+     "#d39f0a",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__switzer_3ea765",
+     254
+    ],
+    [
+     "__Open_Sans_c2eb5d",
+     3
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     216
+    ],
+    [
+     "500",
+     31
+    ],
+    [
+     "600",
+     9
+    ],
+    [
+     "300",
+     1
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     366
+    ],
+    [
+     "16px",
+     16
+    ],
+    [
+     "8px",
+     15
+    ],
+    [
+     "6px",
+     11
+    ],
+    [
+     "9999px",
+     5
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     18
+    ],
+    [
+     "rgba(23, 54, 83, 0.06) 0px 8px 40px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [],
+   "nav": [],
+   "navLinks": [],
+   "h1": [
+    {
+     "tag": "h1",
+     "cls": "text-lg font-light md:text-5xl",
+     "text": "It's Time to Take Off",
+     "color": "#5b2900",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Open_Sans_c2eb5d, __Open_Sans_Fallback_c2eb5d",
+     "fontSize": "40px",
+     "fontWeight": "300",
+     "lineHeight": "60px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(91, 41, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": 169,
+      "w": 1140,
+      "h": 60
+     }
+    }
+   ],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-brand-1-2 font-semibold text-brand-16",
+     "text": "Save Big with Limited-Time Travel Offers",
+     "color": "#263340",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(38, 51, 64)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": 619,
+      "w": 593,
+      "h": 48
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-1 bg-brand-1 font-semib",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#d39f0a",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(211, 159, 10)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1084,
+      "y": 20,
+      "w": 99,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-1 bg-brand-3 font-semib",
+     "text": "Sign Up",
+     "color": "#d39f0a",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(211, 159, 10)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1191,
+      "y": 20,
+      "w": 99,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full justify-center pl-2.5   ",
+     "text": "Departure 31 Dec, 2026 Thursday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 576,
+      "y": 421,
+      "w": 193,
+      "h": 74
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative h-full w-full   ",
+     "text": "Return 3 Jan, 2027 Sunday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 770,
+      "y": 421,
+      "w": 194,
+      "h": 74
+     }
+    },
+    {
+     "tag": "button",
+     "cls": " rounded-lg bg-brand-gradient px-4 py-3 hover:opacity-75 md:px-10 md:py-4  lg:h-full lg:w-full lg:px-0 lg:py-0 cursor-po",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": "linear-gradient(90deg, rgb(252, 186, 25), rgb(248, 150, 33))",
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(0, 0, 0)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1178,
+      "y": 420,
+      "w": 88,
+      "h": 76
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "h-fit w-fit cursor-pointer rounded-full px-4 py-2 text-center text-base font-medium transition-colors\n                  ",
+     "text": "All",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": "linear-gradient(90deg, rgb(252, 186, 25), rgb(248, 150, 33))",
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "500",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(255, 255, 255)",
+     "textTransform": "none",
+     "padding": "8px 16px",
+     "rect": {
+      "x": 1235,
+      "y": 623,
+      "w": 51,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "",
+     "text": "",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "50%",
+     "boxShadow": null,
+     "border": "0px none rgb(51, 51, 51)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 676,
+      "y": 955,
+      "w": 5,
+      "h": 5
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "",
+     "text": "",
+     "color": "#333333",
+     "bg": "#ffb000",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "50%",
+     "boxShadow": null,
+     "border": "0px none rgb(51, 51, 51)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 693,
+      "y": 954,
+      "w": 8,
+      "h": 8
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "",
+     "text": "",
+     "color": "#333333",
+     "bg": "#ffb000",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "50%",
+     "boxShadow": "rgba(255, 255, 255, 0.6) 0px 0px 0px 2px inset",
+     "border": "0px none rgb(51, 51, 51)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 713,
+      "y": 951,
+      "w": 14,
+      "h": 14
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "",
+     "text": "",
+     "color": "#333333",
+     "bg": "#ffb000",
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "50%",
+     "boxShadow": null,
+     "border": "0px none rgb(51, 51, 51)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 739,
+      "y": 954,
+      "w": 8,
+      "h": 8
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 text-sm font-normal text-brand-7 placeholder",
+     "text": "",
+     "color": "#767676",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(118, 118, 118)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 175,
+      "y": 421,
+      "w": 187,
+      "h": 76
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 md:pl-4 text-sm font-normal text-brand-7 pla",
+     "text": "",
+     "color": "#767676",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_3ea765, __switzer_Fallback_3ea765",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(118, 118, 118)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 16px",
+     "rect": {
+      "x": 376,
+      "y": 421,
+      "w": 187,
+      "h": 76
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [
+    "It's Time to Take Off"
+   ],
+   "h2Text": [
+    "Save Big with Limited-Time Travel Offers"
+   ],
+   "h3Text": [],
+   "buttonTexts": [
+    "Sign In",
+    "Sign Up",
+    "Departure 31 Dec, 2026 Thursday",
+    "Return 3 Jan, 2027 Sunday",
+    "All"
+   ],
+   "images": [
+    {
+     "alt": "logo",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Flogos%2FLogo.svg&w=128&q=75",
+     "w": 110,
+     "h": 48
+    },
+    {
+     "alt": "icon",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FB2CService%2F02-Dec-2025%2F04eb162b-f93d-4b04-915f-8f4380b43af8.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "icon",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FPromotions.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "icon",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FBusiness_class.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "background_video_Image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Fhero%2Fhero-video-frame-2.webp&w=750&q=75",
+     "w": 1440,
+     "h": 408
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fradio.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FradioActive.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fradio.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fswap_arrow.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FgrayCross.svg&w=32&q=75",
+     "w": 18,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fmain-search.svg&w=32&q=75",
+     "w": 30,
+     "h": 30
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2FradioActive.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "image",
+     "src": "https://takeoffbd.com/_next/image?url=%2Fimages%2Ficons%2Fradio.svg&w=32&q=75",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2Fe65ee58e35dc4ae1b43ce4e92dd8d62b5996826febf5416e8b1eb9054650459e.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2F11196702ebdf4335b73f3edd96b5358915a953ad29a84beaa2cd78d9524767fe.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F6110b39e8a2f47a1b3195abfa4630dda4bb93b3c098c42208b2552b7628b5f2d.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2Fd452136bf8bc42f18531069fb53b63d3d6c6b46dc42447fea1adf1b2f3accaae.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F1cd45076d2e740cca6bad8bff952bfce9d30ba8a62a446219162e7c7afd1cd58.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F15-Sep-2026%2F0952be96b70a4ee58552c861d449e0a002120dc77b04496b982e8b3764723776.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F16-Sep-2026%2F64dc87cfe759448d9ad09b564f606c51cf9c52a592c34fe8bc73e0439ac3aecb.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F20-Sep-2026%2Fb4c3b7cc85374e81935e87089a0d1292cf4a816a3426467a9ef7d973feb11f7b.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2Fe65ee58e35dc4ae1b43ce4e92dd8d62b5996826febf5416e8b1eb9054650459e.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F13-Sep-2026%2F11196702ebdf4335b73f3edd96b5358915a953ad29a84beaa2cd78d9524767fe.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F6110b39e8a2f47a1b3195abfa4630dda4bb93b3c098c42208b2552b7628b5f2d.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2Fd452136bf8bc42f18531069fb53b63d3d6c6b46dc42447fea1adf1b2f3accaae.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F14-Sep-2026%2F1cd45076d2e740cca6bad8bff952bfce9d30ba8a62a446219162e7c7afd1cd58.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F15-Sep-2026%2F0952be96b70a4ee58552c861d449e0a002120dc77b04496b982e8b3764723776.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F16-Sep-2026%2F64dc87cfe759448d9ad09b564f606c51cf9c52a592c34fe8bc73e0439ac3aecb.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FHotDeal%2F20-Sep-2026%2Fb4c3b7cc85374e81935e87089a0d1292cf4a816a3426467a9ef7d973feb11f7b.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "top_airline_img_0",
+     "src": "https://takeoffbd.com/_next/image?url=https%3A%2F%2Fcdn.takeoffbd.com%2FAdminUpload%2FTopAirline%2F02-Dec-2025%2F86e11c25-34ec-41a6-8a2f-608eed90d897.svg&w=750&q=75",
+     "w": 64,
+     "h": 64
+    }
+   ],
+   "svgCount": 1,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/signin",
+   "/signup",
+   "/profile/my-bookings",
+   "/",
+   "/profile",
+   "/profile/support",
+   "/blog/book-your-flight-at-the-best-rates-with-takeoff-travels-8db978e3",
+   "/blog/best-deal-in-air-astra-8d6e19e9",
+   "/blog/fly-air-astra-at-exclusive-fares-with-takeoff-travels-c312affc",
+   "/blog/enjoy-up-to-16-off-with-china-southern-airlines-1a1db89c",
+   "/blog/canton-fair-is-calling--starts-october-15-2026-f99cfcb3",
+   "/blog/international-student-deal-3228765f",
+   "/blog/qatar-airways-premium-class-fare-10-discount-24aeca68",
+   "/blog/qatar-airways-special-discount-in-business-class-5ce537af",
+   "https://www.facebook.com/takeofftravelbd/",
+   "https://www.instagram.com/takeofftravelsbd/",
+   "https://www.youtube.com/@takeofftravels9509",
+   "/flight",
+   "/about-us",
+   "/about-us?id=contact_us",
+   "/takeoff-offers",
+   "/business-class",
+   "/faq",
+   "/privacy-policy",
+   "/refund-policy",
+   "/rescheduling-policy",
+   "/emi-policy",
+   "/terms-conditions"
+  ],
+  "stylesheetHosts": [
+   "takeoffbd.com"
+  ],
+  "scriptHosts": [
+   "www.googletagmanager.com",
+   "takeoffbd.com",
+   "static.cloudflareinsights.com",
+   "livechat.takeoffbd.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": [
+   "POST https://takeoffbd.com/cdn-cgi/rum?"
+  ]
+ }
+}

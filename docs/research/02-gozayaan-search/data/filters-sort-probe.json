@@ -1,0 +1,846 @@
+{
+  "steps": [
+    {
+      "label": "initial",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 10,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": true
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": false
+        }
+      ],
+      "activeFilters": [],
+      "cards": [
+        {
+          "airline": "US Bangla",
+          "dep": "15:10",
+          "arr": "16:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "08:50",
+          "arr": "09:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "19:50",
+          "arr": "20:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:45",
+          "arr": "14:50",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:20",
+          "arr": "14:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "19:20",
+          "arr": "20:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "11:15",
+          "arr": "12:20",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        }
+      ],
+      "shot": null
+    },
+    {
+      "label": "sort-fastest",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 10,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [],
+      "cards": [
+        {
+          "airline": "US Bangla",
+          "dep": "10:25",
+          "arr": "11:20",
+          "duration": "55m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "15:10",
+          "arr": "16:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "08:50",
+          "arr": "09:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "19:50",
+          "arr": "20:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:45",
+          "arr": "14:50",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:20",
+          "arr": "14:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "19:20",
+          "arr": "20:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        }
+      ],
+      "shot": "09-results-sort-fastest.png"
+    },
+    {
+      "label": "filter-air-astra",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 10,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [
+        "Air Astra",
+        "Air Astra"
+      ],
+      "cards": [
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "19:50",
+          "arr": "20:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:45",
+          "arr": "14:50",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:20",
+          "arr": "14:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "11:15",
+          "arr": "12:20",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "16:35",
+          "arr": "17:40",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "17:00",
+          "arr": "18:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "10:30",
+          "arr": "11:35",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "10:05",
+          "arr": "11:10",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "5,349"
+        }
+      ],
+      "shot": "10-results-filter-airastra.png"
+    },
+    {
+      "label": "filter-two-airlines",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 10,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [
+        "Air Astra",
+        "Air Astra",
+        "US Bangla",
+        "US Bangla"
+      ],
+      "cards": [
+        {
+          "airline": "US Bangla",
+          "dep": "10:25",
+          "arr": "11:20",
+          "duration": "55m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "15:10",
+          "arr": "16:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "08:50",
+          "arr": "09:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "19:50",
+          "arr": "20:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:45",
+          "arr": "14:50",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:20",
+          "arr": "14:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "19:20",
+          "arr": "20:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        }
+      ],
+      "shot": null
+    },
+    {
+      "label": "filter-nonstop",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 10,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [
+        "Air Astra",
+        "Air Astra",
+        "US Bangla",
+        "US Bangla",
+        "Non-Stop",
+        "Non-Stop"
+      ],
+      "cards": [
+        {
+          "airline": "US Bangla",
+          "dep": "10:25",
+          "arr": "11:20",
+          "duration": "55m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "15:10",
+          "arr": "16:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "08:50",
+          "arr": "09:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "19:50",
+          "arr": "20:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:45",
+          "arr": "14:50",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "13:20",
+          "arr": "14:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "19:20",
+          "arr": "20:25",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        }
+      ],
+      "shot": null
+    },
+    {
+      "label": "filter-dep-06-12",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 9,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [
+        "Air Astra",
+        "Air Astra",
+        "US Bangla",
+        "US Bangla",
+        "Non-Stop",
+        "Non-Stop",
+        "Departure Time: 06:00 - 12:00",
+        "Departure Time: 06:00 - 12:00"
+      ],
+      "cards": [
+        {
+          "airline": "US Bangla",
+          "dep": "10:25",
+          "arr": "11:20",
+          "duration": "55m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "08:50",
+          "arr": "09:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "11:15",
+          "arr": "12:20",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:50",
+          "arr": "08:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "10:30",
+          "arr": "11:35",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "10:05",
+          "arr": "11:10",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "5,349"
+        }
+      ],
+      "shot": "11-results-filter-dep-time.png"
+    },
+    {
+      "label": "filter-layover-0-5",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 9,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [
+        "Air Astra",
+        "Air Astra",
+        "US Bangla",
+        "US Bangla",
+        "Non-Stop",
+        "Non-Stop",
+        "Layover Time: 0h-5h",
+        "Layover Time: 0h-5h",
+        "Departure Time: 06:00 - 12:00",
+        "Departure Time: 06:00 - 12:00"
+      ],
+      "cards": [
+        {
+          "airline": "US Bangla",
+          "dep": "10:25",
+          "arr": "11:20",
+          "duration": "55m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "08:00",
+          "arr": "09:05",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "08:50",
+          "arr": "09:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:10",
+          "arr": "08:15",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "11:15",
+          "arr": "12:20",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "US Bangla",
+          "dep": "07:50",
+          "arr": "08:55",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "10:30",
+          "arr": "11:35",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "4,849"
+        },
+        {
+          "airline": "Air Astra",
+          "dep": "10:05",
+          "arr": "11:10",
+          "duration": "1h 5m",
+          "stops": "Non Stop",
+          "price": "5,349"
+        }
+      ],
+      "shot": null
+    },
+    {
+      "label": "filter-1stop",
+      "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+      "n": 0,
+      "empty": [],
+      "sort": [
+        {
+          "text": "Cheapest From BDT 4,849",
+          "checked": false
+        },
+        {
+          "text": "Fastest From BDT 4,849",
+          "checked": true
+        }
+      ],
+      "activeFilters": [
+        "Air Astra",
+        "Air Astra",
+        "US Bangla",
+        "US Bangla",
+        "1 Stop",
+        "1 Stop",
+        "Layover Time: 0h-5h",
+        "Layover Time: 0h-5h",
+        "Departure Time: 06:00 - 12:00",
+        "Departure Time: 06:00 - 12:00"
+      ],
+      "cards": [],
+      "shot": "12-results-filter-1stop.png"
+    }
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "url": "https://production.gozayaan.com/api/flight/services/?limit=50",
+      "status": 200,
+      "postData": null,
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"meta\":{\"total\":17,\"offset\":0,\"limit\":50},\"results\":[{\"id\":2,\"name\":\"should_send_hotel_coupon\",\"is_active\":true},{\"id\":4,\"name\":\"same_day_tour\",\"is_active\":false},{\"id\":5,\"name\":\"same_day_bus\",\"is_active\":true},{\"id\":11,\"name\":\"should_prefetch_flight_price\",\"is_active\":false},{\"id\":16,\"name\":\"cross_sell\",\"is_active\":false},{\"id\":8,\"name\":\"bus_search\",\"is_active\":false},{\"id\":18,\"name\":\"notice_bar\",\"is_active\":false},{\"id\":6,\"name\":\"flight_search\",\""
+    },
+    {
+      "method": "GET",
+      "url": "https://gozayaan.com/api/date/",
+      "status": 200,
+      "postData": null,
+      "resp": "{\"date\":1798554275,\"status\":true}"
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/v4.0/search/",
+      "status": 200,
+      "postData": "{\"adult\":1,\"child\":0,\"child_age\":[],\"infant\":0,\"cabin_class\":\"Economy\",\"trips\":[{\"origin\":\"DAC\",\"origin_type\":\"airport\",\"destination\":\"CXB\",\"destination_type\":\"airport\",\"preferred_time\":\"2027-01-20\"}],\"currency\":\"BDT\",\"region\":\"BD\",\"segment_id\":\"770870c9-96c4-43f7-ac5c-d1b0cd2c1b93\",\"platform_type\":\"GZ_WEB\",\"trip_type\":\"One Way\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"search_id\":\"4062890071211116335\",\"search_params\":{\"adult\":1,\"child\":0,\"child_age\":[],\"infant\":0,\"cabin_class\":\"Economy\",\"trips\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"preferred_time\":\"2027-01-20\",\"origin_details\":{\"city\":\"Dhaka\",\"country\":\"Bangladesh\",\"code\":\"BD\",\"name\":\"Hazrat Shahjalal International Airport\",\"iata_code\":\"DAC\",\"type\":\"airport\"},\"destination_details\":{\"city\":\"Cox's Bazar\",\"country\":\"Bangladesh\",\"code\":\"BD\",\"name\":\"Cox's Bazar Airpo"
+    },
+    {
+      "method": "GET",
+      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/config",
+      "status": 200,
+      "postData": null,
+      "resp": "{\"id\":\"a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6\",\"name\":\"GoZayaan\",\"primaryColor\":\"#00026e\",\"logoUrl\":\"https://storage.googleapis.com/ascenddm-a576b.firebasestorage.app/orgs/R1bBhlID6c3ZPErUqEZFPtP1guZxRyPA/widget-logos/1792064582906-logo.jpeg\",\"logoScale\":195,\"logoOffsetX\":5,\"logoOffsetY\":1,\"launcherIconUrl\":\"https://storage.googleapis.com/ascenddm-a576b.firebasestorage.app/orgs/R1bBhlID6c3ZPErUqEZFPtP1guZxRyPA/widget-logos/1792064582906-logo.jpeg\",\"welcomeMessage\":\"Hi! How can I help you?\",\"theme\""
+    },
+    {
+      "method": "GET",
+      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/messages?visitorId=77f58767-e10b-4986-b6c4-0e41aaffff31",
+      "status": 200,
+      "postData": null,
+      "resp": "{\"messages\":[],\"hasMoreBefore\":false,\"businessReadAt\":null}"
+    },
+    {
+      "method": "GET",
+      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/messages?visitorId=77f58767-e10b-4986-b6c4-0e41aaffff31",
+      "status": 200,
+      "postData": null,
+      "resp": "{\"messages\":[],\"hasMoreBefore\":false,\"businessReadAt\":null}"
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+      "status": 200,
+      "postData": "{\"search_id\":\"4062890071211116335\",\"leg_type\":\"L1\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"fares\":[{\"id\":\"4062890080170148992\",\"hash_str\":\"BS|DAC-CXB-2027-01-20-BS-153-738\",\"hash\":\"1627293314937224582\",\"leg_hashes\":[\"1627293314937224582\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3224,\"total_fare_amount\":4849,\"expires_at\":\"2026-12-29 20:24:21\"},{\"id\":\"4062890078811194464\",\"hash_str\":\"2A|DAC-CXB-2027-01-20-2A-443-AT7\",\"hash\":\"12408174554565676608\",\"leg_hashes\":[\"12408174554565676608\"],\"fare_type\":\""
+    },
+    {
+      "method": "GET",
+      "url": "https://production.gozayaan.com/api/business_rules/get_flight_campaigns/?search_id=4062890071211116335",
+      "status": 200,
+      "postData": null,
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":[{\"id\":749,\"campaign_code\":\"EDOM1226\",\"campaign_tags\":[{\"id\":3,\"tag_name\":\"Flight\"}],\"campaign_name\":\"On Domestic Flight Bookings\",\"campaign_description\":\"On base fare, for all EBL Visa credit cards. Till Jan 9 2027\",\"campaign_url\":\"/campaign/id/749\",\"campaign_image\":\"https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_EDOM1226.jpg\"},{\"id\":746,\"campaign_code\":\"UCBF1226\",\"campaign_tags\":[{\"id\":3,\"tag_name\":\"Flight\"}],\"camp"
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+      "status": 200,
+      "postData": "{\"search_id\":\"4062890071211116335\",\"leg_type\":\"L1\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"fares\":[{\"id\":\"4062890080170148997\",\"hash_str\":\"BS|DAC-CXB-2027-01-20-BS-147-738\",\"hash\":\"15641396005623373965\",\"leg_hashes\":[\"15641396005623373965\"],\"fare_type\":\"PUBLIC\",\"currency\":\"BDT\",\"total_tax_amount\":1625,\"total_base_amount\":3224,\"total_fare_amount\":4849,\"expires_at\":\"2026-12-29 20:24:21\"},{\"id\":\"4062890080170148986\",\"hash_str\":\"BS|DAC-CXB-2027-01-20-BS-151-AT7\",\"hash\":\"8457185700610478960\",\"leg_hashes\":[\"8457185700610478960\"],\"fare_type\":\""
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/trip-wise-min-fare/",
+      "status": 200,
+      "postData": "{\"adult\":1,\"child\":0,\"child_age\":[],\"infant\":0,\"cabin_class\":\"Economy\",\"trips\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"preferred_time\":\"2027-01-20\",\"origin_details\":{\"city\":\"Dhaka\",\"country\":\"Bangladesh\",\"code\":\"BD\",\"name\":\"Hazrat Shahjalal International Airport\",\"iata_code\":\"DAC\",\"type\":\"airport\"},\"destination_details\":{\"city\":\"Cox's Bazar\",\"country\":\"Bangladesh\",\"code\":\"BD\",\"name\":\"Cox's Bazar Airport\",\"iata_code\":\"CXB\",\"type\":\"airport\"}}],\"platform_type\":\"GZ_WEB\",\"currency\":\"BDT\",\"region\":\"BD\",\"segment_id\":\"770870c9-96c4-43f7-ac5c-d1b0cd2c1b93\",\"flight_type\":\"DOM\",\"trip_type\":\"One Way\",\"data_type\":\"GRID_VIEW\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"1\":[{\"date\":\"2027-01-05\",\"total_fare_amount\":4849},{\"date\":\"2027-01-06\",\"total_fare_amount\":4849},{\"date\":\"2027-01-07\",\"total_fare_amount\":4849},{\"date\":\"2027-01-08\",\"total_fare_amount\":4849},{\"date\":\"2027-01-09\",\"total_fare_amount\":4849},{\"date\":\"2027-01-10\",\"total_fare_amount\":4849},{\"date\":\"2027-01-11\",\"total_fare_amount\":4849},{\"date\":\"2027-01-12\",\"total_fare_amount\":4849},{\"date\":\"2027-01-13\",\"total_fare_amount\":4849},{\"date\":\"2027-01-14\",\"to"
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+      "status": 200,
+      "postData": "{\"search_id\":\"4062890071211116335\",\"leg_type\":\"L1\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"fares\":[],\"legs\":[],\"segments\":[],\"airports\":[],\"carriers\":[],\"marketing_carriers\":[],\"search_ttl\":\"2026-12-29 14:27:20.666489Z\",\"server_now\":\"2026-12-29 14:24:31.679588Z\",\"progress\":3,\"expected_progress\":4,\"status\":\"PROCESSING\"},\"status\":true}"
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+      "status": 200,
+      "postData": "{\"search_id\":\"4062890071211116335\",\"leg_type\":\"L1\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"fares\":[],\"legs\":[],\"segments\":[],\"airports\":[],\"carriers\":[],\"marketing_carriers\":[],\"search_ttl\":\"2026-12-29 14:27:20.666489Z\",\"server_now\":\"2026-12-29 14:24:34.917213Z\",\"progress\":3,\"expected_progress\":4,\"status\":\"PROCESSING\"},\"status\":true}"
+    },
+    {
+      "method": "POST",
+      "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+      "status": 200,
+      "postData": "{\"search_id\":\"4062890071211116335\",\"leg_type\":\"L1\"}",
+      "resp": "{\"error\":{\"message\":null,\"code\":null},\"result\":{\"fares\":[],\"legs\":[],\"segments\":[],\"airports\":[],\"carriers\":[],\"marketing_carriers\":[],\"search_ttl\":\"2026-12-29 14:27:20.666489Z\",\"server_now\":\"2026-12-29 14:24:38.346354Z\",\"progress\":3,\"expected_progress\":4,\"status\":\"PROCESSING\"},\"status\":true}"
+    }
+  ]
+}

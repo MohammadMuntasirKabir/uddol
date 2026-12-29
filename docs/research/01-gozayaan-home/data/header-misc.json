@@ -1,0 +1,268 @@
+{
+ "top": {
+  "cls": "w-100 transparent",
+  "top": 0,
+  "h": 80,
+  "pos": "sticky",
+  "bg": "rgba(0, 0, 0, 0)",
+  "shadow": "none",
+  "navDisplay": "flex",
+  "navVis": 415.34375,
+  "navLinks": [],
+  "links": [
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/corporatesolutions"
+   },
+   {
+    "t": "",
+    "h": "/club-limitless"
+   }
+  ]
+ },
+ "midScrolled": {
+  "cls": "w-100 default",
+  "top": 0,
+  "h": 80,
+  "pos": "sticky",
+  "bg": "rgb(255, 255, 255)",
+  "shadow": "rgba(51, 65, 80, 0.08) 0px 1px 3px 0px",
+  "navDisplay": "flex",
+  "navVis": 415.34375,
+  "navLinks": [
+   "Flight",
+   "Hotel",
+   "Tour",
+   "Visa",
+   "Gift Card"
+  ],
+  "links": [
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "Flight",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "Hotel",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "Tour",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "Visa",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "Gift Card",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/corporatesolutions"
+   },
+   {
+    "t": "",
+    "h": "/club-limitless"
+   }
+  ]
+ },
+ "bottomScrolled": {
+  "cls": "w-100 default",
+  "top": 0,
+  "h": 80,
+  "pos": "sticky",
+  "bg": "rgb(255, 255, 255)",
+  "shadow": "rgba(51, 65, 80, 0.08) 0px 1px 3px 0px",
+  "navDisplay": "flex",
+  "navVis": 415.34375,
+  "navLinks": [
+   "Flight",
+   "Hotel",
+   "Tour",
+   "Visa",
+   "Gift Card"
+  ],
+  "links": [
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "Flight",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "Hotel",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "Tour",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "Visa",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "Gift Card",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/"
+   },
+   {
+    "t": "",
+    "h": "/?search=flight"
+   },
+   {
+    "t": "",
+    "h": "/?search=hotel"
+   },
+   {
+    "t": "",
+    "h": "/?search=tour"
+   },
+   {
+    "t": "",
+    "h": "/?search=visa"
+   },
+   {
+    "t": "",
+    "h": "/giftcard"
+   },
+   {
+    "t": "",
+    "h": "/corporatesolutions"
+   },
+   {
+    "t": "",
+    "h": "/club-limitless"
+   }
+  ]
+ },
+ "bodyTrust": {
+  "hits": []
+ },
+ "appBanner": {
+  "top": 0,
+  "h": 59,
+  "pos": "static",
+  "bg": "rgb(0, 2, 110)",
+  "text": "GoZayaan Get the app for a smoother experience Use App",
+  "html": "<div data-v-3ad4c482=\"\" class=\"app-banner\"><i data-v-3ad4c482=\"\" class=\"icon icon-close\"></i> <div data-v-3ad4c482=\"\" class=\"logo-wrapper\">[SVG]</div> <div data-v-3ad4c482=\"\" class=\"banner-text\"><h3 data-v-3ad4c482=\"\">GoZayaan</h3> <p data-v-3ad4c482=\"\">Get the app for a smoother experience</p></div> <a data-v-3ad4c482=\"\" href=\"https://gozayaan.go.link/hT5NR\" rel=\"noopener\" target=\"_blank\" class=\"btn app-link btn-secondary rounded-pill\">\n    Use App\n  </a></div>",
+  "links": [
+   {
+    "t": "Use App",
+    "h": "https://gozayaan.go.link/hT5NR"
+   }
+  ]
+ },
+ "mobileHero": {
+  "heroH": 850,
+  "tabs": [
+   {
+    "t": "Flight",
+    "active": true
+   },
+   {
+    "t": "Hotel",
+    "active": false
+   },
+   {
+    "t": "Tour",
+    "active": false
+   },
+   {
+    "t": "Visa",
+    "active": false
+   }
+  ],
+  "activeTabColor": "rgb(0, 2, 110)"
+ },
+ "tutorialModal": {
+  "cls": "modal fade show",
+  "iframes": [
+   "https://www.youtube.com/embed/_FQivqgyZ9I"
+  ],
+  "text": "",
+  "html": "<div id=\"__BVID__55\" role=\"dialog\" aria-describedby=\"__BVID__55___BV_modal_body_\" class=\"modal fade show\" aria-modal=\"true\" style=\"display: block;\"><div class=\"modal-dialog modal-lg modal-dialog-centered\"><span tabindex=\"0\"></span><div id=\"__BVID__55___BV_modal_content_\" tabindex=\"-1\" class=\"modal-content\"><!----><div id=\"__BVID__55___BV_modal_body_\" class=\"modal-body\"><div data-v-0e78ab43=\"\" class=\"text-center\"><iframe data-v-0e78ab43=\"\" src=\"https://www.youtube.com/embed/_FQivqgyZ9I\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media;\n        gyroscope; picture-in-picture\" allowfullscreen=\"allowfullscreen\"></iframe> <!----></div></div><!----></div><span tabindex=\"0\"></span></div></div>"
+ }
+}

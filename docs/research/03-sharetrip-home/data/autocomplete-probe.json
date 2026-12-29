@@ -1,0 +1,74 @@
+{
+  "reqs": [
+    "https://api.sharetrip.net/api/v1/flight/search/airport?name=dhaka"
+  ],
+  "info": {
+    "inputVal": "dhaka",
+    "hits": [
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 heading mui-ugpvr9",
+        "text": "DAC",
+        "parent": "<div class=\"MuiBox-root mui-19umn8t\" id=\"search-label-container\"><div class=\"MuiBox-root mui-1wxv03d\"><p class=\"MuiTypography-root MuiTypography-body1 heading mui-ugpvr9\">DAC</p></div><div class=\"MuiDivider-root MuiDivider-fullWidth MuiDivider-vertical MuiDivider-flexItem divider mui-i9vbg1\" role=\"separator\" aria-orientation=\"vertical\"></div><div class=\"MuiBox-root mui-6qykpd\"><div class=\"MuiStack-root mui-1r5to7m\"><span class=\"MuiTypography-root MuiTypography-body1 MuiTypography-noWrap label mui-svbfmg\">Dhaka</span></div><p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-noWrap description mui-1umur92\">Bangladesh, Hazrat Shahjalal International Airport (DAC)</p></div></div>"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "MuiTypography-root MuiTypography-body1 MuiTypography-noWrap label mui-svbfmg",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-6qykpd\"><div class=\"MuiStack-root mui-1r5to7m\"><span class=\"MuiTypography-root MuiTypography-body1 MuiTypography-noWrap label mui-svbfmg\">Dhaka</span></div><p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-noWrap description mui-1umur92\">Bangladesh, Hazrat Shahjalal International Airport (DAC)</p></div>"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 MuiTypography-noWrap description mui-1umu",
+        "text": "Bangladesh, Hazrat Shahjalal International Airport (DAC)",
+        "parent": "<div class=\"MuiBox-root mui-19umn8t\" id=\"search-label-container\"><div class=\"MuiBox-root mui-1wxv03d\"><p class=\"MuiTypography-root MuiTypography-body1 heading mui-ugpvr9\">DAC</p></div><div class=\"MuiDivider-root MuiDivider-fullWidth MuiDivider-vertical MuiDivider-flexItem divider mui-i9vbg1\" role=\"separator\" aria-orientation=\"vertical\"></div><div class=\"MuiBox-root mui-6qykpd\"><div class=\"MuiStack-root mui-1r5to7m\"><span class=\"MuiTypography-root MuiTypography-body1 MuiTypography-noWrap label mui-svbfmg\">Dhaka</span></div><p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-noWrap description mui-1umur92\">Bangladesh, Hazrat Shahjalal International Airport (DAC)</p></div></div>"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 mui-10h74yo",
+        "text": "Enjoy an extra 10 kg baggage allowance on Singapore Airlines flights to Dhaka wi",
+        "parent": "<div class=\"MuiBox-root mui-hefgey\"><div class=\"MuiBox-root mui-sh6pe6\"><img alt=\"Fly Home with 10KG Extra – Standard Chartered x Singapore Airlines image\" width=\"357\" height=\"168\" src=\"https://cdn-tbbd-flight.sharetrip.net/promotion/1792237741_SCBxSQxShareTrip_Campaign_Promotion_Home_Thumb.png\"></div><div class=\"MuiBox-root mui-1l2s0ig\"><svg width=\"133\" height=\"108\" viewBox=\"0 0 133 108\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_14_14749)\"><path d=\"M130.555 16.6804C130.555 65.2815 91.1556 104.68 42.554 104.68C-6.04747 104.68 -45.4468 65.2815 -45.4468 16.6804C-45.4468 -31.9206 -6.04747 -71.3196 42.554 -71.3196C91.1556 -71.3196 130.555 -31.9206 130.555 16.6804ZM-19.0465 16.6804C-19.0465 50.7012 8.53299 78.2804 42.554 78.2804C76.5751 78.2804 104.155 50.7012 104."
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 mui-1lls2if",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-1vfepky\" title=\"Dhaka\"><img alt=\"card-image\" class=\"st-image-card__img\" sizes=\"20vw\" src=\"https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/fPKrD58JuwHoA1slJ55EFjC1QwdBgE.png\" style=\"object-fit: cover; width: 100%; height: 100%; position: absolute; top: 0px; left: 0px;\"><div class=\"MuiBox-root mui-1tyhrx3\"></div><div class=\"st-image-card__card_details MuiBox-root mui-a34mib\"><p class=\"MuiTypography-root MuiTypography-body1 mui-1lls2if\">Dhaka</p><p class=\"MuiTypography-root MuiTypography-body1 mui-yn32z8\">43 Hotels Available</p></div></div>"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-1wk9spg\"><div class=\"MuiBox-root mui-d0z87y\"><p class=\"MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6\">Dhaka</p><p class=\"MuiTypography-root MuiTypography-body1 mui-1smj1qr\" style=\"color: rgb(90, 101, 115);\">Hazrat Shahjalal International Airport</p></div><div class=\"MuiBox-root mui-4ovhho\"><div class=\"MuiBox-root mui-qosvr\"></div><div class=\"MuiBox-root mui-j1prg5\"><div class=\"hoverBg MuiBox-root mui-zr3f17\"><svg class=\"blueSVG\" width=\"11\" height=\"11\" viewBox=\"0 0 11 11\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m.991 6.037-.824.825 2.887 1.237 1.237 2.888.825-.825-.412-2.063 1.932-1.932 2.106 4.494.781-.781-.694-5.906 1.65-1.65a1.167 1.167 0 1 0-1.65-1.65L7.136 2.369 1.23 1.673l-.738.739 4.459 2.14L3.054 6.45.991 6.037Z\" fill=\"#1882F"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-1wk9spg\"><div class=\"MuiBox-root mui-d0z87y\"><p class=\"MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6\">Dhaka</p><p class=\"MuiTypography-root MuiTypography-body1 mui-1smj1qr\" style=\"color: rgb(90, 101, 115);\">Hazrat Shahjalal International Airport</p></div><div class=\"MuiBox-root mui-4ovhho\"><div class=\"MuiBox-root mui-qosvr\"></div><div class=\"MuiBox-root mui-j1prg5\"><div class=\"hoverBg MuiBox-root mui-zr3f17\"><svg class=\"blueSVG\" width=\"11\" height=\"11\" viewBox=\"0 0 11 11\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m.991 6.037-.824.825 2.887 1.237 1.237 2.888.825-.825-.412-2.063 1.932-1.932 2.106 4.494.781-.781-.694-5.906 1.65-1.65a1.167 1.167 0 1 0-1.65-1.65L7.136 2.369 1.23 1.673l-.738.739 4.459 2.14L3.054 6.45.991 6.037Z\" fill=\"#1882F"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-1wk9spg\"><div class=\"MuiBox-root mui-d0z87y\"><p class=\"MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6\">Dhaka</p><p class=\"MuiTypography-root MuiTypography-body1 mui-1smj1qr\" style=\"color: rgb(90, 101, 115);\">Hazrat Shahjalal International Airport</p></div><div class=\"MuiBox-root mui-4ovhho\"><div class=\"MuiBox-root mui-qosvr\"></div><div class=\"MuiBox-root mui-j1prg5\"><div class=\"hoverBg MuiBox-root mui-zr3f17\"><svg class=\"blueSVG\" width=\"11\" height=\"11\" viewBox=\"0 0 11 11\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m.991 6.037-.824.825 2.887 1.237 1.237 2.888.825-.825-.412-2.063 1.932-1.932 2.106 4.494.781-.781-.694-5.906 1.65-1.65a1.167 1.167 0 1 0-1.65-1.65L7.136 2.369 1.23 1.673l-.738.739 4.459 2.14L3.054 6.45.991 6.037Z\" fill=\"#1882F"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-1wk9spg\"><div class=\"MuiBox-root mui-d0z87y\"><p class=\"MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6\">Dhaka</p><p class=\"MuiTypography-root MuiTypography-body1 mui-1smj1qr\" style=\"color: rgb(90, 101, 115);\">Hazrat Shahjalal International Airport</p></div><div class=\"MuiBox-root mui-4ovhho\"><div class=\"MuiBox-root mui-qosvr\"></div><div class=\"MuiBox-root mui-j1prg5\"><div class=\"hoverBg MuiBox-root mui-zr3f17\"><svg class=\"blueSVG\" width=\"11\" height=\"11\" viewBox=\"0 0 11 11\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m.991 6.037-.824.825 2.887 1.237 1.237 2.888.825-.825-.412-2.063 1.932-1.932 2.106 4.494.781-.781-.694-5.906 1.65-1.65a1.167 1.167 0 1 0-1.65-1.65L7.136 2.369 1.23 1.673l-.738.739 4.459 2.14L3.054 6.45.991 6.037Z\" fill=\"#1882F"
+      },
+      {
+        "tag": "P",
+        "cls": "MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6",
+        "text": "Dhaka",
+        "parent": "<div class=\"MuiBox-root mui-1wk9spg\"><div class=\"MuiBox-root mui-d0z87y\"><p class=\"MuiTypography-root MuiTypography-body1 hoverText mui-xxy2u6\">Dhaka</p><p class=\"MuiTypography-root MuiTypography-body1 mui-1smj1qr\" style=\"color: rgb(90, 101, 115);\">Hazrat Shahjalal International Airport</p></div><div class=\"MuiBox-root mui-4ovhho\"><div class=\"MuiBox-root mui-qosvr\"></div><div class=\"MuiBox-root mui-j1prg5\"><div class=\"hoverBg MuiBox-root mui-zr3f17\"><svg class=\"blueSVG\" width=\"11\" height=\"11\" viewBox=\"0 0 11 11\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m.991 6.037-.824.825 2.887 1.237 1.237 2.888.825-.825-.412-2.063 1.932-1.932 2.106 4.494.781-.781-.694-5.906 1.65-1.65a1.167 1.167 0 1 0-1.65-1.65L7.136 2.369 1.23 1.673l-.738.739 4.459 2.14L3.054 6.45.991 6.037Z\" fill=\"#1882F"
+      }
+    ],
+    "listboxes": 0,
+    "options": 0,
+    "poppers": [],
+    "autocompleteAttrs": "<div class=\"MuiAutocomplete-root Mui-focused MuiAutocomplete-hasClearIcon MuiAutocomplete-hasPopupIcon mui-1d5ewzo\"><div class=\"MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root mui-6tzolh\"><div tabindex=\"-1\" class=\"MuiInputBase-root MuiInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth Mui-focused MuiInputBase-formControl MuiInputBase-adornedEnd MuiAutocomplete-inputRoot mui-qoq6o9\"><input aria-invalid=\"false\" autocomplete=\"new-password\" id=\"_r_3_\" placeholder=\"Flying from Airport/City\" class=\"MuiInputBase-input MuiInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused mui-1juu494\" aria-autocomplete=\"list\" aria-expanded=\"false\" autocapitalize=\"none\" spellcheck=\"false\" role=\"combobox\" tabindex=\"-1\" form=\"[object Object]\" type=\"text\" value=\"dhaka\"><div class=\"MuiAutocomplete-endAdornment mui-iuka1o\"><button class=\"MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium MuiAutocomplete-clearIndicator mui-qx88x4\" tabindex=\"-1\" type=\"button\" aria-label=\"Clear\" title=\"Clear\"><svg class=\"MuiSvgIcon-root MuiSvgIcon-fontSizeSmall mui-vh810p\" focusable=\"false\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 1"
+  }
+}

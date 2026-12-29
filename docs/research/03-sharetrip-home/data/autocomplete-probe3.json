@@ -1,0 +1,25 @@
+{
+  "before": {
+    "lb": 0,
+    "pop": 0
+  },
+  "afterType": {
+    "lb": 0,
+    "pop": 0,
+    "expanded": "false",
+    "active": null
+  },
+  "afterDown": {
+    "lb": 0,
+    "pop": 0,
+    "expanded": "false",
+    "active": null,
+    "val": "dhaka"
+  },
+  "logs": [
+    "warning: [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/ident",
+    "warning: Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged. Please refer to http://momentjs.com/guides/#/warnings/js-date/ for more",
+    "error: Provider's accounts list is empty.",
+    "error: [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason"
+  ]
+}

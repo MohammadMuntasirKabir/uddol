@@ -1,0 +1,390 @@
+{
+  "tabs": [
+    {
+      "index": 0,
+      "label": "Flight"
+    },
+    {
+      "index": 1,
+      "label": "Hotel",
+      "navigatedTo": "https://sharetrip.net/hotel"
+    },
+    {
+      "index": 2,
+      "label": "Holiday",
+      "navigatedTo": "https://sharetrip.net/holiday"
+    },
+    {
+      "index": 3,
+      "label": "Umrah",
+      "navigatedTo": "https://sharetrip.net/umrah"
+    },
+    {
+      "index": 4,
+      "label": "Lounge",
+      "navigatedTo": "https://sharetrip.net/lounge"
+    },
+    {
+      "index": 5,
+      "label": "Visa",
+      "navigatedTo": "https://sharetrip.net/visa"
+    },
+    {
+      "index": 6,
+      "label": "eSIM",
+      "navigatedTo": "https://sharetrip.net/esim"
+    },
+    {
+      "index": 7,
+      "label": "Shop",
+      "navigatedTo": "https://sharetrip.net/shop"
+    },
+    {
+      "index": 8,
+      "label": "Airport Transfer",
+      "navigatedTo": "https://sharetrip.net/airport-transfer"
+    },
+    {
+      "index": 9,
+      "label": "Medical",
+      "navigatedTo": "https://sharetrip.net/medical-tourism"
+    },
+    {
+      "index": 10,
+      "label": "Recharge",
+      "navigatedTo": "https://sharetrip.net/recharge"
+    },
+    {
+      "index": 11,
+      "label": "Pay Bill",
+      "navigatedTo": "https://sharetrip.net/paybill"
+    }
+  ],
+  "tabForms": {
+    "Flight": {
+      "text": [
+        "One Way",
+        "Round Trip",
+        "Multi City",
+        "1 Traveller",
+        "Economy",
+        "DAC",
+        "Dhaka",
+        "Bangladesh, Hazrat Shahjalal International Airport (DAC)",
+        "CXB",
+        "Cox's Bazar",
+        "Bangladesh, Cox's Bazar Airport (CXB)",
+        "30",
+        "December",
+        "Wednesday, 2026",
+        "01",
+        "January",
+        "Friday, 2027",
+        "Regular Fare",
+        "Student Fare",
+        "Umrah Fare"
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "role": null,
+          "type": "radio",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "OneWay",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "radius": "50%"
+        },
+        {
+          "tag": "INPUT",
+          "role": null,
+          "type": "radio",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "Return",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(24, 130, 255)",
+          "radius": "50%"
+        },
+        {
+          "tag": "INPUT",
+          "role": null,
+          "type": "radio",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "Other",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "radius": "50%"
+        },
+        {
+          "tag": "BUTTON",
+          "role": null,
+          "type": "button",
+          "placeholder": null,
+          "aria": null,
+          "text": "1 Traveller",
+          "value": "",
+          "bg": "rgb(232, 243, 255)",
+          "color": "rgb(24, 130, 255)",
+          "radius": "4px"
+        },
+        {
+          "tag": "BUTTON",
+          "role": null,
+          "type": "button",
+          "placeholder": null,
+          "aria": null,
+          "text": "Economy",
+          "value": "",
+          "bg": "rgb(232, 243, 255)",
+          "color": "rgb(24, 130, 255)",
+          "radius": "4px"
+        },
+        {
+          "tag": "INPUT",
+          "role": "combobox",
+          "type": "text",
+          "placeholder": "Flying from Airport/City",
+          "aria": null,
+          "text": "",
+          "value": "Dhaka",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "radius": "0px"
+        },
+        {
+          "tag": "BUTTON",
+          "role": null,
+          "type": "button",
+          "placeholder": null,
+          "aria": "Clear",
+          "text": "",
+          "value": "",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "radius": "50%"
+        },
+        {
+          "tag": "INPUT",
+          "role": "combobox",
+          "type": "text",
+          "placeholder": "Flying from Airport/City",
+          "aria": null,
+          "text": "",
+          "value": "Cox's Bazar",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "radius": "0px"
+        },
+        {
+          "tag": "BUTTON",
+          "role": null,
+          "type": "button",
+          "placeholder": null,
+          "aria": "Clear",
+          "text": "",
+          "value": "",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "radius": "50%"
+        },
+        {
+          "tag": "BUTTON",
+          "role": null,
+          "type": "button",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "",
+          "bg": "rgb(242, 125, 0)",
+          "color": "rgb(255, 255, 255)",
+          "radius": "8px"
+        },
+        {
+          "tag": "INPUT",
+          "role": null,
+          "type": "radio",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "NOT_SELECTED",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(24, 130, 255)",
+          "radius": "50%"
+        },
+        {
+          "tag": "INPUT",
+          "role": null,
+          "type": "radio",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "STUDENT",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "radius": "50%"
+        },
+        {
+          "tag": "INPUT",
+          "role": null,
+          "type": "radio",
+          "placeholder": null,
+          "aria": null,
+          "text": "",
+          "value": "UMRAH",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "radius": "50%"
+        }
+      ]
+    },
+    "Hotel": {
+      "navigatedTo": "https://sharetrip.net/hotel"
+    },
+    "Holiday": {
+      "navigatedTo": "https://sharetrip.net/holiday"
+    },
+    "Umrah": {
+      "navigatedTo": "https://sharetrip.net/umrah"
+    },
+    "Lounge": {
+      "navigatedTo": "https://sharetrip.net/lounge"
+    },
+    "Visa": {
+      "navigatedTo": "https://sharetrip.net/visa"
+    },
+    "eSIM": {
+      "navigatedTo": "https://sharetrip.net/esim"
+    },
+    "Shop": {
+      "navigatedTo": "https://sharetrip.net/shop"
+    },
+    "Airport Transfer": {
+      "navigatedTo": "https://sharetrip.net/airport-transfer"
+    },
+    "Medical": {
+      "navigatedTo": "https://sharetrip.net/medical-tourism"
+    },
+    "Recharge": {
+      "navigatedTo": "https://sharetrip.net/recharge"
+    },
+    "Pay Bill": {
+      "navigatedTo": "https://sharetrip.net/paybill"
+    }
+  },
+  "flightHTMLsnippet": "One Way\n\nRound Trip\n\nMulti City\n\n1 Traveller\nEconomy\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\n30\n\nDecember\n\nWednesday, 2026\n\n01\n\nJanuary\n\nFriday, 2027\n\nRegular Fare\n\nStudent Fare\n\nUmrah Fare",
+  "fromSuggestDha": {
+    "text": "",
+    "html": ""
+  },
+  "fromSuggestDXB": {
+    "text": "",
+    "html": ""
+  },
+  "toSuggestSin": {
+    "text": "",
+    "html": ""
+  },
+  "travellerPopover": {
+    "found": true,
+    "text": "Adults\n\n12 years & above\n\n1\n\nChildren\n\nFrom 5 to under 12\n\n0\n\nKids\n\nFrom 2 to under 5\n\n0\n\nInfants\n\nUnder 2 years\n\n0\n\nDone",
+    "controls": [
+      {
+        "tag": "LI",
+        "text": "Adults\n\n12 years & above\n\n1",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "LI",
+        "text": "Children\n\nFrom 5 to under 12\n\n0",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "LI",
+        "text": "Kids\n\nFrom 2 to under 5\n\n0",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "LI",
+        "text": "Infants\n\nUnder 2 years\n\n0",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "LI",
+        "text": "Done",
+        "aria": null,
+        "disabled": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Done",
+        "aria": null,
+        "disabled": null
+      }
+    ],
+    "html": "<div class=\"MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation8 MuiPopover-paper MuiMenu-paper mui-d1xm6m\" tabindex=\"-1\" style=\"--Paper-shadow: 0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12); opacity: 1; transform: none; transition: opacity 306ms cubic-bezier(0.4, 0, 0.2, 1), transform 204ms cubic-bezier(0.4, 0, 0.2, 1); top: 415px; left: 1021px; transform-origin: 0px 0px;\"><ul class=\"MuiList-root MuiList-padding MuiMenu-list mui-ubifyk\" role=\"menu\" tabindex=\"-1\"><li class=\"MuiListItem-root MuiListItem-gutters MuiListItem-padding mui-1sn1cz9\"><div class=\"MuiBox-root mui-1sg4x3h\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M11.3207 2.07776C10.8578 2.19578 10.558 2.37046 10.1633 2.75204C9.78146 3.12113 9.572 3.46701 9.45203 3.92631C9.37338 4.22748 9.37317 4.84835 9.45166 5.17226C9.66096 6.03631 10.4426 6.80557 11.3388 7.02969C11.6677 7.11193 12.3478 7.11197 12.6768 7.02977C13.3945 6.85044 14.0074 6.36304 14.3623 5.68951C14.5488 5.33539 14.6242 5.00634 14.6249 4.54331C14.6261 3.80605 14.3985 3.27833 13.8527 2.75328C13.4515 2.36719 13.1498 2.19316 12.6788 2.07588C12.2695 1.97402 11.7247 1.97478 11.3207 2.07776ZM7.87668 7.47775C7.12449 7.60434 6.4606 8.1321 6.16737 8.83664C6.00781 9.22006 5.99055 9.57024 6.0034 12.1679C6.01538 14.5868 6.01734 14.6396 6.10246 14.8186C6.29928 15.2328 6.68785 15.4713 7.16089 15.4684C7.60133 15.4656 7.92409 15.2752 8.14443 14.888L8.26525 14.6757L8.27683 12.5361L8.2884 10.3965H8.65517H9.02194V15.7036C9.02194 21.6712 8.9974 21.2152 9.33828 21.5842C9.44066 21.695 9.61842 21.8338 9.73332 21.8928C9.9175 21.9871 9.9883 21.9998 10.3308 22C10.6853 22.0002 10.7386 21.9898 10.9384 21.8821C11.2177 21.7316 11.4506 21.474 11.5565 21.1985C11.6372 20.9886 11.6397 20.8997 11.6397 18.2369V15.4918H12.0078H12.3759V18.2369C12.3759 20.8997 12.3784 20.9886 12.4591 21.1985C12.565 21.474 12.7979 21.7316 13.0772 21.8821C13.277 21.9898 13.3303 22.0002 13.6848 22C14.0267 21.9998 14.098 21.9871 14.2779 21.894C14.5245 21.7663 14.7485 21.5459 14.8777 21.3036L14.9732 21.1244L14.9839 15.7605L14.9945 10.3965H15.3609H15.7272L15.7388 12.5361L15.7504 14.6757L15.8712 14.888C16.0915 15.2752 16.4143 15.4656 16.8547 15.4684C17.3278 15.4713 17.7163 15.2328 17.9132 14.8186C17.9989 14.6382 18 14.6031 18 11.9888C18 9.08105 18.0029 9.1199 17.7494 8.64413C17.4829 8.14392 17.0686 7.78355 16.5226 7.57711L16.2412 7.47071L12.1101 7.46561C9.83794 7.46282 7.93292 7.46828 7.87668 7.47775Z\" fill=\"#9BA6B2\"></path></svg><div class=\"MuiBox-root mui-0\"><p class=\"MuiTypography-root MuiTypography-body1 mui-m1xtao\">Adults</p><p class=\"MuiTypography-root MuiTypography-body1 mui-yn32z8\">12 years &amp; above</p></div></div><div class=\"MuiBox-root mui-ax9m00\"><button class=\"MuiButtonBase-root Mui-disabled MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary mui-gd4ev0\" tabindex=\"-1\" type=\"button\" disabled=\"\"><span class=\"mui-1sjvzwv\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.88889 13.0003C4.39797 13.0003 4 12.5526 4 12.0003C4 11.448 4.39797 11.0003 4.88889 11.0003H19.1111C19.602 11.0003 20 11.448 20 12.0003C20 12.5526 19.602 13.0003 19.1111 13.0003H4.88889Z\" fill=\"#77818C\"></path></svg></span></button><p class=\"MuiTypography-root MuiTypography-body1 mui-zx8bf7\">1</p><button class=\"MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary mui-gd4ev0\" tabindex=\"0\" type=\"button\"><span class=\"mui-1sjvzwv\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#77818C\" d=\"M11.111 4.89a.889.889 0 0 1 1.778 0V19.11a.889.889 0 0 1-1.778 0V4.89Z\"></path><path fill=\"#77818C\" d=\"M4.889 12.89a.889.889 0 1 1 0-1.779H19.11a.889.889 0 1 1 0 1.778H4.89Z\"></path><path fill=\"#77818C\" fill-rule=\"evenodd\" d=\"M11.111 4.89a.889.889 0 0 1 1.7"
+  },
+  "datePicker": {
+    "text": "",
+    "html": "<div role=\"presentation\" class=\"MuiDialog-root MuiModal-root MuiModal-hidden mui-wtgyiq\" aria-hidden=\"true\"><div class=\"MuiBackdrop-root MuiModal-backdrop MuiDialog-backdrop mui-14dl35y\" aria-hidden=\"true\" style=\"opacity: 0; visibility: hidden;\"></div><div tabindex=\"-1\" data-testid=\"sentinelStart\"></div><div class=\"MuiDialog-container MuiDialog-scrollPaper mui-8azq84\" role=\"presentation\" tabindex=\"-1\" style=\"visibility: hidden; transform: translateY(900px);\"><div class=\"MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation24 MuiDialog-paper MuiDialog-paperWidthSm mui-1smb8ty\" role=\"dialog\" aria-labelledby=\"_R_2l6ltb_\" aria-modal=\"true\" tabindex=\"-1\" data-mui-focusable=\"\" style=\"--Paper-shadow: 0px 11px 15px -7px rgba(0,0,0,0.2),0px 24px 38px 3px rgba(0,0,0,0.14),0px 9px 46px 8px rgba(0,0,0,0.12);\"><div class=\"MuiDialogContent-root MuiDialogContent-dividers mui-1t77c7p\"><div class=\"mui-14wmfj1\"><div class=\"MuiBox-root mui-gerq22\"></div><div class=\"mui-1difu8q\"><h3 class=\"MuiTypography-root MuiTypography-h3 mui-11ouh0g\"></h3><div class=\"mui-t3hou1\"></div></div></div></div></div></div><div tabindex=\"-1\" data-testid=\"sentinelEnd\"></div></div>"
+  },
+  "multiCity": "One Way\n\nRound Trip\n\nMulti City\n\n1 Traveller\nEconomy\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\n30\n\nDecember\n\nWednesday, 2026\n\nNavigate forward to interact with the calendar and select a date. Press the question mark key to get the keyboard shortcuts for changing dates.\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\nJFK\n\nNew York\n\nUnited States, John F Kennedy International Airport (JFK)\n\n01\n\nJanuary\n\nFriday, 2027\n\nNavigate forward to interact with the calendar and select a date. Press the question mark key to get the keyboard shortcuts for changing dates.\n\nAdd More Flight\nSearch\n\nRegular Fare\n\nStudent Fare\n\nUmrah Fare",
+  "oneWayText": "One Way\n\nRound Trip\n\nMulti City\n\n1 Traveller\nEconomy\n\nDAC\n\nDhaka\n\nBangladesh, Hazrat Shahjalal International Airport (DAC)\n\nCXB\n\nCox's Bazar\n\nBangladesh, Cox's Bazar Airport (CXB)\n\n30\n\nDecember\n\nWednesday, 2026\n\nNavigate forward to interact with the calendar and select a date. Press the question mark key to get the keyboard shortcuts for changing dates.\n\nRegular Fare\n\nStudent Fare\n\nUmrah Fare"
+}

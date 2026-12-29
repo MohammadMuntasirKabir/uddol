@@ -1,0 +1,1071 @@
+{
+ "dealsTabs": {
+  "All": [
+   {
+    "title": "Up to 18% Discount on Int’l Flight Bookings",
+    "sub": "On base fare, for City Bank American Express® Platinum & Gold credit cards. Till 31 Dec’26",
+    "code": "AMEX0126",
+    "link": "/campaign/id/644",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_AMEX0126.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Bookings",
+    "sub": "On base fare, for bKash payment. Till 28 February 2027.",
+    "code": "ABKASH27",
+    "link": "/campaign/id/747",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_ABKASH27.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Bookings",
+    "sub": "On base fare, for all EBL Visa credit cards. Till Jan 9 2027",
+    "code": "EDOM1226",
+    "link": "/campaign/id/749",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_EDOM1226.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to BDT 10,000 Discount on Any Flight Bookings",
+    "sub": "On total fare, for UCB credit cards. Min. purchase value has to be BDT 10,000. Till 31 Dec’26",
+    "code": "UCBF1226",
+    "link": "/campaign/id/746",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic and Int’l Flight Bookings",
+    "sub": "On base fare, for all Mastercard Debit & Credit Cards. Till 31 January 2027",
+    "code": "FLYMC1126",
+    "link": "/campaign/id/753",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to BDT 30,000 Discount on Int’l Flight Bookings",
+    "sub": "On total fare, for City Bank American Express® Ultramarine credit cards. Min. purchase value has to be BDT 50,000. Till 30 Sept’27",
+    "code": "AMEXU0926",
+    "link": "/campaign/id/724",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Hotel Bookings for AMEX Ultramarine Cardholders",
+    "sub": "On room rate, for City Bank American Express® Ultramarine credit cards. Till 30 Sept’27.",
+    "code": "STAYUMD0926",
+    "link": "/campaign/id/725",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Hotel Bookings for AMEX Ultramarine Cardholders",
+    "sub": "On room rate, for City Bank American Express® Ultramarine credit cards. Till 30 Sept’27.",
+    "code": "STAYUMI0926",
+    "link": "/campaign/id/726",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Hotel Bookings for Mobile Banking Payment",
+    "sub": "On room rate, for any mobile banking payments. Till 31 Dec 2026",
+    "code": "STAYINT1126",
+    "link": "/campaign/id/736",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Hotel Bookings for Card Payment",
+    "sub": "On room rate, for any card payment. Till 31 Dec’26",
+    "code": "INTSTAY1126",
+    "link": "/campaign/id/738",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Hotel Bookings for bKash",
+    "sub": "On room rate, for bKash payment.Till 31 December’26.",
+    "code": "STAYB1126",
+    "link": "/campaign/id/735",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Selected Saint Martin Cruises for bKash payment.",
+    "sub": "On published rate, for bKash payment. Till 31 January'27.",
+    "code": "TOURB1226",
+    "link": "/campaign/id/750",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Booking for Selected Cards",
+    "sub": "On base fare, for BRAC, City AMEX, Commercial Bank of Ceylon, DBBL, EBL, LankaBangla, MTB, Prime Bank, StanChart, Trust Bank, Dhaka Bank & UCB cards. Till 31 December’26.",
+    "code": "INTFLY1126",
+    "link": "/campaign/id/739",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic & International Flight Bookings",
+    "sub": "On base fare, for any card payments. Till 31 Dec’26.",
+    "code": "GOFLY1126",
+    "link": "/campaign/id/734",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Special Deal for GP Star",
+    "sub": "Up to 10% discount on flight bookings & up to 70% discount on hotel bookings",
+    "code": "GPSTAR0126",
+    "link": "/campaign/id/45",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic and Int’l Flight Bookings",
+    "sub": "On base fare, for all Visa cards. Till 30 September 2027.",
+    "code": "VISA2026",
+    "link": "/campaign/id/723",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Tour Booking for Mobile Banking",
+    "sub": "On base fare, for any mobile banking payments. Till 31 December 2026.",
+    "code": "TOURM1126",
+    "link": "/campaign/id/742",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On domestic tours for card payments",
+    "sub": "Applicable for selected tours, for any card payment. Till 31 December 2026.",
+    "code": "TOURC1126",
+    "link": "/campaign/id/743",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Booking for Mobile Banking",
+    "sub": "On base fare, for Nagad, Tap, Upay and Rocket payments. Till 31 December’26",
+    "code": "FLYINT1126",
+    "link": "/campaign/id/744",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Booking",
+    "sub": "On base fare, for bKash payment. Till 31 December’26.",
+    "code": "DOMB1126",
+    "link": "/campaign/id/732",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Booking for Mobile Banking",
+    "sub": "On base fare, for Nagad, Tap, Upay & Rocket payments. Till 31 December’26.",
+    "code": "FLYDOM1126",
+    "link": "/campaign/id/731",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Booking for Selected Cards",
+    "sub": "On base fare, for BRAC, City AMEX, Commercial Bank of Ceylon, DBBL, EBL, LankaBangla, MTB, Prime Bank, StanChart, Trust Bank, Dhaka Bank & UCB cards. Till 31 December'26.",
+    "code": "DOMFLY1126",
+    "link": "/campaign/id/730",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Bookings",
+    "sub": "On base fare, for Bank Transfer transactions (NPSB/RTGS) Till 31 Dec '26.",
+    "code": "BTINT0926",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": ""
+   }
+  ],
+  "Flight": [
+   {
+    "title": "Up to 18% Discount on Int’l Flight Bookings",
+    "sub": "On base fare, for City Bank American Express® Platinum & Gold credit cards. Till 31 Dec’26",
+    "code": "AMEX0126",
+    "link": "/campaign/id/644",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_AMEX0126.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Bookings",
+    "sub": "On base fare, for bKash payment. Till 28 February 2027.",
+    "code": "ABKASH27",
+    "link": "/campaign/id/747",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_ABKASH27.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Bookings",
+    "sub": "On base fare, for all EBL Visa credit cards. Till Jan 9 2027",
+    "code": "EDOM1226",
+    "link": "/campaign/id/749",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_EDOM1226.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to BDT 10,000 Discount on Any Flight Bookings",
+    "sub": "On total fare, for UCB credit cards. Min. purchase value has to be BDT 10,000. Till 31 Dec’26",
+    "code": "UCBF1226",
+    "link": "/campaign/id/746",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic and Int’l Flight Bookings",
+    "sub": "On base fare, for all Mastercard Debit & Credit Cards. Till 31 January 2027",
+    "code": "FLYMC1126",
+    "link": "/campaign/id/753",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to BDT 30,000 Discount on Int’l Flight Bookings",
+    "sub": "On total fare, for City Bank American Express® Ultramarine credit cards. Min. purchase value has to be BDT 50,000. Till 30 Sept’27",
+    "code": "AMEXU0926",
+    "link": "/campaign/id/724",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Booking for Selected Cards",
+    "sub": "On base fare, for BRAC, City AMEX, Commercial Bank of Ceylon, DBBL, EBL, LankaBangla, MTB, Prime Bank, StanChart, Trust Bank, Dhaka Bank & UCB cards. Till 31 December’26.",
+    "code": "INTFLY1126",
+    "link": "/campaign/id/739",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic & International Flight Bookings",
+    "sub": "On base fare, for any card payments. Till 31 Dec’26.",
+    "code": "GOFLY1126",
+    "link": "/campaign/id/734",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Special Deal for GP Star",
+    "sub": "Up to 10% discount on flight bookings & up to 70% discount on hotel bookings",
+    "code": "GPSTAR0126",
+    "link": "/campaign/id/45",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic and Int’l Flight Bookings",
+    "sub": "On base fare, for all Visa cards. Till 30 September 2027.",
+    "code": "VISA2026",
+    "link": "/campaign/id/723",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Booking for Mobile Banking",
+    "sub": "On base fare, for Nagad, Tap, Upay and Rocket payments. Till 31 December’26",
+    "code": "FLYINT1126",
+    "link": "/campaign/id/744",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Booking",
+    "sub": "On base fare, for bKash payment. Till 31 December’26.",
+    "code": "DOMB1126",
+    "link": "/campaign/id/732",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Booking for Mobile Banking",
+    "sub": "On base fare, for Nagad, Tap, Upay & Rocket payments. Till 31 December’26.",
+    "code": "FLYDOM1126",
+    "link": "/campaign/id/731",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Flight Booking for Selected Cards",
+    "sub": "On base fare, for BRAC, City AMEX, Commercial Bank of Ceylon, DBBL, EBL, LankaBangla, MTB, Prime Bank, StanChart, Trust Bank, Dhaka Bank & UCB cards. Till 31 December'26.",
+    "code": "DOMFLY1126",
+    "link": "/campaign/id/730",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Flight Bookings",
+    "sub": "On base fare, for Bank Transfer transactions (NPSB/RTGS) Till 31 Dec '26.",
+    "code": "BTINT0926",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": ""
+   }
+  ],
+  "Hotel": [
+   {
+    "title": "On Domestic Hotel Bookings for AMEX Ultramarine Cardholders",
+    "sub": "On room rate, for City Bank American Express® Ultramarine credit cards. Till 30 Sept’27.",
+    "code": "STAYUMD0926",
+    "link": "/campaign/id/725",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_67--hot-deal.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Hotel Bookings for AMEX Ultramarine Cardholders",
+    "sub": "On room rate, for City Bank American Express® Ultramarine credit cards. Till 30 Sept’27.",
+    "code": "STAYUMI0926",
+    "link": "/campaign/id/726",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_STAYUMI0926-hd.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Hotel Bookings for Mobile Banking Payment",
+    "sub": "On room rate, for any mobile banking payments. Till 31 Dec 2026",
+    "code": "STAYINT1126",
+    "link": "/campaign/id/736",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_STAYINT1126.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Int’l Hotel Bookings for Card Payment",
+    "sub": "On room rate, for any card payment. Till 31 Dec’26",
+    "code": "INTSTAY1126",
+    "link": "/campaign/id/738",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Hotel Bookings for bKash",
+    "sub": "On room rate, for bKash payment.Till 31 December’26.",
+    "code": "STAYB1126",
+    "link": "/campaign/id/735",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Special Deal for GP Star",
+    "sub": "Up to 10% discount on flight bookings & up to 70% discount on hotel bookings",
+    "code": "GPSTAR0126",
+    "link": "/campaign/id/45",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   }
+  ],
+  "Tour": [
+   {
+    "title": "On Selected Saint Martin Cruises for bKash payment.",
+    "sub": "On published rate, for bKash payment. Till 31 January'27.",
+    "code": "TOURB1226",
+    "link": "/campaign/id/750",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_TOURB1226.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On Domestic Tour Booking for Mobile Banking",
+    "sub": "On base fare, for any mobile banking payments. Till 31 December 2026.",
+    "code": "TOURM1126",
+    "link": "/campaign/id/742",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_TOURM1126.png",
+    "btn": "Learn More"
+   },
+   {
+    "title": "On domestic tours for card payments",
+    "sub": "Applicable for selected tours, for any card payment. Till 31 December 2026.",
+    "code": "TOURC1126",
+    "link": "/campaign/id/743",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_TOURM1126.png",
+    "btn": "Learn More"
+   }
+  ],
+  "Others": [
+   {
+    "title": "Special Deal for GP Star",
+    "sub": "Up to 10% discount on flight bookings & up to 70% discount on hotel bookings",
+    "code": "GPSTAR0126",
+    "link": "/campaign/id/45",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/discount_images/campaign_GPSTAR0126.jpg",
+    "btn": "Learn More"
+   }
+  ]
+ },
+ "offersTabs": {
+  "All": [
+   {
+    "title": "Get Up to 22% Discount on Selected European Routes",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/208",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-idNXIKbD2S326-x-200 (45).jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Hotel Tropical Daisy, Dhaka – Enjoy Deal of the Day Offer: BDT 3,873 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/343",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-FLIaC0jJzB326-x-200.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Get BDT 6,000 Off Your International Flight",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/245",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-GLMsO5T9Nn326-x-200.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "GoZayaan x IDP Flight Voucher",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/336",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Get 20% Discount on the Entire Head Gear Collection",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/195",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Extra 23 KG baggage allowance for students",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/204",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Hotel Sea Uttara – Extended Stay Offer, Cox's Bazar",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/323",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Marco Polo Dhaka – Deluxe Queen Deal from BDT 4,110/night",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/296",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "BDT 2,372 Per Night on Extended Stays at Grand Khalifa Hotel Hamama, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/213",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 52% Off on Extended Stay at Hotel Istanbul, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/194",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "BDT 3,004 Per Night on Extended Stays at Hotel Noorjahan Grand, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/198",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 10% Fare Charge Benefit on China Southern Airlines",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/284",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "BDT 1,976 Per Night on Extended Stays at Hotel Grand Akther, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/267",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Exclusive Student Fares, Flexibility, & Extra Baggage on Cathay Pacific",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/272",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 23 kg Extra Baggage on Qatar Airways",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/280",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 30% Discount + 10 kg Extra Baggage on Malaysian Airlines",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/281",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 10 kg Extra Baggage on SriLankan Airlines",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/282",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "One-Piece Extra Baggage on Dhaka–China–Dhaka",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/283",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Saudia Airlines Promotional Fare Offer",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/324",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Air China Special Fare to Europe",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/334",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "10 KG Extra Baggage on Singapore Airlines for Standard Chartered Bank Cardholders",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/333",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Chattogram City Centre, Chattogram – Enjoy Complimentary Breakfast: BDT 3,003 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/357",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Air India – Exclusive Fares to India",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/346",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Cloudy Inn Resort, Bandarban – Enjoy Complimentary Breakfast with Lunch Offer: BDT 3,720 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/355",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Singapore Airlines – Group Fare to Western Sydney",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/353",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Air China Special Promotional Fares to China & Beyond",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/354",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "10 kg Extra Baggage on Singapore Airlines for Students",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/279",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Malaysia Airlines Up to 50% – Time for Merry Moments",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/356",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Rajshahi City Centre, Rajshahi – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/358",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Sylhet City Centre, Sylhet – Enjoy Complimentary Breakfast: BDT 2,134 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/359",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Khulna City Centre, Khulna – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/360",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Dhaka Lake View, Dhaka – Enjoy Complimentary Breakfast: BDT 4,584 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/361",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 21% Off on China Southern Airlines Round-Way Flights",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/362",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Fly with Thai Airways from BDT 26,414",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/363",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Get 10% Off on Clothing at LUBNAN, Richman & iNFINITY",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/364",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   }
+  ],
+  "Flight": [
+   {
+    "title": "Get Up to 22% Discount on Selected European Routes",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/208",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-idNXIKbD2S326-x-200 (45).jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "GoZayaan x IDP Flight Voucher",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/336",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-hvCxfFyOXV326-x-200.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Extra 23 KG baggage allowance for students",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/204",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-B2kHAyCum9326-x-200 (41).jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 10% Fare Charge Benefit on China Southern Airlines",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/284",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Exclusive Student Fares, Flexibility, & Extra Baggage on Cathay Pacific",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/272",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 23 kg Extra Baggage on Qatar Airways",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/280",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 30% Discount + 10 kg Extra Baggage on Malaysian Airlines",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/281",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 10 kg Extra Baggage on SriLankan Airlines",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/282",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "One-Piece Extra Baggage on Dhaka–China–Dhaka",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/283",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Saudia Airlines Promotional Fare Offer",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/324",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Air China Special Fare to Europe",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/334",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "10 KG Extra Baggage on Singapore Airlines for Standard Chartered Bank Cardholders",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/333",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Air India – Exclusive Fares to India",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/346",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Singapore Airlines – Group Fare to Western Sydney",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/353",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Air China Special Promotional Fares to China & Beyond",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/354",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "10 kg Extra Baggage on Singapore Airlines for Students",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/279",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Malaysia Airlines Up to 50% – Time for Merry Moments",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/356",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 21% Off on China Southern Airlines Round-Way Flights",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/362",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Fly with Thai Airways from BDT 26,414",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/363",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   }
+  ],
+  "Hotel": [
+   {
+    "title": "Hotel Tropical Daisy, Dhaka – Enjoy Deal of the Day Offer: BDT 3,873 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/343",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-FLIaC0jJzB326-x-200.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Hotel Sea Uttara – Extended Stay Offer, Cox's Bazar",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/323",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-9gcvXE2VxvWhatsApp Image 2026-09-08 at 4.52.35 PM (1).jpeg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Marco Polo Dhaka – Deluxe Queen Deal from BDT 4,110/night",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/296",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-tz1VuFXdbk326-x-200.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "BDT 2,372 Per Night on Extended Stays at Grand Khalifa Hotel Hamama, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/213",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Up to 52% Off on Extended Stay at Hotel Istanbul, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/194",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "BDT 3,004 Per Night on Extended Stays at Hotel Noorjahan Grand, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/198",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "BDT 1,976 Per Night on Extended Stays at Hotel Grand Akther, Sylhet",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/267",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Chattogram City Centre, Chattogram – Enjoy Complimentary Breakfast: BDT 3,003 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/357",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Cloudy Inn Resort, Bandarban – Enjoy Complimentary Breakfast with Lunch Offer: BDT 3,720 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/355",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Rajshahi City Centre, Rajshahi – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/358",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Sylhet City Centre, Sylhet – Enjoy Complimentary Breakfast: BDT 2,134 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/359",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Khulna City Centre, Khulna – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/360",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Jatra Flagship Dhaka Lake View, Dhaka – Enjoy Complimentary Breakfast: BDT 4,584 Per Night without VAT & Service Charges",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/361",
+    "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgIC",
+    "btn": "Learn More"
+   }
+  ],
+  "Other": [
+   {
+    "title": "Get BDT 6,000 Off Your International Flight",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/245",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-GLMsO5T9Nn326-x-200.jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Get 20% Discount on the Entire Head Gear Collection",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/195",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-XoJDwWfbBI326-x-200 (40).jpg",
+    "btn": "Learn More"
+   },
+   {
+    "title": "Get 10% Off on Clothing at LUBNAN, Richman & iNFINITY",
+    "sub": "",
+    "code": "",
+    "link": "/offer/id/364",
+    "img": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/original-dbeLsdk83j.jpg",
+    "btn": "Learn More"
+   }
+  ]
+ },
+ "popups": [],
+ "featuredAds": [
+  {
+   "link": "https://gozayaan.com/giftcard",
+   "btn": "Learn More",
+   "img": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_87b2317d-7c61-4763-9752-e71e10509a64.jpg",
+   "mobileImg": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_872bcc27-2855-4161-8350-a64b52093ab4.jpg"
+  },
+  {
+   "link": "https://youtube.com/shorts/c20M1bLxOAI?feature=share",
+   "btn": "Learn More",
+   "img": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_e7c08925-77e9-4ef5-bf3f-43541576092a.jpg",
+   "mobileImg": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_ebfd1117-3a10-4c15-85ac-c69766ac1f6b.jpg"
+  },
+  {
+   "link": "https://cutt.ly/v3nSxdX",
+   "btn": "Download",
+   "img": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_3cad8478-4139-4c38-a26c-fb63415a67e0.jpg",
+   "mobileImg": "https://storage.googleapis.com/gz-main-prod-main/media/campaign/img_4be0e1fb-6757-4721-bdb3-48ad6d5c0b2f.jpg"
+  },
+  {
+   "link": "https://gozayaan.com/emi-policy",
+   "btn": "Learn More",
+   "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA=",
+   "mobileImg": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA="
+  },
+  {
+   "link": null,
+   "btn": "",
+   "img": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA=",
+   "mobileImg": "data:image/svg+xml;base64,CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iNDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMUQ0REEyIiAvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMjZFIiAvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmFkaWVudCkiIC8+CiAgICA8L3N2Zz4KICA="
+  }
+ ],
+ "tutorials": [
+  {
+   "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/flight-web-3.png?tr=f-auto,pr-true",
+   "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/flight-mobile-3.png?tr=f-auto,pr-true",
+   "alt": "flight"
+  },
+  {
+   "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/hotel-web-3.png?tr=f-auto,pr-true",
+   "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/hotel-mobile-3.png?tr=f-auto,pr-true",
+   "alt": "hotel"
+  },
+  {
+   "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/discount-web-3.png?tr=f-auto,pr-true",
+   "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/discount-mobile-3.png?tr=f-auto,pr-true",
+   "alt": "discount"
+  },
+  {
+   "img": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/account-web-3.png?tr=f-auto,pr-true",
+   "mobile": "https://ik.imagekit.io/w13m3d3rhif/web/homepage/tutorials/account-mobile-3.png?tr=f-auto,pr-true",
+   "alt": "account"
+  }
+ ],
+ "afterTutorialClick": {
+  "url": "https://gozayaan.com/?search=flight",
+  "popup": null,
+  "modal": [
+   {
+    "tag": "BODY",
+    "cls": "modal-open",
+    "src": null
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal fade show",
+    "src": null
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal-dialog modal-lg modal-dialog-centered",
+    "src": null
+   }
+  ]
+ },
+ "afterCampaignClick": {
+  "url": "https://gozayaan.com/?search=flight",
+  "modal": [
+   {
+    "tag": "BODY",
+    "cls": "modal-open",
+    "src": null,
+    "html": "<body class=\"modal-open\" data-modal-open-count=\"1\">\n    <div id=\"__nuxt\"><!----><div id=\"__layout\"><div><div data-v-3ad4c482=\"\" class=\"app-banner\"><i data-v-3ad4c482=\"\" class=\"icon icon-close\"></i> <div data-v-3ad4c482=\"\" class=\"logo-wrapper\"><svg data-v-3ad4c482=\"\" width=\"24\" height=\"22\" fill=\"none"
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal fade show",
+    "src": null,
+    "html": "<div id=\"__BVID__144\" role=\"dialog\" aria-describedby=\"__BVID__144___BV_modal_body_\" class=\"modal fade show\" aria-modal=\"true\" style=\"display: block;\"><div class=\"modal-dialog modal-lg modal-dialog-centered\"><span tabindex=\"0\"></span><div id=\"__BVID__144___BV_modal_content_\" tabindex=\"-1\" class=\"moda"
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal-dialog modal-lg modal-dialog-centered",
+    "src": null,
+    "html": "<div class=\"modal-dialog modal-lg modal-dialog-centered\"><span tabindex=\"0\"></span><div id=\"__BVID__144___BV_modal_content_\" tabindex=\"-1\" class=\"modal-content\"><!----><div id=\"__BVID__144___BV_modal_body_\" class=\"modal-body\"><div data-v-d4dd4c06=\"\" class=\"text-center\"><iframe data-v-d4dd4c06=\"\" src"
+   },
+   {
+    "tag": "DIV",
+    "cls": "modal-content",
+    "src": null,
+    "html": "<div id=\"__BVID__144___BV_modal_content_\" tabindex=\"-1\" class=\"modal-content\"><!----><div id=\"__BVID__144___BV_modal_body_\" class=\"modal-body\"><div data-v-d4dd4c06=\"\" class=\"text-center\"><iframe data-v-d4dd4c06=\"\" src=\"https://www.youtube.com/embed/R5KuC53vKts\" title=\"YouTube video player\" framebord"
+   }
+  ]
+ }
+}

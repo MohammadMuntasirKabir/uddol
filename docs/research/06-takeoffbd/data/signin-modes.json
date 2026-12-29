@@ -1,0 +1,376 @@
+{
+  "initial": {
+    "text": "Sign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nEmail Address\n\nMobile Number\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\n",
+    "inputs": [],
+    "buttons": [
+      {
+        "text": "Sign In",
+        "type": "submit",
+        "testid": "home-signin-button"
+      },
+      {
+        "text": "Sign Up",
+        "type": "submit",
+        "testid": "home-signup-button"
+      }
+    ],
+    "testids": [
+      "home-signin-button",
+      "home-signup-button",
+      "auth_email-button",
+      "auth_phone-button",
+      "google-login-button",
+      "apple-login-button",
+      "footer-item-link-mocat-certificate-no:-0000972",
+      "footer-item-link-iata-certificate-no:-42310273",
+      "footer-item-link-dbid-license-no:-476189542",
+      "footer-item-link-alam-bhaban,-house-#51,-1st-floor,-road-no.-17,-banani-c/a",
+      "footer-item-link-dhaka-1213,-bangladesh",
+      "footer-item-link-support@takeoffbd.com",
+      "footer-item-link-+88-01779999938",
+      "footer-item-link-+88-09647778899",
+      "footer-item-link-office-hours-:-24/7",
+      "footer-item-link-flight",
+      "footer-item-link-about-us",
+      "footer-item-link-contact-us",
+      "footer-item-link-promotions",
+      "footer-item-link-business-class",
+      "footer-item-link-faq",
+      "footer-item-link-privacy-policy",
+      "footer-item-link-refund-&-cancellation",
+      "footer-item-link-rescheduling-policy",
+      "footer-item-link-emi-policy",
+      "footer-item-link-terms-&-conditions"
+    ]
+  },
+  "emailMode": {
+    "text": "Sign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nEmail*\n\nSign In with Password\n\nSend OTP\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\nBack\n\n",
+    "inputs": [
+      {
+        "type": "email",
+        "name": "email",
+        "ph": "write your email",
+        "testid": "auth_email-input",
+        "max": -1
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Sign In",
+        "type": "submit",
+        "testid": "home-signin-button"
+      },
+      {
+        "text": "Sign Up",
+        "type": "submit",
+        "testid": "home-signup-button"
+      },
+      {
+        "text": "Sign In with Password",
+        "type": "submit",
+        "testid": "signin-with-password-button"
+      }
+    ],
+    "testids": [
+      "home-signin-button",
+      "home-signup-button",
+      "auth_email-input",
+      "signin-with-password-button",
+      "signin-with-password",
+      "send-otp-button",
+      "google-login-button",
+      "apple-login-button",
+      "signin-back-button",
+      "footer-item-link-mocat-certificate-no:-0000972",
+      "footer-item-link-iata-certificate-no:-42310273",
+      "footer-item-link-dbid-license-no:-476189542",
+      "footer-item-link-alam-bhaban,-house-#51,-1st-floor,-road-no.-17,-banani-c/a",
+      "footer-item-link-dhaka-1213,-bangladesh",
+      "footer-item-link-support@takeoffbd.com",
+      "footer-item-link-+88-01779999938",
+      "footer-item-link-+88-09647778899",
+      "footer-item-link-office-hours-:-24/7",
+      "footer-item-link-flight",
+      "footer-item-link-about-us",
+      "footer-item-link-contact-us",
+      "footer-item-link-promotions",
+      "footer-item-link-business-class",
+      "footer-item-link-faq",
+      "footer-item-link-privacy-policy",
+      "footer-item-link-refund-&-cancellation",
+      "footer-item-link-rescheduling-policy",
+      "footer-item-link-emi-policy",
+      "footer-item-link-terms-&-conditions"
+    ]
+  },
+  "emailEmptySubmit": {
+    "text": "Sign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nEmail*\n\nSign In with Password\n\nSend OTP\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\nBack\n\n",
+    "inputs": [
+      {
+        "type": "email",
+        "name": "email",
+        "ph": "write your email",
+        "testid": "auth_email-input",
+        "max": -1
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Sign In",
+        "type": "submit",
+        "testid": "home-signin-button"
+      },
+      {
+        "text": "Sign Up",
+        "type": "submit",
+        "testid": "home-signup-button"
+      },
+      {
+        "text": "Sign In with Password",
+        "type": "submit",
+        "testid": "signin-with-password-button"
+      }
+    ],
+    "testids": [
+      "home-signin-button",
+      "home-signup-button",
+      "auth_email-input",
+      "signin-with-password-button",
+      "signin-with-password",
+      "send-otp-button",
+      "google-login-button",
+      "apple-login-button",
+      "signin-back-button",
+      "footer-item-link-mocat-certificate-no:-0000972",
+      "footer-item-link-iata-certificate-no:-42310273",
+      "footer-item-link-dbid-license-no:-476189542",
+      "footer-item-link-alam-bhaban,-house-#51,-1st-floor,-road-no.-17,-banani-c/a",
+      "footer-item-link-dhaka-1213,-bangladesh",
+      "footer-item-link-support@takeoffbd.com",
+      "footer-item-link-+88-01779999938",
+      "footer-item-link-+88-09647778899",
+      "footer-item-link-office-hours-:-24/7",
+      "footer-item-link-flight",
+      "footer-item-link-about-us",
+      "footer-item-link-contact-us",
+      "footer-item-link-promotions",
+      "footer-item-link-business-class",
+      "footer-item-link-faq",
+      "footer-item-link-privacy-policy",
+      "footer-item-link-refund-&-cancellation",
+      "footer-item-link-rescheduling-policy",
+      "footer-item-link-emi-policy",
+      "footer-item-link-terms-&-conditions"
+    ]
+  },
+  "phoneMode": {
+    "text": "Sign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nMobile Number\n\n+880\n\nSign In with Password\n\nSend OTP\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\nBack\n\n",
+    "inputs": [
+      {
+        "type": "number",
+        "name": "phoneNo",
+        "ph": "xxxx-xxxxxxx",
+        "testid": "auth_phone-input",
+        "max": -1
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Sign In",
+        "type": "submit",
+        "testid": "home-signin-button"
+      },
+      {
+        "text": "Sign Up",
+        "type": "submit",
+        "testid": "home-signup-button"
+      },
+      {
+        "text": "Sign In with Password",
+        "type": "submit",
+        "testid": "signin-with-password-button"
+      }
+    ],
+    "testids": [
+      "home-signin-button",
+      "home-signup-button",
+      "auth_phone-input",
+      "signin-with-password-button",
+      "signin-with-password",
+      "send-otp-button",
+      "google-login-button",
+      "apple-login-button",
+      "signin-back-button",
+      "footer-item-link-mocat-certificate-no:-0000972",
+      "footer-item-link-iata-certificate-no:-42310273",
+      "footer-item-link-dbid-license-no:-476189542",
+      "footer-item-link-alam-bhaban,-house-#51,-1st-floor,-road-no.-17,-banani-c/a",
+      "footer-item-link-dhaka-1213,-bangladesh",
+      "footer-item-link-support@takeoffbd.com",
+      "footer-item-link-+88-01779999938",
+      "footer-item-link-+88-09647778899",
+      "footer-item-link-office-hours-:-24/7",
+      "footer-item-link-flight",
+      "footer-item-link-about-us",
+      "footer-item-link-contact-us",
+      "footer-item-link-promotions",
+      "footer-item-link-business-class",
+      "footer-item-link-faq",
+      "footer-item-link-privacy-policy",
+      "footer-item-link-refund-&-cancellation",
+      "footer-item-link-rescheduling-policy",
+      "footer-item-link-emi-policy",
+      "footer-item-link-terms-&-conditions"
+    ]
+  },
+  "phonePassword": {
+    "text": "Sign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nMobile Number\n\n+880\n\nPlease enter a phone number\n\nSign In with Password\n\nSend OTP\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\nBack\n\n",
+    "inputs": [
+      {
+        "type": "number",
+        "name": "phoneNo",
+        "ph": "xxxx-xxxxxxx",
+        "testid": "auth_phone-input",
+        "max": -1
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Sign In",
+        "type": "submit",
+        "testid": "home-signin-button"
+      },
+      {
+        "text": "Sign Up",
+        "type": "submit",
+        "testid": "home-signup-button"
+      },
+      {
+        "text": "Sign In with Password",
+        "type": "submit",
+        "testid": "signin-with-password-button"
+      }
+    ],
+    "testids": [
+      "home-signin-button",
+      "home-signup-button",
+      "auth_phone-input",
+      "signin-with-password-button",
+      "signin-with-password",
+      "send-otp-button",
+      "google-login-button",
+      "apple-login-button",
+      "signin-back-button",
+      "footer-item-link-mocat-certificate-no:-0000972",
+      "footer-item-link-iata-certificate-no:-42310273",
+      "footer-item-link-dbid-license-no:-476189542",
+      "footer-item-link-alam-bhaban,-house-#51,-1st-floor,-road-no.-17,-banani-c/a",
+      "footer-item-link-dhaka-1213,-bangladesh",
+      "footer-item-link-support@takeoffbd.com",
+      "footer-item-link-+88-01779999938",
+      "footer-item-link-+88-09647778899",
+      "footer-item-link-office-hours-:-24/7",
+      "footer-item-link-flight",
+      "footer-item-link-about-us",
+      "footer-item-link-contact-us",
+      "footer-item-link-promotions",
+      "footer-item-link-business-class",
+      "footer-item-link-faq",
+      "footer-item-link-privacy-policy",
+      "footer-item-link-refund-&-cancellation",
+      "footer-item-link-rescheduling-policy",
+      "footer-item-link-emi-policy",
+      "footer-item-link-terms-&-conditions"
+    ]
+  },
+  "net": [
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/api/auth/session"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/flight"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/about-us"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/faq"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/privacy-policy"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd"
+    },
+    {
+      "m": "POST",
+      "u": "https://takeoffbd.com/cdn-cgi/rum"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/api/auth/session"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/flight"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/about-us"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/faq"
+    },
+    {
+      "m": "GET",
+      "u": "https://takeoffbd.com/privacy-policy"
+    },
+    {
+      "m": "GET",
+      "u": "https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate"
+    },
+    {
+      "m": "POST",
+      "u": "https://takeoffbd.com/cdn-cgi/rum"
+    }
+  ],
+  "profileRedirect": {
+    "url": "https://takeoffbd.com/signin?callbackUrl=%2Fprofile%2Fmy-bookings",
+    "text": "Sign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nEmail Address\n\nMobile Number\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\n"
+  },
+  "profileSupportMobile": {
+    "url": "https://takeoffbd.com/signin?callbackUrl=%2Fprofile%2Fsupport",
+    "text": "✕\nFlight\nPromotions\nBusiness Class\n\nSign In\n\nSign Up\n\nSign In\n\nSign in to your account\n\nEmail Address\n\nMobile Number\n\nOr Sign In with\n\nDon't have an account?   Sign up!\n\n"
+  }
+}

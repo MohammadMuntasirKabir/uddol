@@ -1,0 +1,165 @@
+{
+  "header": {
+    "desktop": [
+      {
+        "label": "logo",
+        "href": "/",
+        "note": "fg-logo.png (orange \"fly\", purple \"ghuri\")"
+      },
+      {
+        "label": "Sign In",
+        "href": "/auth/login",
+        "style": "outline pill, user icon"
+      },
+      {
+        "label": "Sign Up",
+        "href": "/auth/signup",
+        "style": "solid primary pill"
+      }
+    ],
+    "note": "No link navigation in header on any page. Height 64px, fixed. Transparent over homepage hero; solid primary-600 (#572BB4) on inner pages and results.",
+    "mobile_drawer": [
+      {
+        "label": "Flights",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us"
+      }
+    ]
+  },
+  "footer": {
+    "brand_col": {
+      "tagline": "Your trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.",
+      "socials": [
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/flyghuri"
+        },
+        {
+          "label": "Twitter/X",
+          "href": "#",
+          "note": "placeholder"
+        },
+        {
+          "label": "Instagram",
+          "href": "#",
+          "note": "placeholder"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/company/flyghuri/posts/?feedView=all"
+        }
+      ]
+    },
+    "columns": {
+      "Quick Links": [
+        [
+          "About Us",
+          "/about-us"
+        ],
+        [
+          "Careers",
+          "/careers"
+        ],
+        [
+          "Press & Media",
+          "/press-media"
+        ],
+        [
+          "Partners",
+          "/partners"
+        ]
+      ],
+      "Policies": [
+        [
+          "FAQ",
+          "/faq"
+        ],
+        [
+          "Privacy Policy",
+          "/privacy-policy"
+        ],
+        [
+          "Terms & Conditions",
+          "/terms-and-conditions"
+        ],
+        [
+          "Cancellation & Reissue Policy",
+          "/cancellation-reissue-policy"
+        ]
+      ],
+      "Contact": [
+        [
+          "support@flyghuri.com",
+          "mailto:support@flyghuri.com"
+        ],
+        [
+          "Upcoming App: Google Play badge",
+          null
+        ],
+        [
+          "Upcoming App: App Store badge",
+          null
+        ]
+      ]
+    },
+    "badges": [
+      {
+        "caption": "APPROVED BY",
+        "image": "/assets/partners/iata.png",
+        "alt": "IATA"
+      },
+      {
+        "caption": "REGISTERED AT",
+        "image": "/assets/partners/dnb.webp",
+        "alt": "D&B",
+        "href": "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html"
+      }
+    ],
+    "payments": [
+      "bKash",
+      "Nagad",
+      "Visa",
+      "Mastercard",
+      "Amex"
+    ],
+    "copyright": "© 2026 FlyGhuri. All rights reserved. | flyghuri.com"
+  },
+  "reachable_sections": {
+    "flight_search": "/ (home widget) -> /search-results?tripType=...",
+    "hotel": "/hotel (placeholder: \"Hotel Bookings / Feature Under Development\")",
+    "visa": "No dedicated page; promoted via home carousel (Thai visa ৳5,600) + WhatsApp number",
+    "offers_promotions": "No dedicated page; home promotions carousel + ad banners from /api/v1/home",
+    "about": "/about-us",
+    "careers": "/careers",
+    "press_media": "/press-media",
+    "partners": "/partners",
+    "faq": "/faq (Coming Soon)",
+    "legal": [
+      "/privacy-policy",
+      "/terms-and-conditions",
+      "/cancellation-reissue-policy"
+    ],
+    "booking": "/booking (requires searchId + sequenceCode; errors without)"
+  },
+  "not_found_probes": [
+    "refund-policy",
+    "hotels",
+    "visa",
+    "visas",
+    "offers",
+    "offer",
+    "deals",
+    "promotions",
+    "blog",
+    "contact",
+    "contact-us",
+    "explore",
+    "flights",
+    "my-bookings",
+    "terms",
+    "conditions"
+  ]
+}

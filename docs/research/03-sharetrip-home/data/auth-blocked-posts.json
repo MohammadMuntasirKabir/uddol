@@ -1,0 +1,137 @@
+[
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798554989090&cv=11&fst=1798554989090&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Flogin&rcb=6&frm=0&tiba=Sign%20in&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dgtag.config&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798554989096&cv=11&fst=1798554989096&fmt=8&bg=ffffff&guid=ON&async=1&en=Remarketing%20Event%20Data(ST-Web)&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Flogin&rcb=6&label=gtm.jshttps%3A%2F%2Fsharetrip.net%2Flogin&frm=0&tiba=Sign%20in&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=DA&data=event%3DRemarketing%20Event%20Data(ST-Web)%3BdoubleClick%3Dfalse%3BsetTrackerName%3Dfalse%3BuseDebugVersion%3Dfalse%3BuseHashAutoLink%3Dfalse%3BdecorateFormsAutoLink%3Dfalse%3BenableLinkId%3Dfalse%3BenableEcommerce%3Dfalse%3BtrackingId%3DUA-125646881-1%3BenableRecaptchaOption%3Dfalse%3BenableUaRlsa%3Dfalse%3BenableUseInternalVersion%3Dfalse%3BgtmEventId%3D3%3Bvtp_doubleClick%3Dfalse%3Bvtp_setTrackerName%3Dfalse%3Bvtp_useDebugVersion%3Dfalse%3Bvtp_useHashAutoLink%3Dfalse%3Bvtp_decorateFormsAutoLink%3Dfalse%3Bvtp_enableLinkId%3Dfalse%3Bvtp_enableEcommerce%3Dfalse%3Bvtp_trackingId%3DUA-125646881-1%3Bvtp_enableRecaptchaOption%3Dfalse%3Bvtp_enableUaRlsa%3Dfalse%3Bvtp_enableUseInternalVersion%3Dfalse%3Bvtp_gtmEventId%3D3&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&ae=g&auid=1302494640.1798554989&dt=Sign%20in&en=page_view&dl=https%3A%2F%2Fsharetrip.net%2Flogin&scrsrc=www.googletagmanager.com&rnd=527908926.1798554989&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6cg1v851398432za200zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&tft=1798554989098&tfd=2488&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1302494640.1798554989&gtm=45He6cg1v851398432za200zd851398432xeaxf1&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=1302494640.1798554989&dt=Sign%20in&tid=AW-818907222&en=page_view&dl=https%3A%2F%2Fsharetrip.net%2Flogin&scrsrc=www.googletagmanager.com&rnd=527908926.1798554989&navt=n&npa=0&_tu=BA&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&tft=1798554989099&tfd=2488&tids=AW-818907222&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&ae=g&auid=1302494640.1798554989&dt=Sign%20in&tid=AW-818907222&en=Remarketing%20Event%20Data(ST-Web)&dl=https%3A%2F%2Fsharetrip.net%2Flogin&scrsrc=www.googletagmanager.com&rnd=527908926.1798554989&navt=n&npa=0&ep.doubleClick=0&ep.setTrackerName=0&ep.useDebugVersion=0&ep.useHashAutoLink=0&ep.decorateFormsAutoLink=0&ep.enableLinkId=0&ep.enableEcommerce=0&ep.trackingId=UA-125646881-1&ep.enableRecaptchaOption=0&ep.enableUaRlsa=0&ep.enableUseInternalVersion=0&epn.gtmEventId=3&ep.fieldsToSet=%5Bobject%20Object%5D&ep.vtp_doubleClick=0&ep.vtp_setTrackerName=0&ep.vtp_useDebugVersion=0&ep.vtp_useHashAutoLink=0&ep.vtp_decorateFormsAutoLink=0&ep.vtp_enableLinkId=0&ep.vtp_enableEcommerce=0&ep.vtp_trackingId=UA-125646881-1&ep.vtp_enableRecaptchaOption=0&ep.vtp_enableUaRlsa=0&ep.vtp_enableUseInternalVersion=0&epn.vtp_gtmEventId=3&ep.vtp_fieldsToSet=%5Bobject%20Object%5D&_tu=DA&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&tft=1798554989099&tfd=2488&tids=AW-818907222&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://csp.withgoogle.com/csp/IdpIFrameHttp/fine-allowlist",
+    "body": "{\"csp-report\":{\"document-uri\":\"https://accounts.google.com/o/oauth2/iframe\",\"referrer\":\"https://sharetrip.net/\",\"violated-directive\":\"script-src-elem\",\"effective-directive\":\"script-src-elem\",\"original-policy\":\"script-src 'unsafe-inline' 'unsafe-eval' blob: data:;report-uri https://csp.withgoogle.com"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=498035017&fst=1798554989299&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&url=https%3A%2F%2Fsharetrip.net%2Flogin&tiba=Sign%20in&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&rcb=6&dma=0&npa=0&gcd=13l3l3l3l1l1&pscdl=noapi&_is_sw=f15s0t1&tag_exp=115938465~115938468~117215456~117215458~120385423~121049589~123322201~124759781~124896444~125027589~125040403~125040411&_tu=BA&gap.sstd=2&evnid=1798554989077.504567.3&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�ے�6�\u0000�+�r�\u001c�\u000f�����ѳG���f,�ǒ=\u0017Y��\"YU�b��$�ҭЉ}�/���O�/�H\u0000$\u0001\u0012d���ˌ-��$��D\"�H$\u0012���pt�v�N���\u0014��\nV-e���ir���-Gʨ�%�\u0018~�Vjl�\u0001-\u0007F��X�g������\"�֓$,N�t\u001e%�w��\u001b��}k*��\rCU�i�XS0�o\\U�/4G��h��\u0015��\u0014���eڊmc��-\u0005����P\u0015]7\u001cK\u0019%�6�{E8RF\u000bm��:v,ES��:\u0000U5\u0015�PF/._�\u001e)oG�H\u0019��w�\u000b����Uz\u001bűwjNT���\u0018��\u001f�d�G{Ǻ��\u0013�l��ÿ�ӿFũ��\u0013�BO"
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "{\"e\":[\"0.8.78\",1,0,106,\"8xebnqpywk\",\"twnz1k\",\"16o4uvd\",1,0,0,0,\"https://sharetrip.net/login\"],\"a\":[[5,8,1440,1559],[12,11,1440,900],[12,28,1],[15,29,1,292,491,491,657,771,836,1978,1978,1978,0,33486,\"navigate\",\"h2\",33186,201808],[105,34,\"C_IS\",[\"0\",\"0\"]],[105,1,0,[\"Mozilla/5.0 (X11; Linux x86_64) App"
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "{\"e\":[\"0.8.78\",1,0,106,\"8xebnqpywk\",\"twnz1k\",\"16o4uvd\",1,0,0,0,\"https://sharetrip.net/login\"],\"a\":[[5,8,1440,1559],[12,11,1440,900],[12,28,1],[15,29,1,292,491,491,657,771,836,1978,1978,1978,0,33486,\"navigate\",\"h2\",33186,201808],[105,34,\"C_IS\",[\"0\",\"0\"]],[105,1,0,[\"Mozilla/5.0 (X11; Linux x86_64) App"
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "{\"e\":[\"0.8.78\",2,106,21,\"8xebnqpywk\",\"twnz1k\",\"16o4uvd\",1,1,1,0,\"https://sharetrip.net/login\"],\"a\":[[114,2,1,1,0],[122,2,1,2,0],[105,4,1,1440,1559,1440,900,0,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null],[127,1,4,[\"analytics.google.com\",\"a.clarity.ms\"]],[127,0,2,37"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798554992070&cv=11&fst=1798554992070&fmt=8&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45He6cg1v851398432za200zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Flogin&rcb=6&frm=0&tiba=Sign%20in&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dform_start&gap.fsrc=1&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798554992078&cv=11&fst=1798554992078&fmt=8&bg=ffffff&guid=ON&async=1&en=form_submit&gtm=45He6cg1v851398432za200zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120385423~121049589~123322201~124896444~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Flogin&rcb=6&frm=0&tiba=Sign%20in&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dform_submit&gap.fsrc=2&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://csp.withgoogle.com/csp/IdpIFrameHttp/fine-allowlist",
+    "body": "{\"csp-report\":{\"document-uri\":\"https://accounts.google.com/o/oauth2/iframe\",\"referrer\":\"https://sharetrip.net/\",\"violated-directive\":\"script-src-elem\",\"effective-directive\":\"script-src-elem\",\"original-policy\":\"script-src 'unsafe-inline' 'unsafe-eval' blob: data:;report-uri https://csp.withgoogle.com"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798555027819&cv=11&fst=1798555027819&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Fsignup&rcb=9&frm=0&tiba=Sign%20Up&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dgtag.config&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798555027826&cv=11&fst=1798555027826&fmt=8&bg=ffffff&guid=ON&async=1&en=Remarketing%20Event%20Data(ST-Web)&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Fsignup&rcb=9&label=gtm.jshttps%3A%2F%2Fsharetrip.net%2Fsignup&frm=0&tiba=Sign%20Up&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=DA&data=event%3DRemarketing%20Event%20Data(ST-Web)%3BdoubleClick%3Dfalse%3BsetTrackerName%3Dfalse%3BuseDebugVersion%3Dfalse%3BuseHashAutoLink%3Dfalse%3BdecorateFormsAutoLink%3Dfalse%3BenableLinkId%3Dfalse%3BenableEcommerce%3Dfalse%3BtrackingId%3DUA-125646881-1%3BenableRecaptchaOption%3Dfalse%3BenableUaRlsa%3Dfalse%3BenableUseInternalVersion%3Dfalse%3BgtmEventId%3D3%3Bvtp_doubleClick%3Dfalse%3Bvtp_setTrackerName%3Dfalse%3Bvtp_useDebugVersion%3Dfalse%3Bvtp_useHashAutoLink%3Dfalse%3Bvtp_decorateFormsAutoLink%3Dfalse%3Bvtp_enableLinkId%3Dfalse%3Bvtp_enableEcommerce%3Dfalse%3Bvtp_trackingId%3DUA-125646881-1%3Bvtp_enableRecaptchaOption%3Dfalse%3Bvtp_enableUaRlsa%3Dfalse%3Bvtp_enableUseInternalVersion%3Dfalse%3Bvtp_gtmEventId%3D3&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=1&ae=g&auid=1302494640.1798554989&dt=Sign%20Up&en=page_view&dl=https%3A%2F%2Fsharetrip.net%2Fsignup&scrsrc=www.googletagmanager.com&rnd=1979267834.1798555028&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6cg1v851398432za200zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&tft=1798555027829&tfd=2513&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&auid=1302494640.1798554989&dt=Sign%20Up&tid=AW-818907222&en=page_view&dl=https%3A%2F%2Fsharetrip.net%2Fsignup&scrsrc=www.googletagmanager.com&rnd=1979267834.1798555028&navt=n&npa=0&_tu=BA&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&tft=1798555027829&tfd=2513&tids=AW-818907222&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&ae=g&auid=1302494640.1798554989&dt=Sign%20Up&tid=AW-818907222&en=Remarketing%20Event%20Data(ST-Web)&dl=https%3A%2F%2Fsharetrip.net%2Fsignup&scrsrc=www.googletagmanager.com&rnd=1979267834.1798555028&navt=n&npa=0&ep.doubleClick=0&ep.setTrackerName=0&ep.useDebugVersion=0&ep.useHashAutoLink=0&ep.decorateFormsAutoLink=0&ep.enableLinkId=0&ep.enableEcommerce=0&ep.trackingId=UA-125646881-1&ep.enableRecaptchaOption=0&ep.enableUaRlsa=0&ep.enableUseInternalVersion=0&epn.gtmEventId=3&ep.fieldsToSet=%5Bobject%20Object%5D&ep.vtp_doubleClick=0&ep.vtp_setTrackerName=0&ep.vtp_useDebugVersion=0&ep.vtp_useHashAutoLink=0&ep.vtp_decorateFormsAutoLink=0&ep.vtp_enableLinkId=0&ep.vtp_enableEcommerce=0&ep.vtp_trackingId=UA-125646881-1&ep.vtp_enableRecaptchaOption=0&ep.vtp_enableUaRlsa=0&ep.vtp_enableUseInternalVersion=0&epn.vtp_gtmEventId=3&ep.vtp_fieldsToSet=%5Bobject%20Object%5D&_tu=DA&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&tft=1798555027830&tfd=2514&tids=AW-818907222&fmt=8",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1421462935&fst=1798555027880&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&url=https%3A%2F%2Fsharetrip.net%2Fsignup&tiba=Sign%20Up&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&rcb=9&dma=0&npa=0&gcd=13l3l3l3l1l1&pscdl=noapi&_is_sw=f15s0t1&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411~125119918&_tu=BA&gap.sstd=2&evnid=1798555027803.671889.3&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��r�8�0�*���w�>�\u0012�;����2홾}m�Lϸ}\u0014,�UE\u0015�,��������O�����O��\u0000H\u0002$�bI%_fz<vK ��H$2\u0013�\u0004�n\u0014�.ތԉ3����\u0015U�����}8Mnַ��H\u0019\u0015��\u000e�\u000f8���v�\u001a�\u0019-�b�_���\u000b/\u000b�,ZO��8ϣy�Y��*#ot�捦8\n6\fU����U�`M����*+�\u001c\u0005�U�hX�\\E#\\E�TE�-�P\r\u0005k\u0006����\u0016vLe�x�h�\u0015�H\u0019-�����c*��c\u0003�A_tC\u0019]���\u001c)oXW�[��\u001f���ߚi\u001a@�WW/_�gu����[�\u0012��f�Cz\u0017űwnNT��7�/��Q�٣"
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "{\"e\":[\"0.8.78\",1,0,102,\"8xebnqpywk\",\"twnz1k\",\"1njj2w\",1,0,0,0,\"https://sharetrip.net/signup\"],\"a\":[[2,8,1440,1670],[12,11,1440,900],[12,28,1],[21,29,2,2,2,9,260,376,404,1244,1244,1244,0,36185,\"navigate\",\"h2\",35885,223141],[102,34,\"_clck\",[\"twnz1k^2^gce^0^2554\"],\"C_IS\",[\"0\",\"0\"]],[102,1,0,[\"Mozilla/5"
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "{\"e\":[\"0.8.78\",1,0,102,\"8xebnqpywk\",\"twnz1k\",\"1njj2w\",1,0,0,0,\"https://sharetrip.net/signup\"],\"a\":[[2,8,1440,1670],[12,11,1440,900],[12,28,1],[21,29,2,2,2,9,260,376,404,1244,1244,1244,0,36185,\"navigate\",\"h2\",35885,223141],[102,34,\"_clck\",[\"twnz1k^2^gce^0^2554\"],\"C_IS\",[\"0\",\"0\"]],[102,1,0,[\"Mozilla/5"
+  },
+  {
+    "method": "POST",
+    "url": "https://a.clarity.ms/collect",
+    "body": "{\"e\":[\"0.8.78\",2,102,37,\"8xebnqpywk\",\"twnz1k\",\"1njj2w\",1,1,1,0,\"https://sharetrip.net/signup\"],\"a\":[[112,2,1,1,0],[132,2,1,2,0],[102,4,1,1440,1670,1440,900,0,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null],[138,1,4,[\"a.clarity.ms\"]],[138,0,2,39486,4,7,25,6,28,6],[139"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798555031365&cv=11&fst=1798555031365&fmt=8&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45He6cg1v851398432za200zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Fsignup&rcb=9&frm=0&tiba=Sign%20Up&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dform_start&gap.fsrc=1&ept=68&gcp=5",
+    "body": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/rmkt/collect/818907222/?random=1798555031377&cv=11&fst=1798555031377&fmt=8&bg=ffffff&guid=ON&async=1&en=form_submit&gtm=45He6cg1v851398432za200zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404696~119860443~120385423~121049589~123322201~124411064~124896445~125027589~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2Fsignup&rcb=9&frm=0&tiba=Sign%20Up&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1302494640.1798554989&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dform_submit&gap.fsrc=2&ept=68&gcp=5",
+    "body": ""
+  }
+]

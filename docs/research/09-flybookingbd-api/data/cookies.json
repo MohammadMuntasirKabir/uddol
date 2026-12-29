@@ -1,0 +1,128 @@
+{
+  "https://flybookingbd.com/": {
+    "status": 200,
+    "cookies": [
+      {
+        "name": "csrf_cookie_name",
+        "domain": "flybookingbd.com",
+        "path": "/",
+        "secure": false,
+        "httponly": false,
+        "samesite": null,
+        "expires": 1798561823
+      },
+      {
+        "name": "PHPSESSID",
+        "domain": "flybookingbd.com",
+        "path": "/",
+        "secure": false,
+        "httponly": null,
+        "samesite": null,
+        "expires": 1798561823
+      }
+    ],
+    "raw_set_cookie": [
+      {
+        "name": "csrf_cookie_name",
+        "attrs": [
+          "expires=Tue, 29-Dec-2026 16:30:23 GMT",
+          "Max-Age=7200",
+          "path=/"
+        ]
+      },
+      {
+        "name": "PHPSESSID",
+        "attrs": [
+          "expires=Tue, 29-Dec-2026 16:30:23 GMT",
+          "Max-Age=7200",
+          "path=/",
+          "HttpOnly"
+        ]
+      }
+    ]
+  },
+  "https://api.flybookingbd.com/": {
+    "status": 200,
+    "cookies": [
+      {
+        "name": "csrf_cookie_name",
+        "domain": "api.flybookingbd.com",
+        "path": "/",
+        "secure": false,
+        "httponly": false,
+        "samesite": null,
+        "expires": 1798561828
+      },
+      {
+        "name": "PHPSESSID",
+        "domain": "api.flybookingbd.com",
+        "path": "/",
+        "secure": false,
+        "httponly": null,
+        "samesite": null,
+        "expires": 1798561828
+      }
+    ],
+    "raw_set_cookie": [
+      {
+        "name": "csrf_cookie_name",
+        "attrs": [
+          "expires=Tue, 29-Dec-2026 16:30:28 GMT",
+          "Max-Age=7200",
+          "path=/"
+        ]
+      },
+      {
+        "name": "PHPSESSID",
+        "attrs": [
+          "expires=Tue, 29-Dec-2026 16:30:28 GMT",
+          "Max-Age=7200",
+          "path=/",
+          "HttpOnly"
+        ]
+      }
+    ]
+  },
+  "https://api.flybookingbd.com/v1/register": {
+    "status": 200,
+    "cookies": [
+      {
+        "name": "csrf_cookie_name",
+        "domain": "api.flybookingbd.com",
+        "path": "/",
+        "secure": false,
+        "httponly": false,
+        "samesite": null,
+        "expires": 1798561830
+      },
+      {
+        "name": "PHPSESSID",
+        "domain": "api.flybookingbd.com",
+        "path": "/",
+        "secure": false,
+        "httponly": null,
+        "samesite": null,
+        "expires": 1798561830
+      }
+    ],
+    "raw_set_cookie": [
+      {
+        "name": "csrf_cookie_name",
+        "attrs": [
+          "expires=Tue, 29-Dec-2026 16:30:30 GMT",
+          "Max-Age=7200",
+          "path=/"
+        ]
+      },
+      {
+        "name": "PHPSESSID",
+        "attrs": [
+          "expires=Tue, 29-Dec-2026 16:30:30 GMT",
+          "Max-Age=7200",
+          "path=/",
+          "HttpOnly"
+        ]
+      }
+    ]
+  }
+}

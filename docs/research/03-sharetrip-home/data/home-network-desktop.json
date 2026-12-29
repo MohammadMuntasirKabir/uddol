@@ -1,0 +1,1437 @@
+[
+  {
+    "t": 1798553884456,
+    "method": "GET",
+    "host": "sharetrip.net",
+    "path": "/",
+    "type": "document"
+  },
+  {
+    "t": 1798553884837,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/media/10034b965cbc3a26-s.p.0mnr43et3sf34.woff2",
+    "type": "font"
+  },
+  {
+    "t": 1798553884837,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/media/5b105703d4ed1c4d-s.p.3u5eor_d5rou1.woff2",
+    "type": "font"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/stPay.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/amexCard.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/visaCard.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/masterCard.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/bkash.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/dbbl.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/nagad.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/upay.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/tap.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/ok.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/we-accept/dinners-club.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/union-pay.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884838,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/accredited-member/basis.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/accredited-member/e-cab.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/accredited-member/pata.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2imwjdv0fuzht.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/288cfrliwzhyw.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/0-0v4fq4e7_5e.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2hpl57yb3m_xt.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1kl5ts149k806.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2dzehxx7zyo_2.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/0t0j7dx7qv2jw.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/07stmbjv0gbff.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/39599kjvy1iyq.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/11g4_2qhe7f1w.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1vo6w_zbazkdm.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3sie2jvw2-rjf.css",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2kfaewhsdr_79.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2pzwx-_h6edrb.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1zogfvq48y5au.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3nt68nmtgfcer.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/0wgwp2gqzk3w1.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884839,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/turbopack-1caza7bn1ipto.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3de3ie-961d1b.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/27l7cwvihhszu.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/08jhxwz9h1dum.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2-p1q53tfpmdq.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2h79sq1-5afbx.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3308hxftsgtf2.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/14xif900ua4l6.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1cu_nls5mv-8h.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/0du6tlvf0rmq9.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2s9z3luaawwi-.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3ocv0-3ns17_0.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2q9ebv7u04edg.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3g1nielw62pj-.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2t3nvzvyqppvx.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1hy9450zjzcjl.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/0vji8t4yyceee.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2qeydlhciauaa.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2k43xxdgzkj1q.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3us0430gjh79l.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/28f8tqchob-es.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1a66l2sftd-sz.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1jlw_4zd186bg.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/12p6f6-da-ikg.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/13skfvp0rb-5j.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/37s8sp79t0icf.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/193m-0ct9kcts.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/09tljag-gpqka.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/40-oatn3416hu.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1k7eo3j2bfvmz.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/322nl8kjw023k.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884840,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1pamxlnyrprzu.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3ggx3et_wo2wn.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/3v-c1xm0uit65.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/1yz073ob5hllq.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "cdn.sharetrip.net",
+    "path": "/sharetrip_net/production/_next/static/chunks/2atrzc2dj3d11.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "my1health.com",
+    "path": "/dist/widgets/search/affiliates/my1health-search.iife.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "accounts.google.com",
+    "path": "/gsi/client",
+    "type": "script"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/verified-by/comodo.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/our-partners/google.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/authorised-by/iata.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/registered-at/dun.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/certified-by/iso-certification.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/pci-dss.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553884841,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/awarded-by/superbrandlogo.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553887386,
+    "method": "GET",
+    "host": "www.googletagmanager.com",
+    "path": "/gtm.js?id=GTM-NFX5ZLC",
+    "type": "script"
+  },
+  {
+    "t": 1798553887421,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/global-currency-config",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553887422,
+    "method": "GET",
+    "host": "accounts.google.com",
+    "path": "/gsi/style",
+    "type": "stylesheet"
+  },
+  {
+    "t": 1798553887431,
+    "method": "GET",
+    "host": "accounts.google.com",
+    "path": "/gsi/status?client_id=346164418203-h0aa85kn3dltnoq44lvljttpdlkcdm10.apps.googleusercontent.com&cas=fg13AxdxO0zN%2BIhbXkADn1XLWnLvSH%2FiM10uid9cmY4&bs=OZKserh8LpYHwlHE3P7QDDAh7UVUbWEX%2BDApznHSQsQ",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553887431,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/lifestyle/shop/top-selling-brands",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553887431,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/lifestyle/shop/items/top-selling-products",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553887431,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/lifestyle/shop/global-categories",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553887547,
+    "method": "GET",
+    "host": "google.com",
+    "path": "/.well-known/web-identity",
+    "type": "other"
+  },
+  {
+    "t": 1798553887547,
+    "method": "GET",
+    "host": "accounts.google.com",
+    "path": "/gsi/fedcm/config/passive.json",
+    "type": "other"
+  },
+  {
+    "t": 1798553887800,
+    "method": "GET",
+    "host": "accounts.google.com",
+    "path": "/gsi/fedcm/listaccounts",
+    "type": "other"
+  },
+  {
+    "t": 1798553888004,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/sample-images/app-screen.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "flagcdn.com",
+    "path": "/bd.svg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/hero-bg-cover.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/ST_X_EBL_Co_branded_Card_Home_Thumb.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1776587042_Homepage_thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1796302713_south_east_bank_Domestic_Offer_homepage_Thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1797506879_Super-deal-saturday-AD-Dec-home-page-thumbnail.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1796062289_Commercial_Bank_of_Ceylon_x_ShareTrip_Campaign_Homepage_Thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1794462050_Saint_Martin_Package_Homepage_Thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1795667835_B2C_Homepage_Thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1792237741_SCBxSQxShareTrip_Campaign_Promotion_Home_Thumb.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1781611983_IPDC_Ucchash_Card_Promotion.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1777788082_Flight_Promotion_with_Nagad_Home_Thumb.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888005,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1775972796_home_page_banner__Bkash_Flight_Promotion_Revised_KV_2026_.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/st-homepage-ad-placeholder-desktop.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/agoda-2564409-60592569-839740.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/bhawal-resort-spa-20210907174024.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/267736179_149939317369872_2872125975221274736_n.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/sayeman_-1.PNG",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/rsdtkfyguih.jpeg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/best-western-plus-heritage.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/343430076_915485859505434_797408506640452438_n.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/030420190232061855c7cf0965ad8a.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/369785529_305623735457322_3320508981205518508_n.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/BG.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/BS.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/VQ.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/2A.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/EK.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/SQ.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/MH.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/QR.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/SV.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/AI.jpeg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/GF.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/TK.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/TG.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/CX.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/CZ.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/UL.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/AK.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/EY.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/6E.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888006,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/airlines-logo/G9.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Kolkata.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Chennai.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Kathamandu.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Bangkok.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Singapore.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Kuala_Lumpur.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Maafushi.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Gn51pa9Mr4qiNkUIbVlbLZNcBKOfXg.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/UDMqYqb4zo5bzf8MIHb1heqH3J96tP.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/ysVtj7GiRdKkxl4ByCRPjv0qNIR0bi.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/DodCAgjX61x1NXHPbiZhGomgvJfuXn.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/fPKrD58JuwHoA1slJ55EFjC1QwdBgE.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/CEQUxaqJXVw3DdgVMgtJ32OMyF8npc.gif",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/GPb6GTDkTYlO9S2Yb8hre7jSZAJoO0.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/vmwVQhyoeRfDjrDfWD1IkroRnt7toU.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Dubai.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Riyad1.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "tbbd-flight.s3.ap-southeast-1.amazonaws.com",
+    "path": "/promotion/Canada.jpg",
+    "type": "image"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/ads",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553888007,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v2/hotel/place-autocomplete?keyword=",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553888008,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/esim/country/list",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553888008,
+    "method": "GET",
+    "host": "api.sharetrip.net",
+    "path": "/api/v1/transfer/places/find-all?term=",
+    "type": "xhr"
+  },
+  {
+    "t": 1798553888016,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1783326643_Flight_Offer_GP_April_2026_Home_Thumb.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888016,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1777438651_Home__page_thumbnail_Domestic_Hotel_April_2026.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888016,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1777362503_Domestic_flight_KV_April_Update_2026_Home_Thumb.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888016,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1776230648_TripAdd-Web-home-thumb2026.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888016,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/1763272903_Meghna_bank_home_page_thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888047,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/hero-bg-cover.mp4",
+    "type": "media"
+  },
+  {
+    "t": 1798553888098,
+    "method": "GET",
+    "host": "www.clarity.ms",
+    "path": "/tag/8xebnqpywk?ref=gtm",
+    "type": "script"
+  },
+  {
+    "t": 1798553888098,
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "path": "/en_US/fbevents.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553888098,
+    "method": "GET",
+    "host": "st.sharetrip.net",
+    "path": "/g/collect?v=2&tid=G-9098T6H32G&gtm=45He6cg1v851398432za208zd851398432xf1&_p=1798553887383&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1504022147&_eu=AAAAAGA&_fplc=0&cid=451900734.1798553888&ec_mode=a&frm=0&pscdl=noapi&rcb=9&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=BD-C&sst.gch=0&sst.etld=google.com.bd&sst.tft=1798553887383&sst.lpc=185273579&sst.navt=n&sst.ude=1&sst.sw_exp=1&gaf=2&_s=1&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&sid=1798553888&sct=1&seg=0&dl=https%3A%2F%2Fsharetrip.net%2F&dt=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&_tu=BA&en=page_view&_fv=1&_nsi=1&_ss=1&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&evnid=1798553888071.152309.3&tfd=3634&richsstsse",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888098,
+    "method": "GET",
+    "host": "googleads.g.doubleclick.net",
+    "path": "/pagead/viewthroughconversion/818907222/?random=1798553888088&cv=11&fst=1798553888088&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dgtag.config&ept=9",
+    "type": "script"
+  },
+  {
+    "t": 1798553888098,
+    "method": "POST",
+    "host": "www.google.com",
+    "path": "/rmkt/collect/818907222/?random=1798553888088&cv=11&fst=1798553888088&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dgtag.config&ept=68&gcp=5",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888098,
+    "method": "GET",
+    "host": "googleads.g.doubleclick.net",
+    "path": "/pagead/viewthroughconversion/818907222/?random=1798553888094&cv=11&fst=1798553888094&fmt=4&bg=ffffff&guid=ON&async=1&en=Remarketing%20Event%20Data(ST-Web)&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&label=gtm.jshttps%3A%2F%2Fsharetrip.net%2F&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=DA&data=event%3DRemarketing%20Event%20Data(ST-Web)%3BdoubleClick%3Dfalse%3BsetTrackerName%3Dfalse%3BuseDebugVersion%3Dfalse%3BuseHashAutoLink%3Dfalse%3BdecorateFormsAutoLink%3Dfalse%3BenableLinkId%3Dfalse%3BenableEcommerce%3Dfalse%3BtrackingId%3DUA-125646881-1%3BenableRecaptchaOption%3Dfalse%3BenableUaRlsa%3Dfalse%3BenableUseInternalVersion%3Dfalse%3BgtmEventId%3D3%3Bvtp_doubleClick%3Dfalse%3Bvtp_setTrackerName%3Dfalse%3Bvtp_useDebugVersion%3Dfalse%3Bvtp_useHashAutoLink%3Dfalse%3Bvtp_decorateFormsAutoLink%3Dfalse%3Bvtp_enableLinkId%3Dfalse%3Bvtp_enableEcommerce%3Dfalse%3Bvtp_trackingId%3DUA-125646881-1%3Bvtp_enableRecaptchaOption%3Dfalse%3Bvtp_enableUaRlsa%3Dfalse%3Bvtp_enableUseInternalVersion%3Dfalse%3Bvtp_gtmEventId%3D3&ept=9",
+    "type": "script"
+  },
+  {
+    "t": 1798553888098,
+    "method": "POST",
+    "host": "www.google.com",
+    "path": "/rmkt/collect/818907222/?random=1798553888094&cv=11&fst=1798553888094&fmt=8&bg=ffffff&guid=ON&async=1&en=Remarketing%20Event%20Data(ST-Web)&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&label=gtm.jshttps%3A%2F%2Fsharetrip.net%2F&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=DA&data=event%3DRemarketing%20Event%20Data(ST-Web)%3BdoubleClick%3Dfalse%3BsetTrackerName%3Dfalse%3BuseDebugVersion%3Dfalse%3BuseHashAutoLink%3Dfalse%3BdecorateFormsAutoLink%3Dfalse%3BenableLinkId%3Dfalse%3BenableEcommerce%3Dfalse%3BtrackingId%3DUA-125646881-1%3BenableRecaptchaOption%3Dfalse%3BenableUaRlsa%3Dfalse%3BenableUseInternalVersion%3Dfalse%3BgtmEventId%3D3%3Bvtp_doubleClick%3Dfalse%3Bvtp_setTrackerName%3Dfalse%3Bvtp_useDebugVersion%3Dfalse%3Bvtp_useHashAutoLink%3Dfalse%3Bvtp_decorateFormsAutoLink%3Dfalse%3Bvtp_enableLinkId%3Dfalse%3Bvtp_enableEcommerce%3Dfalse%3Bvtp_trackingId%3DUA-125646881-1%3Bvtp_enableRecaptchaOption%3Dfalse%3Bvtp_enableUaRlsa%3Dfalse%3Bvtp_enableUseInternalVersion%3Dfalse%3Bvtp_gtmEventId%3D3&ept=68&gcp=5",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888098,
+    "method": "POST",
+    "host": "www.google.com",
+    "path": "/ccm/collect?rcb=9&frm=0&apvc=1&ae=g&auid=157741804.1798553888&dt=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&en=page_view&dl=https%3A%2F%2Fsharetrip.net%2F&scrsrc=www.googletagmanager.com&rnd=689437057.1798553888&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6cg1v851398432za200zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&tft=1798553888096&tfd=3643&fmt=8",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888098,
+    "method": "POST",
+    "host": "ad.doubleclick.net",
+    "path": "/ccm/s/collect?auid=157741804.1798553888&gtm=45He6cg1v851398432za200zd851398432xeaxf1&fmt=8",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888098,
+    "method": "POST",
+    "host": "www.google.com",
+    "path": "/ccm/collect?rcb=9&frm=0&apvc=0&auid=157741804.1798553888&dt=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&tid=AW-818907222&en=page_view&dl=https%3A%2F%2Fsharetrip.net%2F&scrsrc=www.googletagmanager.com&rnd=689437057.1798553888&navt=n&npa=0&_tu=BA&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&tft=1798553888097&tfd=3644&tids=AW-818907222&fmt=8",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888098,
+    "method": "POST",
+    "host": "www.google.com",
+    "path": "/ccm/collect?rcb=9&frm=0&apvc=0&ae=g&auid=157741804.1798553888&dt=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&tid=AW-818907222&en=Remarketing%20Event%20Data(ST-Web)&dl=https%3A%2F%2Fsharetrip.net%2F&scrsrc=www.googletagmanager.com&rnd=689437057.1798553888&navt=n&npa=0&ep.doubleClick=0&ep.setTrackerName=0&ep.useDebugVersion=0&ep.useHashAutoLink=0&ep.decorateFormsAutoLink=0&ep.enableLinkId=0&ep.enableEcommerce=0&ep.trackingId=UA-125646881-1&ep.enableRecaptchaOption=0&ep.enableUaRlsa=0&ep.enableUseInternalVersion=0&epn.gtmEventId=3&ep.fieldsToSet=%5Bobject%20Object%5D&ep.vtp_doubleClick=0&ep.vtp_setTrackerName=0&ep.vtp_useDebugVersion=0&ep.vtp_useHashAutoLink=0&ep.vtp_decorateFormsAutoLink=0&ep.vtp_enableLinkId=0&ep.vtp_enableEcommerce=0&ep.vtp_trackingId=UA-125646881-1&ep.vtp_enableRecaptchaOption=0&ep.vtp_enableUaRlsa=0&ep.vtp_enableUseInternalVersion=0&epn.vtp_gtmEventId=3&ep.vtp_fieldsToSet=%5Bobject%20Object%5D&_tu=DA&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&tft=1798553888097&tfd=3644&tids=AW-818907222&fmt=8",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888123,
+    "method": "GET",
+    "host": "st.sharetrip.net",
+    "path": "/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fsharetrip.net&1p=1",
+    "type": "document"
+  },
+  {
+    "t": 1798553888183,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/ad/banner/01M9VZTGVVRC7P8KT79GFZ2DNR.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553888189,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/hero-bg-cover.mp4",
+    "type": "media"
+  },
+  {
+    "t": 1798553888340,
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "path": "/signals/config/2360649800823892?v=2.9.451&r=stable&domain=sharetrip.net&optin_meta_enabled_capi=true&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+    "type": "script"
+  },
+  {
+    "t": 1798553888342,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/hero-bg-cover.mp4",
+    "type": "media"
+  },
+  {
+    "t": 1798553888439,
+    "method": "GET",
+    "host": "cdn.jsdelivr.net",
+    "path": "/npm/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553888444,
+    "method": "POST",
+    "host": "www.facebook.com",
+    "path": "/tr/",
+    "type": "document",
+    "body": "id=2360649800823892&ev=PageView&dl=https%3A%2F%2Fsharetrip.net%2F&rl=&if=false&ts=1798553888433&iw=false&sw=1440&sh=900&udwv%5Bem%5D%5B0%5D%5Bv%5D=2b8c7af8cf34fe7862d1718ac9f8cc0129fe44087306a75eb09c5e01c4b4a610&udwv%5Bem%5D%5B0%5D%5Bs%5D=2&udwv%5Bem%5D%5B1%5D%5Bv%5D=fc21310abe0bf750a1088f711febb6adf2aa46153f54275fb1e5e561bc485e58&udwv%5Bem%5D%5B1%5D%5Bs%5D=16&udwv%5Bem%5D%5B2%5D%5Bv%5D=02da2964c34094a39b148acbe228e0218ff46cc4969a641de21a96a76162c763&udwv%5Bem%5D%5B2%5D%5Bs%5D=16&v=2.9.451&r=stable&a=tmSimo-GTM-WebTemplate-2.0.9-fcg&ec=0&o=71710&aems=0%3B0&fbp=fb.1.1798553888422.440070344453802108&hmd=8e97cf257ba9f6c782b9dec1&pl=https%3A%2F%2Fsharetrip.net&cs_est=true&ler=empty&cdl=API_unavailable&pmd%5Btitle%5D=ShareTrip%3A+Book+Air+Tickets%2C+Hotels%2C+Packages+Online&pmd%5Blocale%5D=en&pmd%5Bdescription%5D=Bangladesh%27s+leading+online+travel+agency.+Book+air+tickets%2C+hotels%2C+tour+packages+%26+more+without+any+hassle+at+the+most+affordable+rates+with+ShareTrip.&plt=928.9000000003725&iss=1&ss=%7B%22variant_presence%22%3A%5B%7B%22rid%22%3A%221152865464104711%22%2C%22v%22%3A%5B%22no_variant%22%5D%7D%5D%2C%22page_description%22%3A%5B%7B%22rid%22%3A%221480786563518367%22%2C%22v%22%3A%5B%22Bangladesh%27s+leading+online+travel+agency.+Book+air+tickets%2C+hotels%2C+tour+packages+%26+more+without+any+hassle+at+the+most+affordable+rates+with+ShareTrip.%22%5D%7D%5D%2C%22page_title%22%3A%5B%7B%22rid%22%3A%221509924238001469%22%2C%22v%22%3A%5B%22ShareTrip%3A+Book+Air+Tickets%2C+Hotels%2C+Packages+Online%22%5D%7D%5D%2C%22page_url%22%3A%5B%7B%22rid%22%3A%221612854754216498%22%2C%22v%22%3A%5B%22https%3A%2F%2Fsharetrip.net%22%5D%7D%5D%2C%22travel_airports%22%3A%5B%7B%22rid%22%3A%221210350534651008%22%2C%22v%22%3A%5B%22DAC%22%2C%22CXB%22%2C%2230%22%2C%2201%22%5D%7D%5D%2C%22entity_description%22%3A%5B%7B%22rid%22%3A%221503459475061869%22%2C%22v%22%3A%5B%22Find+Flights%2C+Hotels%2C+Visa+%26+Holidays%22%5D%7D%5D%2C%22author_copyright_holder%22%3A%5B%7B%22rid%22%3A%221525369636126…"
+  },
+  {
+    "t": 1798553888497,
+    "method": "GET",
+    "host": "scripts.clarity.ms",
+    "path": "/0.8.78/clarity.js",
+    "type": "script"
+  },
+  {
+    "t": 1798553888535,
+    "method": "GET",
+    "host": "www.google.com",
+    "path": "/pagead/1p-user-list/818907222/?random=1798553888088&cv=11&fst=1798552800000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dgtag.config&ept=9&is_vtc=1&cid=CAQS0wEAogo4dVj9hfo9sBPXqgX_UxE5h-AKfiMRX4omOGmd6c_Kfo6Eh5JJ9XcQFgZUw1lPVirSMjbpqZPuumy74HbJs8toNtz2eUv3pDWHq3VfAY195bWLKxVhEQN6B5fnYj3XjE_BjFDWZ97dvkwgVtSzkogTA2kdkg5-GyLj9knTgHsrhbLnXSvzxWI-nAXDVcObOeOQ3BARdNXE_2jSvhCMz9UmVCqBOaRUMDH3QpJY2tmU-X12nZSkxkYhWnCzk6PkgFfwra9aHwbMjKTLjmmxtfow&random=2440115369&rmt_tld=0&ipr=y",
+    "type": "image"
+  },
+  {
+    "t": 1798553888535,
+    "method": "GET",
+    "host": "www.google.com.bd",
+    "path": "/pagead/1p-user-list/818907222/?random=1798553888088&cv=11&fst=1798552800000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45He6cg1v851398432za208zd851398432xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=BA&data=event%3Dgtag.config&ept=9&is_vtc=1&cid=CAQS0wEAogo4dVj9hfo9sBPXqgX_UxE5h-AKfiMRX4omOGmd6c_Kfo6Eh5JJ9XcQFgZUw1lPVirSMjbpqZPuumy74HbJs8toNtz2eUv3pDWHq3VfAY195bWLKxVhEQN6B5fnYj3XjE_BjFDWZ97dvkwgVtSzkogTA2kdkg5-GyLj9knTgHsrhbLnXSvzxWI-nAXDVcObOeOQ3BARdNXE_2jSvhCMz9UmVCqBOaRUMDH3QpJY2tmU-X12nZSkxkYhWnCzk6PkgFfwra9aHwbMjKTLjmmxtfow&random=2440115369&rmt_tld=1&ipr=y",
+    "type": "image"
+  },
+  {
+    "t": 1798553888598,
+    "method": "POST",
+    "host": "www.google.com",
+    "path": "/rmkt/collect/818907222/?random=1408502417&fst=1798553888560&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&url=https%3A%2F%2Fsharetrip.net%2F&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&rcb=9&dma=0&npa=0&gcd=13l3l3l3l1l1&pscdl=noapi&_is_sw=f15s0t1&tag_exp=115938466~115938469~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&evnid=1798553888071.152309.3&gcp=5",
+    "type": "fetch"
+  },
+  {
+    "t": 1798553888599,
+    "method": "GET",
+    "host": "googleads.g.doubleclick.net",
+    "path": "/pagead/viewthroughconversion/818907222/?random=1408502417&fst=1798553888560&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&url=https%3A%2F%2Fsharetrip.net%2F&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&rcb=9&dma=0&npa=0&gcd=13l3l3l3l1l1&pscdl=noapi&_is_sw=f15s0t1&tag_exp=115938466~115938469~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&evnid=1798553888071.152309.3",
+    "type": "image"
+  },
+  {
+    "t": 1798553888610,
+    "method": "GET",
+    "host": "www.google.com",
+    "path": "/pagead/1p-user-list/818907222/?random=1798553888094&cv=11&fst=1798552800000&fmt=3&bg=ffffff&guid=ON&async=1&en=Remarketing%20Event%20Data(ST-Web)&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&label=gtm.jshttps%3A%2F%2Fsharetrip.net%2F&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=DA&data=event%3DRemarketing%20Event%20Data(ST-Web)%3BdoubleClick%3Dfalse%3BsetTrackerName%3Dfalse%3BuseDebugVersion%3Dfalse%3BuseHashAutoLink%3Dfalse%3BdecorateFormsAutoLink%3Dfalse%3BenableLinkId%3Dfalse%3BenableEcommerce%3Dfalse%3BtrackingId%3DUA-125646881-1%3BenableRecaptchaOption%3Dfalse%3BenableUaRlsa%3Dfalse%3BenableUseInternalVersion%3Dfalse%3BgtmEventId%3D3%3Bvtp_doubleClick%3Dfalse%3Bvtp_setTrackerName%3Dfalse%3Bvtp_useDebugVersion%3Dfalse%3Bvtp_useHashAutoLink%3Dfalse%3Bvtp_decorateFormsAutoLink%3Dfalse%3Bvtp_enableLinkId%3Dfalse%3Bvtp_enableEcommerce%3Dfalse%3Bvtp_trackingId%3DUA-125646881-1%3Bvtp_enableRecaptchaOption%3Dfalse%3Bvtp_enableUaRlsa%3Dfalse%3Bvtp_enableUseInternalVersion%3Dfalse%3Bvtp_gtmEventId%3D3&ept=9&is_vtc=1&cid=CAQS0wEAogo4dQzSozOeA7I6jEmvGevgOq5uxH1hqPFpimsY37d8FnHHqRCmkB6OO74dyPjN8NbmBOsl1ZkogWo4xdAy1hkktro9Ic8T32amCnu5c8hp0ue0Hl7MZrFKtO7Hj0IaJCuHq6poSohQyPhZH0R2xfzkhzTVmAJ5WPc_05Rf5DL5WWarR8qc2p_VzYH9yrOLMd9O-rGaiVhFK0PBrqRYRw8w654yrNgzHaj5tr0Z-sCtvLjt0pYmLZieD1Pn14ycT9eBqy6qo6Ytb-x3atxuRS4G&random=2222357872&rmt_tld=0&ipr=y",
+    "type": "image"
+  },
+  {
+    "t": 1798553888610,
+    "method": "GET",
+    "host": "www.google.com.bd",
+    "path": "/pagead/1p-user-list/818907222/?random=1798553888094&cv=11&fst=1798552800000&fmt=3&bg=ffffff&guid=ON&async=1&en=Remarketing%20Event%20Data(ST-Web)&gtm=45He6cg1v851398432za208zd851398432xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120385423~121049589~123322203~124896444~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fsharetrip.net%2F&rcb=9&label=gtm.jshttps%3A%2F%2Fsharetrip.net%2F&frm=0&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=DA&data=event%3DRemarketing%20Event%20Data(ST-Web)%3BdoubleClick%3Dfalse%3BsetTrackerName%3Dfalse%3BuseDebugVersion%3Dfalse%3BuseHashAutoLink%3Dfalse%3BdecorateFormsAutoLink%3Dfalse%3BenableLinkId%3Dfalse%3BenableEcommerce%3Dfalse%3BtrackingId%3DUA-125646881-1%3BenableRecaptchaOption%3Dfalse%3BenableUaRlsa%3Dfalse%3BenableUseInternalVersion%3Dfalse%3BgtmEventId%3D3%3Bvtp_doubleClick%3Dfalse%3Bvtp_setTrackerName%3Dfalse%3Bvtp_useDebugVersion%3Dfalse%3Bvtp_useHashAutoLink%3Dfalse%3Bvtp_decorateFormsAutoLink%3Dfalse%3Bvtp_enableLinkId%3Dfalse%3Bvtp_enableEcommerce%3Dfalse%3Bvtp_trackingId%3DUA-125646881-1%3Bvtp_enableRecaptchaOption%3Dfalse%3Bvtp_enableUaRlsa%3Dfalse%3Bvtp_enableUseInternalVersion%3Dfalse%3Bvtp_gtmEventId%3D3&ept=9&is_vtc=1&cid=CAQS0wEAogo4dQzSozOeA7I6jEmvGevgOq5uxH1hqPFpimsY37d8FnHHqRCmkB6OO74dyPjN8NbmBOsl1ZkogWo4xdAy1hkktro9Ic8T32amCnu5c8hp0ue0Hl7MZrFKtO7Hj0IaJCuHq6poSohQyPhZH0R2xfzkhzTVmAJ5WPc_05Rf5DL5WWarR8qc2p_VzYH9yrOLMd9O-rGaiVhFK0PBrqRYRw8w654yrNgzHaj5tr0Z-sCtvLjt0pYmLZieD1Pn14ycT9eBqy6qo6Ytb-x3atxuRS4G&random=2222357872&rmt_tld=1&ipr=y",
+    "type": "image"
+  },
+  {
+    "t": 1798553888659,
+    "method": "GET",
+    "host": "st.sharetrip.net",
+    "path": "/_/set_cookie?val=8ddC12LTkHkniwpn25Itlzz2CGJBZ%2F9v81k2c0qq8rjYTo6FDMaAPFAVF2mvtiwJwPvxGfZ4OOflgVjt5IKJlV9%2FoqSiYsRS%2BYz5yDG1qaarPXPPXcVqVXPAd2d%2F4GtzU5tIf0B%2BayKe%2BtlWAGFE5W3p9a64OYD6iqNxXZ7aYk%2Bsr9k9iV%2B6BDS%2FGmWA9u3QlvpXEXayOBSZVmZmLETaZZxiVFveZMpD1enPOYHj%2BBw2&path=%2F",
+    "type": "image"
+  },
+  {
+    "t": 1798553888659,
+    "method": "GET",
+    "host": "analytics.google.com",
+    "path": "/g/s/collect?dma=0&npa=0&gcd=13l3l3l3l1l1&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&tag_exp=115938466~115938469~117215455~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920~125119920&_is_sw=f15s0t1&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&_gsid=9098T6H32Gn2k4iYnpUjU7MW0c7zr_hw",
+    "type": "image"
+  },
+  {
+    "t": 1798553888659,
+    "method": "GET",
+    "host": "www.google.com.bd",
+    "path": "/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&dma=0&npa=0&gcd=13l3l3l3l1l1&tid=G-9098T6H32G&cid=IhdGNvUiJCBhrImTHqU2XK35V8Y54j5hnFiSv7WpKpg%3D.1798553888&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&tag_exp=115938466~115938469~117215455~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920~125119920&_is_sw=f15s0t1&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&aip=1&z=279070034",
+    "type": "image"
+  },
+  {
+    "t": 1798553888659,
+    "method": "GET",
+    "host": "stats.g.doubleclick.net",
+    "path": "/g/collect?v=2&dma=0&npa=0&gcd=13l3l3l3l1l1&tid=G-9098T6H32G&cid=IhdGNvUiJCBhrImTHqU2XK35V8Y54j5hnFiSv7WpKpg%3D.1798553888&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&tag_exp=115938466~115938469~117215455~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920~125119920&_is_sw=f15s0t1&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&aip=1",
+    "type": "image"
+  },
+  {
+    "t": 1798553888706,
+    "method": "GET",
+    "host": "www.google.com",
+    "path": "/pagead/1p-user-list/818907222/?random=1408502417&fst=1798552800000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&url=https%3A%2F%2Fsharetrip.net%2F&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&rcb=9&dma=0&npa=0&gcd=13l3l3l3l1l1&pscdl=noapi&_is_sw=f15s0t1&tag_exp=115938466~115938469~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&evnid=1798553888071.152309.3&is_vtc=1&cid=CAQS4QEAogo4dRWb03kUxOGnzPcmMc9V7j-jGCZvtohcYjYcW8KZ5qeIUiIcXLpX6biwiZVj6COCBRKW-7xVxOLESi5cGFBgbsa2mQuiIiU8uW71u0ibyf7l5LmaqbtovK9N7Rvc6kfDNTxotwe03J-j7Dp28POIc-nrLunrY2VdvFbs3_-fgmLG-lp1z2bJvUtg0brHPPCzph_pWK1JymWUckPSrccqT7cJQK9pIn3CWSUo5bI3WlV7bmpVpn2frdTblb0siXGQVuzx5jrHKkdGBRLXT5QV5jAoRuRg-_hD92F5H_g&random=1458363982",
+    "type": "image"
+  },
+  {
+    "t": 1798553888803,
+    "method": "GET",
+    "host": "www.google.com.bd",
+    "path": "/pagead/1p-user-list/818907222/?random=1408502417&fst=1798552800000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45H91e6cg1v851398432z9858207356za208zd851398432xf1&url=https%3A%2F%2Fsharetrip.net%2F&tiba=ShareTrip%3A%20Book%20Air%20Tickets%2C%20Hotels%2C%20Packages%20Online&auid=157741804.1798553888&uaa=x86&uab=64&uafvl=Chromium%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&rcb=9&dma=0&npa=0&gcd=13l3l3l3l1l1&pscdl=noapi&_is_sw=f15s0t1&tag_exp=115938466~115938469~117215455~120385423~121049589~123322203~124896444~125040403~125040411~125119920&_tu=BA&gap.sstd=2&gap.dlst=0.2&gap.dlsc=3&evnid=1798553888071.152309.3&is_vtc=1&cid=CAQS4QEAogo4dRWb03kUxOGnzPcmMc9V7j-jGCZvtohcYjYcW8KZ5qeIUiIcXLpX6biwiZVj6COCBRKW-7xVxOLESi5cGFBgbsa2mQuiIiU8uW71u0ibyf7l5LmaqbtovK9N7Rvc6kfDNTxotwe03J-j7Dp28POIc-nrLunrY2VdvFbs3_-fgmLG-lp1z2bJvUtg0brHPPCzph_pWK1JymWUckPSrccqT7cJQK9pIn3CWSUo5bI3WlV7bmpVpn2frdTblb0siXGQVuzx5jrHKkdGBRLXT5QV5jAoRuRg-_hD92F5H_g&random=1458363982&ipr=y",
+    "type": "image"
+  },
+  {
+    "t": 1798553888961,
+    "method": "POST",
+    "host": "r.clarity.ms",
+    "path": "/collect",
+    "type": "xhr",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��r�8�0�*<����\"x\u0013eGw����L�v��7�;�����HJ�M�2I�\\�\u001b����IN�B\u0012\u0000\u0001\u0012��eW���ǖ��D\"�H$\u0012�������W��\u001bO��\u0011\u0018\u0019#`8�+o\u001f�҇�aw5�\u0002��s��/^\t\u001e�\u0004���]-�r]ܼyS,�<*�x=N���Շѕu���=�F�����4�\u000f���9\u0002\u000025\f������{`�#�\u001e]�����F﯌�ѕq��|\u0003\u0011���1{����\r��?\u0000��~���^�{�G׾���^'�ߣ���\u001bǚ�-W{�����\u001fFZ\u0012�Gڟ��>����̳U�\u0006X`l���w���c����\b���Gf��_��\u001f����\u001b�m��k�s��8���b��9+��\u0018i?�����\n���$N��\u000f����U����\u000e�pF�\u001e6��~\u0006�r�WW\u001fF�q<|�\u001c��B,�أ�Wh��f����^�����o�p�6���=�\u0006�\u0005��������y��\u001fF��bAv��r\u0015:����@<c��3\u001do��'\u0010�\u001f���oK�އ���開 Th,\b|�'\u0005��\u0006\r;�4C�\u0002���8��y�\rF�?\u000b\u000ĕ?��9\u00026\u0016 �@\u0019��3��\\8\u001a\u0000Gb@�\u0001��\u0018Y�\b��<�B�\f�Ȇ��\b|�0�ZcI���~�oW���_E�,�Ur5�ZofI\u001c|\u001f~s5�*\u000eE\u0019���\u0016�4���u5�J�t�M�^����/�o>\u001a?���O\u001f�_�W��}�foˉO}�fe�E�������4�\u001a�#kt���\u0003���o�����\u0019Y#{t����ퟐ��D�d�(�'��F�7ev���0�Ӆ�ǋey�\u0019����ȅ�����\u001f�\u001d�>��o�h_�\t��jt5.v~��A��z��Y�i��a��A�d�����Ğط�.��ǥ���/�,���E�\u000e�|\u001fd�6v���m!��q������:+b�/�\u0012����m\u0018\u0017��?�̒,����Ǐ~~/�]%�\u000b\u0017Q�՟\u0015Y�)��e�8����8,�7�d������\"�6iȱ�%���7\u0016j�Y��a�)n��^F��'Ѽ�T�\u000e��<�W7yV�e��v�hq}+�\u001cv�\u0001�.�H\u0012�\bt\u0019��\u000b,I�]���\n�}t���**4~�?\u0019�����\u001a\u0018�\u0010Y�M����<�\u0018��Y\u0007 \u0019\u0018\u0016\b���}A�J���XLn\u0011�I�zl�\u0018��V~��S\u001d����\u0014��Y�y\u001d��\u00188mx�S\n�\u000e\u0005L�H�A\u0000�\u0001`tO�W\u001e\u000e�!�Qv~����\u001a���s\u0005�y�I��️6�8�\u0016��8��H�2�S��n�5\u0017����,\u000b\u000f����\u001a�(o���x�!��Ո���y���\u001e\t�\t�R�s p��J�Y F��@`x\u0004�f\u0004�=\u0004\u0002f�Q���V7:\u0000b�L3\u0016�>?}���P`D��,��\u0000��.6A\u0010\u0015\u0005��wc\u0010ix���(\u001f���E�,�>\u0005YZFiy���/W\u0002��'\ns�5\u001av\u0003�`6�������#7e�(\b�,y\b�fh��\t@k\u0018N=�a�Z��D�nܭ�z�ǋ8E#����_ɧ�\u001b\u0003���4�\u0018�<�AX�e�`H\u0006@>o�$\f���\u000f�e��Q��c�)��/\"=No�[�8��c\u000e\u0017\u0006\u0016,�\u0012,�Q@7�z�\u0015Y\u0012�ڲH��So�8�F���hl^\u000b\u0004w���\"~���\r\u0011q}��\u0005���\u0003�|�ˣ\u001e�a��1��.�0҃,O��h�ϩ!�x��[r����+!��\b!\u001eE\u00078^\u0006�#@�;e����*�3��{A{\u0014=��Vu\u0019�\t�L��uPM��v\t}�I/=��\u0014�\u001c��\u001e�>�p\r��O�Z\\�f���j�,�,�VF�\u000f\u0019��C�[�6����2����9�30;{\u001b�������Jwz���\u0016�-ңT�F {�\n0����z��cw};��:F�]׫\u0007\u001eǽ�?�7t��a{�N�+\u0010g�\u0017\u001db^\u0014�}s\u0000\u00179=\f����P\u001c{���u��o\bu�Z�a#�rh2%Z���σ<Z��霷��i�G�ժ27[[�9mN\r@��>\u001c!�m���ɘ�NI��`��3�E�}\u0003��P�ɔ4\u001f W�\r��D\u0007\fb\u0013\u0019�m\u001f�Ć�D� �\u0019�m)�n�q^�z����\u0013u4���\b6E���P��\f\u0005����d\u001c�@�$2A�,��\u0011\u0018\u0014P-^->q=��)�0^��e\\&p��務�\u001a_\u0010�]��v�����]\\ø��fJ�#\u001a�����i��\u0005\\S\bj\u0011?F7&RIЌ!t�Y��\u0013��O�Ez\u0013Di\u0019�,\u0010y7h�el�N\u0019�]�����ן*\u0017�\u0010,j��Mk�\u00068��}�/?5�B�l�e�d~�y&\u0018�6��8�\u00132�2[�\\�k��k�n�t�^\"F#�\u001ar��Sg\u001bƭ`��\u000f����O\u0002�\u000f}��\u001a\u0014����>B����f�G�����^\tD\u0000g\u0019…"
+  },
+  {
+    "t": 1798553891485,
+    "method": "POST",
+    "host": "r.clarity.ms",
+    "path": "/collect",
+    "type": "xhr",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�Y]o�F\u0010�+��\\i�ݝ�/\u001cݷ��\u000fT�,\u001e�M\u0012ZbS �Ӫ���e�\u000b��q�\u0015Y��>gfv��,�\u001bf�l\u001e�[s�M\b\b�I@I\u0006B���W��o�\u0010��O���\u000b��\"\u0004\u000e�}§�)��ׯ�SZeM������\u001a&\u0010��l>�L�\u0000\u000e\\\b\u0006\u001a\u0019�W1c���^���\u0004�\u0004\u0001\u0003\u0004#����\u0013\b0 �ǀ\u0012��\u0018R�`Ε``\u00009!�\n\u0010\u0015\u0007C��\rp\u0003(5\u0007\u0019'I\u0002a颱�\u0015���\u0004P� ����B\b\u0017EZ��근̪�.�e\u0016B�L�4�ڢ|��6�L\baݼ\u0017ٷ�JWu���U�|�R{1\u000b8c칾\u000b�͇u�<k/���hy�X���}Eܰr�%��M�d�߰e�����M\u0014���EZd7��]�O��,��.\u0004��B��a.�� ��)]�ߢ\"{h��\u001b��kV=\u0014�]H�2]���,`>���,?y~���ǧ\u000f;@S\u000e���<�%�d|��I�\u0015q֙0b{&���\t\u0013�ߘ����S>��|6\u001d�Q�s\u0019�]&�2��¦\\��\\>�,&��b�\u001e�VE!��u~_�w:-2э\f�D��#�.2���`d}��KQ�\u000f�*��uO\u001a�ii�N\u001aԞ,�h\u0016�K��I��$!]4��� OJ��$�I�h\u0006�e }\u0006�e2��6͞��I�\u001f�\n��e�|\u0012��%�{�I�����\u001bM��u�k30goUZ�Y�ss�R��j\u0016<V���=p��b�_h.e\u001aP�\u0001�2}�W\u000e8�)��\t\u0016/u�~���c���\u0005��r�\u0000�\u0003��s\t���\tP\u001c{��X\u0005c�\u001a\u001f�@06�W�S./_�;:K{!�\u001d\u0013z����T�IO��|��'C���1�����g\u001a��0�餧\u0013�\u0015�Q�FJ��rJ~j �t\u0007�<�S\u0011\u001e\u0003\u0017\u0016ٸ~G�\u001eC\u0016�ȱ�0]d�/��Zd@f�譼7���5ј\u00178�\u0005I�!z��m���\u00182�F6\u001eCw�\u0005sے����Zyk\u0015�7��zk����[i;V�5+'�Z��`��j;X�$q�B\rv���\r\u001b<�]@s�Џ�+��\u0014\u0003sq!\r�\t3\n�˂KGj��O|�$q[�\\yO�%R�5�eҞI]��Og<�>�n\u0007\u0012{\u0010�@�\u00048+s\u000f.\u0006`\u0007Z�������-_6O�\u0000\u0015����9�\u001e�U{*�\u0005���ˆŎ�:p\u0010�d��C�\u000bi\u0003e\u001e9>\fy�\u0003�\u0016�>\u000b�O~\u0014 1�Z|b����V��Y�$�#��[�$���b�c2����p���=�1\"�\u0005Q̃ĝB'�[�b=+z+�Y�[�k\u0015�ҿ�T�Ў�:p>��چd<�\nx�TH�J��V*\u0014\u0003n�3{\u0002���R!\b\u001d���F}�' ��{\u0002\u0012����\u0013��tǴ];\u0010�Ad�' ���g5ު{��[{]\u0005�[���*�\u001c�u�R!Px��=I*\u0014J+\u0015��U|�T\u001c�f�\u0013��H\u0010\u0003\u001c��\u0012����\u001c+I�m��fr�F����\"\u0002��٭\u000e9���P�Ξ\u0018�k�#�FR�\u0012�ٝ��¾\u001b��\n���iN2\u0001B��s`�>�\u0011���-.\u001e�=��O;d��C+���/Zܶ�cW�\u001a�>�S8�����C�\u000b\u001bյ\u001e\u0018D��\u0017�X-�g�������UJ����TQ;ʹ\u0000�\u0013e�d�3�?�9��\u000e7���:{�\u0016Y0�|���hq���\u0001�EKf}\"\u0000\u0000"
+  },
+  {
+    "t": 1798553891616,
+    "method": "GET",
+    "host": "cdn-tbbd-flight.sharetrip.net",
+    "path": "/promotion/Student-fare-home-page-thumbnail.png",
+    "type": "image"
+  },
+  {
+    "t": 1798553893499,
+    "method": "POST",
+    "host": "r.clarity.ms",
+    "path": "/collect",
+    "type": "xhr",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�Y�n�6\u0010�\u0015AOY`��ë\u001c�/�����\u0007�V\u0012m\u0015[+)�\u0016���\u0014�P�%��X�0$��9sx�3�7.��<&��R�\u0018\u0018��\f�P\u000e�~-nW?귗�c�i�]���Bw�GS�@��O��uu;��j\u001f�蚲�\\\u0015�U�A�ǳ��Z�@�rN@!��*%\u0004�?(1\u0005\u0002���:�'�9�B\u0019�@9�� \u0005\u000e\u0002\u0004��R�ޅI�0G)8P\t�2\u0005�\u0001��\u0001\u0005�J\u0003�S��/Y\u0006q��#8H@�'�!���?b�\u0017U޶7�KY\u0017M���u]41�m�V\u00157���]7���o����Wmٕ�U�|jrs1��c�ܭ��YY�]��\u0017I�I�\n��Ϸ�����z\u000310�Zds�}��V岈!^�]��mI�Z\u0016�7d�v|�|�K���\u00165�.�?/Ȳ���낊��]�UqA�]G���gQ¯cP(l\f\nGcHڇ|�~I�⮋�=X����Z�l\"Z�����f��`�8�ι\b9o������I�,%v�\f�9\u0007J����G\f���\n��X��X1K���\u0015*\u000bXe_\"�\u0001�Sg@\u001b\u0003�\u0000y\u0006,�=\u000f)\t�G� =\u001e���!\u001d�\u0001M\u0014�Z̊�1\u001a�4\r\f�\u0001:�\u0001\u001d\rtl2\u000e��sٖ���\u0012gG��}�p�-9�\u0016��r\u001b�bl�-\f�%�\u0001>`�9�p/���wOU���Q�\u0014�\u0013��#�E�Z9�,\u001be�X^�eA19F,\r\u0010��\u00015 �;b�y��\u0017]�<5k���\u000eO�\u0011ZGY�ӕ\u0013K�b���,)�Ӿ��\u0001U�Q5zv\u001dGժx�&���\u0013��\u0014L\u0002s�3˂�8`��V���hؒ�-s؂H'�yuxd;�[Ih���bV\\\fbS�U�ؤ̀i�b��#L\u001f\u001e��'X\u0012:�\u0010-f�ԏ\r�kE\u0017� Yf�eEl\u0002��j�S\u0012`�l�\u00048��M�% #@\u0015�\u0005���I\u0002T�\u0007ψ\u001f\t�\bT�;�;@/P�� �z\u000b\u0015P�\u001ba� B�3\"+\t�Fk�5�\rՑ��\u0012�\u0016�'���%ט�q�}R]��\u000fR]c��\u0006��������\u0018\u0018��R�\b?\u0005(�\u0005_����\u001aNn�����Sۭ\u001f�]�\u0001f\u0006f\u0016%��_�Am\r\u001a�s\u0001Fe\u0011sমU{��\u0010ך\u000eZ�m5O��\u0015��sɞM�]F=�ݡsG��n�9Ox\u0006OA$�y�� �\u000e\t;G�}��<\t�i�\u0002?�'��@�\n�\u0013�O@���ҩ\u0014�@<n߁���\u0001=\u0018��Tj{�d�\u0011٩$I q\u000f�p\"U2��\u0005hvx6\u001e\u0000|:���\u0004P�Ȕ�2�sի�\t�)P���ժ�Ǌv\u001f����g٫�\u0018ˀ$\u001b�k��^�b;��*��«W|X�\u0005�v�ce�\u000f˾��,{���G?�[��'\u0016���X��2�\r��Gg_}��1�T�9Ǌ\u000e\u0014�\u0002՘��v�Zנ�r\u000e\u0012�E�@�%@��u)+B\u0014�^���OH�9}���H���u�<q��\u0012��r*�c\u0003�L�c�����J�iۋ���5�H�C\"�\u0011�K�zO�yR��4t�:w�̤w#D�\u0005q��ϗr�=�\"��~��\u001e��\\��s\u0016��x$�n���\n��=��0��p@��t7��m\n7�io���,\u0007�:��Ͳ��\u0007�\u001e\u000f�A \u0000\u0000"
+  },
+  {
+    "t": 1798553896984,
+    "method": "POST",
+    "host": "r.clarity.ms",
+    "path": "/collect",
+    "type": "xhr",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�Z�n�8\u0010~\u0015��\u001ei�c{�vBu��f_`�+�EZҖ�\u0014ؐ��j�}e�@\u0002\t\u000e�УJ\u0015\f��M�����o�\u0006�I�n�[\u001d\u0005@@Jj@�\b��#�_���|�+��'���|�\n�w�\u0005��ٿ�(V������$O�|��]���`\nA\u0012�'\u0013�H��\u00131Ђ��S�\u0018l��k\u0001\f\u0016�Yv�)L\"NF;\u0001\u001c�\u0004\u0004�F\u0001\r\u00128G\u0010\u0012�܌B\u0005\n&�\u0013\u0003���f�\bJ�1Ġ��@�ւ�P�#-�M�S\bV��ʧ@ \u0003�\t�_~�-��!K��\u001f���*���<Y��<�`]|f鏇�|��ǣ�<��\u001b\u0015y�Xϋ�r\u0011�^��|\u0018�8c�e�~|\\�/��c�\u0014)�nB���\u0003F���v\u0017\u0000J\t\u00029Lh�ǿJ��\u000b\u000b\u001c޿fYZ�\u001e^����}[��ƅ�C1K�U����W���bl�-���F���\u0003�p>\u0005��1�\u0001����$��V��i��x�E�Ql�b�\u0014\r�T�S���g�mAx\t�\u0018L\b�A)\u0015N�kRtRQ�R��\u000eUXg�Y\u001a@0K�$����b�~�`�5�>�\u0015��P���\u001b�$��|\u0011���b<\u0012n钶4���jT�p����\u00070��Q?r�Mˣ\u0001���#�b�\u001c;��Ѐ\\�m+.��S���q�B1���BGF�A�/pd��\u0012�p^�m\u0010BtL�\u001d\u0019!9Mp`GF(\u001d\u0013]Ñ\u0011*GwNTڂh\u0007�*Ή0rR]��N\u001aU�B�-5�##�������H��mZ\u001e�82\u0012�!7-��\u001cY��#�&݋�rdG�XL���j\u0018i�|�\u0000\u0001h\u0011\u0001�&\u0005n�\f��9�-�C�FM?<,���1[�o�_���y�9\u001e�#�\u001b�ؑ�\u0006�\r�]^�����&��\u001c���vw�\u0003�\u0007@8\u0000�@p\r<��F\u0002�\u0005h��\u001aa�\u0003+\u001d\u0000U`1F���/����|=�ώ-}�Z��\u0015VY`!7���(_\u0016I��~�f����\u001f7���~H���\u001b�S��G!�/����ң5YKx�\u00159\u0000]�\u00169ku�\u0013�Zu��k�}6���W�\u0002ӊ�i�\u0011�b�e��\u000b1k\u0005�q�a�qÚB�\u0000\u0010�\u0019V:�vt��\u001a������;�\u0016��Z�.WBk\u0002M��j�剜\u0014k�R�TM\u0011�\u0007Sy\"�>�P]�`�[��ZA��YK;�r�R4\u0005-\u0004`\u0014�\u0016�:V��\n7��T\u0002F1hA���I�\u001b���_���_3-�*����h��S����\u000fl�S�Y��2�?�̡��Y��kQܨ�/������jT�`\u0018\u001d�/q{4\u0014�٘�=\u001bkˇ���%d���J��\u0012��\u0002�,G������\n��s晲Z��l�S�2O��{��R�Z�?���ʡ<��g�~ҨZ\u0010\u001f�\b�|�\u0013�=f�<��ԭ�o?���A�\u001a��_΀\u001af\u0006<iTt��{ʤL\\+㛙\b@~�1��\u0014��=BoeW)�%p<,@�N\u0007v�ZaK�1pګ����\n�\nr�Ȯ W�Q�\f�M�%�nl��j֢�r�iQ��*ȕ\"�\u0019��t� WJ�\nr%!��WJ+\t�nl5!ߍ�&��X&�2���JFn\u0007���E\u001a�lr��S��)y�>���,�A��\u001a8�\n,v�&'Ɯ<ޓs+7������\u0019Z�r\u000b0q|���P|;*rTM���N�KU�S�)����\u001f#S\u0014*�̡,��\u0016����C�M\u0005z�H�t���\\7E�S7���K\u000bh���\u0017f�p���q\u001e���eҎ�)�ڮ��DN�����Ma�b�t�\n9�>����n\bO�g.~�r�ܧ,�\u0004zj\u000b���n�7��s��p\u0003,\u001cpS�8�6�,�\u0014&��G�\u0010\u0002�j>��w&�UOB�A&�\fD���`\u0017�!\u0017e�7w�&�h��赧�\\�[�!.�O��1��V�!.�kM6��̤{����\u0017\u0003�~\fD�o\u0011�t�\b^�\t{��td����&i4���\u0019�}��Ϡ{��Kh��%���%��\"K���%�.q��Pܜ��.\u0004a�)y{�s��\u00079\u0010J�UJ�Ͽ�b0J`Ǌ��.F�i��������`\u0000Lߧ?G;˭r.\u000e�*��=D���mj\u001ew�p\t�RH�� ���0�\u0016[�O�-�}�\u0015��Y�����\u0011�\u0016}�(��\u000f��������\u001d���kwv�Z#����m��uv�ق1P�E_�\u0015\u001d�-|�)M�\u0016\u001dz\r<M\u001c_�kp�\u0005�U�8��\rNo�h�L�z/o'�z��\u0005]\f���kt1t�L(�\u0018�u&�]\f�ֻ��jO��b��XC��b���?�Kʴ3\u0000\u0000"
+  },
+  {
+    "t": 1798553901018,
+    "method": "POST",
+    "host": "r.clarity.ms",
+    "path": "/collect",
+    "type": "xhr",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�\\[o�\u0011�+���\u0000�,�C�`���?P�0��M��O\u001d��V6I����\u0014m�\u000eu��\u0007-\u0002\u0018���fx\u001b�\f?��I��.\u0012v�o�N \u0005�\u0002A0BH�{�}�����\t$���~d��.���:\u0001\u0004�������o�~�?e��ح�7����,!ɒ�ŢD\u0004\u0004\u0014��⌗�\fcp�SJH`�y]�G�,a�\u001c\u0015\u0007\u0006\u001cР\u0006�T�\u0000��\u0002�\u0006�\u0002�c3� a�Q!�\u0002�\u0019�����\u0004(\u0001�3\u0001h\u0000Qj\r�,�KH�e�\u0014�\u0004N\fP\tH��׿%�ܯ�����m��w�]���\u0004�}�οݿ��/����.�~7+v�f�*V/����.�ong�\u0018{��/��o˷�����\\\u000b�}�\u0019�/��%@i\n�\u0010\u0016by��=�6\u000ex��u�΋���xy���G�����v6�b��\u0000�\u0003���Agu���}���Ϸ���{I`��\u0004J�W'�RwԤ�&5��VK����h���)���ߋ�&ɼ&3��P\u001d��$��\u0000dPJ��b %/�U�PnS��-��z��'�<dE6����C��\r�k�m�P<�θ�����9�=�6���񩸝qV.t����zp��@G��j��\u0004\u0016��.\u0018�\u001b��\bn9�\r�t@N�G��f\u0004���Z\\Q�.�\u000b�ʺ3�\u0001���΢\u000e��{q.E�\u0002/����\u0012!)-��\"\u0005�SOc\u0011\"�a�=\f$p�\u0000u7��q��\u0010����\u0017�\u001d�\u0018t��v��ȫ�\u0013�|A�k�_��\u0005��\u00121��\u0017$��I��s�/Hyu��ƅ\r��T\u0005R㥺*��6���pQ�/��b�a��\u0017<����\u001d��\u0005�\u001e96�c\\��v/\u001e���e\r��p4���\u00174�� �\f\u0002O\u0005�aQ\u0013�V/o>�Z\u000e\u0007Ɏ��Q[�g��\"+�a\u000f����?��M�y���/����_�\u0001�\f�K@�8� (b�H��l��\u001e^����ž����~�_ގ]z�f���\u000eZ��g�s�\u001f���\r��\u0000j3�\f�y�HA.\u001bwЈ)��ʜq�0g��猜ɩ7YԍY8L?W���u�j��&�ˑ7tM��\fmϴ�=��z\u0016\n���\u001f�Z��\u001e5\u0010,�\"5cP;\u0004v\u0004l�Q�H�'�0�`��\nF�\u0019��퐎[3�]X�\u0007#mJ�ul�.�fZ�U6j\u0018xe\u0014d�\u001f��Q`nژ\u001f\u0004c���a�p������e�+*��\"�Ґ���w�~z�\u001eC8\f\u0003(��H���l`\u001aG\u0016���c�*�`n�(2%2pf�XJ\u0005\u000bڒ��J�:+x�\u0015Bx\f\n���J�u�؎�<��\"s������WJ�Ky�6u�Mq\u0011��^�\u001e�2'�n�*����K�ol�%�Q�m\t��f����M�\u001d�Ev�% )��x�\u000e�1/7grtr�}(�^�gr�r>�7���R���h*}'U�W\u0015�A��_��(��\u0015[3\u00178\u0000ZRA5�\u001c�z\u00024\u001e\u0000./\u0011�l&�]�\n\u0004Ӄ�^Y�U�:�9L\u0010��R~���]�s���\u0010�,\u0013`�\u0000-��ɶ{K\u0010(�t�W귏�:��Ţ��mc�I{M�W�bg��\f���U2���u�\u0012��\u0002�k��v�������\u0003,���io��E\u001c��\u0003ǎ��U����kSw5*�\t�5�2�򓺲L\u0018LƋec�\u0018u�h$\nmV>��QWD�\u00140z\u0017Q[j\u001a�)h\u0004\u0001�p��\u0001{$Z\u0017\u0007�\u001dD�qغ��!H�\u0004�Gؠ�ҥ0;��r��K���G�._�$+�ѪDg=F�J����Y���\u0007�.]��j��]��,��Vr��$Tk$SL¸\u001a�\u0015\n$A�Z\u0019�J��FK�Y�Zi[IV]�4]���S�jU۵%�\u000fQ��6|�|�C�S��p�QҞ�NnB$>\u001d�ɇ�!���:���t=&R�iJ�Q/���L�(\t�\n��>�V�Q���N즞,�\u000e)� \u000eR���D�\u00129��۰����F�Ħ�Swb\u000e�rܝC�\"�\u0016�Sl�ǳ\t5Mɣ��虜g\u0013��\\��Ӈ��J���C�ͱ���z3l:;4��G��\u000evhҳ#G�5�\\\u0018��Tn%b����ׅ�,�*�\u0013m�B�\u001c؟�/�1���؎GM�5M�{E_�cgS�A\u001c��|�R�n�\u001a�\u000f�\u0016�:W\u0004 �Pb�\t,HZ\u0013S��h}F\u001d�����{��'�#��\u001dwn�O0Gd�;��[|\u0002�\u0012�t\n�YN���\\\u0001Q��O:��\n\u00107R���y#�E*о�M\u0002KXQ[�o-c\u001f9���U\u0003þsR�\u001d\u000e�s&���K:���~\u0012�i%1��sW�C�zʿH\u001dW��D��F<n���G������.��Q{�+\u000fT�\u001cՓ�\u0012&\u000e�R�Q��T�*��WP=�d�_H���扬2aĚ�E��\t\u0013�x��6��o^��7��1\u001d��r�ԉY��\u0007�8���\u00023�Jq��\u001d�8���x��_\u001dX�g\u000b�����lecv�yvbc\u000e�yv�nz��@6f\u0007�g'6�\u0010��8�f\u000f�&2:�…"
+  },
+  {
+    "t": 1798553903988,
+    "method": "GET",
+    "host": "c.clarity.ms",
+    "path": "/c.gif",
+    "type": "image"
+  },
+  {
+    "t": 1798553903991,
+    "method": "GET",
+    "host": "assets.sharetrip.net",
+    "path": "/b2c-web-public/public/images/favicon.svg",
+    "type": "other"
+  },
+  {
+    "t": 1798553904324,
+    "method": "GET",
+    "host": "c.bing.com",
+    "path": "/c.gif?ctsa=mr&CtsSyncId=200E13C9C3404585949EFB3ECBD62EED&RedC=c.clarity.ms&MXFR=2AA1DEC0BA8D6B462B13C6FEBE8D653A",
+    "type": "image"
+  },
+  {
+    "t": 1798553904625,
+    "method": "GET",
+    "host": "c.clarity.ms",
+    "path": "/c.gif?ctsa=mr&CtsSyncId=200E13C9C3404585949EFB3ECBD62EED&MUID=032052655E4D6D7204004A5B5F2F6C37",
+    "type": "image"
+  },
+  {
+    "t": 1798553906083,
+    "method": "POST",
+    "host": "r.clarity.ms",
+    "path": "/collect",
+    "type": "xhr",
+    "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�\\[��J\u000e�+(Os$�T��\u0016F�v��y��ծ\u0010\u000fiH�9�\u0006N��>��﫺�$�\u001b�0�� 0\u0015�U�r��<�7���\" 3=S:\u0000\t�Q�@\u0010�!�?��_���\u001f\u0001\u00044�S�G�.�_Y\u001a\u0000\u0005b�������_�(��,�϶q�5XB\u0010\u0005�ł\n*\b�\u0010(0`\u0004�?T\u00028�\u0010\u001az(��W�_\t�f�A��^�MT�\u0001\u0004O,\u0000T�b�\u0018\u0015�^��)ˁ\u0002圀b��w!!p��T)\t\u0004�/iz��\u0011�\u0018'@��\"X���ʬ\u0003\b�<������N��(-�f�ݳ\u0019�Z�^�E>��v�4�Է�7O(��s��6qvx`��1}L�����X�����a=}L��Sq6��\u001d΢�4߽\u0014Oq�\u0017S:����w��-/��J�,)�gϹa��n�U1{�V��n��s��\u0005�\u0019D�|���w/\u000fi�J����\u001c\u000f3[׌2��3_�i�\u001d$��d_�U���f\u000fk�RT�ˎ�Q�^$��e�NfZ����91��i\u0002\bJ\u0002\u0007�A\u0000�\u001a\u0014 h@E\u0019�\u0010r\nL\u0000��{*��x\u001e%H�i\u0019*��)�@\t\u0001�\u0019jP\u001c��\\�=+�@�\bT2��\u0014J\u0000\u0005P�P\u0002].�\u0010����$0$@\u0015���?�e��Fy�=K�q6}ˢ�>��ʼ����K���d�E\u000f�&E\u0016m�Hv���%�̛��<����]�<woӨ�q�eJ)��O�\u0010��[�I�F�C`\u000f���\u0004&\tP�>���\u000e\u0012\u0018c@e�K��UB\f�E*q��2\u0016\u001fI%J\u0019�D%m�/\u0013\u001c��w1c�I?�@�\u0002\f\u0011\u0014JX��^y���i�\u0014�wo�4~,&u_�v�q����>����UR��'�E{#\\{�Kxf���I�t�YB\u000e\nCXp�tyƀw0��\u0001'��\u0002������6�4L*�`\u001d\u0015Ѵ2�d��~�WlKy4��jc�I�+�\"��\u0017��7�O��\u0012���*J�/��o�����d����Bqִ0ر0�3���(.\u0001C\t��&�����\fdy����ݸ����5ɓ��������_�����b�\n����d����`Ĭ\u000bcv\u0015\u0014�M\u000bK�\u0017��g���b\u0002P��\u0018wl=Uz��lz⌠�q���\u0016-F�Í��\u0006�.#h�\n���j����jI�\u0004��qPPH�c�y*�c�����@!V�\nO�~,�6�b�]��؅��\u0011���\u0006l7\u000f�(!�\u00176���c\u0000(\u00040�ԧ�u\u001fm���<}xIӸ��^�b��?�\u001f��\u001bq>�*��i\u0019J��066!�$�P�*+T��u7_�\u0002��q�hU$��ey��p�B/N�%� I\u0012/��\u0011\\+�S��(�~hB�&��1g琼$�%\r�M�$Uš\u0017��;���T!�3qW؁\u001f{�-Y\u0017O�\t����m�\u001ce�d뢯�ĸJ�щ\u0017���wܠ<��$f�R�W�Y���[�\u0016��3��,Tù㺑��shB�>I\u001b��8R`��`�C��,C�/$��8���\n�{*�áq\u0014^\\]�}K��QzI�\u0017;4��kR\u0017��ҡq�^�(�өC�\u0018zq���l-�\u0000gC�\u001c\u001agҋ���p�ƙ�|{�&�\u001d\u001ag�sn̜\u0007;4$\u0004���]ZU�Ժ\f��#�\u000e\u0007�;��v�����y}����wR�h�?��є�(P)G\b������;I�l�x��(k�\u0019\u001a��\u0019}���&�Ó�����vd-S��3��\u0018�4����N�;\u001dHG�ܱ\u0010ժb�\u001a4.�[\u0001�m+�����f������iLƱY�kfW-Í�\u001b�\u0016p�@�ِ��\r�R��Q�v��JyW\u0000��XSu���\u0015^\u00014\u0004j�7��h=��q�s�DZ�\\*�\u001a��ȲZ�<�-W��h*�\u001e�(\u0017�J�K��z�M��\u0012�R��ĹT$��s�R��8�\\$;�-\u0017���0<)�9���B\u0005&;;?�7J\u0010*Y����I�V�\u0011~{���\u0005f���WE��\u0006�\bވ�xQu\u0017�m3\u0006'�ZyF���\\���6��������=\u001dO���y�n\u000e����\f0>4A��Ao�N������Sj\u000bӜ�\u0017�o��Qc�16~�3Xq\u000e\\{��U�(7��%p*��Q�_�@Zqʋ�\u000b���G�D{&�v0\u0010�����+Tf�RG\fi2qs@�Mjw\u001e�w\u0010;\u000e��l��l�\u001f���\u001c\u0018��1��8�᱅�ٽ�1�\u0011\u001c�?��\u000f{<��3�g#�Y��\r4\u0012�uPܳ\u0011�2\u0005Ѣn吳����NQ�V��NQ-4ܳ��f����^^�\u0010R\r�uU'A}\r׮n�j��V��\u001a�\u001d�\u0014'�����#��4ST���u�ꥨ&>\u0007kU\u0012\u001f�ռǛ�s�\u001b��JQ���b�$~\f�M���ݏ�嚫\u0019��^~�'T\u0002�8�\u001c\u001f��/����)\n5Cl\u0001QMXc�����?z1�Y�j{�J\tΛ1\u0003@$�X]\u0004�+\"m�ny\r\u0018j\\\u001c\u000eI\u0010�F�L,\u0001\rJj%ѱ#m'\u000e���P�G�m�0�O@]v�uWk��Р[…"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "booking": {
+    "status": 200,
+    "url": "https://takeoffbd.com/alert?details=H4sIAAAAAAAAAw2Rxw0AQQgDWyIdoRxi%2FyXc%2FpBItme3jwyFPiW4I5dKJ2ZPI2u2T8wxTnUTry%2BcTYGbCtI%2BchpCGeE1kht0oV7B6VrR4VogRPdUSvh22zSHl8xBvl79fCdzN942HC%2FmJ6eZ8cXnOWi04mZbxersd9rgCwCRxCmjgFNyXRVElbfuiyR6l09IV4M6jmbtmhjzGAIsNJJXnc90bEEMxSeoaN70Ln9EEIFOut%2FnYBkWnwLo%2BZlg9OWZzs6b8RhoLWUrZMtS%2BC5eiAP8hPJ7A6hkueP2okA7OoYm8v04lKrpGbV8nshgcZAnb3RKy5zlYQjhYVdIV5R2%2Fm7G37lvMzHcgt%2FTB6Rw2R8A%2FB42kh5t7Mj8aOCJhRMtng3Xr9g61N%2BA5wvHQ5lOXvWIIr6E9F5H5MP9AbVlg0cgAgAA",
+    "title": "Takeoff | Flights",
+    "text": "Flight\nPromotions\nBusiness Class\n\nSign In\n\nSign Up\n\nSomething went wrong!\n\nRedis server down. Brace yourself till we get the error fixed. You may also refresh the page or try again later\n\nTry Again!"
+  },
+  "forget": {
+    "url": "https://takeoffbd.com/forget-password",
+    "text": "Sign In\n\nSign Up\n\nInvalid Url\n\n",
+    "inputs": [],
+    "net": [
+      "GET https://takeoffbd.com/forget-password",
+      "GET https://takeoffbd.com/api/auth/session",
+      "GET https://b2c-api.takeoffbd.com/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+      "GET https://takeoffbd.com/api/auth/csrf",
+      "GET https://takeoffbd.com/",
+      "GET https://takeoffbd.com/flight",
+      "GET https://takeoffbd.com/about-us",
+      "GET https://takeoffbd.com/faq",
+      "GET https://takeoffbd.com/privacy-policy",
+      "POST https://takeoffbd.com/api/auth/signout"
+    ]
+  }
+}

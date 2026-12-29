@@ -1,0 +1,812 @@
+{
+ "source": "GET https://production.gozayaan.com/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+ "captured": "2026-12-29",
+ "section_title": "Special Offers",
+ "count": 35,
+ "tabs": [
+  {
+   "label": "All",
+   "ui_count": 35
+  },
+  {
+   "label": "flight",
+   "ui_count": 19
+  },
+  {
+   "label": "hotel",
+   "ui_count": 13
+  },
+  {
+   "label": "other",
+   "ui_count": 3
+  }
+ ],
+ "ui_tab_order": [
+  "All",
+  "Flight",
+  "Hotel",
+  "Other"
+ ],
+ "ui_order_titles": {
+  "All": [
+   "Get Up to 22% Discount on Selected European Routes",
+   "Hotel Tropical Daisy, Dhaka – Enjoy Deal of the Day Offer: BDT 3,873 Per Night without VAT & Service Charges",
+   "Get BDT 6,000 Off Your International Flight",
+   "GoZayaan x IDP Flight Voucher",
+   "Get 20% Discount on the Entire Head Gear Collection",
+   "Extra 23 KG baggage allowance for students",
+   "Hotel Sea Uttara – Extended Stay Offer, Cox's Bazar",
+   "Marco Polo Dhaka – Deluxe Queen Deal from BDT 4,110/night",
+   "BDT 2,372 Per Night on Extended Stays at Grand Khalifa Hotel Hamama, Sylhet",
+   "Up to 52% Off on Extended Stay at Hotel Istanbul, Sylhet",
+   "BDT 3,004 Per Night on Extended Stays at Hotel Noorjahan Grand, Sylhet",
+   "Up to 10% Fare Charge Benefit on China Southern Airlines",
+   "BDT 1,976 Per Night on Extended Stays at Hotel Grand Akther, Sylhet",
+   "Exclusive Student Fares, Flexibility, & Extra Baggage on Cathay Pacific",
+   "Up to 23 kg Extra Baggage on Qatar Airways",
+   "Up to 30% Discount + 10 kg Extra Baggage on Malaysian Airlines",
+   "Up to 10 kg Extra Baggage on SriLankan Airlines",
+   "One-Piece Extra Baggage on Dhaka–China–Dhaka",
+   "Saudia Airlines Promotional Fare Offer",
+   "Air China Special Fare to Europe",
+   "10 KG Extra Baggage on Singapore Airlines for Standard Chartered Bank Cardholders",
+   "Jatra Flagship Chattogram City Centre, Chattogram – Enjoy Complimentary Breakfast: BDT 3,003 Per Night without VAT & Service Charges",
+   "Air India – Exclusive Fares to India",
+   "Cloudy Inn Resort, Bandarban – Enjoy Complimentary Breakfast with Lunch Offer: BDT 3,720 Per Night without VAT & Service Charges",
+   "Singapore Airlines – Group Fare to Western Sydney",
+   "Air China Special Promotional Fares to China & Beyond",
+   "10 kg Extra Baggage on Singapore Airlines for Students",
+   "Malaysia Airlines Up to 50% – Time for Merry Moments",
+   "Jatra Flagship Rajshahi City Centre, Rajshahi – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "Jatra Flagship Sylhet City Centre, Sylhet – Enjoy Complimentary Breakfast: BDT 2,134 Per Night without VAT & Service Charges",
+   "Jatra Flagship Khulna City Centre, Khulna – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "Jatra Flagship Dhaka Lake View, Dhaka – Enjoy Complimentary Breakfast: BDT 4,584 Per Night without VAT & Service Charges",
+   "Up to 21% Off on China Southern Airlines Round-Way Flights",
+   "Fly with Thai Airways from BDT 26,414",
+   "Get 10% Off on Clothing at LUBNAN, Richman & iNFINITY"
+  ],
+  "Flight": [
+   "Get Up to 22% Discount on Selected European Routes",
+   "GoZayaan x IDP Flight Voucher",
+   "Extra 23 KG baggage allowance for students",
+   "Up to 10% Fare Charge Benefit on China Southern Airlines",
+   "Exclusive Student Fares, Flexibility, & Extra Baggage on Cathay Pacific",
+   "Up to 23 kg Extra Baggage on Qatar Airways",
+   "Up to 30% Discount + 10 kg Extra Baggage on Malaysian Airlines",
+   "Up to 10 kg Extra Baggage on SriLankan Airlines",
+   "One-Piece Extra Baggage on Dhaka–China–Dhaka",
+   "Saudia Airlines Promotional Fare Offer",
+   "Air China Special Fare to Europe",
+   "10 KG Extra Baggage on Singapore Airlines for Standard Chartered Bank Cardholders",
+   "Air India – Exclusive Fares to India",
+   "Singapore Airlines – Group Fare to Western Sydney",
+   "Air China Special Promotional Fares to China & Beyond",
+   "10 kg Extra Baggage on Singapore Airlines for Students",
+   "Malaysia Airlines Up to 50% – Time for Merry Moments",
+   "Up to 21% Off on China Southern Airlines Round-Way Flights",
+   "Fly with Thai Airways from BDT 26,414"
+  ],
+  "Hotel": [
+   "Hotel Tropical Daisy, Dhaka – Enjoy Deal of the Day Offer: BDT 3,873 Per Night without VAT & Service Charges",
+   "Hotel Sea Uttara – Extended Stay Offer, Cox's Bazar",
+   "Marco Polo Dhaka – Deluxe Queen Deal from BDT 4,110/night",
+   "BDT 2,372 Per Night on Extended Stays at Grand Khalifa Hotel Hamama, Sylhet",
+   "Up to 52% Off on Extended Stay at Hotel Istanbul, Sylhet",
+   "BDT 3,004 Per Night on Extended Stays at Hotel Noorjahan Grand, Sylhet",
+   "BDT 1,976 Per Night on Extended Stays at Hotel Grand Akther, Sylhet",
+   "Jatra Flagship Chattogram City Centre, Chattogram – Enjoy Complimentary Breakfast: BDT 3,003 Per Night without VAT & Service Charges",
+   "Cloudy Inn Resort, Bandarban – Enjoy Complimentary Breakfast with Lunch Offer: BDT 3,720 Per Night without VAT & Service Charges",
+   "Jatra Flagship Rajshahi City Centre, Rajshahi – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "Jatra Flagship Sylhet City Centre, Sylhet – Enjoy Complimentary Breakfast: BDT 2,134 Per Night without VAT & Service Charges",
+   "Jatra Flagship Khulna City Centre, Khulna – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "Jatra Flagship Dhaka Lake View, Dhaka – Enjoy Complimentary Breakfast: BDT 4,584 Per Night without VAT & Service Charges"
+  ],
+  "Other": [
+   "Get BDT 6,000 Off Your International Flight",
+   "Get 20% Discount on the Entire Head Gear Collection",
+   "Get 10% Off on Clothing at LUBNAN, Richman & iNFINITY"
+  ]
+ },
+ "cards": [
+  {
+   "id": "208",
+   "title": "Get Up to 22% Discount on Selected European Routes",
+   "offer_title": "Enjoy up to 22% discount on selected European routes",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/208",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/idNXIKbD2S326-x-200 (45).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/4JCrUXJDd11600 (15).jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "343",
+   "title": "Hotel Tropical Daisy, Dhaka – Enjoy Deal of the Day Offer: BDT 3,873 Per Night without VAT & Service Charges",
+   "offer_title": "Hotel Tropical Daisy, Dhaka – Enjoy Deal of the Day Offer: BDT 3,873 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/343",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=377&searchId=114512999",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/FLIaC0jJzB326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/OKjYMCnQS5New.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "245",
+   "title": "Get BDT 6,000 Off Your International Flight",
+   "offer_title": "Fly to Your Dream Campus: BDT 6,000 Off for IDP Students",
+   "category": "OTHER",
+   "validity": "2027-03-31T23:59:00+06:00",
+   "link": "/offer/id/245",
+   "api_button_link": "https://gozayaan.com/campaign/gozayaan-experience-center",
+   "api_button_text": "Learn More",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/GLMsO5T9Nn326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/qNhLVHGEUbidp-special-offer.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "336",
+   "title": "GoZayaan x IDP Flight Voucher",
+   "offer_title": "BDT 6,000 Voucher for IDP Students",
+   "category": "FLIGHT",
+   "validity": "2026-12-30T23:59:00+06:00",
+   "link": "/offer/id/336",
+   "api_button_link": "https://gozayaan.com/experience-centers",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/hvCxfFyOXV326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/3iXTq7C9oR1600.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "195",
+   "title": "Get 20% Discount on the Entire Head Gear Collection",
+   "offer_title": "Enjoy 20% Discount on the Entire Head Gear Collection",
+   "category": "OTHER",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/195",
+   "api_button_link": "https://headgearbd.com/",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/XoJDwWfbBI326-x-200 (40).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/ifId7EP9dOHead-Gear.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "204",
+   "title": "Extra 23 KG baggage allowance for students",
+   "offer_title": "Enjoy extra 23 kg baggage allowance for students",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/204",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/B2kHAyCum9326-x-200 (41).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/wVNsNEdeFs1600 (14).jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "323",
+   "title": "Hotel Sea Uttara – Extended Stay Offer, Cox's Bazar",
+   "offer_title": "Extended Stay Offer – Complimentary Breakfast",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/323",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=338&searchId=113738515",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/9gcvXE2VxvWhatsApp Image 2026-09-08 at 4.52.35 PM (1).jpeg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/Y39ZU6GP4zWhatsApp Image 2026-09-08 at 4.52.36 PM.jpeg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "296",
+   "title": "Marco Polo Dhaka – Deluxe Queen Deal from BDT 4,110/night",
+   "offer_title": "Deal of the Day – Complimentary Breakfast at Marco Polo Dhaka",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/296",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=689347&searchId=112837166",
+   "api_button_text": "Search Hotel",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/tz1VuFXdbk326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/mfzBsG0JlhMarco-polo.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "213",
+   "title": "BDT  2,372 Per Night on Extended Stays at Grand Khalifa Hotel Hamama, Sylhet",
+   "offer_title": "Enjoy Extended Stay Offer: BDT 2,372 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/213",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=689350&searchId=113888645",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/6N1EZcUOYs326-x-200 (51).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/cZkYwAc5IJGrand-Khalifa-Hotel-Hamama.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "194",
+   "title": "Up to 52% Off on Extended Stay at Hotel Istanbul, Sylhet",
+   "offer_title": "Enjoy Extended Stay Offer: Up to 52% Off with Complimentary Breakfast",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/194",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=689276&searchId=113888645",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/s1Ss7WpjjL326-x-200 (39).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/nQLSEUveBVHotel-Istanbul.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "198",
+   "title": "BDT 3,004 Per Night on Extended Stays at Hotel Noorjahan Grand, Sylhet",
+   "offer_title": "Enjoy Extended Stay Offer: BDT 3,004 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/198",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=241618&searchId=113888645",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/NmF5wljUPp326-x-200 (33).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/JyUBQ3CgO6Hotel-Noorjahan-Grand.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "284",
+   "title": "Up to 10% Fare Charge Benefit on China Southern Airlines",
+   "offer_title": "China Southern Airlines Fare Benefits & First Reissue Charge Free",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/284",
+   "api_button_link": "https://gozayaan.com/campaign/gozayaan-experience-center",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/6A8mm1UibIChina-Airlines-326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/mPnztmUmqNChina-Southern-Airlines.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "267",
+   "title": "BDT 1,976 Per Night on Extended Stays at Hotel Grand Akther, Sylhet",
+   "offer_title": "BDT 1,976 Per Night on Extended Stays at Hotel Grand Akther, Sylhet",
+   "category": "HOTEL",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/267",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=689307&searchId=112158792",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/X8AujBbcbJ326-x-200-akhtar.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/OygpgVWMjmHotel-Grand-Akther-2-1600.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "272",
+   "title": "Exclusive Student Fares, Flexibility, & Extra Baggage on Cathay Pacific",
+   "offer_title": "Cathay Pacific Student Offer",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/272",
+   "api_button_link": "https://gozayaan.com/campaign/gozayaan-experience-center",
+   "api_button_text": "Locate Us",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/mYYYQ4ExX7326-x-200n.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/ql8JQY2M6Gcathay-airways-3nd.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "280",
+   "title": "Up to 23 kg Extra Baggage on Qatar Airways",
+   "offer_title": "Qatar Airways Extra Baggage Allowance",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/280",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/xCUyFLZe0g326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/0MA2dGxfkwQatar-airways-3nd.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "281",
+   "title": "Up to 30% Discount + 10 kg Extra Baggage on Malaysian Airlines",
+   "offer_title": "Malaysia Airlines Fare Benefits & Extra Baggage",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/281",
+   "api_button_link": "https://gozayaan.com/campaign/gozayaan-experience-center",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/swS6GDcQTi326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/f9k0qiAkCQMH-airways-2nd.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "282",
+   "title": "Up to 10 kg Extra Baggage on SriLankan Airlines",
+   "offer_title": "SriLankan Airlines Extra Baggage Allowance",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/282",
+   "api_button_link": "https://gozayaan.com/campaign/gozayaan-experience-center",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/fNopoT4pRGSrilankan-Airlines-326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/U6Nckn0XMnSrilanka-airways-2nd-copy-375-x-235-(4).jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "283",
+   "title": "One-Piece Extra Baggage on Dhaka–China–Dhaka",
+   "offer_title": "China Eastern Airlines Extra Baggage Allowance",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/283",
+   "api_button_link": "https://gozayaan.com/campaign/gozayaan-experience-center",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/c2nyifiwxR326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/CBxAP1j587China-eastern-airways-2nd-copy.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "324",
+   "title": "Saudia Airlines Promotional Fare Offer",
+   "offer_title": "Economy & Business Class Discount – Up to 28%",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/324",
+   "api_button_link": "https://gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/KIGD5WPcdc326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/VZabQkl8loSaudi-airways-3nd.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "334",
+   "title": "Air China Special Fare to Europe",
+   "offer_title": "Air China Promotional Fare Offer – Europe",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/334",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/SubbcuojTD326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/PFKlqh9NzUV3-1110-copy.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "333",
+   "title": "10 KG Extra Baggage on Singapore Airlines for Standard Chartered Bank Cardholders",
+   "offer_title": "GoZayaan x SCB x Singapore Airlines: 10 KG Extra Baggage",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/333",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/kpXqXkRTTy326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/vOtIHoq2ezUntitled-1.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "357",
+   "title": "Jatra Flagship Chattogram City Centre, Chattogram – Enjoy Complimentary Breakfast: BDT 3,003 Per Night without VAT & Service Charges",
+   "offer_title": "Jatra Flagship Chattogram City Centre, Chattogram – Enjoy Complimentary Breakfast: BDT 3,003 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/357",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=241706&searchId=114859518",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/bb2O4ZgskY326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/M0oBhRVzhSJatra-Flagship-Chattogram-City-Centre.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "346",
+   "title": "Air India – Exclusive Fares to India",
+   "offer_title": "Up to 23% Off on Air India Flights to India",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/346",
+   "api_button_link": "https://gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/OyugFF0O5p326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/qUYUbfnRZT23%-copy.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "355",
+   "title": "Cloudy Inn Resort, Bandarban – Enjoy Complimentary Breakfast with Lunch Offer: BDT 3,720 Per Night without VAT & Service Charges",
+   "offer_title": "Cloudy Inn Resort, Bandarban – Enjoy Complimentary Breakfast with Lunch Offer: BDT 3,720 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/355",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=689333&searchId=114797525",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/DrwxdDvBCL326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/aAweux4FrBCloud-inn-1600.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "353",
+   "title": "Singapore Airlines – Group Fare to Western Sydney",
+   "offer_title": "Fly Dhaka to Western Sydney at BDT 76,999 with Singapore Airlines",
+   "category": "FLIGHT",
+   "validity": "2027-02-16T23:59:00+06:00",
+   "link": "/offer/id/353",
+   "api_button_link": "https://gozayaan.com/experience-centers",
+   "api_button_text": "Visit Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/qHzMsEwFhrSR airways-2nd-copy-375-x-235 (3).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/gPj4d6TSVuFly-to-V3-1110-copy.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "354",
+   "title": "Air China Special Promotional Fares to China & Beyond",
+   "offer_title": "Air China Special Promotional Fares – Starting from BDT 34,325",
+   "category": "FLIGHT",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/354",
+   "api_button_link": "https://www.gozayaan.com?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/ZMb4yCoKjG326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/nEmrsP0kYCAir China.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "279",
+   "title": "10 kg Extra Baggage on Singapore Airlines for Students",
+   "offer_title": "Singapore Airlines Extra Baggage Allowance For Students",
+   "category": "FLIGHT",
+   "validity": "2026-12-31T23:59:00+06:00",
+   "link": "/offer/id/279",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/X4Y60Qi1nWSR airways-2nd-copy-375-x-235 (3).jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/QnpaOVeofCSINGAPORE airways 2nd.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "356",
+   "title": "Malaysia Airlines Up to 50% – Time for Merry Moments",
+   "offer_title": "Up to 50% Off on Malaysia Airlines Round-Way Flights from Dhaka",
+   "category": "FLIGHT",
+   "validity": "2027-01-02T23:59:00+06:00",
+   "link": "/offer/id/356",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/B3RdLiG6PU326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/k3dEmwxKSvV3-1110-copy.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "358",
+   "title": "Jatra Flagship Rajshahi City Centre, Rajshahi – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "offer_title": "Jatra Flagship Rajshahi City Centre, Rajshahi – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/358",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=241707&searchId=114859660",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/El1ASUjDI9326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/S7vn4A0XLdJatra-Flagship-Rajshahi-City-Centre.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "359",
+   "title": "Jatra Flagship Sylhet City Centre, Sylhet – Enjoy Complimentary Breakfast: BDT 2,134 Per Night without VAT & Service Charges",
+   "offer_title": "Jatra Flagship Sylhet City Centre, Sylhet – Enjoy Complimentary Breakfast: BDT 2,134 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/359",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=241709&searchId=114859667",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/2l8ETSVHim326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/udMg6vvI3fJatra-Flagship-Sylhet-City-Centre.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "360",
+   "title": "Jatra Flagship Khulna City Centre, Khulna – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "offer_title": "Jatra Flagship Khulna City Centre, Khulna – Enjoy Complimentary Breakfast: BDT 2,766 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/360",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=241708&searchId=114859670",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/lx7M8bCCJS326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/EENkuui6HwJatra-Flagship-Khulna-City-Centre.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "361",
+   "title": "Jatra Flagship Dhaka Lake View, Dhaka – Enjoy Complimentary Breakfast: BDT 4,584 Per Night without VAT & Service Charges",
+   "offer_title": "Jatra Flagship Dhaka Lake View, Dhaka – Enjoy Complimentary Breakfast: BDT 4,584 Per Night without VAT & Service Charges",
+   "category": "HOTEL",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/361",
+   "api_button_link": "https://gozayaan.com/hotel/details?hotelId=241705&searchId=114859675",
+   "api_button_text": "Book Now",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/6wU474LJCy326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/ZHtn586NMoJatra-Flagship-Dhaka-Lake-View.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "362",
+   "title": "Up to 21% Off on China Southern Airlines Round-Way Flights",
+   "offer_title": "Up to 21% Off on China Southern Airlines Round-Way Flights",
+   "category": "FLIGHT",
+   "validity": "2027-02-23T23:59:00+06:00",
+   "link": "/offer/id/362",
+   "api_button_link": "https://www.gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/xX6MfFpPU5China-Airlines-326-x-200.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/miZapdIwo6China-Southern.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "363",
+   "title": "Fly with Thai Airways from BDT 26,414",
+   "offer_title": "Fly with Thai Airways from BDT 26,414",
+   "category": "FLIGHT",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/363",
+   "api_button_link": "https://gozayaan.com/?search=flight",
+   "api_button_text": "Search Flight",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/ZdGVHdDURu.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/euyVEnHKpf.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  },
+  {
+   "id": "364",
+   "title": "Get 10% Off on Clothing at LUBNAN, Richman & iNFINITY",
+   "offer_title": "Get 10% Off on Clothing at LUBNAN, Richman & iNFINITY",
+   "category": "OTHER",
+   "validity": "2027-01-31T23:59:00+06:00",
+   "link": "/offer/id/364",
+   "api_button_link": "https://infinitymegamall.com/store-locator",
+   "api_button_text": "Find Outlets",
+   "cta": "Learn More",
+   "card_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/dbeLsdk83j.jpg",
+   "offer_image_web": "https://storage.googleapis.com/gz-main-prod-main/media/uploaded_content/Fqo60kwIH6.jpg",
+   "platform_type": [
+    "GZ_WEB",
+    "ANDROID",
+    "IOS"
+   ],
+   "has_offer_details_html": true,
+   "has_terms_html": true
+  }
+ ]
+}

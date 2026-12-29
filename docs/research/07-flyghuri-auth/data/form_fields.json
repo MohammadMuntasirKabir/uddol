@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "source_url": "https://flyghuri.com/auth/signup",
+    "captured_at": "2026-12-29T14:33:27.238Z",
+    "note": "Inputs have NO name attributes and NO HTML required attr; asterisks are visual only. All validation is JS-side (submit handler). Labels are floating labels (label.absolute + placeholder=\" \").",
+    "tab_switch": "Tabs are plain buttons (no role=tab/aria-selected). Switching unmounts the other form: all typed values AND email-verified state are lost.",
+    "default_tab": "Individual, unless ?refcode=<code> is present -> Business (corporate) tab preselected and refcode forwarded into the agency DTO",
+    "refcode_probe": {
+      "with_refcode": {
+        "activeTab": [
+          {
+            "t": "Individual",
+            "active": false
+          },
+          {
+            "t": "Business",
+            "active": true
+          }
+        ],
+        "firstNameVisible": true,
+        "agencyNameVisible": false,
+        "headerButtons": [
+          "Sign In",
+          "Sign Up"
+        ],
+        "headerHTML": "Sign In\nSign Up"
+      },
+      "plain": {
+        "activeTab": [
+          {
+            "t": "Individual",
+            "active": true
+          },
+          {
+            "t": "Business",
+            "active": false
+          }
+        ],
+        "firstNameVisible": true,
+        "agencyNameVisible": false,
+        "headerButtons": [
+          "Sign In",
+          "Sign Up"
+        ],
+        "headerHTML": "Sign In\nSign Up"
+      }
+    }
+  },
+  "individual": {
+    "heading": "Create your account",
+    "subheading": "Join to manage bookings and get faster checkout.",
+    "submit_label": "Create My Account",
+    "submit_endpoint": "POST /api/v1/auth/register",
+    "fields": [
+      {
+        "id": "firstName",
+        "type": "text",
+        "label": "First Name",
+        "required": true,
+        "input_filter": "onChange strips chars not in [a-zA-Z\\s'-]",
+        "rules": [
+          "required: \"First name is required\"",
+          "regex /^[a-zA-Z\\s'-]+$/ -> 'First name cannot contain special characters'"
+        ]
+      },
+      {
+        "id": "lastName",
+        "type": "text",
+        "label": "Last Name",
+        "required": true,
+        "input_filter": "onChange strips chars not in [a-zA-Z\\s'-]",
+        "rules": [
+          "required: \"Last name is required\"",
+          "regex -> 'Last name cannot contain special characters'"
+        ]
+      },
+      {
+        "id": "email",
+        "type": "email",
+        "label": "Email Address",
+        "required": true,
+        "inline_action": "Verify",
+        "rules": [
+          "required: \"Email is required\"",
+          "regex /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/ -> 'Enter a valid email address'",
+          "must be verified -> \"Please verify your email address\""
+        ],
+        "notes": "Verify button disabled while email empty or request in flight (label swaps to \"Sending...\"). On success swaps to green \"Verified\" pill; editing the email resets verified state."
+      },
+      {
+        "id": null,
+        "type": "tel-like text",
+        "label": null,
+        "required": true,
+        "component": "PhoneInput: [flag + dial-code button] | [digits input]",
+        "default_country": "+880 (BD, flag)",
+        "placeholder": "\"{min} digits\" for selected country (BD: \"10 digits\")",
+        "rules": [
+          "required: \"Phone number is required\"",
+          "digits-only; strips leading 0 for BD; truncates at country max length",
+          "length check by ISO -> \"Must be 10 digits for Bangladesh\" (or \"Must be 7–15 digits for X\")"
+        ],
+        "dropdown": "searchable portal (search by name or dial code), 197 countries, 220px min width"
+      },
+      {
+        "id": "password",
+        "type": "password",
+        "label": "Create Password",
+        "required": true,
+        "inline_actions": [
+          "eye toggle",
+          "Auto Generate"
+        ],
+        "rules": [
+          "required: \"Password is required\"",
+          "min 8 -> \"Password must be at least 8 characters\"",
+          "regex /(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])/ -> \"Must contain uppercase, lowercase, number, and special character\""
+        ],
+        "auto_generate": "client-side Math.random(); exactly 12 chars: 1 upper + 1 lower + 1 digit + 1 of @$!%*?&, remainder from full set, shuffled; fills BOTH password and confirm; reveals both fields as plaintext; clears password errors"
+      },
+      {
+        "id": "confirmPassword",
+        "type": "password",
+        "label": "Confirm Password",
+        "required": true,
+        "inline_actions": [
+          "eye toggle"
+        ],
+        "rules": [
+          "required: \"Please confirm your password\"",
+          "mismatch: \"Passwords do not match\""
+        ],
+        "helper": "Static (always visible unless this field has an error): green check + \"Must be at least 8 characters with uppercase, lowercase, number & special character\" (10px, gray-500)"
+      }
+    ],
+    "strength_meter": "NONE - only the static helper line + error text. No zxcvbn/entropy meter.",
+    "legal_text": "NONE inside the signup card (no terms/privacy checkbox or links); only \"Already have an account? Sign In\".",
+    "trust_row": [
+      "Secure Encryption",
+      "Instant Confirmation",
+      "24/7 Support"
+    ],
+    "observed_errors": {
+      "empty_submit": [
+        "First name is required",
+        "Last name is required",
+        "Email is required",
+        "Phone number is required",
+        "Password is required",
+        "Please confirm your password"
+      ],
+      "invalid_submit": [
+        "Enter a valid email address",
+        "Phone number is required",
+        "Password must be at least 8 characters",
+        "Passwords do not match"
+      ],
+      "after_email_verified": [
+        "Phone number is required",
+        "Password is required",
+        "Please confirm your password"
+      ]
+    },
+    "observed_auto_generate": {
+      "password_type": "text",
+      "password_len": 12,
+      "has_upper": true,
+      "has_lower": true,
+      "has_digit": true,
+      "has_special": true,
+      "confirm_equals_password": true,
+      "confirm_type": "text"
+    },
+    "social_login": "none on signup page"
+  },
+  "business": {
+    "wizard_steps": [
+      "User Information",
+      "Company Information",
+      "Upload Documents",
+      "Review"
+    ],
+    "progress_ui": "numbered circles + connector line; labels under circles (8px mobile / 10px desktop); header \"User Information\" etc.",
+    "step_1_user_information": {
+      "fields": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "label": "First Name *",
+          "required": true,
+          "rules": "same as individual (required + letters/special chars check)"
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "label": "Last Name *",
+          "required": true,
+          "rules": "same"
+        },
+        {
+          "id": "userEmail",
+          "type": "email",
+          "label": "Email Address *",
+          "required": true,
+          "inline_action": "Verify",
+          "rules": "same as individual; must be verified"
+        },
+        {
+          "id": null,
+          "type": "phone",
+          "label": null,
+          "required": true,
+          "rules": "same phone component"
+        },
+        {
+          "id": "password",
+          "type": "password",
+          "label": "Create Password *",
+          "required": true,
+          "inline_actions": [
+            "eye"
+          ]
+        },
+        {
+          "id": "confirmPassword",
+          "type": "password",
+          "label": "Confirm Password *",
+          "required": true,
+          "inline_actions": [
+            "eye"
+          ],
+          "helper": "same static password hint"
+        }
+      ],
+      "actions": [
+        "Continue"
+      ],
+      "back_button": false,
+      "observed_errors_empty": [
+        "First name is required",
+        "Last name is required",
+        "Email is required",
+        "Phone number is required",
+        "Password is required",
+        "Please confirm your password"
+      ]
+    },
+    "step_2_company_information": {
+      "fields": [
+        {
+          "id": "agencyName",
+          "type": "text",
+          "label": "Agency Name *",
+          "required": true,
+          "rules": [
+            "required: \"Agency name is required\""
+          ]
+        },
+        {
+          "id": "agencyEmail",
+          "type": "email",
+          "label": "Agency Email",
+          "required": false,
+          "rules": "none observed (no format check in agency validator)"
+        },
+        {
+          "id": null,
+          "type": "phone",
+          "label": null,
+          "required": false,
+          "note": "agency phone; separate dial code (default +880); no validation message wired in agency validator"
+        },
+        {
+          "id": "iataNumber",
+          "type": "text",
+          "label": "IATA Number",
+          "required": false,
+          "rules": "free text, no mask/validation"
+        },
+        {
+          "id": "currency",
+          "type": "searchable select",
+          "label": "Currency",
+          "required": false,
+          "options_source": "GET /currency/rate",
+          "options": [
+            "BHD - Bahraini Dinar",
+            "INR - Indian Rupee",
+            "AED - UAE Dirham",
+            "USD - United States Dollar",
+            "BDT - Bangladeshi Taka"
+          ],
+          "default": "BDT (auto-selected when list loads)",
+          "searchable": true,
+          "show_flag_icon": true
+        },
+        {
+          "id": "country",
+          "type": "searchable select",
+          "label": "Country",
+          "required": false,
+          "options_source": "GET /country (197)",
+          "searchable": true,
+          "show_flag_icon": true,
+          "on_change": "clears city and fetches /city?country_id=<id>"
+        },
+        {
+          "id": "city",
+          "type": "searchable select",
+          "label": "City",
+          "required": false,
+          "options_source": "GET /city?country_id=<id>",
+          "disabled_until_country": true
+        },
+        {
+          "id": "address",
+          "type": "text",
+          "label": "Address",
+          "required": false
+        },
+        {
+          "id": null,
+          "type": "file upload",
+          "label": "Agency Logo",
+          "required": false,
+          "accept": "image/*",
+          "preview": "40x40 thumbnail next to field; not required"
+        }
+      ],
+      "actions": [
+        "Back",
+        "Continue"
+      ],
+      "observed_errors_empty": "on Continue with empty company step only \"Agency name is required\" is shown (other fields optional; no format validation)",
+      "observed_country_dropdown": {
+        "count": 197,
+        "first5": [
+          "Afghanistan",
+          "Albania",
+          "Algeria",
+          "Andorra",
+          "Angola"
+        ],
+        "has_search": true
+      }
+    },
+    "step_3_upload_documents": {
+      "fields": [
+        {
+          "label": "NID Copy",
+          "required": true,
+          "accept": "image/*,.pdf",
+          "error": "\"NID copy is required\""
+        },
+        {
+          "label": "Trade License Copy",
+          "required": true,
+          "accept": "image/*,.pdf",
+          "error": "\"Trade license copy is required\""
+        },
+        {
+          "label": "Civil Aviation Certificate",
+          "required": false,
+          "accept": "image/*,.pdf"
+        },
+        {
+          "label": "TIN Certificate",
+          "required": false,
+          "accept": "image/*,.pdf"
+        },
+        {
+          "label": "Incorporation Certificate",
+          "required": false,
+          "accept": "image/*,.pdf"
+        }
+      ],
+      "upload_ui": "dashed 38px dropzone with cloud icon + floating label; click or drag-drop; shows \"Uploading...\" then filename; each file POSTs to /api/v1/uploads/file (FormData \"file\")",
+      "note": "no maxSizeKB / MIME validation configured on these fields in the signup wizard",
+      "observed_errors_empty": [
+        "*",
+        "NID copy is required",
+        "Trade license copy is required"
+      ]
+    },
+    "step_4_review": {
+      "sections": [
+        "User Information",
+        "Company Information",
+        "Uploaded Documents"
+      ],
+      "each_has_edit_button": true,
+      "note_text": "Please review your information carefully. Use \"Edit\" on any section to make changes before submitting.",
+      "actions": [
+        "Back",
+        "Register Agency"
+      ],
+      "confirm_dialog": {
+        "title": "Submit Agency Registration?",
+        "message": "Please make sure all the information you provided is correct. You can still go back and edit before confirming.",
+        "confirm": "Yes, Submit",
+        "cancel": "Review Again",
+        "type": "info (blue)"
+      },
+      "submit_endpoint": "POST /api/v1/auth/agency-register",
+      "success_behaviour": "\"success\"===response.status -> toast (response.message || \"Agency registration submitted successfully!\") + router.push(\"/auth/login\")",
+      "observed_review_text": "Create your account\n\nJoin to manage bookings and get faster checkout.\n\nIndividual\nBusiness\nUser Information\nCompany Information\nUpload Documents\n4\nReview\nUSER INFORMATION\nEdit\nNAME\nRecon Tester\nEMAIL\nuddol.recon@example.com\nPHONE\n+880 1712345678\nCOMPANY INFORMATION\nEdit\nAGENCY NAME\nRecon Demo Travels\nAGENCY EMAIL\n—\nPHONE\n—\nIATA NUMBER\n00-0 0000 0\nCURRENCY\nBDT - Bangladeshi Taka\nCOUNTRY / CITY\n—\nADDRESS\nRecon Road 1\nAGENCY LOGO\n—\nUPLOADED DOCUMENTS\nEdit\nNID Copy:\nrecon-doc.png\nTrade License Copy:\nrecon-doc.png\nCivil Aviation Certificate:\nrecon-doc.png\nTIN Certificate:\nrecon-doc.png\nIncorporation Certificate:\nrecon-doc.png\n\nPlease review your information carefully. Use \"Edit\" on any section to make changes before submitting.\n\nBack\nRegister Agency\n\nAlready have an account? Sign In\n\nSECURE ENCRYPTION\nINSTANT CONFIRMATION\n24/7 SUPPORT\n\nYour trusted travel partner for flights, visas, and unforgettable journeys around the world. Online booking made simple.\n\nQuick Links\nAbout Us\nCareers\nPress & Media\nPartners\nPolicies\nFAQ\nPrivacy Policy\nTerms & Conditions\nCancellation & Reissue Policy\nContact\nsupport@flyghuri.com\nUpcoming App\n\nAPPROVED BY\n\nREGISTERED AT\n\nWE ACCEPT\n\n© 2026 FlyGhuri. All rights reserved.\n\nflyghuri.com"
+    },
+    "labels_note": "Business variants render asterisks in labels (\"First Name *\"), individual tab labels do not."
+  }
+}

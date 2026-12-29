@@ -1,0 +1,192 @@
+{
+ "hosts": {
+  "site": "takeoffbd.com (Next.js App Router; Cloudflare; NextAuth at /api/auth/*)",
+  "flight_api": "https://b2c-api.takeoffbd.com/flight/api/v1",
+  "web_auth_api": "https://b2c-api.takeoffbd.com/web-auth/api/v1",
+  "cdn": "https://cdn.takeoffbd.com/AdminUpload/... (logos, banners, hero)",
+  "livechat": "https://livechat.takeoffbd.com",
+  "google_calendar": "www.googleapis.com/calendar/v3/calendars/en.bd%23holiday@... (public holiday names for datepicker; embedded API key redacted)"
+ },
+ "auth_handshake": {
+  "pattern": "First request to b2c-api without token returns 401 {\"error_msg\":\"invalid attempt to access\"}; response sets an anti-forgery cookie; client retries with header `sxsrf: <token>` (URL-encoded base64-looking string). All requests also send `platformtypeid: 1`.",
+  "observed_headers": {
+   "platformtypeid": "1",
+   "sxsrf": "[REDACTED]",
+   "accept": "application/json",
+   "content-type": "application/json"
+  },
+  "note": "Anonymous visitors receive the sxsrf token automatically; no user login required for search. Token value redacted."
+ },
+ "observed_calls": [
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+   "auth": "sxsrf",
+   "response": "{\"statusCode\":200,\"message\":null,\"data\":{\"lastUpdateDate\":\"2026-04-07T17:25:56.301\"}}"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetCommonDashboardAPI?PlatformTypeId=1",
+   "auth": "sxsrf",
+   "response": "{\"statusCode\":200,\"message\":null,\"data\":{bannerTemplate[1],topAirlines[10],heroBannerTemplate[1],appMaintanance[],serviceList[4],holidayPackage[],hotDeals[8],specialOffers[],promotionalBanner[]}}"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd",
+   "auth": "sxsrf",
+   "response": "{\"statusCode\":200,\"message\":null,\"data\":{\"airports\":[8515 x {name,city,country,iata,isDomestic}]}} (~865KB)"
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/Search",
+   "auth": "sxsrf",
+   "request": {
+    "tripTypeId": 1,
+    "routes": [
+     {
+      "origin": "DAC",
+      "destination": "CXB",
+      "departureDate": "2027-01-20"
+     }
+    ],
+    "adults": 1,
+    "childs": 0,
+    "infants": 0,
+    "cabinClass": 1,
+    "preferredCarriers": [],
+    "prohibitedCarriers": [],
+    "childrenAges": [],
+    "promoCode": "",
+    "fareType": 1,
+    "isComboFare": false
+   },
+   "response": "Streamed text: 2 x lines `data: {json}` (one per carrier batch; totalFlights cumulative 10 \u2192 20). Each envelope: {statusCode,message,data:{airSearchResponseWithFilters:{airSearchResponses[10],airlineFilters[1],minMaxPrice{minPrice,maxPrice},stops[],totalFlights,totalSuppliers:6,currency:null}}}"
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/BrandedFare",
+   "auth": "sxsrf",
+   "request": {
+    "itemCodeRef": "<opaque b64>",
+    "uniqueTransID": "UT...",
+    "segmentCodeRefs": [
+     "<opaque b64>"
+    ]
+   },
+   "response": "Fare families: Economy Lite/Saver/Value/Flex with baggage, refund/reissue, meal, miles %, prices"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/SetUrlData?data=<gzip+base64 JSON>&uid=<uniqueTransID>&searchDate=<ISO>",
+   "auth": "sxsrf",
+   "response": "{\"statusCode\":200,\"message\":null,\"data\":{\"key\":\"B2C_Url_<uuid>\"}}",
+   "note": "On initial results load the client calls it with data=undefined&uid=undefined (bug); on Continue it sends full gzip data."
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetUrlData?key=B2C_Url_<uuid>",
+   "auth": "sxsrf",
+   "response": "{\"statusCode\":200,\"message\":null,\"data\":{\"data\":\"undefined\",\"searchDuration\":1798.883}}"
+  },
+  {
+   "method": "GET",
+   "path": "web-auth/api/v1/Login/CheckUserSession",
+   "auth": "jwt header",
+   "note": "called from JS auth chunk"
+  }
+ ],
+ "inferred_endpoints_from_js": {
+  "web_auth": [
+   {
+    "method": "POST",
+    "path": "/User/CheckUserIsExist"
+   },
+   {
+    "method": "POST",
+    "path": "/UserOtp/{type}{params?}"
+   },
+   {
+    "method": "POST",
+    "path": "/UserOtp/VerifySignUpOtp",
+    "body_fields": [
+     "email",
+     "otpCode"
+    ]
+   },
+   {
+    "method": "POST",
+    "path": "/Login/OTPLoginB2C",
+    "body_fields": [
+     "email",
+     "phone",
+     "phoneCountryCode",
+     "isemail",
+     "otpCode",
+     "otpLimitId",
+     "isRememberMe"
+    ]
+   },
+   {
+    "method": "POST",
+    "path": "/Password/ForgotPassword",
+    "body_fields": [
+     "email",
+     "phoneCountryCode",
+     "phone",
+     "isEmail"
+    ]
+   },
+   {
+    "method": "POST",
+    "path": "/Password/ResetPassword",
+    "note": "uses jwt header"
+   },
+   {
+    "method": "POST",
+    "path": "/Login/LoginB2C"
+   },
+   {
+    "method": "POST",
+    "path": "/User/register"
+   },
+   {
+    "method": "POST",
+    "path": "/Login/LogoutB2C?deviceToken="
+   }
+  ],
+  "flight_api": [
+   {
+    "method": "POST",
+    "path": "/GeneralPurpose/ContactUs"
+   }
+  ],
+  "other": [
+   {
+    "method": "POST",
+    "path": "/Common/FirebaseDeviceMapping (web-auth)"
+   },
+   {
+    "method": "GET",
+    "path": "/UserPushNotification/GetAllUnReadNotificationByUserId"
+   },
+   {
+    "method": "PUT",
+    "path": "/UserPushNotification/Update?pushNotificationId="
+   }
+  ]
+ },
+ "nextauth": {
+  "session": "GET /api/auth/session \u2192 {} when logged out (200)",
+  "providers": "GET /api/auth/providers \u2192 google, facebook, apple, signIn(credentials)",
+  "csrf": "GET /api/auth/csrf",
+  "signout": "POST /api/auth/signout (called by /forget-password direct visit)",
+  "purge": "POST /api/auth/purge-cookies exists in JS"
+ },
+ "third_party": [
+  "Google Calendar API (holiday names in datepicker)",
+  "Cloudflare RUM (/cdn-cgi/rum)",
+  "Gplex AI ChatBot livechat SDK",
+  "Firebase (device mapping / push)",
+  "Sentry breadcrumbs (eI.U_)"
+ ]
+}

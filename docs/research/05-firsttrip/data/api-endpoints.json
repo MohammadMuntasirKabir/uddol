@@ -1,0 +1,324 @@
+{
+ "hosts": {
+  "b2c_api": {
+   "host": "b2c-api.firsttrip.com",
+   "role": "public B2C API (flights, hotels, tours, visa) - called directly from the browser (CORS *)"
+  },
+  "cdn": {
+   "host": "cdn.firsttrip.com",
+   "role": "admin-managed media: AdminUpload/{B2CService,TopAirline,HotDeal,AdvertisementImage,PromotionalBanner,tourUpload}"
+  },
+  "site": {
+   "host": "firsttrip.com",
+   "role": "Next.js App Router frontend; /api/* internal routes"
+  },
+  "web_routing": {
+   "host": "web.routing.firsttrip.com",
+   "role": "/sdk/<id>/events.js attribution/analytics SDK"
+  },
+  "s3": {
+   "host": "ftl-media-upload.s3.ap-southeast-1.amazonaws.com",
+   "role": "country flag SVGs etc."
+  }
+ },
+ "protocol": {
+  "required_header": {
+   "platformtypeid": "1"
+  },
+  "auth_handshake": "First b2c-api call returns 401 text/plain {\"error_msg\":\"invalid attempt to access\"} plus response header cf-ray-status-id-tn (truncated base64 'eyJzaW...'). The web client retries the same request with an added header `sxsrf: <long base64 token>` and gets 200. Replaying with curl fails (42-byte body). => treat b2c-api as bot-protected; do not build Uddol on scraping it.",
+  "envelope": {
+   "statusCode": "int",
+   "message": "string|null",
+   "data": "object"
+  },
+  "search_streaming": "Search responds with accept: text/event-stream and 6+ `data: {...}` SSE events, each carrying a page of results + filters; final event totals 720 flights / 17 suppliers."
+ },
+ "endpoints": [
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetCommonDashboardAPI?PlatformTypeId=1",
+   "purpose": "homepage config: partner airlines, routes, offers, app promo"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetAllActiveAdvertisements",
+   "purpose": "homepage ad/banner slots (hot deals, sponsored ads)"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/AirportsLastUpdateDate",
+   "purpose": "cache-busting timestamp for airport list"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetAllAirportsForFrontEnd",
+   "purpose": "full airport/city list (869 KB) for From/To autocomplete"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/SetUrlData",
+   "purpose": "stores encrypted search state, returns key B2C_Url_<uuid> (used for shareable search & booking gate)",
+   "params": "data=<encrypted gzip> & uid & searchDate"
+  },
+  {
+   "method": "GET",
+   "path": "/flight/api/v1/GeneralPurpose/GetUrlData",
+   "purpose": "returns stored search state by key",
+   "params": "key=B2C_Url_<uuid>"
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/CalendarFare/search",
+   "purpose": "lowest fare per day for date-picker / results fare strip",
+   "body": {
+    "origin": "DAC",
+    "destination": "CXB",
+    "tripType": 2,
+    "departureDate": "2027-01-20",
+    "startDate": "2027-01-01",
+    "endDate": "2027-03-31"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/Search",
+   "purpose": "flight search (SSE stream)",
+   "body": {
+    "tripTypeId": 2,
+    "routes": [
+     {
+      "origin": "DAC",
+      "destination": "CXB",
+      "departureDate": "2027-01-20"
+     },
+     {
+      "origin": "CXB",
+      "destination": "DAC",
+      "departureDate": "2027-01-24"
+     }
+    ],
+    "adults": 1,
+    "childs": 0,
+    "infants": 0,
+    "cabinClass": 1,
+    "preferredCarriers": [],
+    "prohibitedCarriers": [],
+    "childrenAges": [],
+    "promoCode": "",
+    "fareType": 1,
+    "specialFareType": null,
+    "isComboFare": true
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/TravelAlert",
+   "purpose": "travel alert/notice for route",
+   "body": {
+    "position": 1,
+    "tripType": 2,
+    "departureDate": "2027-01-20T00:00:00.000Z",
+    "returnDate": "2027-01-24T00:00:00.000Z",
+    "origin": "DAC",
+    "destination": "CXB"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/BrandedFare",
+   "purpose": "branded-fare (fare family) detail for one itinerary",
+   "body_keys": [
+    "itemCodeRef",
+    "uniqueTransID",
+    "segmentCodeRefs"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/flight/api/v1/BrandedFare/ComboBrandedFare",
+   "purpose": "branded-fare combinations for round trip (147 KB response observed)"
+  },
+  {
+   "method": "GET",
+   "path": "/tour-web/api/v1/tour-home-page/popular-destinations",
+   "purpose": "homepage 'Popular Holiday Packages'"
+  },
+  {
+   "method": "GET",
+   "path": "/tour-web/api/v1/location/country/search",
+   "purpose": "country autocomplete for Holiday/Visa search"
+  },
+  {
+   "method": "GET",
+   "path": "/visa-web/api/v1/visa-country/search",
+   "purpose": "visa country list"
+  },
+  {
+   "method": "GET",
+   "path": "/hotel-web/api/v1/config/property_search",
+   "purpose": "hotel search config"
+  },
+  {
+   "method": "POST",
+   "path": "/hotel-search",
+   "purpose": "hotel full-text search (Meilisearch-like)",
+   "body": {
+    "q": "",
+    "limit": 100,
+    "attributesToSearchOn": [
+     "search_text"
+    ],
+    "matchingStrategy": "all"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "https://firsttrip.com/api/crypto",
+   "purpose": "server-side encrypt helper used to build the SetUrlData payload",
+   "body_shape": {
+    "operation": "encrypt",
+    "value": "<gzip+base64 blob>"
+   }
+  },
+  {
+   "method": "GET",
+   "path": "https://firsttrip.com/api/auth/session",
+   "purpose": "NextAuth session probe (returns empty object when logged out)"
+  }
+ ],
+ "search_response_shape": {
+  "top": [
+   "statusCode",
+   "message",
+   "data"
+  ],
+  "data_keys": [
+   "airSearchResponseWithFilters",
+   "log"
+  ],
+  "withFilters_keys": [
+   "airSearchResponses[]",
+   "airlineFilters[]",
+   "minMaxPrice{minPrice,maxPrice}",
+   "stops[]",
+   "totalFlights",
+   "currency",
+   "totalSuppliers"
+  ],
+  "airlineFilter_item": {
+   "marketingCarrierCode": "BS",
+   "marketingCarrierName": "US-Bangla Airlines",
+   "totalFlights": 340,
+   "minPrice": 8731.0,
+   "isComboFirstLeg": false
+  },
+  "flight_item_keys": [
+   "uniqueTransID",
+   "fareType",
+   "itemCodeRef",
+   "tripTypeId",
+   "supplierId",
+   "supplierType",
+   "couponCode",
+   "couponDiscountRate",
+   "couponDiscountType",
+   "couponDiscountValue",
+   "couponMaximumDiscountAmount",
+   "totalCouponAmount",
+   "dynamicDiscountCode",
+   "dynamicDiscountValue",
+   "dynamicDiscountAmount",
+   "totalPrice",
+   "basePrice",
+   "taxes",
+   "finalTotalPrice",
+   "finalTotalPriceWithCoupon",
+   "marketingCarrierName",
+   "marketingCarrierCode",
+   "refundable",
+   "isAutoTicket",
+   "directions[[segments]]",
+   "passengerFares{adt,chd,cnn,inf}",
+   "passengerCounts",
+   "bookable",
+   "isBrandedFareSearch",
+   "avlSrc",
+   "brandedFare",
+   "isComboFare",
+   "isSotoTicket",
+   "validatingCarrierCode",
+   "specialFareType"
+  ],
+  "direction_item_keys": [
+   "originAirportCode",
+   "destinationAirportCode",
+   "stops",
+   "availableSeats",
+   "totalFlightDuration",
+   "layoverTimes",
+   "totalPrice",
+   "passengerFares",
+   "segments[]"
+  ],
+  "segment_keys": [
+   "segmentCodeRef",
+   "originAirportCode",
+   "destinationAirportCode",
+   "departureTime",
+   "arrivalTime",
+   "operatingCarrierName",
+   "operatingCarrierCode",
+   "cabinClass",
+   "rbd",
+   "aircraftModel",
+   "flightDuration",
+   "flightNumber",
+   "originTerminal",
+   "destinationTerminal",
+   "fareBasisCode",
+   "passengerBaggages",
+   "baggages",
+   "brandedFareCategory"
+  ],
+  "suppliers_in_log": [
+   "Sabre",
+   "TravelportSOAP",
+   "TravelportREST",
+   "USBangla",
+   "AirAstra",
+   "NovoAir"
+  ],
+  "pricing_mechanics_observed": {
+   "totalPrice": 9698.0,
+   "couponCode": "FTEBLDOM12",
+   "couponDiscountRate": 15.0,
+   "couponDiscountType": "P",
+   "couponMaximumDiscountAmount": 3000.0,
+   "totalCouponAmount": 967.0,
+   "finalTotalPriceWithCoupon": 8731.0,
+   "dynamicDiscountCode": "FT2ADOM",
+   "dynamicDiscountRate": 14.5,
+   "dynamicDiscountAmount": 934.0,
+   "dynamicDiscountDescription": "Fly high within your homeland",
+   "note": "Card shows BDT 8,731 (finalTotalPriceWithCoupon) with BDT 9,698 struck through (totalPrice). Promo code FTEBLDOM12 is printed on the card; FT2ADOM is a dynamic (auto-applied) discount."
+  }
+ },
+ "observability_third_party": [
+  "GTM-WMF8WGBR (Google Tag Manager)",
+  "G-XJN6N88TWH (GA4)",
+  "AW-11019464214 (Google Ads)",
+  "Meta pixel 908470054484322",
+  "Microsoft Clarity qi05gcs9xh",
+  "Firebase project firsttrip-8a6cf (remote config + FIS)",
+  "Google Calendar holidays API (date picker holidays)"
+ ],
+ "tracking_events_observed": [
+  "ViewContent (Meta)",
+  "PageView",
+  "SubscribedButtonClick"
+ ],
+ "notes": [
+  "Booking page /flight-booking?flightId=B2C_Url_<uuid>&travel_class=1 \u2014 flightId is the encrypted url-data key, not a flight id",
+  "All flight search traffic goes browser->b2c-api with `platformtypeid: 1`; no Next.js proxy for search"
+ ]
+}

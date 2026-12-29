@@ -1,0 +1,145 @@
+{
+ "captured": "2026-12-29",
+ "note": "All endpoints below were observed as anonymous public XHR/fetch calls from gozayaan.com homepage (or results page after an anonymous search). No tokens/cookies/PII retained; samples truncated.",
+ "envelope_convention": "{error:{message,code}, result:..., status:bool}",
+ "endpoints": [
+  {
+   "id": "get_all_offers",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+   "envelope": "{error:{message,code}, result:[...], status}",
+   "used_for": "Hot Deals cards + tabs (23 offers)",
+   "item_fields": [
+    "id",
+    "campaign_code",
+    "campaign_tags",
+    "campaign_name",
+    "campaign_description",
+    "campaign_url",
+    "campaign_image"
+   ]
+  },
+  {
+   "id": "offer_section",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+   "envelope": "{error:{message,code}, result:[...], status}",
+   "used_for": "Special Offers cards + tabs (35 offers)",
+   "item_fields": [
+    "id",
+    "offer_image_web",
+    "offer_image_app",
+    "card_image_web",
+    "card_image_app",
+    "offer_title",
+    "card_title",
+    "product_category",
+    "region",
+    "platform_type",
+    "offer_validity",
+    "button_link",
+    "button_link_text",
+    "offer_details",
+    "terms_and_conditions",
+    "is_active"
+   ]
+  },
+  {
+   "id": "brand_banners",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/brand_banners/?region=BD&platform_type=GZ_WEB",
+   "envelope": "{error, result:[{id,title,index,web_url,app_url,url,interaction_type,placement_type,platform_type}], status}",
+   "used_for": "Hero campaign banner (interaction_type VIDEO → YouTube embed)"
+  },
+  {
+   "id": "user_featured_ad",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/gozayaan_campaign/user_featured_ad/?region=BD&platform_type=GZ_WEB",
+   "envelope": "{error, result:[{id,priority,web_1x,web_2x,app_1x,app_2x,button_text,redirect_url,platform_type}], status}",
+   "used_for": "5-card featured ad strip under Special Offers"
+  },
+  {
+   "id": "users_sales_ad",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/gozayaan_campaign/users_sales_ad/?region=BD&platform_type=GZ_WEB",
+   "envelope": "{error, result:[], status:true}",
+   "used_for": "Empty list in capture; slot exists"
+  },
+  {
+   "id": "flight_services",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/flight/services/?limit=50",
+   "envelope": "{error, result:{meta:{total,offset,limit}, results:[{id,name,is_active}]}, status}",
+   "used_for": "Feature flags (17 services, e.g. flight_search, hotel_search, same_day_tour, notice_bar, cross_sell, bus_search…)",
+   "header_exposed": "not needed; public"
+  },
+  {
+   "id": "airport_suggestion",
+   "method": "GET",
+   "url": "https://search.gozayaan.com/airport/suggestion/v1/?region=BD[&q=…]",
+   "envelope": "{error:{code,message}, result:[{city,country,country_code,iata_code,index,is_selectable,name,node_count,nodes,type,[id]}], status}",
+   "used_for": "Airport picker autocomplete"
+  },
+  {
+   "id": "trip_wise_min_fare",
+   "method": "POST",
+   "url": "https://production.gozayaan.com/api/flight/trip-wise-min-fare/",
+   "request_body_sample": "{\"from_date\":\"2027-01-01\",\"currency\":\"BDT\",\"region\":\"BD\",\"platform_type\":\"GZ_WEB\",\"trip_typ\":\"One Way\",\"adult\":1,\"child\":0,\"child_age\":[],\"trips\":[{\"origin\":\"DAC\",\"destination\":\"CXB\",\"preferred_time\":\"2027-01-03\"}],\"data_type\":\"CALENDAR_VIEW\"}",
+   "envelope": "{error:{message,code}, result:{\"1\":[{date:\"YYYY-MM-DD\",total_fare_amount:int},...]}}",
+   "used_for": "Datepicker per-day lowest fares"
+  },
+  {
+   "id": "flight_search_v4",
+   "method": "POST",
+   "url": "https://production.gozayaan.com/api/flight/v4.0/search/",
+   "request_body_sample": "{\"adult\":1,\"child\":0,\"child_age\":[],\"infant\":0,\"cabin_class\":\"Economy\",\"trips\":[{\"origin\":\"DAC\",\"origin_type\":\"airport\",\"destination\":\"CXB\",\"destination_type\":\"airport\",\"preferred_time\":\"2027-01-03\"}],\"currency\":\"BDT\",\"region\":\"BD\",\"segment_id\":\"<uuid>\",\"platform_type\":\"GZ_WEB\",\"trip_type\":\"One Way\"}",
+   "envelope": "{error:{message,code}, result:{search_id, search_params, ...}}",
+   "used_for": "Flight results page (see 02-gozayaan-search)"
+  },
+  {
+   "id": "flight_search_legs",
+   "method": "POST",
+   "url": "https://production.gozayaan.com/api/flight/v4.0/search/legs/",
+   "request_body_sample": "{\"search_id\":\"<id>\",\"leg_type\":\"L1\"}",
+   "envelope": "{error, result:{fares:[{id,hash_str,hash,leg_hashes,fare_type,currency,total_tax_amount,...}]}}",
+   "used_for": "Flight fare legs on results page (observed after search)"
+  },
+  {
+   "id": "get_flight_campaigns",
+   "method": "GET",
+   "url": "https://production.gozayaan.com/api/business_rules/get_flight_campaigns/?search_id=<id>",
+   "envelope": "(triggered after search; not captured in full)",
+   "used_for": "Flight campaign/offer banners on results"
+  },
+  {
+   "id": "date",
+   "method": "GET",
+   "url": "https://gozayaan.com/api/date/",
+   "envelope": "{date: <unix seconds>, status: true}",
+   "used_for": "Server date sync"
+  }
+ ],
+ "other_hosts_observed": [
+  "https://storage.googleapis.com/gz-main-prod-main/ (images; discount_images, campaign, uploaded_content, branding/freatured_ad)",
+  "https://ik.imagekit.io/w13m3d3rhif/ (hero background, tutorials, og image)",
+  "https://cdn.gozayaan.com (fonts css, base css)",
+  "https://fastcom.ascendai.site (Ascend web-chat widget: /app/api/web-chat/<id>/config, /messages?visitorId=…)",
+  "https://*.vmax.com (ad SDK: gozayaan-scs, dgs-gz, ups-gz)",
+  "https://gozayaan.go.link/hT5NR (app deep link)",
+  "Google analytics/ads/gtm, Facebook pixel, Datadog RUM (segmentKey, datadogClientToken in __NUXT__ config)"
+ ],
+ "nuxt_config_public": {
+  "regions": [
+   "BD"
+  ],
+  "apiBaseURL": "https://production.gozayaan.com/api/",
+  "apiContentUrl": "https://admin-api-prod.gozayaan.com/api/v1-en/",
+  "hotelServiceUrl": "https://hotel-prod.gozayaan.com/api/",
+  "searchBaseURL": "https://search.gozayaan.com/",
+  "hotelReviewUrl": "https://guestrating.gozayaan.com/",
+  "appMode": "PROD",
+  "corporateUrl": "https://corporate.gozayaan.com/",
+  "current_date_api": "/api/date/",
+  "stack_signal": "Nuxt 2 (window.__NUXT__, /_nuxt/ chunks, data-v-* scoped CSS, Vue + BootstrapVue + Font Awesome 5.15.4)"
+ }
+}

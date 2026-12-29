@@ -1,0 +1,125 @@
+{
+  "testids": [
+    "home-signin-button",
+    "home-signup-button",
+    "One Way-input",
+    "Round Trip-input",
+    "Multi City-input",
+    "searchForm-0",
+    "$departure-airport-input-form-1",
+    "$destination-airport-input-form-1",
+    "airport-city-swap-button",
+    "departure-date-input-form-1",
+    "departure-date-input-form-1",
+    "return-date-input",
+    "flight-return-date-selector",
+    "select-traveller-input",
+    "Regular Fare-input",
+    "Student Fare-input",
+    "search-flight-button",
+    "Regular Fare-input",
+    "Student Fare-input",
+    "hotdeal-slide-tab-category-0",
+    "hotdeals-blog-10-link",
+    "hotdeals-blog-9-link",
+    "hotdeals-blog-11-link",
+    "hotdeals-blog-12-link",
+    "hotdeals-blog-13-link",
+    "hotdeals-blog-14-link",
+    "hotdeals-blog-15-link",
+    "hotdeals-blog-16-link",
+    "hotdeals-blog-10-link",
+    "hotdeals-blog-9-link",
+    "hotdeals-blog-11-link",
+    "hotdeals-blog-12-link",
+    "hotdeals-blog-13-link",
+    "hotdeals-blog-14-link",
+    "hotdeals-blog-15-link",
+    "hotdeals-blog-16-link",
+    "footer-item-link-mocat-certificate-no:-0000972",
+    "footer-item-link-iata-certificate-no:-42310273",
+    "footer-item-link-dbid-license-no:-476189542",
+    "footer-item-link-alam-bhaban,-house-#51,-1st-floor,-road-no.-17,-banani-c/a",
+    "footer-item-link-dhaka-1213,-bangladesh",
+    "footer-item-link-support@takeoffbd.com",
+    "footer-item-link-+88-01779999938",
+    "footer-item-link-+88-09647778899",
+    "footer-item-link-office-hours-:-24/7",
+    "footer-item-link-flight",
+    "footer-item-link-about-us",
+    "footer-item-link-contact-us",
+    "footer-item-link-promotions",
+    "footer-item-link-business-class",
+    "footer-item-link-faq",
+    "footer-item-link-privacy-policy",
+    "footer-item-link-refund-&-cancellation",
+    "footer-item-link-rescheduling-policy",
+    "footer-item-link-emi-policy",
+    "footer-item-link-terms-&-conditions"
+  ],
+  "buttons": [
+    {
+      "t": "Sign In",
+      "testid": "home-signin-button"
+    },
+    {
+      "t": "Sign Up",
+      "testid": "home-signup-button"
+    },
+    {
+      "t": "Departure\n\n31 Dec, 2026\n\nThursday",
+      "testid": "departure-date-input-form-1"
+    },
+    {
+      "t": "Return\n\n3 Jan, 2027\n\nSunday",
+      "testid": "flight-return-date-selector"
+    },
+    {
+      "t": "",
+      "testid": "search-flight-button"
+    },
+    {
+      "t": "All",
+      "testid": "hotdeal-slide-tab-category-0"
+    },
+    {
+      "t": "",
+      "testid": null
+    },
+    {
+      "t": "",
+      "testid": null
+    },
+    {
+      "t": "",
+      "testid": null
+    },
+    {
+      "t": "",
+      "testid": null
+    },
+    {
+      "t": "",
+      "testid": null
+    },
+    {
+      "t": "",
+      "testid": null
+    }
+  ],
+  "widgetHtml": {
+    "cls": "mb-[20px] min-h-[65px] w-full",
+    "rect": {
+      "x": 150,
+      "y": 370,
+      "width": 1140,
+      "height": 196,
+      "top": 370,
+      "right": 1290,
+      "bottom": 566,
+      "left": 150
+    },
+    "html": "<div class=\"mb-[20px] min-h-[65px] w-full\"><div class=\"h-full w-full\"><div class=\"rounded-xl bg-brand-3 shadow-custom -mt-[28px] px-5 pb-12 md:pb-6 pt-12 md:px-6\"><div class=\"flex items-center justify-between\"><div class=\"pb-4\"><div class=\"flex justify-start\"><div class=\"flex w-full gap-2 md:justify-start md:gap-5\"><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"One Way-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"font-medium text-brand-16\">One Way</div></div></div><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"Round Trip-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"bg-brand-gradient bg-clip-text font-semibold text-transparent\">Round Trip</div></div></div><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"Multi City-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"font-medium text-brand-16\">Multi City</div></div></div></div></div></div></div><div aria-hidden=\"true\" class=\"flex h-full items-center relative w-full flex-col justify-start gap-y-4\"><div class=\"grid min-h-[76px] w-full gap-y-[18px] md:gap-x-3 lg:w-full grid-cols-5 lg:grid-cols-11\" style=\"animation:inAnimation 0ms ease-in\" data-testid=\"searchForm-0\"><div class=\"col-span-5 flex h-[76px] w-full items-center justify-center lg:col-span-2\"><div class=\"h-full w-full\"><div class=\"relative h-full  \"><div aria-hidden=\"true\" class=\"relative h-full overflow-hidden border-[1px]  rounded-lg border-brand-5\"><input placeholder=\"Airport/City\" autocomplete=\"none\" type=\"text\" class=\"hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 text-sm font-normal text-brand-7 placeholder:font-medium placeholder:text-brand-7 focus:text-brand-7 focus:outline-none\" data-testid=\"$departure-airport-input-form-1\" value=\"DAC\"><p class=\"absolute left-2.5 text-brand4 top-1 h-fit w-full text-start text-xs\tfont-medium text-brand-7\">From</p><div class=\"pointer-events-none absolute left-2.5 top-1 flex h-full w-[calc(100%-25px)] flex-col items-center justify-center\"><p class=\"h-fit w-full overflow-hidden bg-brand-3 text-start font-medium text-brand-8\">Dhaka</p><div class=\"flex h-fit w-full overflow-hidden bg-brand-3 text-sm text-brand-7\"><p>DAC</p><p class=\"w-[calc(100%-25%)] truncate\">, Hazrat Shahjalal International Airport</p></div></div></div></div></div></div><div class=\"relative col-span-5 flex h-[76px] w-full items-center justify-center lg:col-span-2\"><div class=\"h-full w-full\"><div class=\"relative h-full  \"><div aria-hidden=\"true\" class=\"relative h-full overflow-hidden border-[1px]  rounded-lg border-brand-5\"><input placeholder=\"Airport/City\" autocomplete=\"none\" type=\"text\" class=\"hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 md:pl-4 text-sm font-normal text-brand-7 placeholder:font-medium placeholder:text-brand-7 focus:text-brand-7 focus:outline-none\" data-testid=\"$destination-airport-input-form-1\" value=\"CXB\"><p class=\"absolute left-2.5 md:left-4 text-brand4 top-1 h-fit w-full text-start text-xs\tfont-medium text-brand-7\">To</p><div class=\"pointer-events-none absolute left-2.5 md:left-4 top-1 flex h-full w-[calc(100%-25px)] flex-col items-center justify-center\"><p class=\"h-fit w-full overflow-hidden bg-brand-3 text-start font-medium text-brand-8\">Cox's Bazar</p><div class=\"flex h-fit w-full overflow-hidden bg-brand-3 text-sm text-brand-7\"><p>CXB</p><p class=\"w-[calc(100%-25%)] truncate\">, Cox's Bazar Airport</p></div></div></div></div></div><div aria-hidden=\"true\" class=\"absolute -top-7 right-3 flex h-[40px] w-[40px] rotate-90 cursor-pointer items-center justify-center rounded-full bg-brand-gradient shadow-md md:rotate-0 lg:-left-[28px] lg:top-[17px]\" data-testid=\"airport-city-swap-button\"><div class=\"relative h-[24px] w-[24px]\"><img/></div></div></div><div class=\" flex h-[76px] w-full items-center justify-start col-span-5 lg:col-span-4\"><div class=\"h-full w-full rounded-[8px] border-[1px] border-brand-5 transition-[width] duration-700\"><div class=\"relative h-full w-full\"><div class=\"relative flex h-full\"><div class=\"one-way-date-picker relative flex h-full flex-1 justify-center\" data-testid=\"departure-date-input-form-1\"><div class=\"react-datepicker-wrapper\"><div class=\"react-datepicker__input-container\"><div class=\"flex h-full justify-center\"> <button class=\"relative flex h-full w-full justify-center pl-2.5   \" data-testid=\"departure-date-input-form-1\"><div class=\"flex h-full w-full flex-col justify-center text-justify\"><p class=\"absolute top-1 h-fit w-full text-start text-xs font-medium \ttext-brand-7\">Departure</p><p class=\"mt-2 font-semibold  text-brand-61 md:text-base \">31 Dec, 2026</p><p class=\"text-sm font-medium text-brand-7 \">Thursday</p></div></button></div></div></div><div class=\"border-l border-brand-5\"></div></div><div class=\"relative flex h-full flex-1 justify-center\"><div class=\"react-datepicker-wrapper\"><div class=\"react-datepicker__input-container\"><div class=\"flex h-full justify-center\" data-testid=\"return-date-input\"><button class=\"relative h-full w-full   \" data-testid=\"flight-return-date-selector\"><div class=\"flex h-full w-full flex-col justify-center pl-2.5 text-justify\"><p class=\"absolute top-1 h-fit w-full text-start text-xs\tfont-medium text-brand-7\">Return</p><p class=\"mt-2 text-start font-medium text-brand-61 md:text-base\">3 Jan, 2027</p><p class=\"text-sm text-brand-7\">Sunday</p></div></button></div></div></div><div style=\"animation:inAnimation 300ms ease-in\"><div class=\"absolute right-2 top-0 flex h-full cursor-pointer items-center justify-center\"><div class=\"relative h-[18px] w-[18px]\"><img/></div></div></div></div></div></div></div></div><div class=\"col-span-5 flex h-[76px] w-full items-center justify-center lg:col-span-2 lg:col-span-2  \"><div class=\"h-full w-full\"><div class=\"relative h-[76px] rounded-[8px] border-[1px] border-brand-5\" data-testid=\"select-traveller-input\"><div aria-hidden=\"true\" class=\"flex h-full flex-col justify-center pl-2.5\"><p class=\"w-full text-xs font-medium h-fit text-start text-brand-7\">Traveller, Class</p><p class=\"font-medium text-brand-8\">1 Traveller</p><p class=\"text-sm font-medium truncate text-brand-7\">Economy</p></div></div></div></div><div class=\"col-span-5 w-full md:hidden\"><div class=\"flex justify-start\"><div class=\"flex w-full gap-2 md:justify-start md:gap-5\"><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"Regular Fare-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"bg-brand-gradient bg-clip-text font-semibold text-transparent\">Regular Fare</div></div></div><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"Student Fare-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"font-medium text-brand-16\">Student Fare</div></div><div class=\"tooltip hidden w-72 text-xs md:block\"><div class=\"mt-1 rounded-lg bg-white px-4 py-2 font-normal text-brand-1 shadow-md\"><p class=\"mb-2 bg-brand-gradient bg-clip-text font-medium text-transparent\">Student Fare</p><p class=\"bg-brand-gradient bg-clip-text text-transparent\"> <!-- -->Only students above 12 years of age are eligible for special fares and/or additional baggage allowances. Carrying valid student ID cards and student visas (where applicable) is mandatory. else the passenger may be denied boarding or asked to pay for extra baggage.</p></div></div></div></div></div></div><div class=\" relative z-0 col-span-6 flex h-[76px] w-full items-center justify-center pb-3 md:col-span-6 lg:col-span-1 lg:pb-0\"><div class=\"absolute top-3 z-20 flex h-full w-full flex-col items-center lg:static\"><div class=\"md:hidden\"></div><button class=\" rounded-lg bg-brand-gradient px-4 py-3 hover:opacity-75 md:px-10 md:py-4  lg:h-full lg:w-full lg:px-0 lg:py-0 cursor-pointer\" data-testid=\"search-flight-button\"><div class=\"flex items-center justify-center gap-2 font-semibold text-brand-3 md:text-sm\"><div class=\"relative h-5 w-5 md:h-[30px] md:w-[30px]\"><img/></div><span class=\"lg:hidden\">Search</span> </div></button></div></div><div class=\"hidden md:flex\"><div class=\"flex justify-start\"><div class=\"flex w-full gap-2 md:justify-start md:gap-5\"><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"Regular Fare-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"bg-brand-gradient bg-clip-text font-semibold text-transparent\">Regular Fare</div></div></div><div class=\"has-tooltip\"><div class=\"flex cursor-pointer gap-2 truncate text-xs sm:text-sm\" data-testid=\"Student Fare-input\"><div><div class=\"relative h-full w-5\"><img/></div></div><div class=\"font-medium text-brand-16\">Student Fare</div></div><div class=\"tooltip hidden w-72 text-xs md:block\"><div class=\"mt-1 rounded-lg bg-white px-4 py-2 font-normal text-brand-1 shadow-md\"><p class=\"mb-2 bg-brand-gradient bg-clip-text font-medium text-transparent\">Student Fare</p><p class=\"bg-brand-gradient bg-clip-text text-transparent\"> <!-- -->Only students above 12 years of age are eligible for special fares and/or additional baggage allowances. Carrying valid student ID cards and student visas (where applicable) is mandatory. else the passenger may be denied boarding or asked to pay for extra baggage.</p></div></div></div></div></div></div></div></div></div></div></div>"
+  },
+  "datepicker": null
+}

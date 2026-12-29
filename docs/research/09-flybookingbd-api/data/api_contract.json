@@ -1,0 +1,98 @@
+{
+  "base_url": "https://api.flybookingbd.com/v1",
+  "content_type": "application/json",
+  "source": "docs/api/flybookingbd-auth.md (captured POSTs) + read-only OPTIONS/GET probes 2026-12-29",
+  "envelope": {
+    "status": "bool",
+    "status_code": "int (application code, NOT HTTP status)",
+    "message": "string"
+  },
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/v1/register",
+      "purpose": "Register agency/user; triggers OTP e-mail",
+      "request": {
+        "email": "user@example.com",
+        "mobile": "7XXXXXXXXX",
+        "companyName": "Example Travels",
+        "password": "ExamplePass1!",
+        "tradeLicenseNumber": "00000",
+        "civilAviationLicenseNumber": "0000",
+        "NID_Number": "0000000000",
+        "passportNumber": "XX0000000",
+        "division": "DHAKA",
+        "district": "DHAKA",
+        "zone": "DHAKA",
+        "title": "MR",
+        "firstName": "FIRST",
+        "lastName": "LAST",
+        "address": "DHAKA-1212",
+        "zip": "1212"
+      },
+      "field_notes": [
+        "16 fields; camelCase except NID_Number",
+        "mobile sample 10 digits, local BD format, no +880",
+        "title sample 'MR' (salutation)",
+        "division/district/zone uppercase BD admin units",
+        "all values in this file are EXAMPLE data - never send"
+      ],
+      "response_seen": "not captured for register success in the brief; envelope expected"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/register/register_otp_verify",
+      "purpose": "Verify registration OTP",
+      "request": {
+        "email": "user@example.com",
+        "otp": "0000"
+      },
+      "response_seen": {
+        "status": true,
+        "status_code": 200,
+        "message": "OTP Verification successfull. Please check your mail for login information."
+      }
+    }
+  ],
+  "live_observations": {
+    "GET /v1/register": {
+      "http": 200,
+      "content_type": "application/json",
+      "body": {
+        "status": false,
+        "status_code": 4,
+        "message": "Invalid JSON data sent in request body."
+      }
+    },
+    "GET /v1/register/register_otp_verify": "identical to above (HTTP 200, status_code 4)",
+    "GET /v1/register/": "identical (trailing slash tolerated)",
+    "OPTIONS /v1/register": {
+      "http": 200,
+      "cors": {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET, POST, OPTIONS, PUT, DELETE",
+        "Access-Control-Allow-Headers": "Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With"
+      },
+      "body": {
+        "status": false,
+        "status_code": 4,
+        "message": "Invalid JSON data sent in request body."
+      }
+    },
+    "OPTIONS /v1/login": {
+      "http": 404,
+      "note": "no CORS headers; CodeIgniter 404"
+    },
+    "OPTIONS /v1/airports": {
+      "http": 404,
+      "note": "no CORS headers; CodeIgniter 404"
+    }
+  },
+  "quirks": [
+    "App-level errors come back with HTTP 200 and status=false - gateways must inspect the body, not the HTTP code",
+    "Endpoints are method-agnostic: GET on a POST-only route returns the same JSON 'Invalid JSON data' error",
+    "CSRF cookies are set on API responses (csrf_cookie_name) but the captured JSON POSTs succeeded without a CSRF token",
+    "No rate-limit, request-id, or version headers observed",
+    "Unknown /v1/* paths return a CodeIgniter HTML 404 (not JSON)"
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/global-currency-config"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/lifestyle/shop/top-selling-brands"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/lifestyle/shop/items/top-selling-products"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/lifestyle/shop/global-categories"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/country"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/ads"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.sharetrip.net/api/v1/country"
+  }
+]

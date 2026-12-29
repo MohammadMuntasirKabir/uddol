@@ -1,0 +1,26 @@
+const { chromium } = require('/home/rownak/.hermes/cache/scratch/shotkit/node_modules/playwright-core');
+const fs = require('fs'); const path = require('path');
+(async () => {
+  const browser = await chromium.launch({ executablePath: '/usr/sbin/chromium', headless: true, args: ['--no-sandbox','--disable-gpu','--disable-dev-shm-usage'] });
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  const logs=[]; page.on('console', m=>{ if(['error','warning'].includes(m.type())) logs.push(m.type()+': '+m.text().slice(0,300)); });
+  page.on('pageerror', e=>logs.push('PAGEERROR: '+e.message.slice(0,300)));
+  await page.goto('https://sharetrip.net/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForTimeout(4500);
+  const input = page.locator('#auto-complete-wrapper input').first();
+  await input.click();
+  await page.waitForTimeout(600);
+  const before = await page.evaluate(()=>({lb:document.querySelectorAll('[role=listbox]').length, pop:document.querySelectorAll('.MuiAutocomplete-popper').length}));
+  await input.press('Control+A');
+  await input.type('dhaka', { delay: 150 });
+  await page.waitForTimeout(2500);
+  const afterType = await page.evaluate(()=>({lb:document.querySelectorAll('[role=listbox]').length, pop:document.querySelectorAll('.MuiAutocomplete-popper').length, expanded: document.querySelector('#auto-complete-wrapper input').getAttribute('aria-expanded'), active: document.querySelector('#auto-complete-wrapper input').getAttribute('aria-activedescendant')}));
+  await input.press('ArrowDown');
+  await page.waitForTimeout(800);
+  const afterDown = await page.evaluate(()=>({lb:document.querySelectorAll('[role=listbox]').length, pop:document.querySelectorAll('.MuiAutocomplete-popper').length, expanded: document.querySelector('#auto-complete-wrapper input').getAttribute('aria-expanded'), active: document.querySelector('#auto-complete-wrapper input').getAttribute('aria-activedescendant'), val: document.querySelector('#auto-complete-wrapper input').value}));
+  await page.screenshot({ path: path.join(__dirname, '..', 'screens', '03f-airport-arrowdown.png') });
+  fs.writeFileSync(path.join(__dirname,'..','data','autocomplete-probe3.json'), JSON.stringify({before,afterType,afterDown,logs},null,2));
+  console.log(JSON.stringify({before,afterType,afterDown,logs},null,1).slice(0,2500));
+  await browser.close();
+})();

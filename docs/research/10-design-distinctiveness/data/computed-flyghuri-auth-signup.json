@@ -1,0 +1,1554 @@
+{
+ "390": {
+  "url": "https://flyghuri.com/auth/signup",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "metaDescription": "Search, compare, and book flights to anywhere in the world",
+  "body": {
+   "tag": "body",
+   "cls": "bg-gray-100 antialiased",
+   "text": "Create your account Join to manage bookings and get faster checkout. Individual Business F",
+   "color": "#000000",
+   "bg": "#f3f4f6",
+   "bgImage": null,
+   "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 2047
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 167,
+   "background": [
+    [
+     "#ffffff",
+     14
+    ],
+    [
+     "#e2dbf2",
+     4
+    ],
+    [
+     "#572bb4",
+     3
+    ],
+    [
+     "#f2eef9",
+     3
+    ],
+    [
+     "#f3f4f6",
+     2
+    ],
+    [
+     "#472394",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     47
+    ],
+    [
+     "#1f2937",
+     29
+    ],
+    [
+     "#6b7280",
+     15
+    ],
+    [
+     "#4b5563",
+     13
+    ],
+    [
+     "#9ca3af",
+     5
+    ],
+    [
+     "#572bb4",
+     3
+    ],
+    [
+     "#361b70",
+     1
+    ],
+    [
+     "#472394",
+     1
+    ],
+    [
+     "#ffffff",
+     1
+    ],
+    [
+     "#111827",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__Inter_7c7bf3",
+     116
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     95
+    ],
+    [
+     "700",
+     15
+    ],
+    [
+     "600",
+     4
+    ],
+    [
+     "500",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     140
+    ],
+    [
+     "8px",
+     16
+    ],
+    [
+     "9999px",
+     4
+    ],
+    [
+     "12px",
+     2
+    ],
+    [
+     "12px 0px 0px 12px",
+     2
+    ],
+    [
+     "16px",
+     1
+    ],
+    [
+     "4px",
+     1
+    ],
+    [
+     "6px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     7
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(226, 219",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "header",
+     "cls": "fixed left-0 right-0 top-0 z-40 h-16 w-full transition-all duration-300 bg-primary-600 shadow-md",
+     "text": "",
+     "color": "#000000",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 64
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#000000",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "",
+     "href": "/auth/login",
+     "color": "#ffffff",
+     "weight": "700",
+     "size": "14px"
+    },
+    {
+     "text": "",
+     "href": "/auth/signup",
+     "color": "#572bb4",
+     "weight": "700",
+     "size": "14px"
+    }
+   ],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-2xl font-bold text-primary-800 tracking-tight",
+     "text": "Create your account",
+     "color": "#361b70",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "700",
+     "lineHeight": "32px",
+     "letterSpacing": "-0.6px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 57,
+      "y": 241,
+      "w": 276,
+      "h": 32
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-sm font-bold text-gray-900",
+     "text": "Age Calculator",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 443,
+      "y": 326,
+      "w": 101,
+      "h": 20
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "flex items-center justify-center w-10 h-10 rounded-lg transition-all bg-white/10 hover:bg-white/20",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 16,
+      "y": 12,
+      "w": 40,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-prim",
+     "text": "Individual",
+     "color": "#472394",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "10px 16px",
+     "rect": {
+      "x": 61,
+      "y": 345,
+      "w": 134,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hove",
+     "text": "Business",
+     "color": "#6b7280",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "10px 16px",
+     "rect": {
+      "x": 195,
+      "y": 345,
+      "w": 134,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary",
+     "text": "Verify",
+     "color": "#572bb4",
+     "bg": "#f2eef9",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "11px",
+     "fontWeight": "700",
+     "lineHeight": "16.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(201, 187, 231)",
+     "textTransform": "none",
+     "padding": "6px 10px",
+     "rect": {
+      "x": 270,
+      "y": 521,
+      "w": 55,
+      "h": 31
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50",
+     "text": "+880",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 8px 8px 12px",
+     "rect": {
+      "x": 58,
+      "y": 568,
+      "w": 103,
+      "h": 36
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "text-gray-400 hover:text-gray-600 transition-colors",
+     "text": "",
+     "color": "#9ca3af",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 195,
+      "y": 632,
+      "w": 16,
+      "h": 16
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-2 py-1 text-xs bg-primary-50 text-primary-600 hover:bg-primary-100 font-semibold rounded border border-primary-200 wh",
+     "text": "Auto Generate",
+     "color": "#572bb4",
+     "bg": "#f2eef9",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "4px",
+     "boxShadow": null,
+     "border": "1px solid rgb(201, 187, 231)",
+     "textTransform": "none",
+     "padding": "4px 8px",
+     "rect": {
+      "x": 219,
+      "y": 627,
+      "w": 102,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+     "text": "",
+     "color": "#9ca3af",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 305,
+      "y": 686,
+      "w": 16,
+      "h": 16
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "w-full bg-primary-600 hover:bg-primary-700 text-white px-5 py-3.5 rounded-xl text-sm font-bold transition-all flex items",
+     "text": "Create My Account",
+     "color": "#ffffff",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(226, 219, 242) 0px 1px 2px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "14px 20px",
+     "rect": {
+      "x": 57,
+      "y": 769,
+      "w": 276,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex",
+     "text": "",
+     "color": "#ffffff",
+     "bg": "#472394",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 318,
+      "y": 716,
+      "w": 48,
+      "h": 48
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-n",
+     "text": "",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px 8px 40px",
+     "rect": {
+      "x": 57,
+      "y": 413,
+      "w": 276,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-n",
+     "text": "",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px 8px 40px",
+     "rect": {
+      "x": 57,
+      "y": 463,
+      "w": 276,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-n",
+     "text": "",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 80px 8px 40px",
+     "rect": {
+      "x": 57,
+      "y": 517,
+      "w": 276,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 12px",
+     "rect": {
+      "x": 161,
+      "y": 568,
+      "w": 171,
+      "h": 36
+     }
+    }
+   ],
+   "forms": [
+    {
+     "tag": "form",
+     "cls": "space-y-4",
+     "text": "First Name Last Name Email Address Verify +880 Create Password Auto Generate Confirm Passw",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 57,
+      "y": 413,
+      "w": 276,
+      "h": 404
+     }
+    }
+   ],
+   "heroLike": [],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Create your account",
+    "Age Calculator"
+   ],
+   "h3Text": [
+    "Quick Links",
+    "Policies",
+    "Contact"
+   ],
+   "buttonTexts": [
+    "Individual",
+    "Business",
+    "Verify",
+    "+880",
+    "Auto Generate",
+    "Create My Account"
+   ],
+   "images": [
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo-dark.png",
+     "w": 124,
+     "h": 36
+    },
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo.png",
+     "w": 138,
+     "h": 40
+    },
+    {
+     "alt": "Bangladesh",
+     "src": "https://api.flyghuri.com/media/logo/countries/BD.svg",
+     "w": 20,
+     "h": 14
+    },
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo.png",
+     "w": 138,
+     "h": 40
+    },
+    {
+     "alt": "Google Play",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg",
+     "w": 135,
+     "h": 40
+    },
+    {
+     "alt": "App Store",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg",
+     "w": 135,
+     "h": 40
+    },
+    {
+     "alt": "IATA",
+     "src": "https://flyghuri.com/assets/partners/iata.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "D&B",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpartners%2Fdnb.webp&w=96&q=75",
+     "w": 28,
+     "h": 24
+    },
+    {
+     "alt": "bKash",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fbkash.png&w=96&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Nagad",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fnagad.webp&w=96&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Visa",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fvisa.png&w=128&q=75",
+     "w": 36,
+     "h": 20
+    },
+    {
+     "alt": "Mastercard",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fmastercard.png&w=96&q=75",
+     "w": 33,
+     "h": 20
+    },
+    {
+     "alt": "Amex",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Famex.webp&w=96&q=75",
+     "w": 32,
+     "h": 20
+    }
+   ],
+   "svgCount": 37,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/",
+   "/auth/login",
+   "/auth/signup",
+   "https://www.facebook.com/flyghuri",
+   "#",
+   "https://www.linkedin.com/company/flyghuri/posts/?feedView=all",
+   "/about-us",
+   "/careers",
+   "/press-media",
+   "/partners",
+   "/faq",
+   "/privacy-policy",
+   "/terms-and-conditions",
+   "/cancellation-reissue-policy",
+   "mailto:support@flyghuri.com",
+   "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html",
+   "https://flyghuri.com"
+  ],
+  "stylesheetHosts": [
+   "flyghuri.com"
+  ],
+  "scriptHosts": [
+   "flyghuri.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": []
+ },
+ "1440": {
+  "url": "https://flyghuri.com/auth/signup",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "metaDescription": "Search, compare, and book flights to anywhere in the world",
+  "body": {
+   "tag": "body",
+   "cls": "bg-gray-100 antialiased",
+   "text": "Sign In Sign Up Create your account Join to manage bookings and get faster checkout. Indiv",
+   "color": "#000000",
+   "bg": "#f3f4f6",
+   "bgImage": null,
+   "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 1269
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 166,
+   "background": [
+    [
+     "#ffffff",
+     14
+    ],
+    [
+     "#e2dbf2",
+     4
+    ],
+    [
+     "#572bb4",
+     3
+    ],
+    [
+     "#f2eef9",
+     3
+    ],
+    [
+     "#f3f4f6",
+     2
+    ],
+    [
+     "#472394",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     51
+    ],
+    [
+     "#1f2937",
+     29
+    ],
+    [
+     "#6b7280",
+     15
+    ],
+    [
+     "#4b5563",
+     13
+    ],
+    [
+     "#572bb4",
+     5
+    ],
+    [
+     "#9ca3af",
+     5
+    ],
+    [
+     "#ffffff",
+     3
+    ],
+    [
+     "#361b70",
+     1
+    ],
+    [
+     "#472394",
+     1
+    ],
+    [
+     "#111827",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__Inter_7c7bf3",
+     124
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     99
+    ],
+    [
+     "700",
+     19
+    ],
+    [
+     "600",
+     4
+    ],
+    [
+     "500",
+     2
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     140
+    ],
+    [
+     "8px",
+     15
+    ],
+    [
+     "9999px",
+     4
+    ],
+    [
+     "12px",
+     2
+    ],
+    [
+     "12px 0px 0px 12px",
+     2
+    ],
+    [
+     "16px",
+     1
+    ],
+    [
+     "4px",
+     1
+    ],
+    [
+     "6px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     7
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(226, 219",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "header",
+     "cls": "fixed left-0 right-0 top-0 z-40 h-16 w-full transition-all duration-300 bg-primary-600 shadow-md",
+     "text": "Sign In Sign Up",
+     "color": "#000000",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 64
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#000000",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Sign In",
+     "href": "/auth/login",
+     "color": "#ffffff",
+     "weight": "700",
+     "size": "14px"
+    },
+    {
+     "text": "Sign Up",
+     "href": "/auth/signup",
+     "color": "#572bb4",
+     "weight": "700",
+     "size": "14px"
+    }
+   ],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-2xl font-bold text-primary-800 tracking-tight",
+     "text": "Create your account",
+     "color": "#361b70",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "700",
+     "lineHeight": "32px",
+     "letterSpacing": "-0.6px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 369,
+      "y": 241,
+      "w": 702,
+      "h": 32
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-sm font-bold text-gray-900",
+     "text": "Age Calculator",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1493,
+      "y": 308,
+      "w": 101,
+      "h": 20
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all bg-white text-prim",
+     "text": "Individual",
+     "color": "#472394",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "10px 16px",
+     "rect": {
+      "x": 373,
+      "y": 325,
+      "w": 347,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold transition-all text-gray-500 hove",
+     "text": "Business",
+     "color": "#6b7280",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "10px 16px",
+     "rect": {
+      "x": 720,
+      "y": 325,
+      "w": 347,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-2.5 py-1.5 text-[11px] bg-primary-50 text-primary-600 hover:bg-primary-100 font-bold rounded-lg border border-primary",
+     "text": "Verify",
+     "color": "#572bb4",
+     "bg": "#f2eef9",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "11px",
+     "fontWeight": "700",
+     "lineHeight": "16.5px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(201, 187, 231)",
+     "textTransform": "none",
+     "padding": "6px 10px",
+     "rect": {
+      "x": 651,
+      "y": 451,
+      "w": 55,
+      "h": 31
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex items-center gap-1.5 pl-3 pr-2 py-2 border-r border-gray-300 hover:bg-gray-50 transition-colors disabled:opacity-50",
+     "text": "+880",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 8px 8px 12px",
+     "rect": {
+      "x": 727,
+      "y": 448,
+      "w": 103,
+      "h": 36
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "text-gray-400 hover:text-gray-600 transition-colors",
+     "text": "",
+     "color": "#9ca3af",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 933,
+      "y": 512,
+      "w": 16,
+      "h": 16
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-2 py-1 text-xs bg-primary-50 text-primary-600 hover:bg-primary-100 font-semibold rounded border border-primary-200 wh",
+     "text": "Auto Generate",
+     "color": "#572bb4",
+     "bg": "#f2eef9",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "4px",
+     "boxShadow": null,
+     "border": "1px solid rgb(201, 187, 231)",
+     "textTransform": "none",
+     "padding": "4px 8px",
+     "rect": {
+      "x": 957,
+      "y": 507,
+      "w": 102,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors z-10",
+     "text": "",
+     "color": "#9ca3af",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1043,
+      "y": 566,
+      "w": 16,
+      "h": 16
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "w-full bg-primary-600 hover:bg-primary-700 text-white px-5 py-3.5 rounded-xl text-sm font-bold transition-all flex items",
+     "text": "Create My Account",
+     "color": "#ffffff",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(226, 219, 242) 0px 1px 2px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "14px 20px",
+     "rect": {
+      "x": 369,
+      "y": 634,
+      "w": 702,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "bg-primary-700 text-white p-3 rounded-lg shadow-lg hover:bg-primary-800 transition-all duration-300 hover:scale-110 flex",
+     "text": "",
+     "color": "#ffffff",
+     "bg": "#472394",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 1368,
+      "y": 772,
+      "w": 48,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "fixed right-0 top-[56%] lg:top-[35%] -translate-y-1/2 z-[999] flex items-center justify-center bg-primary-600 text-white",
+     "text": "",
+     "color": "#ffffff",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px 0px 0px 12px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "12px",
+     "rect": {
+      "x": 1392,
+      "y": 291,
+      "w": 48,
+      "h": 48
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-n",
+     "text": "",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px 8px 40px",
+     "rect": {
+      "x": 369,
+      "y": 393,
+      "w": 345,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-n",
+     "text": "",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px 8px 40px",
+     "rect": {
+      "x": 726,
+      "y": 393,
+      "w": 345,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "block py-2 w-full text-sm text-gray-900 bg-transparent rounded-lg border border-gray-300 appearance-none focus:outline-n",
+     "text": "",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 80px 8px 40px",
+     "rect": {
+      "x": 369,
+      "y": 447,
+      "w": 345,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "flex-1 min-w-0 h-full px-3 text-sm bg-transparent outline-none disabled:cursor-not-allowed disabled:text-gray-400",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 12px",
+     "rect": {
+      "x": 830,
+      "y": 448,
+      "w": 240,
+      "h": 36
+     }
+    }
+   ],
+   "forms": [
+    {
+     "tag": "form",
+     "cls": "space-y-4",
+     "text": "First Name Last Name Email Address Verify +880 Create Password Auto Generate Confirm Passw",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 369,
+      "y": 393,
+      "w": 702,
+      "h": 289
+     }
+    }
+   ],
+   "heroLike": [],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Create your account",
+    "Age Calculator"
+   ],
+   "h3Text": [
+    "Quick Links",
+    "Policies",
+    "Contact"
+   ],
+   "buttonTexts": [
+    "Individual",
+    "Business",
+    "Verify",
+    "+880",
+    "Auto Generate",
+    "Create My Account"
+   ],
+   "images": [
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo-dark.png",
+     "w": 124,
+     "h": 36
+    },
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo.png",
+     "w": 138,
+     "h": 40
+    },
+    {
+     "alt": "Bangladesh",
+     "src": "https://api.flyghuri.com/media/logo/countries/BD.svg",
+     "w": 20,
+     "h": 14
+    },
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo.png",
+     "w": 138,
+     "h": 40
+    },
+    {
+     "alt": "Google Play",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg",
+     "w": 135,
+     "h": 40
+    },
+    {
+     "alt": "App Store",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg",
+     "w": 135,
+     "h": 40
+    },
+    {
+     "alt": "IATA",
+     "src": "https://flyghuri.com/assets/partners/iata.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "D&B",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpartners%2Fdnb.webp&w=96&q=75",
+     "w": 28,
+     "h": 24
+    },
+    {
+     "alt": "bKash",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fbkash.png&w=96&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Nagad",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fnagad.webp&w=96&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Visa",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fvisa.png&w=128&q=75",
+     "w": 36,
+     "h": 20
+    },
+    {
+     "alt": "Mastercard",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Fmastercard.png&w=96&q=75",
+     "w": 33,
+     "h": 20
+    },
+    {
+     "alt": "Amex",
+     "src": "https://flyghuri.com/_next/image?url=%2Fassets%2Fpayments%2Famex.webp&w=96&q=75",
+     "w": 32,
+     "h": 20
+    }
+   ],
+   "svgCount": 37,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/",
+   "/auth/login",
+   "/auth/signup",
+   "https://www.facebook.com/flyghuri",
+   "#",
+   "https://www.linkedin.com/company/flyghuri/posts/?feedView=all",
+   "/about-us",
+   "/careers",
+   "/press-media",
+   "/partners",
+   "/faq",
+   "/privacy-policy",
+   "/terms-and-conditions",
+   "/cancellation-reissue-policy",
+   "mailto:support@flyghuri.com",
+   "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html",
+   "https://flyghuri.com"
+  ],
+  "stylesheetHosts": [
+   "flyghuri.com"
+  ],
+  "scriptHosts": [
+   "flyghuri.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": []
+ }
+}

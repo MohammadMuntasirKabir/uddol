@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Home",
+  "href": "/",
+  "cls": "nuxt-link-active",
+  "title": null
+ },
+ {
+  "text": "Terms",
+  "href": "/terms",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "Talent & Culture",
+  "href": "/talent",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "About Us",
+  "href": "/about-us",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "Refund Policy",
+  "href": "/refund-policy",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "EMI Policy",
+  "href": "/emi-policy",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "Privacy Policy",
+  "href": "/privacy-policy",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "Corporate Solutions",
+  "href": "/corporatesolutions",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "Locate a GoZayaan Experience Center near you",
+  "href": "/experience-centers",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "info@gozayaan.com",
+  "href": "mailto:info@gozayaan.com",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "+88 09678 332211",
+  "href": "tel:+8809678332211",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "https://www.facebook.com/GoZayaanBD",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "https://www.youtube.com/channel/UCPcc3SEA1Ig3QMqNaW91-Ng",
+  "cls": "",
+  "title": null
+ },
+ {
+  "text": "",
+  "href": "https://www.instagram.com/gozayaan/",
+  "cls": "",
+  "title": null
+ }
+]

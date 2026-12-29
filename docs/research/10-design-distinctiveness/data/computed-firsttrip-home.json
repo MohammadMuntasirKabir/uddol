@@ -1,0 +1,2160 @@
+{
+ "390": {
+  "url": "https://firsttrip.com/",
+  "title": "Firsttrip | Flights, Hotels, Holidays, Visa, Umrah, & More",
+  "metaDescription": "Firsttrip: Seamlessly book flights, hotels, holiday packages, visas, and Umrah services all in one place. Your next adventure starts here!",
+  "body": {
+   "tag": "body",
+   "cls": "__variable_4944b4 __variable_618a02 __variable_bb2e19 bg-surface-page font-switzer font-normal",
+   "text": "✕ Flight Hotel Holiday Visa Umrah Promotions Business Class FT Club Sign In Sign Up Flight",
+   "color": "#000000",
+   "bg": "#ebeff4",
+   "bgImage": null,
+   "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -233,
+    "w": 390,
+    "h": 7979
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 632,
+   "background": [
+    [
+     "#eef4fa",
+     28
+    ],
+    [
+     "#ffffff",
+     14
+    ],
+    [
+     "#d93c29",
+     5
+    ],
+    [
+     "#f8fbfe",
+     4
+    ],
+    [
+     "#f3f4f6",
+     1
+    ],
+    [
+     "#f9eff0",
+     1
+    ],
+    [
+     "#000000",
+     1
+    ],
+    [
+     "#263340",
+     1
+    ],
+    [
+     "#0c141d",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     227
+    ],
+    [
+     "#ffffff",
+     93
+    ],
+    [
+     "#333333",
+     45
+    ],
+    [
+     "#767676",
+     15
+    ],
+    [
+     "#d93c29",
+     13
+    ],
+    [
+     "#1f2937",
+     7
+    ],
+    [
+     "#263340",
+     2
+    ],
+    [
+     "#b91c1c",
+     1
+    ],
+    [
+     "#ff620a",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__switzer_4944b4",
+     405
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     303
+    ],
+    [
+     "500",
+     71
+    ],
+    [
+     "700",
+     17
+    ],
+    [
+     "600",
+     14
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     529
+    ],
+    [
+     "8px",
+     38
+    ],
+    [
+     "16px",
+     36
+    ],
+    [
+     "9999px",
+     20
+    ],
+    [
+     "6px",
+     7
+    ],
+    [
+     "10px",
+     1
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     31
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24,",
+     4
+    ],
+    [
+     "rgba(16, 24, 40, 0.08) 0px 8px 40px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [],
+   "nav": [],
+   "navLinks": [],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "font-semibold text-ink-primary",
+     "text": "Save Big with Limited-Time Travel Offers",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 13,
+      "y": 690,
+      "w": 364,
+      "h": 72
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-lg font-semibold text-ink-primary md:text-4xl",
+     "text": "Popular Holiday Packages",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "lineHeight": "30px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 25,
+      "y": 1291,
+      "w": 340,
+      "h": 30
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Male",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": -425,
+      "y": 1687,
+      "w": 41,
+      "h": 24
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Kuala Lumpur",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": -168,
+      "y": 1687,
+      "w": 106,
+      "h": 24
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Bangkok",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": 139,
+      "y": 1687,
+      "w": 69,
+      "h": 24
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Singapore",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": 422,
+      "y": 1687,
+      "w": 80,
+      "h": 24
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-center font-bold text-ink-primary",
+     "text": "Travel Beyond Expectations with Our Trusted Airline Partners",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "24px",
+     "fontWeight": "700",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 25,
+      "y": 1817,
+      "w": 340,
+      "h": 108
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-center font-bold text-ink-primary md:text-start",
+     "text": "Your Ultimate Travel App",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "24px",
+     "fontWeight": "700",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 5,
+      "y": 3693,
+      "w": 380,
+      "h": 36
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "text-line-strong p-2",
+     "text": "",
+     "color": "#344054",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px",
+     "rect": {
+      "x": 5,
+      "y": 6,
+      "w": 44,
+      "h": 44
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "text-line-strong hover:bg-surface-soft mb-4 rounded-full p-2 text-md text-state-danger-deep transition-colors duration-2",
+     "text": "✕",
+     "color": "#b91c1c",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "18px",
+     "fontWeight": "400",
+     "lineHeight": "27px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px",
+     "rect": {
+      "x": -43,
+      "y": 30,
+      "w": 27,
+      "h": 43
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-brand-primar",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#d93c29",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 217,
+      "y": 8,
+      "w": 80,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-surface-base",
+     "text": "Sign Up",
+     "color": "#d93c29",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 305,
+      "y": 8,
+      "w": 80,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full cursor-pointer items-center justify-center text-xl\tfont-bold transition-all duration-200 eas",
+     "text": "Flight",
+     "color": "#d93c29",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "700",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 17,
+      "y": -153,
+      "w": 71,
+      "h": 68
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full cursor-pointer items-center justify-center text-xl\tfont-bold transition-all duration-200 eas",
+     "text": "Hotel",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "700",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 88,
+      "y": -153,
+      "w": 71,
+      "h": 68
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full cursor-pointer items-center justify-center text-xl\tfont-bold transition-all duration-200 eas",
+     "text": "Holiday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "700",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 159,
+      "y": -153,
+      "w": 71,
+      "h": 68
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full cursor-pointer items-center justify-center text-xl\tfont-bold transition-all duration-200 eas",
+     "text": "Visa",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "700",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 231,
+      "y": -153,
+      "w": 71,
+      "h": 68
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full cursor-pointer items-center justify-center text-xl\tfont-bold transition-all duration-200 eas",
+     "text": "Umrah",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "700",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 302,
+      "y": -153,
+      "w": 71,
+      "h": 68
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "relative flex h-full w-full justify-center pl-2.5  ",
+     "text": "Departure 31 Dec, 2026 Thursday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 38,
+      "y": 167,
+      "w": 156,
+      "h": 74
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5  text-sm font-normal text-transparent focus:",
+     "text": "",
+     "color": null,
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 38,
+      "y": -21,
+      "w": 314,
+      "h": 76
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 md:pl-4  text-sm font-normal text-transparen",
+     "text": "",
+     "color": null,
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 38,
+      "y": 73,
+      "w": 314,
+      "h": 76
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "div",
+     "cls": "group/search-panel relative w-full pt-6 md:pt-0",
+     "text": "Flight Hotel Holiday Visa Umrah One Way Round Trip Multi City From Dhaka DAC , Hazrat Shah",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "24px 0px 0px",
+     "rect": {
+      "x": 5,
+      "y": -177,
+      "w": 380,
+      "h": 720
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "rounded-xl bg-surface-base shadow-custom -mt-[28px] px-5 pb-12 md:pb-6 pt-12 md:px-6 group-data-[standalone-search]/sear",
+     "text": "One Way Round Trip Multi City From Dhaka DAC , Hazrat Shahjalal International Airport To C",
+     "color": "#000000",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px",
+     "boxShadow": "rgba(16, 24, 40, 0.08) 0px 8px 40px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "48px 20px",
+     "rect": {
+      "x": 17,
+      "y": -113,
+      "w": 356,
+      "h": 636
+     }
+    },
+    {
+     "tag": "section",
+     "cls": "container py-2",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px 0px",
+     "rect": {
+      "x": 5,
+      "y": 543,
+      "w": 380,
+      "h": 127
+     }
+    }
+   ],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Save Big with Limited-Time Travel Offers",
+    "Popular Holiday Packages",
+    "Male",
+    "Kuala Lumpur",
+    "Bangkok",
+    "Singapore",
+    "Travel Beyond Expectations with Our Trusted Airline Partners",
+    "Your Ultimate Travel App",
+    "Top Domestic Routes from Bangladesh",
+    "Top International Routes from Bangladesh",
+    "Start Exploring the World with Us!"
+   ],
+   "h3Text": [],
+   "buttonTexts": [
+    "✕",
+    "Sign In",
+    "Sign Up",
+    "Flight",
+    "Hotel",
+    "Holiday",
+    "Visa",
+    "Umrah",
+    "Departure 31 Dec, 2026 Thursday",
+    "Return 3 Jan, 2027 Sunday",
+    "Search",
+    "All",
+    "Download app",
+    "See More",
+    "Get Started →"
+   ],
+   "images": [
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Flogo-v2.svg&w=128&q=100",
+     "w": 118,
+     "h": 40
+    },
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Flogo-v2.svg&w=128&q=100",
+     "w": 118,
+     "h": 40
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Fb4b060a6-a8ce-4c6b-a521-4eac845a76cb.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Ff126a674-0d86-450b-aba6-57227509cb3f.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fd91ef62e-2438-4b25-865d-c2c5b59baf6c.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fc7a61c64-a6ad-4eda-9e10-524442a3619a.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Ff06a1d71-a721-4a9a-8cf3-7f7b0ec95826.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-promotions.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-business.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "icon",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-club.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Fb4b060a6-a8ce-4c6b-a521-4eac845a76cb.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Ff126a674-0d86-450b-aba6-57227509cb3f.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fd91ef62e-2438-4b25-865d-c2c5b59baf6c.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fc7a61c64-a6ad-4eda-9e10-524442a3619a.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Ff06a1d71-a721-4a9a-8cf3-7f7b0ec95826.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fswap_arrow.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2FgrayCross.svg&w=32&q=75",
+     "w": 18,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fmain-search.svg&w=32&q=75",
+     "w": 20,
+     "h": 20
+    },
+    {
+     "alt": "Firsttrip OVC",
+     "src": "https://cdn.firsttrip.com/AdminUpload/PromotionalBanner/13-Nov-2026/24e38da568764046840b002f124a1887cc7a063ac0854bc0b113ee1aef0d4838.png",
+     "w": 380,
+     "h": 111
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F28-Dec-2026%2Fc344074b16624079aabc93ada1c2f132aef88ad5db8e4230a3e0d4938b1ee05f.jpeg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F09-Dec-2026%2Ffc1dbdaf23ba44a5a4a54620250dcbd1e6df85d94e204898b6a7d4ce9740e4a1.jpeg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F24-Dec-2026%2Fb275bd9281dc4331b233fdb86e71eb1602370d0792d9440284eb02c4ba58f857.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F25-Oct-2026%2Fde468e48af364c459a62591c0314eff5c9d277c1cf0b49deba87d8659895aaf4.jpeg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F25-Oct-2026%2Fc08f3e7cd9c34d758117b0afc98c10e6a1d35c264dee4791955f0f3791e5c39d.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F25-Oct-2026%2Fc7f47b4475e446b08dee484f77e6a46598a6fcea904e40a488b1e15816c91f74.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F07-Oct-2026%2Fddf09914692443a2b4e421feb4e8817b21c6d47392c2434cacff2a8be82c1965.jpeg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F11-Sep-2025%2F6fd29202-88a8-4b18-bd37-8d5b7c68f64a.png&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F02-Jun-2026%2F2bfc500d5c7d4357aeaa57e7974d8b419cdc9f3a84c1413f8d80c9d23a3c973a.jpg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F15-Jul-2026%2Fc7ee0c17d8f24f08b69d51869ed8c5d34f85daa801bd40c8a2c16f00e7f77929.jpeg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F15-Jul-2026%2Fe6f0f0d70eb5469c8d3848442ce5bafe92347211d2284a40b883e10d90445595.jpeg&w=400&q=75",
+     "w": 270,
+     "h": 163
+    }
+   ],
+   "svgCount": 14,
+   "bgImageUrls": [
+    "url(\"https://firsttrip.com/_next/static/media/travel-watermark.788fd66f.svg\")"
+   ]
+  },
+  "links": [
+   "/flight",
+   "/signin",
+   "/signup",
+   "/profile/my-bookings",
+   "/",
+   "/profile",
+   "/profile/support",
+   "/holiday/package/custom-package",
+   "/blog/ebl-x-firsttrip-international-783c7d40",
+   "/blog/ebl-x-firsttrip-super-saver-campaign-8772d25c",
+   "/blog/citytouch-x-firsttrip-campaign-9ad43a87",
+   "/blog/fly-smart-with-firsttrip--gpstar-19dd8b22",
+   "/blog/seamless-travel-with-banglalink-orange-club-6e033c95",
+   "/blog/seamless-flights-with-elite-benefits-2a31c0f3",
+   "/blog/up-to-70-discount-on-domestic-hotels-eb0fac71",
+   "/blog/firsttrip-online-emi-46fc22e7",
+   "/blog/exclusive-air-fare-deals-for-international-students-80fc44ae",
+   "/blog/balaka-executive-lounge-11d40048",
+   "/blog/ebl-skylounge-7efb195e",
+   "/blog/refund-protection-for-flight-cancellation-82bdbd22",
+   "https://www.facebook.com/waltonliftofficial",
+   "https://foodibd.go.link/iweiJ",
+   "/holiday/ISMlJEBRKl5AKEFAg2cqN4hQJg0LDLSXmhSegJ9NmA",
+   "/holiday/ISMlJEBRKl5AKEFAg2crJCQ_Pg77VZktE3uDf5ynTw",
+   "/holiday/ISMlJEBRKl5AKEFAgGUgBEXCwR6t42yVO4iwvitLPg",
+   "/holiday/ISMlJEBRKl5AKEFAg20ghBUGzncSQSNvZWZMngTYdw",
+   "/airline/us-bangla-airlines-bs",
+   "/airline/air-astra-2a",
+   "/airline/novo-air-vq",
+   "/airline/biman-bangladesh-airlines-bg",
+   "/airline/qatar-airways-qr",
+   "/airline/emirates-ek",
+   "/airline/singapore-airlines-sq",
+   "/airline/malaysia-airlines-mh",
+   "/airline/turkish-airlines-tk",
+   "/airline/air-india-ai",
+   "/airline/cathay-pacific-cx",
+   "/airline/indigo-6e",
+   "/airline/air-arabia-g9",
+   "/airline/srilankan-airlines-ul",
+   "/airline/china-southern-airline-cz",
+   "/airline/etihad-airways-ey",
+   "/apps",
+   "/flight-routes/dhaka-to-coxs-bazar-air-ticket-price",
+   "/flight-routes/dhaka-to-sylhet-air-ticket-price",
+   "/flight-routes/dhaka-to-chattogram-air-ticket-price",
+   "/flight-routes/dhaka-to-barisal-air-ticket-price",
+   "/flight-routes/dhaka-to-saidpur-air-ticket-price",
+   "/flight-routes/dhaka-to-rajshahi-air-ticket-price",
+   "/flight-routes/dhaka-to-jashore-air-ticket-price",
+   "/flight-routes/dhaka-to-vancouver-air-ticket-price",
+   "/flight-routes/dhaka-to-bali-air-ticket-price",
+   "/flight-routes/dhaka-to-sydney-air-ticket-price",
+   "/flight-routes/dhaka-to-sri-lanka-air-ticket-price",
+   "/flight-routes/dhaka-to-london-air-ticket-price",
+   "/flight-routes/dhaka-to-dubai-air-ticket-price",
+   "/flight-routes/dhaka-to-china-air-ticket-price",
+   "/flight-routes/dhaka-to-singapore-air-ticket-price",
+   "/flight-routes/dhaka-to-kuala-lumpur-air-ticket-price",
+   "https://www.facebook.com/firsttrip.official/",
+   "https://x.com/firsttrip_offc",
+   "https://www.instagram.com/firsttrip.official/",
+   "https://www.linkedin.com/company/firsttripofficial",
+   "https://www.youtube.com/@firsttrip.official",
+   "https://www.tiktok.com/@firsttrip.official",
+   "/hotel",
+   "/holiday",
+   "/visa",
+   "/umrah",
+   "/firsttrip-offers",
+   "/business-class",
+   "/ft-club",
+   "https://blog.firsttrip.com/",
+   "/about-us",
+   "/about-us?id=contact_us",
+   "/terms-conditions",
+   "/privacy-policy",
+   "/media-center",
+   "/emi-policy",
+   "/faq"
+  ],
+  "stylesheetHosts": [
+   "firsttrip.com"
+  ],
+  "scriptHosts": [
+   "scripts.clarity.ms",
+   "www.clarity.ms",
+   "web.routing.firsttrip.com",
+   "connect.facebook.net",
+   "www.googletagmanager.com",
+   "firsttrip.com",
+   "googleads.g.doubleclick.net"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": []
+ },
+ "1440": {
+  "url": "https://firsttrip.com/",
+  "title": "Firsttrip | Flights, Hotels, Holidays, Visa, Umrah, & More",
+  "metaDescription": "Firsttrip: Seamlessly book flights, hotels, holiday packages, visas, and Umrah services all in one place. Your next adventure starts here!",
+  "body": {
+   "tag": "body",
+   "cls": "__variable_4944b4 __variable_618a02 __variable_bb2e19 bg-surface-page font-switzer font-normal",
+   "text": "Flight Hotel Holiday Visa Umrah Promotions Business Class FT Club Sign In Sign Up Create A",
+   "color": "#000000",
+   "bg": "#ebeff4",
+   "bgImage": null,
+   "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": -186,
+    "w": 1440,
+    "h": 5283
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 641,
+   "background": [
+    [
+     "#eef4fa",
+     28
+    ],
+    [
+     "#ffffff",
+     13
+    ],
+    [
+     "#d93c29",
+     5
+    ],
+    [
+     "#f8fbfe",
+     3
+    ],
+    [
+     "#f3f4f6",
+     2
+    ],
+    [
+     "#f9eff0",
+     1
+    ],
+    [
+     "#000000",
+     1
+    ],
+    [
+     "#263340",
+     1
+    ],
+    [
+     "#0c141d",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     228
+    ],
+    [
+     "#ffffff",
+     94
+    ],
+    [
+     "#333333",
+     45
+    ],
+    [
+     "#767676",
+     15
+    ],
+    [
+     "#d93c29",
+     13
+    ],
+    [
+     "#263340",
+     2
+    ],
+    [
+     "#ff620a",
+     1
+    ]
+   ],
+   "fonts": [
+    [
+     "__switzer_4944b4",
+     399
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     297
+    ],
+    [
+     "500",
+     70
+    ],
+    [
+     "700",
+     18
+    ],
+    [
+     "600",
+     14
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     543
+    ],
+    [
+     "16px",
+     36
+    ],
+    [
+     "8px",
+     29
+    ],
+    [
+     "9999px",
+     24
+    ],
+    [
+     "6px",
+     7
+    ],
+    [
+     "10px",
+     1
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     30
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24,",
+     4
+    ],
+    [
+     "rgba(16, 24, 40, 0.08) 0px 8px 40px 0px",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [],
+   "nav": [],
+   "navLinks": [],
+   "h1": [
+    {
+     "tag": "h1",
+     "cls": "text-xl font-bold md:text-6xl",
+     "text": "Create A New Story With Every Trip",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "48px",
+     "fontWeight": "700",
+     "lineHeight": "72px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": -66,
+      "w": 1140,
+      "h": 72
+     }
+    }
+   ],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "font-semibold text-ink-primary",
+     "text": "Save Big with Limited-Time Travel Offers",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": 720,
+      "w": 593,
+      "h": 48
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-lg font-semibold text-ink-primary md:text-4xl",
+     "text": "Popular Holiday Packages",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": 1417,
+      "w": 1140,
+      "h": 48
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Male",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "600",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": 256,
+      "y": 1816,
+      "w": 54,
+      "h": 33
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Kuala Lumpur",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "600",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": 501,
+      "y": 1816,
+      "w": 144,
+      "h": 33
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Bangkok",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "600",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": 815,
+      "y": 1816,
+      "w": 93,
+      "h": 33
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "pr-1 text-base font-semibold text-ink-inverse sm:text-xl",
+     "text": "Singapore",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "22px",
+     "fontWeight": "600",
+     "lineHeight": "33px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 4px 0px 0px",
+     "rect": {
+      "x": 1096,
+      "y": 1816,
+      "w": 109,
+      "h": 33
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-center font-bold text-ink-primary",
+     "text": "Travel Beyond Expectations with Our Trusted Airline Partners",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "32px",
+     "fontWeight": "700",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": 1993,
+      "w": 1140,
+      "h": 48
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-center font-bold text-ink-primary md:text-start",
+     "text": "Your Ultimate Travel App",
+     "color": "#333333",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "32px",
+     "fontWeight": "700",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 720,
+      "y": 2757,
+      "w": 570,
+      "h": 48
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Flight",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 404,
+      "y": 16,
+      "w": 35,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Hotel",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 471,
+      "y": 16,
+      "w": 34,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Holiday",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 537,
+      "y": 16,
+      "w": 48,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Visa",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 617,
+      "y": 16,
+      "w": 28,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Umrah",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 677,
+      "y": 16,
+      "w": 43,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Promotions",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 752,
+      "y": 16,
+      "w": 73,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "Business Class",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 858,
+      "y": 16,
+      "w": 98,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "gap-1, group flex cursor-pointer flex-col items-center justify-center",
+     "text": "FT Club",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 988,
+      "y": 16,
+      "w": 48,
+      "h": 48
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-brand-primar",
+     "text": "Sign In",
+     "color": "#ffffff",
+     "bg": "#d93c29",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1084,
+      "y": 20,
+      "w": 99,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "flex h-10 w-20 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-primary bg-surface-base",
+     "text": "Sign Up",
+     "color": "#d93c29",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "600",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(217, 60, 41)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1191,
+      "y": 20,
+      "w": 99,
+      "h": 40
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5  text-sm font-normal text-transparent focus:",
+     "text": "",
+     "color": null,
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 10px",
+     "rect": {
+      "x": 175,
+      "y": 206,
+      "w": 187,
+      "h": 76
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "hidden-autofill-safari h-[76px] w-full cursor-pointer bg-transparent pl-2.5 md:pl-4  text-sm font-normal text-transparen",
+     "text": "",
+     "color": null,
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "21px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px 0px 0px 16px",
+     "rect": {
+      "x": 376,
+      "y": 206,
+      "w": 187,
+      "h": 76
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "div",
+     "cls": "group/search-panel relative w-full pt-6 md:pt-0",
+     "text": "Create A New Story With Every Trip Flight, Hotel, Holiday, Visa & Umrah at your fingertips",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 150,
+      "y": -66,
+      "w": 1140,
+      "h": 437
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "rounded-xl bg-surface-base shadow-custom -mt-[28px] px-5 pb-12 md:pb-6 pt-12 md:px-6 group-data-[standalone-search]/sear",
+     "text": "One Way Round Trip Multi City From Dhaka DAC , Hazrat Shahjalal International Airport To C",
+     "color": "#000000",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px",
+     "boxShadow": "rgba(16, 24, 40, 0.08) 0px 8px 40px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "48px 24px 24px",
+     "rect": {
+      "x": 150,
+      "y": 113,
+      "w": 1140,
+      "h": 238
+     }
+    },
+    {
+     "tag": "section",
+     "cls": "container py-2",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__switzer_4944b4, __switzer_Fallback_4944b4",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px 0px",
+     "rect": {
+      "x": 150,
+      "y": 371,
+      "w": 1140,
+      "h": 349
+     }
+    }
+   ],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [
+    "Create A New Story With Every Trip"
+   ],
+   "h2Text": [
+    "Save Big with Limited-Time Travel Offers",
+    "Popular Holiday Packages",
+    "Male",
+    "Kuala Lumpur",
+    "Bangkok",
+    "Singapore",
+    "Travel Beyond Expectations with Our Trusted Airline Partners",
+    "Your Ultimate Travel App",
+    "Top Domestic Routes from Bangladesh",
+    "Top International Routes from Bangladesh",
+    "Start Exploring the World with Us!"
+   ],
+   "h3Text": [],
+   "buttonTexts": [
+    "Flight",
+    "Hotel",
+    "Holiday",
+    "Visa",
+    "Umrah",
+    "Promotions",
+    "Business Class",
+    "FT Club",
+    "Sign In",
+    "Sign Up",
+    "Departure 31 Dec, 2026 Thursday",
+    "Return 3 Jan, 2027 Sunday",
+    "All",
+    "Download app",
+    "See More",
+    "Get Started →"
+   ],
+   "images": [
+    {
+     "alt": "Firsttrip logo",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Flogo-v2.svg&w=256&q=100",
+     "w": 153,
+     "h": 52
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Fb4b060a6-a8ce-4c6b-a521-4eac845a76cb.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Ff126a674-0d86-450b-aba6-57227509cb3f.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fd91ef62e-2438-4b25-865d-c2c5b59baf6c.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fc7a61c64-a6ad-4eda-9e10-524442a3619a.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Ff06a1d71-a721-4a9a-8cf3-7f7b0ec95826.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-promotions.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-business.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fnav-club.svg&w=32&q=75",
+     "w": 25,
+     "h": 25
+    },
+    {
+     "alt": "background_video_Image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fbrand%2Ffirsttrip%2Fhome-hero-poster.webp&w=750&q=75",
+     "w": 1440,
+     "h": 308
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Fb4b060a6-a8ce-4c6b-a521-4eac845a76cb.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Ff126a674-0d86-450b-aba6-57227509cb3f.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fd91ef62e-2438-4b25-865d-c2c5b59baf6c.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F15-Jul-2024%2Fc7a61c64-a6ad-4eda-9e10-524442a3619a.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FB2CService%2F18-Aug-2024%2Ff06a1d71-a721-4a9a-8cf3-7f7b0ec95826.svg&w=32&q=75",
+     "w": 32,
+     "h": 32
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fswap_arrow.svg&w=32&q=75",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2FgrayCross.svg&w=32&q=75",
+     "w": 18,
+     "h": 18
+    },
+    {
+     "alt": "image",
+     "src": "https://firsttrip.com/_next/image?url=%2Fimages%2Ficons%2Fmain-search.svg&w=32&q=75",
+     "w": 30,
+     "h": 30
+    },
+    {
+     "alt": "Firsttrip OVC",
+     "src": "https://cdn.firsttrip.com/AdminUpload/PromotionalBanner/13-Nov-2026/24e38da568764046840b002f124a1887cc7a063ac0854bc0b113ee1aef0d4838.png",
+     "w": 1140,
+     "h": 333
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F28-Dec-2026%2Fc344074b16624079aabc93ada1c2f132aef88ad5db8e4230a3e0d4938b1ee05f.jpeg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F09-Dec-2026%2Ffc1dbdaf23ba44a5a4a54620250dcbd1e6df85d94e204898b6a7d4ce9740e4a1.jpeg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F24-Dec-2026%2Fb275bd9281dc4331b233fdb86e71eb1602370d0792d9440284eb02c4ba58f857.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F25-Oct-2026%2Fde468e48af364c459a62591c0314eff5c9d277c1cf0b49deba87d8659895aaf4.jpeg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F25-Oct-2026%2Fc08f3e7cd9c34d758117b0afc98c10e6a1d35c264dee4791955f0f3791e5c39d.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F25-Oct-2026%2Fc7f47b4475e446b08dee484f77e6a46598a6fcea904e40a488b1e15816c91f74.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F07-Oct-2026%2Fddf09914692443a2b4e421feb4e8817b21c6d47392c2434cacff2a8be82c1965.jpeg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F11-Sep-2025%2F6fd29202-88a8-4b18-bd37-8d5b7c68f64a.png&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F02-Jun-2026%2F2bfc500d5c7d4357aeaa57e7974d8b419cdc9f3a84c1413f8d80c9d23a3c973a.jpg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F15-Jul-2026%2Fc7ee0c17d8f24f08b69d51869ed8c5d34f85daa801bd40c8a2c16f00e7f77929.jpeg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    },
+    {
+     "alt": "special offer",
+     "src": "https://firsttrip.com/_next/image?url=https%3A%2F%2Fcdn.firsttrip.com%2FAdminUpload%2FHotDeal%2F15-Jul-2026%2Fe6f0f0d70eb5469c8d3848442ce5bafe92347211d2284a40b883e10d90445595.jpeg&w=750&q=75",
+     "w": 365,
+     "h": 220
+    }
+   ],
+   "svgCount": 14,
+   "bgImageUrls": [
+    "url(\"https://firsttrip.com/_next/static/media/travel-watermark.788fd66f.svg\")"
+   ]
+  },
+  "links": [
+   "/flight",
+   "/signin",
+   "/signup",
+   "/profile/my-bookings",
+   "/",
+   "/profile",
+   "/profile/support",
+   "/holiday/package/custom-package",
+   "/blog/ebl-x-firsttrip-international-783c7d40",
+   "/blog/ebl-x-firsttrip-super-saver-campaign-8772d25c",
+   "/blog/citytouch-x-firsttrip-campaign-9ad43a87",
+   "/blog/fly-smart-with-firsttrip--gpstar-19dd8b22",
+   "/blog/seamless-travel-with-banglalink-orange-club-6e033c95",
+   "/blog/seamless-flights-with-elite-benefits-2a31c0f3",
+   "/blog/up-to-70-discount-on-domestic-hotels-eb0fac71",
+   "/blog/firsttrip-online-emi-46fc22e7",
+   "/blog/exclusive-air-fare-deals-for-international-students-80fc44ae",
+   "/blog/balaka-executive-lounge-11d40048",
+   "/blog/ebl-skylounge-7efb195e",
+   "/blog/refund-protection-for-flight-cancellation-82bdbd22",
+   "https://www.facebook.com/waltonliftofficial",
+   "https://foodibd.go.link/iweiJ",
+   "/holiday/ISMlJEBRKl5AKEFAg2cqN4hQJg0LDLSXmhSegJ9NmA",
+   "/holiday/ISMlJEBRKl5AKEFAg2crJCQ_Pg77VZktE3uDf5ynTw",
+   "/holiday/ISMlJEBRKl5AKEFAgGUgBEXCwR6t42yVO4iwvitLPg",
+   "/holiday/ISMlJEBRKl5AKEFAg20ghBUGzncSQSNvZWZMngTYdw",
+   "/airline/us-bangla-airlines-bs",
+   "/airline/air-astra-2a",
+   "/airline/novo-air-vq",
+   "/airline/biman-bangladesh-airlines-bg",
+   "/airline/qatar-airways-qr",
+   "/airline/emirates-ek",
+   "/airline/singapore-airlines-sq",
+   "/airline/malaysia-airlines-mh",
+   "/airline/turkish-airlines-tk",
+   "/airline/air-india-ai",
+   "/airline/cathay-pacific-cx",
+   "/airline/indigo-6e",
+   "/airline/air-arabia-g9",
+   "/airline/srilankan-airlines-ul",
+   "/airline/china-southern-airline-cz",
+   "/airline/etihad-airways-ey",
+   "/apps",
+   "/flight-routes/dhaka-to-coxs-bazar-air-ticket-price",
+   "/flight-routes/dhaka-to-sylhet-air-ticket-price",
+   "/flight-routes/dhaka-to-chattogram-air-ticket-price",
+   "/flight-routes/dhaka-to-barisal-air-ticket-price",
+   "/flight-routes/dhaka-to-saidpur-air-ticket-price",
+   "/flight-routes/dhaka-to-rajshahi-air-ticket-price",
+   "/flight-routes/dhaka-to-jashore-air-ticket-price",
+   "/flight-routes/dhaka-to-vancouver-air-ticket-price",
+   "/flight-routes/dhaka-to-bali-air-ticket-price",
+   "/flight-routes/dhaka-to-sydney-air-ticket-price",
+   "/flight-routes/dhaka-to-sri-lanka-air-ticket-price",
+   "/flight-routes/dhaka-to-london-air-ticket-price",
+   "/flight-routes/dhaka-to-dubai-air-ticket-price",
+   "/flight-routes/dhaka-to-china-air-ticket-price",
+   "/flight-routes/dhaka-to-singapore-air-ticket-price",
+   "/flight-routes/dhaka-to-kuala-lumpur-air-ticket-price",
+   "https://www.facebook.com/firsttrip.official/",
+   "https://x.com/firsttrip_offc",
+   "https://www.instagram.com/firsttrip.official/",
+   "https://www.linkedin.com/company/firsttripofficial",
+   "https://www.youtube.com/@firsttrip.official",
+   "https://www.tiktok.com/@firsttrip.official",
+   "/hotel",
+   "/holiday",
+   "/visa",
+   "/umrah",
+   "/firsttrip-offers",
+   "/business-class",
+   "/ft-club",
+   "https://blog.firsttrip.com/",
+   "/about-us",
+   "/about-us?id=contact_us",
+   "/terms-conditions",
+   "/privacy-policy",
+   "/media-center",
+   "/emi-policy",
+   "/faq"
+  ],
+  "stylesheetHosts": [
+   "firsttrip.com"
+  ],
+  "scriptHosts": [
+   "scripts.clarity.ms",
+   "www.clarity.ms",
+   "web.routing.firsttrip.com",
+   "connect.facebook.net",
+   "www.googletagmanager.com",
+   "firsttrip.com",
+   "googleads.g.doubleclick.net"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": [
+   "POST https://h.clarity.ms/collect",
+   "POST https://h.clarity.ms/collect",
+   "POST https://h.clarity.ms/collect"
+  ]
+ }
+}

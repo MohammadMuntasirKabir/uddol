@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "source": "Next.js client chunks: app/auth/signup/page-c52c365931b9ea97.js, app/auth/login/page-eee9c54fd4761e82.js, app/auth/forgot-password/page-f2d7e594859d5871.js, app/auth/reset-password/page-4946bc059e8ae3b6.js, 9741-1b609f2464ca8a7a.js (RTK Query auth endpoints), layout-f0bd13214314f1ce.js",
+    "captured_at": "2026-12-29T14:15Z",
+    "note": "Paths/methods/DTO names are static observations from shipped client JS. No live write request was sent during recon; request bodies below were observed only against locally mocked responses."
+  },
+  "transport": {
+    "base_url": "https://api.flyghuri.com/api/v1",
+    "websocket_origin": "wss://api.flyghuri.com",
+    "credentials": "include (cross-origin cookies accepted)",
+    "headers": {
+      "Content-Type": "application/json (skipped when body is FormData)",
+      "Authorization": "Bearer <auth.token.access> (only when a token exists)",
+      "X-Portal-Type": "b2c (always, on every request)"
+    },
+    "http_client": "Redux Toolkit Query createApi + custom fetchBaseQuery wrapper",
+    "response_envelope": { "status": "success | false", "code": "int (200 ok, 201 login-otp challenge, 4xx errors)", "message": "string", "data": "object|array (on success)", "errors": "field map or string (on validation failure)" },
+    "error_handling": {
+      "401": "if error body has `detail` -> dispatch clearAuth(); no refresh-token call is present in the auth chunks",
+      "403": "hard redirect window.location.href = '/access-denied'",
+      "error_text_extraction": "if message contains 'Details:' -> slice after it and look for a nested JSON key message/errors/error/detail first line; then falls back to raw text",
+      "post_side_effects": "any non-GET success except /auth/logout and /flight/select-ssr/* invalidates RTK tags: profile, BookingQueue, topups, reports, dashboard"
+    }
+  },
+  "token_storage": {
+    "library": "redux-persist",
+    "key": "persist:auth",
+    "storage": "localStorage (redux-persist createWebStorage('local'))",
+    "whitelisted_state": ["user", "token", "isAuthenticated"],
+    "state_shape": { "user": "object", "token": { "access": "JWT/opaque string", "refresh": "string" }, "isAuthenticated": "boolean" },
+    "security_note": "Access token is JS-readable (localStorage). No HttpOnly cookie reliance for the bearer token; cookies are also sent (credentials: include)."
+  },
+  "auth_endpoints": [
+    {
+      "method": "POST", "path": "/auth/register", "caller": "signup > Individual > Create My Account",
+      "request": { "first_name": "string", "last_name": "string", "email": "string", "password": "string", "phone_code": "string e.g. +880", "phone_number": "string digits (no leading 0 for BD)", "email_verified_at": "ISO-8601 string, from verify-email-otp response" },
+      "client_validation": "firstName/lastName required + letters only, email regex + must be verified, phone required + digit length per ISO, password >=8 with upper/lower/digit/@$!%*?&, confirmPassword match",
+      "success_handling": "response.status === 'success' -> toast 'Account created successfully! Please sign in.' -> router.push('/auth/login')",
+      "observed": "not sent live (mocked only)"
+    },
+    {
+      "method": "POST", "path": "/auth/agency-register", "caller": "signup > Business > Review > Register Agency > confirm",
+      "request": {
+        "agency": { "agency_name": "string (required in UI)", "phone_code": "string|omitted", "phone_number": "string|omitted", "email": "string|omitted", "city": "number|omitted", "country": "number|omitted", "address": "string|omitted", "iata_number": "string|omitted", "currency": "number|omitted", "nid_front_copy": "url|omitted", "trade_license_copy": "url|omitted", "civilaviation_copy": "url|omitted", "tin_copy": "url|omitted", "incorporation_certificate_copy": "url|omitted", "logo": "url|omitted", "refcode": "string|omitted (?refcode query param)" },
+        "user": { "first_name": "string", "last_name": "string", "email": "string", "password": "string", "phone_code": "string", "phone_number": "string", "email_verified_at": "ISO-8601 string" }
+      },
+      "optional_field_rule": "empty strings become undefined/omitted from the JSON body",
+      "success_handling": "response.status === 'success' -> toast(response.message || 'Agency registration submitted successfully!') -> router.push('/auth/login')",
+      "observed": "not sent live (mocked only)"
+    },
+    {
+      "method": "POST", "path": "/auth/login", "caller": "login > Sign In",
+      "request": { "email": "string", "password": "string", "rememberMe": "boolean" },
+      "responses": {
+        "200 + status success + data.user + data.token": "store credentials {user, token} -> sessionStorage show_promo_popup=1 -> router.replace('/')",
+        "201": "OTP challenge -> open 'Verify your email' 6-digit modal (email kept in state)",
+        "401/422": "throws; red error box from errors map or message"
+      },
+      "observed": "mocked; no real credentials submitted"
+    },
+    {
+      "method": "POST", "path": "/auth/validate-login-otp", "caller": "login OTP modal (Verify & Sign In / resend uses /auth/login again)",
+      "request": { "email": "string", "otp": "string 6 digits", "remember_device": "boolean (checkbox 'Do not ask for OTP for the next 12 hours')" },
+      "success": "status success with data.user + data.token -> credentials stored, sessionStorage show_promo_popup=1, router.replace('/')",
+      "observed": "mocked; saw redirect to / and show_promo_popup=1"
+    },
+    {
+      "method": "POST", "path": "/auth/send-email-verification", "caller": "signup email 'Verify' button (individual + business)",
+      "request": { "email": "string" },
+      "client_gate": "button disabled when email empty; invalid email sets field error 'Enter a valid email address' and skips request",
+      "success": "opens OTP modal titled 'Verify your email'; error -> field error (translated error text || 'Failed to send verification code')",
+      "observed_payload": "{\"email\":\"uddol.recon@example.com\"} (mock fulfilled)"
+    },
+    {
+      "method": "POST", "path": "/auth/verify-email-otp", "caller": "signup OTP modal 'Verify Email'",
+      "request": { "email": "string", "otp": "string (6 digits shown by UI though reference API notes say 4-digit sample)" },
+      "success": "uses response.data.email_verified_at (stored in state, later sent as email_verified_at on register/agency-register); sets Verified badge; closes modal",
+      "observed_payload": "{\"email\":\"uddol.recon@example.com\",\"otp\":\"123456\"} (mock fulfilled)"
+    },
+    {
+      "method": "POST", "path": "/auth/verify-email", "caller": "defined in RTK auth API, not used by signup/login pages",
+      "request": "{ email, token? } (passthrough body)"
+    },
+    {
+      "method": "POST", "path": "/auth/forgot-password", "caller": "forgot-password page",
+      "request": { "email": "string" },
+      "success": "status success -> replace form with 'Check your inbox' card; error shown under email field"
+    },
+    {
+      "method": "POST", "path": "/auth/reset-password", "caller": "reset-password page (?token=)",
+      "request": { "token": "string from query", "password": "string", "confirm_password": "string" },
+      "success": "status success -> 'Password reset successful!' card with Sign In button"
+    },
+    {
+      "method": "POST", "path": "/auth/google/login", "caller": "Continue with Google / Google One Tap",
+      "request": "{ access_token: string } (implicit OAuth flow) OR { id_token: string } (One Tap credential)",
+      "success": "200 + status success + data.user + data.token -> credentials stored (same reducer as password login)"
+    },
+    {
+      "method": "POST", "path": "/auth/verify-token", "caller": "RTK auth API (session rehydration); not fired on the public auth pages",
+      "request": "no body; relies on credentials:include cookie + Bearer if present",
+      "success": "data.valid && data.user -> setCredentials(user, {access:'', refresh:''})",
+      "error": "dispatch clearAuth()"
+    },
+    {
+      "method": "POST", "path": "/auth/logout", "caller": "app chrome logout",
+      "request": "no body", "success": "always dispatch clearAuth(); resets currency to BDT"
+    },
+    {
+      "method": "POST", "path": "/uploads/file", "caller": "UploadField (agency logo / NID / trade license / certificates); also support-ticket attachments",
+      "request": "multipart/form-data: file=<binary>, optional force_local='true', folder, filename",
+      "response": "{ status, code, data: { file_url } } (client reads data.file_url)",
+      "observed": "5 mocked uploads of a 1x1 PNG from the signup wizard"
+    }
+  ],
+  "supporting_reads": [
+    { "method": "GET", "path": "/country", "used_for": "phone dial-code selector + agency Country select", "count": 197, "sample": "{ id, name, iso, iso3, flag, phone_code }" },
+    { "method": "GET", "path": "/currency/rate", "used_for": "agency Currency select; BDT auto-selected", "count": 5 },
+    { "method": "GET", "path": "/city?country_id=<id>", "used_for": "agency City select after Country chosen", "observed": "no request captured (country not picked in recon)" }
+  ],
+  "other_ws_endpoints_seen": [
+    "wss://api.flyghuri.com/ws/chat/inbox/?token=<access token>",
+    "wss://api.flyghuri.com/ws/support/ticket/<ticketId>/?token=<access token>"
+  ],
+  "blocked_or_inconclusive": [
+    {
+      "path": "GET /auth/verify-token trigger point",
+      "status": "not triggered on public auth pages"
+    },
+    {
+      "path": "Exact server-side response envelopes for success/error of login and agency-register",
+      "status": "inferred from client checks (code===201 for OTP, status==='success' for success). Live calls deliberately not made."
+    },
+    {
+      "path": "GET /city",
+      "status": "not observed; client calls B({country_id:Number(country)}) from RTK module 54364"
+    }
+  ]
+}

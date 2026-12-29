@@ -1,0 +1,437 @@
+{
+  "routesTabs": [
+    "Flight",
+    "Hotel",
+    "Holiday",
+    "Umrah",
+    "Lounge",
+    "Visa",
+    "eSIM",
+    "Shop",
+    "Airport Transfer",
+    "Medical",
+    "Recharge",
+    "Pay Bill"
+  ],
+  "intlRoutes": "no tab with International",
+  "navVisa": {
+    "text": "Visa Application\n\nVisa Guide\n\nTransit Visa\n\nOn Arrival",
+    "links": [
+      {
+        "text": "Visa Application",
+        "href": "/visa"
+      },
+      {
+        "text": "Visa Guide",
+        "href": "/visa-guide"
+      },
+      {
+        "text": "Transit Visa",
+        "href": "/transit-visa"
+      },
+      {
+        "text": "On Arrival",
+        "href": "/on-arrival-visa"
+      }
+    ]
+  },
+  "navOthers": {
+    "text": "Company\n\nAbout\n\nWhy ShareTrip?\n\nNews\n\nFAQ & Support\n\nTravel Services\n\nBusiness Class\n\nPromotions\n\nTravel Guide\n\nTransport\n\nBus\n\nTrain\n\nFerries\n\nExplore\n\nSkyTrip\n\nStellar Card\n\nST Pay\n\nST-Ads\n\nCSR",
+    "links": [
+      {
+        "text": "About",
+        "href": "/about"
+      },
+      {
+        "text": "Why ShareTrip?",
+        "href": "/why-sharetrip"
+      },
+      {
+        "text": "News",
+        "href": "https://news.sharetrip.net/"
+      },
+      {
+        "text": "FAQ & Support",
+        "href": "/faq"
+      },
+      {
+        "text": "Business Class",
+        "href": "/business-class"
+      },
+      {
+        "text": "Promotions",
+        "href": "/promotions"
+      },
+      {
+        "text": "Travel Guide",
+        "href": "/travel-guide"
+      },
+      {
+        "text": "Bus",
+        "href": "https://sharetrip.12go.asia/en"
+      },
+      {
+        "text": "Train",
+        "href": "https://sharetrip.12go.asia/en"
+      },
+      {
+        "text": "Ferries",
+        "href": "https://sharetrip.12go.asia/en"
+      },
+      {
+        "text": "SkyTrip",
+        "href": "/skytrip-card"
+      },
+      {
+        "text": "Stellar Card",
+        "href": "/stellar-card"
+      },
+      {
+        "text": "ST Pay",
+        "href": "https://stpay.net/"
+      },
+      {
+        "text": "ST-Ads",
+        "href": "/st-ads"
+      },
+      {
+        "text": "CSR",
+        "href": "/csr"
+      }
+    ]
+  },
+  "currencyMenu": "Bangladesh\n\nBDT\n\nSingapore\n\nSGD",
+  "footer": {
+    "text": "MoCAT Certificate No.: 0012432\nIATA Certificate No.: 42340012\nDBID License No.: 402489389\n\nExplore\nAbout Us\nTerms & Conditions\nFAQ\nHotel Sitemap\nServices\nFlight\nHotel\nShop\nHoliday\nVisa\nGift Card\nWe accept\nContact Us\nEmail:\n\nask@sharetrip.net\n\nHotline:\n\n13701\n\nWhatsApp:\n\nMessage us\n\nShareTrip Lounge (Dhaka)\n\n3rd Floor, House 1,\nRoad 17, Block C, Banani,\nDhaka 1213, Bangladesh\n\nView Map\nChattogram Office\n\nBM Height 5th Floor,\n318 Sheikh Mujib Road.\nChattogram 4100, Bangladesh\n\nView Map\nAccredited Member\nVerified by\nOur Partners\nAuthorised by\nRegistered at\nCertified By\nAwarded by\n\nCopyright © 2026. ShareTrip. All rights reserved.",
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "About Us",
+        "href": "/about"
+      },
+      {
+        "text": "Terms & Conditions",
+        "href": "/terms"
+      },
+      {
+        "text": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "text": "Hotel Sitemap",
+        "href": "/hotel-sitemap"
+      },
+      {
+        "text": "Flight",
+        "href": "/flight"
+      },
+      {
+        "text": "Hotel",
+        "href": "/hotel"
+      },
+      {
+        "text": "Shop",
+        "href": "/shop"
+      },
+      {
+        "text": "Holiday",
+        "href": "/holiday"
+      },
+      {
+        "text": "Visa",
+        "href": "/visa"
+      },
+      {
+        "text": "Gift Card",
+        "href": "/gift-card"
+      },
+      {
+        "text": "Email: ask@sharetrip.net",
+        "href": "mailto:ask@sharetrip.net"
+      },
+      {
+        "text": "Hotline: 13701",
+        "href": "tel:13701"
+      },
+      {
+        "text": "WhatsApp: Message us",
+        "href": "https://api.whatsapp.com/send/?phone=8801958391164&text&type=phone_number&app_absent=0"
+      },
+      {
+        "text": "",
+        "href": "https://www.facebook.com/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "http://m.me/sharetrip.net"
+      },
+      {
+        "text": "",
+        "href": "https://twitter.com/ShareTripLtd"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/sharetripapp"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/channel/UCWqCNCLZXgXIjRLxWrg_8gg"
+      },
+      {
+        "text": "",
+        "href": "https://www.linkedin.com/company/sharetrip"
+      },
+      {
+        "text": "View Map",
+        "href": "https://maps.app.goo.gl/QgH8LWqKqdTwEUCNA"
+      },
+      {
+        "text": "View Map",
+        "href": "https://goo.gl/maps/GhtpTrDWUCp9yFf37"
+      },
+      {
+        "text": "",
+        "href": "https://www.google.com/partners/agency?id=9312910745"
+      },
+      {
+        "text": "",
+        "href": "https://www.dnb.com/business-directory/company-profiles.sharetrip_limited.6fee47d78892853d5adfe3cc2b6c2502.html"
+      },
+      {
+        "text": "ShareTrip",
+        "href": "/"
+      }
+    ],
+    "images": [
+      {
+        "alt": "stPay",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/stPay.svg"
+      },
+      {
+        "alt": "amexCard",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/amexCard.svg"
+      },
+      {
+        "alt": "visaCard",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/visaCard.svg"
+      },
+      {
+        "alt": "masterCard",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/masterCard.svg"
+      },
+      {
+        "alt": "bkash",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/bkash.svg"
+      },
+      {
+        "alt": "dbbl",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dbbl.svg"
+      },
+      {
+        "alt": "nagad",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/nagad.svg"
+      },
+      {
+        "alt": "upay",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/upay.svg"
+      },
+      {
+        "alt": "tap",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/tap.svg"
+      },
+      {
+        "alt": "okWallet",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/ok.svg"
+      },
+      {
+        "alt": "dinners-club",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dinners-club.svg"
+      },
+      {
+        "alt": "union-pay",
+        "src": "https://assets.sharetrip.net/union-pay.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/basis.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/e-cab.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/pata.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/verified-by/comodo.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/our-partners/google.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/authorised-by/iata.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/registered-at/dun.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/certified-by/iso-certification.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/pci-dss.svg"
+      },
+      {
+        "alt": "",
+        "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/awarded-by/superbrandlogo.svg"
+      }
+    ]
+  },
+  "badges": [
+    {
+      "alt": "Special rate on Domestic Hotels & Resorts with bKash image",
+      "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1776587042_Homepage_thumbnail.png"
+    },
+    {
+      "alt": "Pay with bKash & Get BDT 300 Cashback image",
+      "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1795667835_B2C_Homepage_Thumbnail.png"
+    },
+    {
+      "alt": "Best rate on the base fare of domestic flights with Nagad image",
+      "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777788082_Flight_Promotion_with_Nagad_Home_Thumb.png"
+    },
+    {
+      "alt": "Best rate on the base fare of domestic flights image",
+      "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1775972796_home_page_banner__Bkash_Flight_Promotion_Revised_KV_2026_.png"
+    },
+    {
+      "alt": "Get the special rate on flight bookings",
+      "src": "https://cdn-tbbd-flight.sharetrip.net/promotion/1777362503_Domestic_flight_KV_April_Update_2026_Home_Thumb.png"
+    },
+    {
+      "alt": "card-image",
+      "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Bangkok.jpg"
+    },
+    {
+      "alt": "card-image",
+      "src": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/promotion/Bangkok.jpg"
+    },
+    {
+      "alt": "stPay",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/stPay.svg"
+    },
+    {
+      "alt": "amexCard",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/amexCard.svg"
+    },
+    {
+      "alt": "visaCard",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/visaCard.svg"
+    },
+    {
+      "alt": "masterCard",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/masterCard.svg"
+    },
+    {
+      "alt": "bkash",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/bkash.svg"
+    },
+    {
+      "alt": "dbbl",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dbbl.svg"
+    },
+    {
+      "alt": "nagad",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/nagad.svg"
+    },
+    {
+      "alt": "upay",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/upay.svg"
+    },
+    {
+      "alt": "tap",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/tap.svg"
+    },
+    {
+      "alt": "okWallet",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/ok.svg"
+    },
+    {
+      "alt": "dinners-club",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/we-accept/dinners-club.svg"
+    },
+    {
+      "alt": "union-pay",
+      "src": "https://assets.sharetrip.net/union-pay.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/basis.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/e-cab.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/accredited-member/pata.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/verified-by/comodo.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/our-partners/google.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/authorised-by/iata.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/registered-at/dun.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/certified-by/iso-certification.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/pci-dss.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://assets.sharetrip.net/b2c-web-public/public/images/sample-images/awarded-by/superbrandlogo.svg"
+    }
+  ],
+  "appLinks": [
+    {
+      "text": "",
+      "href": "https://apple.co/2Y0DdLx",
+      "aria": null
+    },
+    {
+      "text": "",
+      "href": "https://tinyurl.com/y62lftzl",
+      "aria": null
+    }
+  ],
+  "floatingWidgets": [
+    {
+      "tag": "A",
+      "aria": null,
+      "title": null,
+      "text": "WhatsApp:\n\nMessage us"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "rootCls": "flex h-full items-center relative w-full flex-col justify-start gap-y-4",
+  "opts": [
+    {
+      "tag": "DIV",
+      "testid": null,
+      "role": null,
+      "cls": "col-span-5 flex h-[76px] w-full items-center justify-center lg:col-span-2",
+      "text": "From |  | Dhaka, Bangladesh |  | Hazrat Shahjalal International Airport |  | DAC"
+    },
+    {
+      "tag": "DIV",
+      "testid": null,
+      "role": null,
+      "cls": "h-full w-full",
+      "text": "From |  | Dhaka, Bangladesh |  | Hazrat Shahjalal International Airport |  | DAC"
+    },
+    {
+      "tag": "DIV",
+      "testid": null,
+      "role": null,
+      "cls": "relative h-full  ",
+      "text": "From |  | Dhaka, Bangladesh |  | Hazrat Shahjalal International Airport |  | DAC"
+    },
+    {
+      "tag": "DIV",
+      "testid": null,
+      "role": null,
+      "cls": "absolute -left-3 top-16 z-30 mt-[19px] max-h-[264px] w-[300px] overflow-x-hidden overflow-y-scroll rounded-[8px] bg-bran",
+      "text": "Dhaka, Bangladesh |  | Hazrat Shahjalal International Airport |  | DAC"
+    },
+    {
+      "tag": "DIV",
+      "testid": null,
+      "role": null,
+      "cls": "flex h-[66px] cursor-pointer items-center justify-between p-4 text-sm hover:bg-brand-tint",
+      "text": "Dhaka, Bangladesh |  | Hazrat Shahjalal International Airport |  | DAC"
+    },
+    {
+      "tag": "DIV",
+      "testid": null,
+      "role": null,
+      "cls": "w-[202px]",
+      "text": "Dhaka, Bangladesh |  | Hazrat Shahjalal International Airport"
+    }
+  ],
+  "bodyAround": "\n\nDhaka, Bangladesh\n\nHazrat Shahjalal International Airport\n\nDAC\n\nTo\n\nCox's Bazar\n\nCXB\n\n, Cox's Bazar Airport\n\nDeparture\n\n31 Dec, 2026\n\nThursday\n\nReturn\n\n3 Jan, 2027\n\nSunday\n\nTraveller, Class\n\n1 Traveller\n\nEconomy\n\nRegular Fare\nStudent Fare\nSave Big with Limited-Time Travel Offers\nAll\n\nUS Bangla"
+}

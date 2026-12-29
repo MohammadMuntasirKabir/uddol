@@ -1,0 +1,21 @@
+{
+  "footerCols": [
+    "MoCAT Certificate No.: 0012432 / IATA Certificate No.: 42340012 / DBID License No.: 402489389 / Explore / About Us / Terms & Conditions / FAQ / Hotel Sitemap / Services / Flight / Hotel / Shop / Holiday / Visa / Gift Card / We accept",
+    "Contact Us / Email: / ask@sharetrip.net / Hotline: / 13701 / WhatsApp: / Message us / ShareTrip Lounge (Dhaka) / 3rd Floor, House 1, / Road 17, Block C, Banani, / Dhaka 1213, Bangladesh / View Map / Chattogram Office / BM Height 5th Floor, / 318 Sheikh Mujib Road. / Chattogram 4100, Bangladesh / Vie",
+    "Accredited Member / Verified by / Our Partners / Authorised by / Registered at / Certified By / Awarded by",
+    "Copyright © 2026. ShareTrip. All rights reserved."
+  ],
+  "airlinesDom": {
+    "count": 0,
+    "items": [],
+    "rootTextTail": "Search Top Airlines\n\nShareTrip's user-friendly platform connects you to top airlines instantly. Enjoy a comfortable and hassle-free journey on any destination and get tickets of top airlines easily"
+  },
+  "routes": {
+    "text": "Top Domestic & International Routes\n\nMake your next trip unforgettable with ShareTrip! From business class to economy class flights on international trips or domestic ones, choose from hundreds of airlines",
+    "labels": []
+  },
+  "routesIntl": {
+    "text": "Top Domestic & International Routes\n\nMake your next trip unforgettable with ShareTrip! From business class to economy class flights on international trips or domestic ones, choose from hundreds of airlines",
+    "links": []
+  }
+}

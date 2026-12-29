@@ -1,0 +1,65 @@
+[
+  {
+    "host": "api.flybookingbd.com",
+    "url": "https://api.flybookingbd.com/",
+    "ip": "66.116.197.42",
+    "tls_issuer": "Let's Encrypt YR1",
+    "server": "Apache",
+    "stack": "PHP + CodeIgniter (PHPSESSID, csrf_cookie_name, CI 404 page)",
+    "root_status": 200,
+    "root_title": "Farhantrip || Flight API",
+    "role": "API host. /v1/register and /v1/register/register_otp_verify exist; everything else probed 404. Root serves a stock 'coming soon' theme.",
+    "notes": [
+      "Landing CSS/JS point at https://api.farhantrip.com/web/... which returns 404 -> page renders unstyled",
+      "Landing content is template lorem ipsum; contact e-mail sales@yourwebsite.com, tel 000-0000-0000",
+      "GET on the two POST endpoints returns HTTP 200 + JSON error envelope (method not enforced)"
+    ]
+  },
+  {
+    "host": "flybookingbd.com",
+    "url": "https://flybookingbd.com/",
+    "ip": "66.116.197.42",
+    "tls_issuer": "Let's Encrypt YR1 (*.flybookingbd.com)",
+    "server": "Apache",
+    "stack": "PHP + CodeIgniter admin panel",
+    "root_status": 200,
+    "root_title": "Admin Login || FarhanTrip",
+    "role": "Separate admin panel login (not the JSON API). Form POSTs to https://flybookingbd.com/account/process.",
+    "notes": [
+      "www.flybookingbd.com serves the same page with absolute www URLs",
+      "No robots.txt / sitemap.xml (CI 404)",
+      "/account/process GET -> 302 https://flybookingbd.com/account/login?m=0355",
+      "/account/login?m=0355 renders the same login form",
+      "Referenced /assets/cloudflare-static/rocket-loader.min.js is 404",
+      "favicon.ico is a 410 KB multi-size .ico"
+    ]
+  },
+  {
+    "host": "api.farhantrip.com",
+    "url": "https://api.farhantrip.com/",
+    "ip": "66.116.197.42",
+    "tls_issuer": "Let's Encrypt YR1",
+    "server": "Apache",
+    "stack": "Apache only (no app)",
+    "root_status": 200,
+    "root_title": "Index of /",
+    "role": "Legacy/abandoned API host. Empty Apache directory index; /web/css/bootstrap.min.css and /web/js/main.js return 404. Assets referenced by api.flybookingbd.com are dead here.",
+    "notes": [
+      "All probed /v1/* paths return Apache 404 (355 bytes, ISO-8859-1) - different 404 than the CI app"
+    ]
+  },
+  {
+    "host": "farhantrip.com",
+    "url": "https://farhantrip.com/",
+    "ip": "66.116.197.42",
+    "tls_issuer": "Let's Encrypt YR2",
+    "server": "Apache",
+    "stack": "Static placeholder",
+    "root_status": 200,
+    "root_title": "FarhanTrip",
+    "role": "124-byte placeholder page. Literal body starts with malformed tag '<thml>'.",
+    "notes": [
+      "No robots.txt (Apache 404); www.farhantrip.com identical"
+    ]
+  }
+]

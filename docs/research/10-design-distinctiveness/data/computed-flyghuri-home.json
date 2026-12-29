@@ -1,0 +1,1947 @@
+{
+ "390": {
+  "url": "https://flyghuri.com/",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "metaDescription": "Search, compare, and book flights to anywhere in the world",
+  "body": {
+   "tag": "body",
+   "cls": "bg-gray-100 antialiased",
+   "text": "Flight Hotel One Way Round Trip Multi City Economy Dhaka DAC, Dhaka Shahjalal Int. Airport",
+   "color": "#000000",
+   "bg": "#f3f4f6",
+   "bgImage": null,
+   "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 4540
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 435,
+   "background": [
+    [
+     "#ffffff",
+     51
+    ],
+    [
+     "#572bb4",
+     4
+    ],
+    [
+     "#e2dbf2",
+     4
+    ],
+    [
+     "#f2eef9",
+     2
+    ],
+    [
+     "#f3f4f6",
+     1
+    ],
+    [
+     "#000000",
+     1
+    ],
+    [
+     "#f97316",
+     1
+    ],
+    [
+     "#22c55e",
+     1
+    ],
+    [
+     "#472394",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     142
+    ],
+    [
+     "#4b5563",
+     36
+    ],
+    [
+     "#1f2937",
+     29
+    ],
+    [
+     "#ffffff",
+     26
+    ],
+    [
+     "#111827",
+     24
+    ],
+    [
+     "#6b7280",
+     14
+    ],
+    [
+     "#374151",
+     7
+    ],
+    [
+     "#9ca3af",
+     6
+    ],
+    [
+     "#25124c",
+     5
+    ],
+    [
+     "#472394",
+     4
+    ],
+    [
+     "#ea580c",
+     4
+    ],
+    [
+     "#572bb4",
+     4
+    ]
+   ],
+   "fonts": [
+    [
+     "__Inter_7c7bf3",
+     305
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     221
+    ],
+    [
+     "600",
+     41
+    ],
+    [
+     "700",
+     23
+    ],
+    [
+     "900",
+     11
+    ],
+    [
+     "500",
+     9
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     354
+    ],
+    [
+     "8px",
+     48
+    ],
+    [
+     "9999px",
+     17
+    ],
+    [
+     "12px",
+     6
+    ],
+    [
+     "16px",
+     5
+    ],
+    [
+     "6px",
+     2
+    ],
+    [
+     "12px 0px 0px 12px",
+     2
+    ],
+    [
+     "4px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     53
+    ],
+    [
+     "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(229, 231, 235) 0px 0px 0px 1px, rgba(0, ",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "header",
+     "cls": "fixed left-0 right-0 top-0 z-40 h-16 w-full transition-all duration-300 bg-transparent shadow-none",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 64
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#000000",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "",
+     "href": "/auth/login",
+     "color": "#472394",
+     "weight": "700",
+     "size": "14px"
+    },
+    {
+     "text": "",
+     "href": "/auth/signup",
+     "color": "#ffffff",
+     "weight": "700",
+     "size": "14px"
+    }
+   ],
+   "h1": [],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-xl md:text-2xl font-black text-primary-700 tracking-tight mb-2",
+     "text": "Best Flight Deals",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "20px",
+     "fontWeight": "900",
+     "lineHeight": "28px",
+     "letterSpacing": "-0.5px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 16,
+      "y": 1147,
+      "w": 358,
+      "h": 28
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-2xl md:text-3xl font-black text-primary-700 tracking-tight mb-2",
+     "text": "Most Popular Places",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "900",
+     "lineHeight": "32px",
+     "letterSpacing": "-0.6px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 24,
+      "y": 2034,
+      "w": 342,
+      "h": 32
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-2xl md:text-3xl font-black text-primary-700 tracking-tight mb-2",
+     "text": "Top Airlines",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "900",
+     "lineHeight": "32px",
+     "letterSpacing": "-0.6px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 24,
+      "y": 2426,
+      "w": 342,
+      "h": 32
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-sm font-bold text-gray-900",
+     "text": "Age Calculator",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 443,
+      "y": 326,
+      "w": 101,
+      "h": 20
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "flex items-center justify-center w-10 h-10 rounded-lg transition-all bg-primary-600/10 hover:bg-primary-600/20",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 16,
+      "y": 12,
+      "w": 40,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-4 sm:px-8 md:px-12 py-2 sm:py-2.5 rounded-lg sm:rounded-xl font-semibold text-xs sm:text-sm flex items-center gap-1.5",
+     "text": "Flight",
+     "color": "#ffffff",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px 16px",
+     "rect": {
+      "x": 111,
+      "y": 85,
+      "w": 84,
+      "h": 32
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-4 sm:px-8 md:px-12 py-2 sm:py-2.5 rounded-lg sm:rounded-xl font-semibold text-xs sm:text-sm flex items-center gap-1.5",
+     "text": "Hotel",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "8px 16px",
+     "rect": {
+      "x": 196,
+      "y": 85,
+      "w": 83,
+      "h": 32
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "rounded-full px-4 py-1.5 text-xs sm:px-5 sm:text-sm font-semibold capitalize transition-all disabled:cursor-not-allowed ",
+     "text": "One Way",
+     "color": "#6b7280",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "capitalize",
+     "padding": "6px 16px",
+     "rect": {
+      "x": 44,
+      "y": 134,
+      "w": 84,
+      "h": 28
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "rounded-full px-4 py-1.5 text-xs sm:px-5 sm:text-sm font-semibold capitalize transition-all disabled:cursor-not-allowed ",
+     "text": "Round Trip",
+     "color": "#361b70",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(229, 231, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "capitalize",
+     "padding": "6px 16px",
+     "rect": {
+      "x": 128,
+      "y": 134,
+      "w": 95,
+      "h": 28
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "rounded-full px-4 py-1.5 text-xs sm:px-5 sm:text-sm font-semibold capitalize transition-all disabled:cursor-not-allowed ",
+     "text": "Multi City",
+     "color": "#6b7280",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "600",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "capitalize",
+     "padding": "6px 16px",
+     "rect": {
+      "x": 223,
+      "y": 134,
+      "w": 88,
+      "h": 28
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "p-1 rounded-full hover:bg-gray-100 text-gray-400 hover:text-gray-600 transition-colors flex-shrink-0",
+     "text": "",
+     "color": "#9ca3af",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px",
+     "rect": {
+      "x": 318,
+      "y": 379,
+      "w": 22,
+      "h": 22
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Regular",
+     "color": "#361b70",
+     "bg": "#f2eef9",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(87, 43, 180)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 114,
+      "y": 511,
+      "w": 86,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Student",
+     "color": "#6b7280",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 206,
+      "y": 511,
+      "w": 71,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Senior",
+     "color": "#6b7280",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 283,
+      "y": 511,
+      "w": 63,
+      "h": 26
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-",
+     "text": "",
+     "color": "#111827",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px",
+     "rect": {
+      "x": 407,
+      "y": 379,
+      "w": 286,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-",
+     "text": "",
+     "color": "#111827",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px",
+     "rect": {
+      "x": 407,
+      "y": 433,
+      "w": 286,
+      "h": 38
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "svg",
+     "cls": "",
+     "text": "",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 154,
+      "y": 653,
+      "w": 16,
+      "h": 16
+     }
+    },
+    {
+     "tag": "section",
+     "cls": "max-w-[90rem] mx-auto px-4 sm:px-6 py-8 md:py-12",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "32px 16px",
+     "rect": {
+      "x": 0,
+      "y": 747,
+      "w": 390,
+      "h": 293
+     }
+    },
+    {
+     "tag": "section",
+     "cls": "max-w-7xl mx-auto px-6 py-12 md:py-16",
+     "text": "Top Airlines Most booked airlines by our travelers Biman Bangladesh Airlines US-Bangla Air",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "48px 24px",
+     "rect": {
+      "x": 0,
+      "y": 2378,
+      "w": 390,
+      "h": 1116
+     }
+    }
+   ],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [],
+   "h2Text": [
+    "Best Flight Deals",
+    "Most Popular Places",
+    "Top Airlines",
+    "Age Calculator"
+   ],
+   "h3Text": [
+    "Dhaka",
+    "Cox's Bazar",
+    "1 Traveler",
+    "Quick Links",
+    "Policies",
+    "Contact"
+   ],
+   "buttonTexts": [
+    "Flight",
+    "Hotel",
+    "One Way",
+    "Round Trip",
+    "Multi City",
+    "Regular",
+    "Student",
+    "Senior",
+    "Umrah",
+    "SEARCH"
+   ],
+   "images": [
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo.png",
+     "w": 124,
+     "h": 36
+    },
+    {
+     "alt": "Background",
+     "src": "https://flyghuri.com/assets/bg/bg-brand.jpg",
+     "w": 390,
+     "h": 747
+    },
+    {
+     "alt": "✈️ Senior Citizen Fare — Now Live on Flyghuri!",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2030%2C%202026%2C%2001_55_45%20PM_n1r3Co8.png",
+     "w": 358,
+     "h": 201
+    },
+    {
+     "alt": "Thail visa",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2025%2C%202026%2C%2010_29_22%20AM_iZMQ3Xu.png",
+     "w": 358,
+     "h": 201
+    },
+    {
+     "alt": "✈️ SalamAir (OV) — NOW LIVE ON FLYGHURI! 🎉",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2026%2C%202026%2C%2006_16_11%20PM_lpRXtKn.png",
+     "w": 358,
+     "h": 201
+    },
+    {
+     "alt": "Visa",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/Visa-001.jpg.jpeg",
+     "w": 342,
+     "h": 47
+    },
+    {
+     "alt": "Gulf Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "IndiGo",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "South African Airways",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/SA.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "Emirates",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "alt": "Qatar Airways Business Class Special Offer - Book now with Flyghuri",
+     "src": "https://flyghuri.com/assets/business-banner.jpg",
+     "w": 342,
+     "h": 109
+    },
+    {
+     "alt": "Dubai, UAE",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1512453979798-5ea266f8880c%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+     "w": 163,
+     "h": 160
+    },
+    {
+     "alt": "Tokyo, Japan",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1528164344705-47542687000d%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+     "w": 163,
+     "h": 160
+    },
+    {
+     "alt": "Bangkok, Thailand",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1516483638261-f4dbaf036963%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+     "w": 163,
+     "h": 160
+    },
+    {
+     "alt": "Paris, France",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1499856871958-5b9627545d1a%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+     "w": 163,
+     "h": 160
+    },
+    {
+     "alt": "Sydney, Australia",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1518548419970-58e3b4079ab2%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=640&q=75",
+     "w": 163,
+     "h": 160
+    },
+    {
+     "alt": "Biman Bangladesh Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/BG.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "US-Bangla Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/BS.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Qatar Airways",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/QR.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "IndiGo",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Air Arabia",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/G9.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Saudi Arabian Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/SV.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Emirates",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Air Astra",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/2A.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Gulf Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Batik Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/OD.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Oman Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/WY.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Air India",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/AI.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Kuwait Airways",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/KU.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "China Southern Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/CZ.png",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "svgCount": 53,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/",
+   "/auth/login",
+   "/auth/signup",
+   "https://www.facebook.com/flyghuri",
+   "#",
+   "https://www.linkedin.com/company/flyghuri/posts/?feedView=all",
+   "/about-us",
+   "/careers",
+   "/press-media",
+   "/partners",
+   "/faq",
+   "/privacy-policy",
+   "/terms-and-conditions",
+   "/cancellation-reissue-policy",
+   "mailto:support@flyghuri.com",
+   "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html",
+   "https://flyghuri.com"
+  ],
+  "stylesheetHosts": [
+   "flyghuri.com"
+  ],
+  "scriptHosts": [
+   "flyghuri.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "390",
+   "width": 390,
+   "height": 844
+  },
+  "xhrSample": []
+ },
+ "1440": {
+  "url": "https://flyghuri.com/",
+  "title": "Flyghuri - Find Your Perfect Flight",
+  "metaDescription": "Search, compare, and book flights to anywhere in the world",
+  "body": {
+   "tag": "body",
+   "cls": "bg-gray-100 antialiased",
+   "text": "Sign In Sign Up Find Your Perfect Flight Search, compare, and book flights to anywhere in ",
+   "color": "#000000",
+   "bg": "#f3f4f6",
+   "bgImage": null,
+   "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "letterSpacing": "normal",
+   "borderRadius": "0px",
+   "boxShadow": null,
+   "border": "0px solid rgb(229, 231, 235)",
+   "textTransform": "none",
+   "padding": "0px",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 3223
+   }
+  },
+  "htmlBg": null,
+  "palette": {
+   "visibleElements": 432,
+   "background": [
+    [
+     "#ffffff",
+     48
+    ],
+    [
+     "#e2dbf2",
+     4
+    ],
+    [
+     "#572bb4",
+     3
+    ],
+    [
+     "#f2eef9",
+     2
+    ],
+    [
+     "#f3f4f6",
+     1
+    ],
+    [
+     "#000000",
+     1
+    ],
+    [
+     "#f97316",
+     1
+    ],
+    [
+     "#22c55e",
+     1
+    ],
+    [
+     "#472394",
+     1
+    ]
+   ],
+   "text": [
+    [
+     "#000000",
+     134
+    ],
+    [
+     "#1f2937",
+     62
+    ],
+    [
+     "#4b5563",
+     37
+    ],
+    [
+     "#ffffff",
+     28
+    ],
+    [
+     "#6b7280",
+     14
+    ],
+    [
+     "#472394",
+     6
+    ],
+    [
+     "#9ca3af",
+     6
+    ],
+    [
+     "#25124c",
+     5
+    ],
+    [
+     "#361b70",
+     4
+    ],
+    [
+     "#572bb4",
+     4
+    ],
+    [
+     "#ea580c",
+     4
+    ],
+    [
+     "#374151",
+     3
+    ]
+   ],
+   "fonts": [
+    [
+     "__Inter_7c7bf3",
+     311
+    ]
+   ],
+   "weights": [
+    [
+     "400",
+     205
+    ],
+    [
+     "700",
+     47
+    ],
+    [
+     "600",
+     41
+    ],
+    [
+     "500",
+     10
+    ],
+    [
+     "900",
+     8
+    ]
+   ],
+   "radii": [
+    [
+     "0px",
+     355
+    ],
+    [
+     "8px",
+     38
+    ],
+    [
+     "9999px",
+     17
+    ],
+    [
+     "12px",
+     11
+    ],
+    [
+     "16px",
+     7
+    ],
+    [
+     "12px 0px 0px 12px",
+     2
+    ],
+    [
+     "4px",
+     1
+    ],
+    [
+     "6px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+     53
+    ],
+    [
+     "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(229, 231, 235) 0px 0px 0px 1px, rgba(0, ",
+     1
+    ]
+   ]
+  },
+  "samples": {
+   "header": [
+    {
+     "tag": "header",
+     "cls": "fixed left-0 right-0 top-0 z-40 h-16 w-full transition-all duration-300 bg-transparent shadow-none",
+     "text": "Sign In Sign Up",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 64
+     }
+    }
+   ],
+   "nav": [],
+   "navLinks": [
+    {
+     "text": "",
+     "href": "/",
+     "color": "#000000",
+     "weight": "400",
+     "size": "16px"
+    },
+    {
+     "text": "Sign In",
+     "href": "/auth/login",
+     "color": "#472394",
+     "weight": "700",
+     "size": "14px"
+    },
+    {
+     "text": "Sign Up",
+     "href": "/auth/signup",
+     "color": "#ffffff",
+     "weight": "700",
+     "size": "14px"
+    }
+   ],
+   "h1": [
+    {
+     "tag": "h1",
+     "cls": "text-xl sm:text-2xl md:text-3xl font-black text-primary-800 mb-1 md:mb-2",
+     "text": "Find Your Perfect Flight",
+     "color": "#361b70",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "30px",
+     "fontWeight": "900",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 104,
+      "y": 88,
+      "w": 1232,
+      "h": 36
+     }
+    }
+   ],
+   "h2": [
+    {
+     "tag": "h2",
+     "cls": "text-xl md:text-2xl font-black text-primary-700 tracking-tight mb-2",
+     "text": "Best Flight Deals",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "900",
+     "lineHeight": "32px",
+     "letterSpacing": "-0.6px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 104,
+      "y": 1056,
+      "w": 1232,
+      "h": 32
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-2xl md:text-3xl font-black text-primary-700 tracking-tight mb-2",
+     "text": "Most Popular Places",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "30px",
+     "fontWeight": "900",
+     "lineHeight": "36px",
+     "letterSpacing": "-0.75px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 104,
+      "y": 1825,
+      "w": 1232,
+      "h": 36
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-2xl md:text-3xl font-black text-primary-700 tracking-tight mb-2",
+     "text": "Top Airlines",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "30px",
+     "fontWeight": "900",
+     "lineHeight": "36px",
+     "letterSpacing": "-0.75px",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 104,
+      "y": 2317,
+      "w": 1232,
+      "h": 36
+     }
+    },
+    {
+     "tag": "h2",
+     "cls": "text-sm font-bold text-gray-900",
+     "text": "Age Calculator",
+     "color": "#111827",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1493,
+      "y": 308,
+      "w": 101,
+      "h": 20
+     }
+    }
+   ],
+   "buttons": [
+    {
+     "tag": "button",
+     "cls": "px-4 sm:px-8 md:px-12 py-2 sm:py-2.5 rounded-lg sm:rounded-xl font-semibold text-xs sm:text-sm flex items-center gap-1.5",
+     "text": "Flight",
+     "color": "#ffffff",
+     "bg": "#572bb4",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px",
+     "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "10px 48px",
+     "rect": {
+      "x": 563,
+      "y": 183,
+      "w": 158,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "px-4 sm:px-8 md:px-12 py-2 sm:py-2.5 rounded-lg sm:rounded-xl font-semibold text-xs sm:text-sm flex items-center gap-1.5",
+     "text": "Hotel",
+     "color": "#472394",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "12px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "10px 48px",
+     "rect": {
+      "x": 721,
+      "y": 183,
+      "w": 156,
+      "h": 40
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "rounded-full px-4 py-1.5 text-xs sm:px-5 sm:text-sm font-semibold capitalize transition-all disabled:cursor-not-allowed ",
+     "text": "One Way",
+     "color": "#6b7280",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "capitalize",
+     "padding": "6px 20px",
+     "rect": {
+      "x": 132,
+      "y": 242,
+      "w": 101,
+      "h": 32
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "rounded-full px-4 py-1.5 text-xs sm:px-5 sm:text-sm font-semibold capitalize transition-all disabled:cursor-not-allowed ",
+     "text": "Round Trip",
+     "color": "#361b70",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(229, 231, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "capitalize",
+     "padding": "6px 20px",
+     "rect": {
+      "x": 233,
+      "y": 242,
+      "w": 113,
+      "h": 32
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "rounded-full px-4 py-1.5 text-xs sm:px-5 sm:text-sm font-semibold capitalize transition-all disabled:cursor-not-allowed ",
+     "text": "Multi City",
+     "color": "#6b7280",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "capitalize",
+     "padding": "6px 20px",
+     "rect": {
+      "x": 346,
+      "y": 242,
+      "w": 105,
+      "h": 32
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "p-1 rounded-full hover:bg-gray-100 text-gray-400 hover:text-gray-600 transition-colors flex-shrink-0",
+     "text": "",
+     "color": "#9ca3af",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px",
+     "rect": {
+      "x": 1075,
+      "y": 308,
+      "w": 22,
+      "h": 22
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Regular",
+     "color": "#361b70",
+     "bg": "#f2eef9",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(87, 43, 180)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 202,
+      "y": 369,
+      "w": 86,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Student",
+     "color": "#6b7280",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 294,
+      "y": 369,
+      "w": 71,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Senior",
+     "color": "#6b7280",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 371,
+      "y": 369,
+      "w": 63,
+      "h": 26
+     }
+    },
+    {
+     "tag": "button",
+     "cls": "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors disabled:cursor-not-a",
+     "text": "Umrah",
+     "color": "#6b7280",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "12px",
+     "fontWeight": "500",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "borderRadius": "9999px",
+     "boxShadow": null,
+     "border": "1px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "4px 12px",
+     "rect": {
+      "x": 440,
+      "y": 369,
+      "w": 64,
+      "h": 26
+     }
+    }
+   ],
+   "inputs": [
+    {
+     "tag": "input",
+     "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-",
+     "text": "",
+     "color": "#111827",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px",
+     "rect": {
+      "x": 1457,
+      "y": 361,
+      "w": 286,
+      "h": 38
+     }
+    },
+    {
+     "tag": "input",
+     "cls": "block px-2.5 py-2 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-",
+     "text": "",
+     "color": "#111827",
+     "bg": "#ffffff",
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "8px",
+     "boxShadow": null,
+     "border": "1px solid rgb(209, 213, 219)",
+     "textTransform": "none",
+     "padding": "8px 10px",
+     "rect": {
+      "x": 1457,
+      "y": 415,
+      "w": 286,
+      "h": 38
+     }
+    }
+   ],
+   "forms": [],
+   "heroLike": [
+    {
+     "tag": "svg",
+     "cls": "",
+     "text": "",
+     "color": "#ffffff",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "700",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "0px",
+     "rect": {
+      "x": 1198,
+      "y": 374,
+      "w": 16,
+      "h": 16
+     }
+    },
+    {
+     "tag": "section",
+     "cls": "max-w-[90rem] mx-auto px-4 sm:px-6 py-8 md:py-12",
+     "text": "",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "48px 24px",
+     "rect": {
+      "x": 0,
+      "y": 472,
+      "w": 1440,
+      "h": 348
+     }
+    },
+    {
+     "tag": "section",
+     "cls": "max-w-7xl mx-auto px-6 py-12 md:py-16",
+     "text": "Top Airlines Most booked airlines by our travelers Biman Bangladesh Airlines US-Bangla Air",
+     "color": "#000000",
+     "bg": null,
+     "bgImage": null,
+     "fontFamily": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3, sans-serif",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "borderRadius": "0px",
+     "boxShadow": null,
+     "border": "0px solid rgb(229, 231, 235)",
+     "textTransform": "none",
+     "padding": "64px 24px",
+     "rect": {
+      "x": 80,
+      "y": 2253,
+      "w": 1280,
+      "h": 540
+     }
+    }
+   ],
+   "cards": [],
+   "footer": []
+  },
+  "content": {
+   "h1Text": [
+    "Find Your Perfect Flight"
+   ],
+   "h2Text": [
+    "Best Flight Deals",
+    "Most Popular Places",
+    "Top Airlines",
+    "Age Calculator"
+   ],
+   "h3Text": [
+    "Dhaka",
+    "Cox's Bazar",
+    "1 Traveler",
+    "Quick Links",
+    "Policies",
+    "Contact"
+   ],
+   "buttonTexts": [
+    "Flight",
+    "Hotel",
+    "One Way",
+    "Round Trip",
+    "Multi City",
+    "Regular",
+    "Student",
+    "Senior",
+    "Umrah",
+    "SEARCH"
+   ],
+   "images": [
+    {
+     "alt": "FlyGhuri",
+     "src": "https://flyghuri.com/assets/fg-logo.png",
+     "w": 124,
+     "h": 36
+    },
+    {
+     "alt": "Background",
+     "src": "https://flyghuri.com/assets/bg/bg-brand.jpg",
+     "w": 1440,
+     "h": 472
+    },
+    {
+     "alt": "✈️ Senior Citizen Fare — Now Live on Flyghuri!",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2030%2C%202026%2C%2001_55_45%20PM_n1r3Co8.png",
+     "w": 448,
+     "h": 252
+    },
+    {
+     "alt": "Thail visa",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2025%2C%202026%2C%2010_29_22%20AM_iZMQ3Xu.png",
+     "w": 448,
+     "h": 252
+    },
+    {
+     "alt": "✈️ SalamAir (OV) — NOW LIVE ON FLYGHURI! 🎉",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/ChatGPT%20Image%20Sep%2026%2C%202026%2C%2006_16_11%20PM_lpRXtKn.png",
+     "w": 448,
+     "h": 252
+    },
+    {
+     "alt": "Visa",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/Visa-001.jpg.jpeg",
+     "w": 1232,
+     "h": 176
+    },
+    {
+     "alt": "Standard Chartered debit and credit cards",
+     "src": "https://ghuri.s3.amazonaws.com/uploads/files/World-cup-0001.jpg%20%281%29.jpeg",
+     "w": 1232,
+     "h": 176
+    },
+    {
+     "alt": "Gulf Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+     "w": 36,
+     "h": 36
+    },
+    {
+     "alt": "IndiGo",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+     "w": 36,
+     "h": 36
+    },
+    {
+     "alt": "South African Airways",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/SA.png",
+     "w": 36,
+     "h": 36
+    },
+    {
+     "alt": "Emirates",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+     "w": 36,
+     "h": 36
+    },
+    {
+     "alt": "Qatar Airways Business Class Special Offer - Book now with Flyghuri",
+     "src": "https://flyghuri.com/assets/business-banner.jpg",
+     "w": 1232,
+     "h": 393
+    },
+    {
+     "alt": "Dubai, UAE",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1512453979798-5ea266f8880c%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=384&q=75",
+     "w": 290,
+     "h": 224
+    },
+    {
+     "alt": "Tokyo, Japan",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1528164344705-47542687000d%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=384&q=75",
+     "w": 290,
+     "h": 224
+    },
+    {
+     "alt": "Bangkok, Thailand",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1516483638261-f4dbaf036963%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=384&q=75",
+     "w": 290,
+     "h": 224
+    },
+    {
+     "alt": "Paris, France",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1499856871958-5b9627545d1a%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=384&q=75",
+     "w": 290,
+     "h": 224
+    },
+    {
+     "alt": "Sydney, Australia",
+     "src": "https://flyghuri.com/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1518548419970-58e3b4079ab2%3Fauto%3Dformat%26fit%3Dcrop%26q%3D80%26w%3D600&w=384&q=75",
+     "w": 290,
+     "h": 224
+    },
+    {
+     "alt": "Biman Bangladesh Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/BG.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "US-Bangla Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/BS.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Qatar Airways",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/QR.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "IndiGo",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/6E.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Air Arabia",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/G9.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Saudi Arabian Airlines",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/SV.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Emirates",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/EK.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Air Astra",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/2A.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Gulf Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/GF.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Batik Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/OD.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Oman Air",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/WY.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Air India",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/AI.png",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "alt": "Kuwait Airways",
+     "src": "https://api.flyghuri.com/media/logo/airlines/square/KU.png",
+     "w": 40,
+     "h": 40
+    }
+   ],
+   "svgCount": 53,
+   "bgImageUrls": []
+  },
+  "links": [
+   "/",
+   "/auth/login",
+   "/auth/signup",
+   "https://www.facebook.com/flyghuri",
+   "#",
+   "https://www.linkedin.com/company/flyghuri/posts/?feedView=all",
+   "/about-us",
+   "/careers",
+   "/press-media",
+   "/partners",
+   "/faq",
+   "/privacy-policy",
+   "/terms-and-conditions",
+   "/cancellation-reissue-policy",
+   "mailto:support@flyghuri.com",
+   "https://www.dnb.com/business-directory/company-profiles.flyghuri_aviation.1bbed623230b41b8eed402e32d093490.html",
+   "https://flyghuri.com"
+  ],
+  "stylesheetHosts": [
+   "flyghuri.com"
+  ],
+  "scriptHosts": [
+   "flyghuri.com",
+   "accounts.google.com"
+  ],
+  "httpStatus": 200,
+  "viewport": {
+   "name": "1440",
+   "width": 1440,
+   "height": 900
+  },
+  "xhrSample": []
+ }
+}
