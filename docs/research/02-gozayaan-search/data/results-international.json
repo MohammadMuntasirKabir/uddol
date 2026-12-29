@@ -1,0 +1,104 @@
+{
+  "search": {
+    "origin": "DAC",
+    "destination": "Dubai (city, DXB)",
+    "date": "2027-01-20",
+    "trip_type": "One Way",
+    "adults": 1,
+    "cabin_class": "Economy"
+  },
+  "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,DXB,city,2027-01-20",
+  "page_title": "Flight Search | GoZayaan",
+  "results_count_on_page": 10,
+  "cards_first_five_observed": [
+    "Srilankan Airlines Wed, 20 Jan '27 14:10 DAC 9h 40m 1 Stop Wed, 20 Jan '27 21:50 DXB Starting from BDT 35,737 View Fares Get Points Flight Details",
+    "Etihad Airways Wed, 20 Jan '27 21:55 DAC 27h 20m 1 Stop Thu, 21 Jan '27 23:15 +1Day XNB Starting from BDT 36,861 View Fares Get Points Flight Details",
+    "Etihad Airways Wed, 20 Jan '27 21:55 DAC 26h 55m 1 Stop Thu, 21 Jan '27 22:50 +1Day XNB Starting from BDT 36,861 View Fares Get Points Flight Details",
+    "US Bangla Wed, 20 Jan '27 08:05 DAC 5h 50m Non Stop Wed, 20 Jan '27 11:55 DXB Starting from BDT 36,981 View Fares Get Points Flight Details",
+    "Biman Bangladesh Airlines Wed, 20 Jan '27 20:40 DAC 5h 50m Non Stop Thu, 21 Jan '27 00:30 +1Day DXB Starting from BDT 36,986 View Fares Get Points Flight Details"
+  ],
+  "sort_options": [
+    {
+      "label": "Cheapest",
+      "selected": true,
+      "from_price_bdt": "35,737"
+    },
+    {
+      "label": "Fastest",
+      "selected": false,
+      "from_price_bdt": "52,979"
+    }
+  ],
+  "filter_groups": [
+    {
+      "group": "Airlines (default visible)",
+      "options": [
+        "Jazeera Airways",
+        "Biman Bangladesh Airlines",
+        "Srilankan Airlines",
+        "Etihad Airways",
+        "US Bangla"
+      ],
+      "more_expands_to": [
+        "US Bangla",
+        "IndiGo",
+        "Oman Air",
+        "Jazeera Airways",
+        "Etihad Airways",
+        "Qatar Airways",
+        "Biman Bangladesh Airlines",
+        "Air India",
+        "Srilankan Airlines",
+        "flydubai",
+        "Saudia"
+      ]
+    },
+    {
+      "group": "Stops",
+      "options": [
+        "Non-Stop",
+        "1 Stop",
+        "2 Stops or more"
+      ]
+    },
+    {
+      "group": "Price Range",
+      "min": "BDT 35,737",
+      "max": "BDT 95,737"
+    },
+    {
+      "group": "Flight Time > Departure Time",
+      "options": [
+        "00-06",
+        "06-12",
+        "12-18",
+        "18-00"
+      ]
+    },
+    {
+      "group": "Layover Time",
+      "options": [
+        "0h-5h",
+        "5h-10h",
+        "10h-15h",
+        "15h+"
+      ]
+    }
+  ],
+  "first_fare_card": {
+    "text": "Economy Class | BDT 35,737 | 1 Traveler, Only DAC - DXB | Select | Baggage | Carry-on Baggage: 1 Pc x 7kg/Adult | Checked Baggage: 30kg/Adult | Policies | Refundable with Charges | Cancellation charge: from BDT 23,366 | Change charge: from BDT 20,617 | View More",
+    "cls": "fare-wrapper fare-card",
+    "styles": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "rgb(2, 39, 56)",
+      "radius": "12px",
+      "w": 345,
+      "h": 395
+    }
+  },
+  "notes": [
+    "City selection \"Dubai, DXB\" made the URL use destination_type=city and returned airports DXB, DWC and XNB (Dubai Bus Station) — including a 27h Etihad itinerary arriving at \"XNB\".",
+    "Cards show \"+1Day\" before the arrival airport when arrival is next day.",
+    "Intl fare card had checked baggage 30kg (domestic 20kg) and explicit cancellation/change charges."
+  ]
+}

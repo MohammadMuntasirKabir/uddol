@@ -1,0 +1,171 @@
+{
+  "_note": "Captured POST /api/flight/v4.0/search/legs/fares/ for leg_hash 11225381667206406956 (Air Astra DAC-CXB). Response returns all fare families for the selected flight; first two raw fare objects kept in full, all four summarised.",
+  "request": {
+    "search_id": "4062892184628627438",
+    "leg_type": "L1",
+    "leg_hash": "11225381667206406956"
+  },
+  "response_envelope_keys": [
+    "error",
+    "result",
+    "status"
+  ],
+  "fare_family_summary": [
+    {
+      "fare_family": "(none — Economy Class)",
+      "fare_basis": "QDOMO",
+      "cabin_class": "Economy",
+      "refundable": true,
+      "changeable": true,
+      "baggage_policy": {
+        "unit": "KG",
+        "carry_on_quantity": "7",
+        "check_in_quantity": "20",
+        "carry_on_piece_count": "1",
+        "check_in_piece_count": null
+      },
+      "total_base_amount": 3224,
+      "total_tax_amount": 1625,
+      "total_fare_amount": 4849
+    },
+    {
+      "fare_family": "Star Go",
+      "fare_basis": "ODOMO",
+      "cabin_class": "Economy",
+      "refundable": true,
+      "changeable": true,
+      "baggage_policy": {
+        "unit": "KG",
+        "carry_on_quantity": "7",
+        "check_in_quantity": "20",
+        "carry_on_piece_count": "1",
+        "check_in_piece_count": null
+      },
+      "total_base_amount": 4724,
+      "total_tax_amount": 1625,
+      "total_fare_amount": 6349
+    },
+    {
+      "fare_family": "Star Easy",
+      "fare_basis": "UDOMO",
+      "cabin_class": "Economy",
+      "refundable": true,
+      "changeable": true,
+      "baggage_policy": {
+        "unit": "KG",
+        "carry_on_quantity": "7",
+        "check_in_quantity": "20",
+        "carry_on_piece_count": "1",
+        "check_in_piece_count": null
+      },
+      "total_base_amount": 7375,
+      "total_tax_amount": 1625,
+      "total_fare_amount": 9000
+    },
+    {
+      "fare_family": "Star Prime",
+      "fare_basis": "BDOMO",
+      "cabin_class": "Economy",
+      "refundable": true,
+      "changeable": true,
+      "baggage_policy": {
+        "unit": "KG",
+        "carry_on_quantity": "7",
+        "check_in_quantity": "20",
+        "carry_on_piece_count": "1",
+        "check_in_piece_count": null
+      },
+      "total_base_amount": 10425,
+      "total_tax_amount": 1625,
+      "total_fare_amount": 12050
+    }
+  ],
+  "raw_first_two_fares": [
+    {
+      "id": "4062892192404866181",
+      "leg_wise_fare_rules": {
+        "11225381667206406956": {
+          "ADT": {
+            "changeable": true,
+            "fare_basis": "QDOMO",
+            "refundable": true,
+            "cabin_class": "Economy",
+            "fare_family": "",
+            "booking_code": "Q",
+            "baggage_policy": {
+              "unit": "KG",
+              "carry_on_quantity": "7",
+              "check_in_quantity": "20",
+              "carry_on_piece_count": "1",
+              "check_in_piece_count": null
+            },
+            "cancel_fee_ind": false
+          }
+        }
+      },
+      "hash_str": "2A|DAC-CXB-2027-01-20-2A-447-AT7",
+      "hash": "11225381667206406956",
+      "leg_hashes": [
+        "11225381667206406956"
+      ],
+      "fare_type": "PUBLIC",
+      "currency": "BDT",
+      "total_tax_amount": 1625,
+      "total_base_amount": 3224,
+      "total_fare_amount": 4849,
+      "pax_wise_fare": {
+        "ADT": {
+          "count": 1,
+          "total_tax_amount": 1625,
+          "total_base_amount": 3224,
+          "total_fare_amount": 4849
+        }
+      },
+      "baggage_policy": null,
+      "expires_at": "2026-12-29 20:28:32"
+    },
+    {
+      "id": "4062892192404866176",
+      "leg_wise_fare_rules": {
+        "11225381667206406956": {
+          "ADT": {
+            "changeable": true,
+            "fare_basis": "ODOMO",
+            "refundable": true,
+            "cabin_class": "Economy",
+            "fare_family": "Star Go",
+            "booking_code": "O",
+            "baggage_policy": {
+              "unit": "KG",
+              "carry_on_quantity": "7",
+              "check_in_quantity": "20",
+              "carry_on_piece_count": "1",
+              "check_in_piece_count": null
+            },
+            "cancel_fee_ind": false
+          }
+        }
+      },
+      "hash_str": "2A|DAC-CXB-2027-01-20-2A-447-AT7",
+      "hash": "11225381667206406956",
+      "leg_hashes": [
+        "11225381667206406956"
+      ],
+      "fare_type": "PUBLIC",
+      "currency": "BDT",
+      "total_tax_amount": 1625,
+      "total_base_amount": 4724,
+      "total_fare_amount": 6349,
+      "pax_wise_fare": {
+        "ADT": {
+          "count": 1,
+          "total_tax_amount": 1625,
+          "total_base_amount": 4724,
+          "total_fare_amount": 6349
+        }
+      },
+      "baggage_policy": null,
+      "expires_at": "2026-12-29 20:28:32"
+    }
+  ]
+}

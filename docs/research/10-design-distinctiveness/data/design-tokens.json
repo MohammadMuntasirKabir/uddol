@@ -848,7 +848,7 @@
    },
    "trust": {
     "on_home": [
-     "partner/member badges + payment logos in footer",
+     "APPROVED BY / REGISTERED AT badges + WE ACCEPT payment logos in footer",
      "Top Airlines row",
      "support email",
      "app badges ('Upcoming App')"
@@ -871,8 +871,7 @@
      "Email Address + Verify",
      "Create Password + Auto Generate",
      "Confirm Password (rule: 8+ chars, upper, lower, number, special)",
-     "Mobile (+880, 10 digits) + Verify",
-     "Terms checkbox"
+     "Mobile (+880, 10 digits) + Verify"
     ],
     "social": [
      "Google (login only)"

@@ -1,0 +1,96 @@
+{
+  "capturedAt": "2026-12-29 (Asia/Dhaka)",
+  "runs": [
+    {
+      "id": "domestic-ow",
+      "route": "DAC -> CXB",
+      "depart": "2027-01-20",
+      "tripType": "OneWay",
+      "url": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&destination=CXB&destinationAirport=Bangladesh%2C%20Cox%27s%20Bazar%20Airport%20%28CXB%29&destinationCity=Cox%27s%20Bazar&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=OneWay",
+      "uiTotals": {
+        "flightsAvailable": "29 in the main run (24 in a later session ~20 minutes later; 208->121 style drift also seen on DXB)",
+        "cheapest": "BDT 4,559",
+        "earliest": "07:10 AM",
+        "fastest": "55 min",
+        "priceRange": "BDT 4,559 - BDT 8,574",
+        "airlines": [
+          {
+            "code": "BG",
+            "name": "Biman Bangladesh Airlines",
+            "minPrice": 5615,
+            "count": 4
+          },
+          {
+            "code": "BS",
+            "name": "US-Bangla Airlines",
+            "minPrice": 4559,
+            "count": 10
+          },
+          {
+            "code": "VQ",
+            "name": "NOVOAIR",
+            "minPrice": 5081,
+            "count": 5
+          },
+          {
+            "code": "2A",
+            "name": "Air Astra",
+            "minPrice": 4640,
+            "count": 10
+          }
+        ]
+      },
+      "apiTotalFlightsCount": 29,
+      "pageSize": 10
+    },
+    {
+      "id": "international-ow",
+      "route": "DAC -> DXB",
+      "depart": "2027-01-20",
+      "tripType": "OneWay",
+      "url": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&destination=DXB&destinationAirport=United%20Arab%20Emirates%2C%20Dubai%20International%20Airport%20%28DXB%29&destinationCity=Dubai&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=OneWay",
+      "uiTotals": {
+        "flightsAvailable": "208 in the results capture (121 in an earlier capture); aggregation takes 30-60s",
+        "cheapest": "BDT 34,172 in filters snapshot; sort tab showed 34,515 at another moment",
+        "earliest": "01:00 AM",
+        "fastest": "5 Hr 25 Min",
+        "priceRange": "BDT 34,172 - BDT 763,935 (later snapshot 34,515 - 396,551)",
+        "airlinesShown": "21 airlines with \"Show 16 More\": BS, SQ, UL, BG, AI, FZ, QR, SV, EK, KU, WY, GF, H9, ET, TK, MH, PR, EY, HR, J9, 6E"
+      },
+      "apiTotalFlightsCount": 208,
+      "pageSize": 10
+    },
+    {
+      "id": "domestic-rt",
+      "route": "DAC -> CXB -> DAC",
+      "depart": "2027-01-20",
+      "return": "2027-01-25",
+      "tripType": "Return",
+      "url": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&depart=2027-01-25&destination=CXB&destinationAirport=Bangladesh%2C%20Cox%27s%20Bazar%20Airport%20%28CXB%29&destinationCity=Cox%27s%20Bazar&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=Return",
+      "uiTotals": {
+        "flightsAvailable": "214",
+        "cheapest": "BDT 9,118",
+        "earliest": "07:10 AM",
+        "fastest": "1 Hr 50 Min",
+        "priceRange": "BDT 9,118 - BDT 14,189"
+      },
+      "apiTotalFlightsCount": 214,
+      "pageSize": 10
+    },
+    {
+      "id": "hotel",
+      "destination": "Cox's Bazar",
+      "checkIn": "2026-12-31",
+      "checkOut": "2027-01-02",
+      "occupancy": "1 room, 2 adults",
+      "url": "https://sharetrip.net/hotel-search?checkInDate=2026-12-31&checkOutDate=2027-01-02&cityName=Cox%27s%20Bazar&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=956",
+      "uiTotals": {
+        "hotelsAvailable": "21",
+        "totalHotelsInRegion": 75,
+        "priceFilterRange": "BDT 3,013 - BDT 29,445"
+      },
+      "note": "Hotel tab defaults (31 Dec -> 2 Jan, 2 guests, 1 room) were used unchanged; no dates were modified."
+    }
+  ],
+  "priceVolatility": "Prices and total counts differed between sessions minutes apart (e.g. DXB 208 vs 121 flights; economy DAC-CXB 29 vs 24). Treat all numeric snapshots as time-stamped examples."
+}

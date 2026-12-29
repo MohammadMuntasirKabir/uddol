@@ -1,0 +1,428 @@
+{
+  "loading_state": {
+    "text_observed_desktop": "Hang tight! We're finding the best flight options for you.",
+    "layout": "Left filter skeleton card + right column with 4 shimmer skeleton flight cards (no spinner).",
+    "screenshot": "screens/02-domestic-loading-desktop.png",
+    "notes": "Results stream in; legs endpoint is polled and cards appear as batches arrive. Fare date strip shows skeleton bars before prices."
+  },
+  "sort_and_filters": {
+    "url_changes_on_filter_or_sort": false,
+    "api_calls_on_filter_or_sort": "none observed (client-side filtering over already-loaded legs)",
+    "sort": "Radio cards Cheapest / Fastest. Selecting Fastest reorders cards (first result became US Bangla 55m flight).",
+    "filters": "Checkbox groups (airlines, stops), dual-handle price range slider, departure-time buckets, layover-time buckets. Selected filters are echoed as summary chips, e.g. \"Departure Time: 06:00 - 12:00\", \"Layover Time: 0h-5h\".",
+    "empty_result_behaviour": "After selecting Stops=1 Stop (0 matches), the skeleton placeholders disappeared and the results area was blank — no \"no flights\" copy, no reset CTA after 2s/5s/8s waits. Screenshot: screens/03-domestic-filter-empty.png",
+    "probe_steps": [
+      {
+        "label": "initial",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 10,
+        "active_filters": [],
+        "first3": [
+          {
+            "airline": "US Bangla",
+            "dep": "15:10",
+            "arr": "16:15",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "US Bangla",
+            "dep": "08:50",
+            "arr": "09:55",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "sort-fastest",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 10,
+        "active_filters": [],
+        "first3": [
+          {
+            "airline": "US Bangla",
+            "dep": "10:25",
+            "arr": "11:20",
+            "duration": "55m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "US Bangla",
+            "dep": "15:10",
+            "arr": "16:15",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "filter-air-astra",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 10,
+        "active_filters": [
+          "Air Astra",
+          "Air Astra"
+        ],
+        "first3": [
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "19:50",
+            "arr": "20:55",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "07:10",
+            "arr": "08:15",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "filter-two-airlines",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 10,
+        "active_filters": [
+          "Air Astra",
+          "Air Astra",
+          "US Bangla",
+          "US Bangla"
+        ],
+        "first3": [
+          {
+            "airline": "US Bangla",
+            "dep": "10:25",
+            "arr": "11:20",
+            "duration": "55m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "US Bangla",
+            "dep": "15:10",
+            "arr": "16:15",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "filter-nonstop",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 10,
+        "active_filters": [
+          "Air Astra",
+          "Air Astra",
+          "US Bangla",
+          "US Bangla",
+          "Non-Stop",
+          "Non-Stop"
+        ],
+        "first3": [
+          {
+            "airline": "US Bangla",
+            "dep": "10:25",
+            "arr": "11:20",
+            "duration": "55m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "US Bangla",
+            "dep": "15:10",
+            "arr": "16:15",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "filter-dep-06-12",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 9,
+        "active_filters": [
+          "Air Astra",
+          "Air Astra",
+          "US Bangla",
+          "US Bangla",
+          "Non-Stop",
+          "Non-Stop",
+          "Departure Time: 06:00 - 12:00",
+          "Departure Time: 06:00 - 12:00"
+        ],
+        "first3": [
+          {
+            "airline": "US Bangla",
+            "dep": "10:25",
+            "arr": "11:20",
+            "duration": "55m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "US Bangla",
+            "dep": "08:50",
+            "arr": "09:55",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "filter-layover-0-5",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 9,
+        "active_filters": [
+          "Air Astra",
+          "Air Astra",
+          "US Bangla",
+          "US Bangla",
+          "Non-Stop",
+          "Non-Stop",
+          "Layover Time: 0h-5h",
+          "Layover Time: 0h-5h",
+          "Departure Time: 06:00 - 12:00",
+          "Departure Time: 06:00 - 12:00"
+        ],
+        "first3": [
+          {
+            "airline": "US Bangla",
+            "dep": "10:25",
+            "arr": "11:20",
+            "duration": "55m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "Air Astra",
+            "dep": "08:00",
+            "arr": "09:05",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          },
+          {
+            "airline": "US Bangla",
+            "dep": "08:50",
+            "arr": "09:55",
+            "duration": "1h 5m",
+            "stops": "Non Stop",
+            "price": "4,849"
+          }
+        ]
+      },
+      {
+        "label": "filter-1stop",
+        "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+        "cards_in_dom": 0,
+        "active_filters": [
+          "Air Astra",
+          "Air Astra",
+          "US Bangla",
+          "US Bangla",
+          "1 Stop",
+          "1 Stop",
+          "Layover Time: 0h-5h",
+          "Layover Time: 0h-5h",
+          "Departure Time: 06:00 - 12:00",
+          "Departure Time: 06:00 - 12:00"
+        ],
+        "first3": []
+      }
+    ]
+  },
+  "fare_expansion_and_select": {
+    "steps": [
+      "Click View Fares -> GET/POST /search/legs/fares/ + inline fare-family cards",
+      "Click Select -> SPA navigation to https://gozayaan.com/flight/booking (no API call observed on click)"
+    ],
+    "resulting_page": "Review Your Booking — steps \"Flight Selection / Booking / Payment\"; Booking highlighted as current",
+    "logged_out_state": [
+      "Shows itinerary with Change Flight, fare summary (Base 3,224 + Tax 1,625 = 4,849) and \"Complete Booking to Earn 193 points\".",
+      "Benefit block: \"Sign In for Exclusive Benefits\" / \"Signed in users get exclusive deals and loyalty points with every booking.\" with full-width yellow Sign In button.",
+      "No passenger fields, no Continue/Proceed button, 0 visible form inputs (only hidden chat textarea/file input).",
+      "Clicking Sign In opens a centered modal: \"Login with Google\" | OR | Email (someone@example.com) | Password (some@pass#123) | Forgot Password? | Sign In button | \"Don't have an Account? Sign Up\"."
+    ],
+    "booking_page_text_excerpt": "Flight\nHotel\nTour\nVisa\nGift Card\nSupport\nSign In\nReview Your Booking\nFlight Selection Booking  Payment\nOne Way\nAir Astra\nDhaka (DAC) - Cox's Bazar (CXB)\n\n20 Jan, 2027\n\n Change Flight\nWed, 20 Jan '27\n16:35\nDAC\n1h 5m\nNon Stop\nWed, 20 Jan '27\n17:40\nCXB\nFlight Details \nSign In for Exclusive Benefits\n\nSigned in users get exclusive deals and loyalty points with every booking.\n\nSign In\nComplete Booking to Earn\n193 points\nOne Way\nAir Astra\nDhaka (DAC) - Cox's Bazar (CXB)\n\n20 Jan, 2027  16:35 - 17:40 (1h 5m, Non Stop)\n\nFare Summary\n\nAdult (1 traveler)\n\nBase Fare\nBDT 3,224\nTax\nBDT 1,625\nSub-Total\nBDT 4,849\nTotal (for 1 Traveler)\nBDT 4,849\nDiscover\nHome\nTerms\nTalent & Culture\nAbout Us\nRefund Policy\nEMI Policy\nPrivacy Policy\nCorporate Solutions\nPayment Methods\nNeed Help ?\n\nWe're here for you 24/7! Reach out to us through Messenger or call anytime, day or night, for the support you need.\n\nExperience Center\n\nLocate a GoZayaan Experience Center near you\n\nContact\ninfo@gozayaan.com\n+88 09678 332211\n  \n\n© Copyright GoZayaan Ltd.",
+    "booking_page_buttons_desktop": [
+      {
+        "tag": "BUTTON",
+        "t": "Support",
+        "cls": "btn chat btn-link",
+        "href": null
+      },
+      {
+        "tag": "BUTTON",
+        "t": "Sign In",
+        "cls": "btn btn-primary",
+        "href": null
+      },
+      {
+        "tag": "BUTTON",
+        "t": "",
+        "cls": "btn p-0 btn-link",
+        "href": null
+      },
+      {
+        "tag": "BUTTON",
+        "t": "",
+        "cls": "btn p-0 btn-link",
+        "href": null
+      },
+      {
+        "tag": "BUTTON",
+        "t": "",
+        "cls": "btn btn-secondary",
+        "href": null
+      },
+      {
+        "tag": "BUTTON",
+        "t": "Change Flight",
+        "cls": "btn change-flight-btn btn-outline-primary btn-sm",
+        "href": null
+      },
+      {
+        "tag": "BUTTON",
+        "t": "Sign In",
+        "cls": "btn sign-in-btn btn-secondary btn-large btn-block",
+        "href": null
+      }
+    ]
+  },
+  "round_trip": {
+    "widget": "Choosing Round Way auto-fills RETURN DATE to departure+1 day (03 Jan -> 04 Jan) and makes it editable/clearable (X). Datepicker title \"Select return date\".",
+    "results_url_example": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20,CXB,airport,DAC,airport,2027-01-25",
+    "search_request": {
+      "trip_type": "Round Way",
+      "trips": [
+        {
+          "origin": "DAC",
+          "origin_type": "airport",
+          "destination": "CXB",
+          "destination_type": "airport",
+          "preferred_time": "2027-01-20"
+        },
+        {
+          "origin": "CXB",
+          "origin_type": "airport",
+          "destination": "DAC",
+          "destination_type": "airport",
+          "preferred_time": "2027-01-25"
+        }
+      ]
+    },
+    "results_page": {
+      "fare_strip": "Date pairs with combined fare, e.g. \"16 Jan - 21 Jan / BDT 9,698\", selected \"20 Jan - 25 Jan / BDT 9,698\"",
+      "card": "One card stacks two rows: outbound row (Wed 20 Jan 18:30 DAC -> 19:35 CXB) then return row (Mon 25 Jan 10:25 CXB -> 11:30 DAC), one Starting from price BDT 9,698, one View Fares button.",
+      "filters_extra": "Adds \"Return Time\" (00-06/06-12/12-18/18-00) next to Departure Time; price range 9,698–9,698.",
+      "corporate_toggle": "\"Select Flights Individually\" switch present at top of filter column (off by default).",
+      "route_header": "DAC <-> CXB (bidirectional arrow in screenshot)"
+    },
+    "screenshot": "raw/screens-extra/35-results-roundtrip-desktop.png"
+  },
+  "multi_city": {
+    "widget": "Choosing Multi City keeps the current first leg (Dhaka->Cox's Bazar, 20 Jan default) and appends a blank leg: FROM \"Select a city\" / TO \"Select a city\" / DEPARTURE DATE \"Pick a date\".",
+    "add_control": "\"Add Another City\" (span.add-city) appends another blank leg — one click produced 3 legs total. No cabin/traveler per leg; shared TRAVELER, CLASS stays in the first block.",
+    "url_pattern_note": "Not exercised to results; trips param appends 5 fields per leg (same as round-trip handling).",
+    "screenshots": [
+      "raw/screens-extra/36-home-multicity.png",
+      "raw/screens-extra/37-home-multicity-added.png"
+    ]
+  },
+  "search_widget": {
+    "defaults": "FROM Dhaka (DAC) TO Cox's Bazar (CXB), DEPARTURE 03 Jan'27 (default date), One Way, 1 Traveler / Economy.",
+    "traveler_popover": "Adult (12 years and above) 1 / Children (2-11 years) 0 / Infant (Below 2 years) 0; Class options: Economy, Business; Done button.",
+    "datepicker": "\"Select journey date\"; two-month view; each day shows lowest fare (\"4.8K\"); footer \"Fare is indicative / From BDT 4,849 / Per Adult\".",
+    "airport_suggestions": "Typing DXB shows city \"Dubai, DXB (Dubai, United Arab Emirates)\" plus \"Dubai International Airport, DXB\", \"Al Maktoum International Airport, DWC\", \"Dubai Bus Station Airport, XNB\".",
+    "swap": "Circular swap button between FROM and TO."
+  },
+  "mobile": {
+    "viewport": "390x844, isMobile Android Chrome UA",
+    "results_url": "same query-string URL as desktop",
+    "header_summary": "Sign In header; route summary \"Dhaka (DAC) - Cox's Bazar (CXB)\" truncated; \"20 Jan, 2027 | 1 Traveler | One Way\" + yellow Edit button.",
+    "controls": "Sort is a v-select \"Sort By: Cheapest\"; Filter is a yellow button opening a full-height bottom sheet titled Filters with close X and sticky yellow Apply button. No Reset button visible.",
+    "cards": "Compact card: airline + Get Points, dates/times/route, \"Flight Details\" link, \"Starting from BDT 4,849\"; tapping the card expands fare cards inline (no View Fares button).",
+    "fare_cards": [
+      "Economy Class | BDT 4,849 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | Economy Saver | BDT 6,349 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | Economy Value | BDT 9,000 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | Economy Flex | BDT 12,050 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More"
+    ],
+    "booking_page": "Review Your Booking with steps \"Flight Selected / Review / Make Payment\"; shows flight details inline (US Bangla BS 145 | 738; \"Terminal D\" on both DAC and CXB), \"Total BDT 4,849\", \"View Fare Summary\", \"Sign In for Exclusive Benefits\" + yellow Sign In; zero visible inputs.",
+    "screenshots": [
+      "screens/10-mobile-results.png",
+      "screens/11-mobile-filters-sheet.png",
+      "screens/12-mobile-fares.png",
+      "raw/screens-extra/29-booking-review-mobile.png"
+    ]
+  },
+  "explore_fares_modal": {
+    "trigger": "Explore Fares button at end of fare date strip",
+    "content": "Modal with tabs \"Fare Table\" / \"Fare Graph\"; heading \"Departure Date\"; banner \"Cheapest! Compared with the other prices shown\"; dates Sat 16 Jan ... Mon 25 Jan each BDT 4,849; selected \"20 Jan, 2027 / BDT 4,849 / One Way\"; CTA \"Confirm Date\".",
+    "screenshot": "raw/screens-extra/41-explore-fares.png"
+  },
+  "session_behaviour": {
+    "cookie_banner": "\"We use cookies and other site data to make your experience better. We advise you to go through the details.\" + yellow I Understand button (shown on every fresh context).",
+    "search_polling": "Legs endpoint called repeatedly with same {search_id, leg_type} until results complete; observed transient error envelope \"Too many failures at a time. Please try again after a minute.\" (code 400) on one run, then retries succeeded."
+  }
+}

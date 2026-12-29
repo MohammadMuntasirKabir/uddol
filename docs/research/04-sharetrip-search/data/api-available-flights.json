@@ -1,0 +1,1972 @@
+{
+  "capturedAt": "2026-12-29 (Asia/Dhaka)",
+  "endpoint": "POST /api/v2/flight/search/available-flights?searchId=<SEARCH_ID>",
+  "httpStatusObserved": 200,
+  "auth": "anonymous; searchId is an opaque UUID passed in the query string; no login cookie or token was required in our logged-out browser",
+  "request": {
+    "method": "POST",
+    "contentType": "application/json",
+    "initialBody": {
+      "page": 1,
+      "limit": 10
+    },
+    "sortAndFilterBodies": [
+      {
+        "sortBy": "CHEAPEST",
+        "page": 1,
+        "limit": 10
+      },
+      {
+        "sortBy": "CHEAPEST",
+        "airlines": [
+          "BS"
+        ],
+        "page": 1,
+        "limit": 10
+      },
+      {
+        "sortBy": "CHEAPEST",
+        "numberOfStops": [
+          0
+        ],
+        "page": 1,
+        "limit": 10
+      },
+      {
+        "sortBy": "CHEAPEST",
+        "isRefundable": true,
+        "page": 1,
+        "limit": 10
+      },
+      {
+        "sortBy": "EARLIEST",
+        "isRefundable": true,
+        "page": 1,
+        "limit": 10
+      },
+      {
+        "sortBy": "FASTEST",
+        "isRefundable": true,
+        "page": 1,
+        "limit": 10
+      }
+    ],
+    "notes": "Server-side filtering and sorting: every change re-POSTs page 1 with cumulative filters plus sortBy. Observed sortBy values: CHEAPEST, EARLIEST, FASTEST. Field names for layover-city/stops/baggage filters are inferred from the filters response keys (layovers, numberOfStops, baggagePolicies); only airlines/numberOfStops/isRefundable were directly observed in request bodies."
+  },
+  "envelope": {
+    "code": "SUCCESS",
+    "message": "data fetched",
+    "response": "...",
+    "traceId": ""
+  },
+  "loadingPolls": {
+    "firstPoll": {
+      "totalFlightsCount": 0,
+      "progressBar": 0.72,
+      "matchedFlights": [],
+      "traveller": {
+        "numOfAdult": 0,
+        "numOfChild": 0,
+        "numOfInfant": 0
+      },
+      "timeRemaining": 1803
+    },
+    "resolvedPoll": {
+      "totalFlightsCount": 29,
+      "progressBar": 1,
+      "timeRemaining": 1798,
+      "traveller": {
+        "numOfAdult": 1,
+        "numOfChild": 0,
+        "numOfInfant": 0
+      },
+      "viewerCount": 2,
+      "matchedFlightsOnPage": 10
+    },
+    "notes": "While aggregating, progressBar < 1, totalFlightsCount can be 0 and traveller counts can be 0; the UI shows skeleton cards and polls until progressBar is 1."
+  },
+  "responseKeys": [
+    "viewerCount",
+    "progressBar",
+    "searchId",
+    "totalFlightsCount",
+    "currency",
+    "convertionRate",
+    "page",
+    "limit",
+    "createdAt",
+    "updatedAt",
+    "timeRemaining",
+    "traveller",
+    "matchedFlights",
+    "filters"
+  ],
+  "filtersShape": {
+    "maxPrice": 8574,
+    "minPrice": 4559,
+    "airlines": [
+      {
+        "code": "BG",
+        "short": "Biman Bangladesh Airlines",
+        "full": "Biman Bangladesh Airlines Limited",
+        "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BG.png",
+        "count": 4,
+        "minPrice": 5615
+      },
+      {
+        "code": "BS",
+        "short": "US-Bangla Airlines",
+        "full": "US-Bangla Airlines Limited",
+        "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BS.png",
+        "count": 10,
+        "minPrice": 4559
+      },
+      {
+        "code": "VQ",
+        "short": "NOVOAIR",
+        "full": "Novoair Limited",
+        "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/VQ.png",
+        "count": 5,
+        "minPrice": 5081
+      },
+      {
+        "code": "2A",
+        "short": "Air Astra",
+        "full": "Air Astra",
+        "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/2A.png",
+        "count": 10,
+        "minPrice": 4640
+      }
+    ],
+    "aircrafts": [
+      {
+        "code": "725",
+        "model": "ATR 72-500 "
+      },
+      {
+        "code": "738",
+        "model": "BOEING 737-800"
+      },
+      {
+        "code": "DH8",
+        "model": "DEHAVILLAND DASH 8"
+      },
+      {
+        "code": "AT7",
+        "model": "ATR TURBOPROP"
+      }
+    ],
+    "layovers": [],
+    "numberOfStops": [
+      {
+        "label": "Non-Stop",
+        "value": 0
+      }
+    ],
+    "baggagePolicies": [
+      {
+        "weight": 20,
+        "unit": "Kg"
+      },
+      {
+        "weight": 20,
+        "unit": "Kgs"
+      }
+    ],
+    "isRefundable": [
+      {
+        "key": "Non Refundable",
+        "value": 0
+      },
+      {
+        "key": "Refundable",
+        "value": 1
+      }
+    ],
+    "isCombo": false,
+    "schedule": {
+      "schedules": [
+        {
+          "label": "12 AM-06 AM",
+          "from": "00:00",
+          "to": "06:00"
+        },
+        {
+          "label": "06 AM-12 PM",
+          "from": "06:00",
+          "to": "12:00"
+        },
+        {
+          "label": "12 PM-06 PM",
+          "from": "12:00",
+          "to": "18:00"
+        },
+        {
+          "label": "06 PM-12 AM",
+          "from": "18:00",
+          "to": "24:00"
+        }
+      ],
+      "departureCities": [
+        {
+          "code": "DAC",
+          "airport": "Hazrat Shahjalal International Airport",
+          "city": "Dhaka"
+        }
+      ],
+      "arrivalCities": [
+        {
+          "code": "CXB",
+          "airport": "Cox's Bazar Airport",
+          "city": "Cox's Bazar"
+        }
+      ]
+    },
+    "sort": {
+      "earliestFlightTime": "07:10 AM",
+      "fastestDuration": 55,
+      "cheapestPrice": 4559
+    }
+  },
+  "domesticSample": {
+    "viewerCount": 2,
+    "progressBar": 1,
+    "searchId": "<SEARCH_ID>",
+    "totalFlightsCount": 29,
+    "currency": "BDT",
+    "convertionRate": 1,
+    "page": 1,
+    "limit": 10,
+    "createdAt": "2026-12-29T14:34:31.967Z",
+    "updatedAt": "2026-12-29T14:34:31.967Z",
+    "timeRemaining": 1798,
+    "traveller": {
+      "numOfAdult": 1,
+      "numOfChild": 0,
+      "numOfInfant": 0
+    },
+    "matchedFlights": [
+      {
+        "providerCode": "<PROVIDER_CODE_REDACTED>",
+        "sequenceCode": "<SEQUENCE_CODE>",
+        "isFromCache": false,
+        "isCombo": false,
+        "isSelfTransfer": false,
+        "deal": "BEST",
+        "notes": [],
+        "occupation": "",
+        "isBookNowPayLater": true,
+        "departStartDate": {
+          "date": "2027-01-20",
+          "time": "07:10:00",
+          "timezone": "6"
+        },
+        "totalDuration": 65,
+        "attachment": false,
+        "attachmentMessage": "",
+        "feedNotes": null,
+        "domestic": true,
+        "isForexDeclarationRequired": false,
+        "isRefundable": true,
+        "refundableMsg": "Partially Refundable",
+        "instantPurchase": true,
+        "points": {
+          "earn": 3
+        },
+        "currency": "BDT",
+        "promotionalCoupon": {
+          "couponCode": "FLYINSIDE",
+          "coupon": "FLYINSIDE",
+          "discount": 0,
+          "discountType": "Percentage",
+          "finalPriceAfterDiscount": 4559,
+          "logo": null,
+          "operatorLogo": null
+        },
+        "displayPrice": {
+          "discount": 9,
+          "perAdultBreakdown": {
+            "currency": "BDT",
+            "base": 3224,
+            "tax": 1625,
+            "total": 4849
+          },
+          "perChildBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "perInfantBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "totalFare": {
+            "currency": "BDT",
+            "base": 3224,
+            "tax": 1625,
+            "total": 4849,
+            "advanceIncomeTax": 0,
+            "promotionalAmount": 4559
+          },
+          "miniRules": null
+        },
+        "legs": [
+          {
+            "searchCode": "<SEARCH_CODE>",
+            "sequenceCode": "<SEQUENCE_CODE>",
+            "providerCode": "<PROVIDER_CODE_REDACTED>",
+            "airlines": {
+              "code": "BS",
+              "full": "US-Bangla Airlines Limited",
+              "short": "US-Bangla Airlines",
+              "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/BS.png"
+            },
+            "marketingAirline": "BS",
+            "operatedBy": "BS",
+            "aircraft": "AT7",
+            "aircraftCode": "ATR TURBOPROP",
+            "origin": {
+              "airport": "Hazrat Shahjalal International Airport",
+              "city": "Dhaka",
+              "code": "DAC",
+              "country": "Bangladesh"
+            },
+            "departureDateTime": {
+              "date": "2027-01-20",
+              "time": "07:10:00",
+              "timezone": "6"
+            },
+            "destination": {
+              "airport": "Cox's Bazar Airport",
+              "city": "Cox's Bazar",
+              "code": "CXB",
+              "country": "Bangladesh"
+            },
+            "arrivalDateTime": {
+              "date": "2027-01-20",
+              "time": "08:15:00",
+              "timezone": "6"
+            },
+            "duration": 65,
+            "dayCount": "0",
+            "layoverDuration": 0,
+            "layoverIataList": [],
+            "stop": 0,
+            "stopSegment": [],
+            "isHiddenStopExist": false,
+            "notes": [],
+            "codeShareMessage": "",
+            "segments": [
+              {
+                "searchCode": "<SEARCH_CODE>",
+                "sequenceNumber": 1,
+                "sequenceCode": "<SEQUENCE_CODE>",
+                "providerCode": "<PROVIDER_CODE_REDACTED>",
+                "flightNumber": "141",
+                "airlines": {
+                  "code": "BS",
+                  "full": "US-Bangla Airlines Limited",
+                  "short": "US-Bangla Airlines",
+                  "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/BS.png"
+                },
+                "marketingAirline": "BS",
+                "operatedBy": "BS",
+                "aircraft": {
+                  "code": "AT7",
+                  "model": "ATR TURBOPROP"
+                },
+                "origin": {
+                  "airport": "Hazrat Shahjalal International Airport",
+                  "city": "Dhaka",
+                  "code": "DAC",
+                  "country": "Bangladesh"
+                },
+                "departureDateTime": {
+                  "date": "2027-01-20",
+                  "time": "07:10:00",
+                  "timezone": "6"
+                },
+                "originTerminal": "D",
+                "destination": {
+                  "airport": "Cox's Bazar Airport",
+                  "city": "Cox's Bazar",
+                  "code": "CXB",
+                  "country": "Bangladesh"
+                },
+                "arrivalDateTime": {
+                  "date": "2027-01-20",
+                  "time": "08:15:00",
+                  "timezone": "6"
+                },
+                "destinationTerminal": "D",
+                "duration": 65,
+                "transitTime": 0,
+                "hiddenStop": null,
+                "notes": [],
+                "hiddenStopAirport": "",
+                "marriageGrp": "",
+                "baggage": {
+                  "unit": "KG",
+                  "weight": 20
+                },
+                "infantBaggage": {
+                  "unit": "KG",
+                  "weight": 0
+                },
+                "mealCode": "",
+                "cabin": "Q",
+                "cabinCode": "Q",
+                "resBookDesigCode": "Q",
+                "amenities": []
+              }
+            ]
+          }
+        ],
+        "isBrandFareAvailable": false
+      },
+      {
+        "providerCode": "<PROVIDER_CODE_REDACTED>",
+        "sequenceCode": "<SEQUENCE_CODE>",
+        "isFromCache": false,
+        "isCombo": false,
+        "isSelfTransfer": false,
+        "deal": "PREFERED",
+        "notes": [],
+        "occupation": "",
+        "isBookNowPayLater": true,
+        "departStartDate": {
+          "date": "2027-01-20",
+          "time": "10:25:00",
+          "timezone": "6"
+        },
+        "totalDuration": 55,
+        "attachment": false,
+        "attachmentMessage": "",
+        "feedNotes": null,
+        "domestic": true,
+        "isForexDeclarationRequired": false,
+        "isRefundable": true,
+        "refundableMsg": "Partially Refundable",
+        "instantPurchase": true,
+        "points": {
+          "earn": 3
+        },
+        "currency": "BDT",
+        "promotionalCoupon": {
+          "couponCode": "FLYINSIDE",
+          "coupon": "FLYINSIDE",
+          "discount": 0,
+          "discountType": "Percentage",
+          "finalPriceAfterDiscount": 4559,
+          "logo": null,
+          "operatorLogo": null
+        },
+        "displayPrice": {
+          "discount": 9,
+          "perAdultBreakdown": {
+            "currency": "BDT",
+            "base": 3224,
+            "tax": 1625,
+            "total": 4849
+          },
+          "perChildBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "perInfantBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "totalFare": {
+            "currency": "BDT",
+            "base": 3224,
+            "tax": 1625,
+            "total": 4849,
+            "advanceIncomeTax": 0,
+            "promotionalAmount": 4559
+          },
+          "miniRules": null
+        },
+        "legs": [
+          {
+            "searchCode": "<SEARCH_CODE>",
+            "sequenceCode": "<SEQUENCE_CODE>",
+            "providerCode": "<PROVIDER_CODE_REDACTED>",
+            "airlines": {
+              "code": "BS",
+              "full": "US-Bangla Airlines Limited",
+              "short": "US-Bangla Airlines",
+              "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/BS.png"
+            },
+            "marketingAirline": "BS",
+            "operatedBy": "BS",
+            "aircraft": "738",
+            "aircraftCode": "BOEING 737-800",
+            "origin": {
+              "airport": "Hazrat Shahjalal International Airport",
+              "city": "Dhaka",
+              "code": "DAC",
+              "country": "Bangladesh"
+            },
+            "departureDateTime": {
+              "date": "2027-01-20",
+              "time": "10:25:00",
+              "timezone": "6"
+            },
+            "destination": {
+              "airport": "Cox's Bazar Airport",
+              "city": "Cox's Bazar",
+              "code": "CXB",
+              "country": "Bangladesh"
+            },
+            "arrivalDateTime": {
+              "date": "2027-01-20",
+              "time": "11:20:00",
+              "timezone": "6"
+            },
+            "duration": 55,
+            "dayCount": "0",
+            "layoverDuration": 0,
+            "layoverIataList": [],
+            "stop": 0,
+            "stopSegment": [],
+            "isHiddenStopExist": false,
+            "notes": [],
+            "codeShareMessage": "",
+            "segments": [
+              {
+                "searchCode": "<SEARCH_CODE>",
+                "sequenceNumber": 1,
+                "sequenceCode": "<SEQUENCE_CODE>",
+                "providerCode": "<PROVIDER_CODE_REDACTED>",
+                "flightNumber": "147",
+                "airlines": {
+                  "code": "BS",
+                  "full": "US-Bangla Airlines Limited",
+                  "short": "US-Bangla Airlines",
+                  "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/BS.png"
+                },
+                "marketingAirline": "BS",
+                "operatedBy": "BS",
+                "aircraft": {
+                  "code": "738",
+                  "model": "BOEING 737-800"
+                },
+                "origin": {
+                  "airport": "Hazrat Shahjalal International Airport",
+                  "city": "Dhaka",
+                  "code": "DAC",
+                  "country": "Bangladesh"
+                },
+                "departureDateTime": {
+                  "date": "2027-01-20",
+                  "time": "10:25:00",
+                  "timezone": "6"
+                },
+                "originTerminal": "D",
+                "destination": {
+                  "airport": "Cox's Bazar Airport",
+                  "city": "Cox's Bazar",
+                  "code": "CXB",
+                  "country": "Bangladesh"
+                },
+                "arrivalDateTime": {
+                  "date": "2027-01-20",
+                  "time": "11:20:00",
+                  "timezone": "6"
+                },
+                "destinationTerminal": "D",
+                "duration": 55,
+                "transitTime": 0,
+                "hiddenStop": null,
+                "notes": [],
+                "hiddenStopAirport": "",
+                "marriageGrp": "",
+                "baggage": {
+                  "unit": "KG",
+                  "weight": 20
+                },
+                "infantBaggage": {
+                  "unit": "KG",
+                  "weight": 0
+                },
+                "mealCode": "",
+                "cabin": "Q",
+                "cabinCode": "Q",
+                "resBookDesigCode": "Q",
+                "amenities": []
+              }
+            ]
+          }
+        ],
+        "isBrandFareAvailable": false
+      }
+    ],
+    "filters": {
+      "maxPrice": 8574,
+      "minPrice": 4559,
+      "airlines": [
+        {
+          "code": "BG",
+          "short": "Biman Bangladesh Airlines",
+          "full": "Biman Bangladesh Airlines Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BG.png",
+          "count": 4,
+          "minPrice": 5615
+        },
+        {
+          "code": "BS",
+          "short": "US-Bangla Airlines",
+          "full": "US-Bangla Airlines Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BS.png",
+          "count": 10,
+          "minPrice": 4559
+        },
+        {
+          "code": "VQ",
+          "short": "NOVOAIR",
+          "full": "Novoair Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/VQ.png",
+          "count": 5,
+          "minPrice": 5081
+        },
+        {
+          "code": "2A",
+          "short": "Air Astra",
+          "full": "Air Astra",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/2A.png",
+          "count": 10,
+          "minPrice": 4640
+        }
+      ],
+      "aircrafts": [
+        {
+          "code": "725",
+          "model": "ATR 72-500 "
+        },
+        {
+          "code": "738",
+          "model": "BOEING 737-800"
+        },
+        {
+          "code": "DH8",
+          "model": "DEHAVILLAND DASH 8"
+        },
+        {
+          "code": "AT7",
+          "model": "ATR TURBOPROP"
+        }
+      ],
+      "layovers": [],
+      "numberOfStops": [
+        {
+          "label": "Non-Stop",
+          "value": 0
+        }
+      ],
+      "baggagePolicies": [
+        {
+          "weight": 20,
+          "unit": "Kg"
+        },
+        {
+          "weight": 20,
+          "unit": "Kgs"
+        }
+      ],
+      "isRefundable": [
+        {
+          "key": "Non Refundable",
+          "value": 0
+        },
+        {
+          "key": "Refundable",
+          "value": 1
+        }
+      ],
+      "isCombo": false,
+      "schedule": {
+        "schedules": [
+          {
+            "label": "12 AM-06 AM",
+            "from": "00:00",
+            "to": "06:00"
+          },
+          {
+            "label": "06 AM-12 PM",
+            "from": "06:00",
+            "to": "12:00"
+          },
+          {
+            "label": "12 PM-06 PM",
+            "from": "12:00",
+            "to": "18:00"
+          },
+          {
+            "label": "06 PM-12 AM",
+            "from": "18:00",
+            "to": "24:00"
+          }
+        ],
+        "departureCities": [
+          {
+            "code": "DAC",
+            "airport": "Hazrat Shahjalal International Airport",
+            "city": "Dhaka"
+          }
+        ],
+        "arrivalCities": [
+          {
+            "code": "CXB",
+            "airport": "Cox's Bazar Airport",
+            "city": "Cox's Bazar"
+          }
+        ]
+      },
+      "sort": {
+        "earliestFlightTime": "07:10 AM",
+        "fastestDuration": 55,
+        "cheapestPrice": 4559
+      }
+    }
+  },
+  "internationalSample": {
+    "viewerCount": 1,
+    "progressBar": 0.94,
+    "searchId": "<SEARCH_ID>",
+    "totalFlightsCount": 208,
+    "currency": "BDT",
+    "convertionRate": 1,
+    "page": 1,
+    "limit": 10,
+    "createdAt": "2026-12-29T14:48:46.941Z",
+    "updatedAt": "2026-12-29T14:48:46.941Z",
+    "timeRemaining": 1797,
+    "traveller": {
+      "numOfAdult": 1,
+      "numOfChild": 0,
+      "numOfInfant": 0
+    },
+    "matchedFlights": [
+      {
+        "providerCode": "<PROVIDER_CODE_REDACTED>",
+        "sequenceCode": "<SEQUENCE_CODE>",
+        "isFromCache": false,
+        "isCombo": false,
+        "isSelfTransfer": false,
+        "deal": "BEST",
+        "notes": [],
+        "occupation": "",
+        "isBookNowPayLater": true,
+        "departStartDate": {
+          "date": "2027-01-20",
+          "time": "12:30:00",
+          "timezone": "6"
+        },
+        "totalDuration": 325,
+        "attachment": false,
+        "attachmentMessage": "",
+        "feedNotes": null,
+        "domestic": false,
+        "isForexDeclarationRequired": false,
+        "isRefundable": false,
+        "refundableMsg": "Non Refundable",
+        "instantPurchase": true,
+        "points": {
+          "earn": 46
+        },
+        "currency": "BDT",
+        "promotionalCoupon": {
+          "couponCode": "CBCINT1226",
+          "coupon": "CBCINT1226",
+          "discount": 5,
+          "discountType": "Percentage",
+          "finalPriceAfterDiscount": 50126,
+          "logo": null,
+          "operatorLogo": null
+        },
+        "displayPrice": {
+          "discount": 8,
+          "perAdultBreakdown": {
+            "currency": "BDT",
+            "base": 45982,
+            "tax": 10121,
+            "total": 56103
+          },
+          "perChildBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "perInfantBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "totalFare": {
+            "currency": "BDT",
+            "base": 45982,
+            "tax": 10121,
+            "total": 56103,
+            "advanceIncomeTax": 153,
+            "promotionalAmount": 52425
+          },
+          "miniRules": {
+            "success": true,
+            "rules": {
+              "summary": {
+                "refund": {
+                  "before": {
+                    "refundable": true,
+                    "conditionsApply": true,
+                    "amount": 6248,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "refundable": false,
+                    "amount": 0
+                  }
+                },
+                "exchange": {
+                  "before": {
+                    "changeable": true,
+                    "conditionsApply": true,
+                    "amount": 0,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "changeable": false,
+                    "amount": 0
+                  }
+                }
+              },
+              "adult": {
+                "refund": {
+                  "before": {
+                    "refundable": true,
+                    "conditionsApply": true,
+                    "amount": 6248,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "refundable": false,
+                    "amount": 0
+                  }
+                },
+                "exchange": {
+                  "before": {
+                    "changeable": true,
+                    "conditionsApply": true,
+                    "amount": 0,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "changeable": false,
+                    "amount": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "legs": [
+          {
+            "searchCode": "<SEARCH_CODE>",
+            "sequenceCode": "<SEQUENCE_CODE>",
+            "providerCode": "<PROVIDER_CODE_REDACTED>",
+            "airlines": {
+              "code": "EK",
+              "full": "Emirates",
+              "short": "Emirates",
+              "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/EK.png"
+            },
+            "marketingAirline": "EK",
+            "operatedBy": "EK",
+            "aircraft": "77W",
+            "aircraftCode": "BOEING 777-300ER",
+            "origin": {
+              "airport": "Hazrat Shahjalal International Airport",
+              "city": "Dhaka",
+              "code": "DAC",
+              "country": "Bangladesh"
+            },
+            "departureDateTime": {
+              "date": "2027-01-20",
+              "time": "12:30:00",
+              "timezone": "6"
+            },
+            "destination": {
+              "airport": "Dubai International Airport",
+              "city": "Dubai",
+              "code": "DXB",
+              "country": "United Arab Emirates"
+            },
+            "arrivalDateTime": {
+              "date": "2027-01-20",
+              "time": "15:55:00",
+              "timezone": "4"
+            },
+            "duration": 325,
+            "dayCount": "0",
+            "layoverDuration": 0,
+            "layoverIataList": [],
+            "stop": 0,
+            "stopSegment": [],
+            "isHiddenStopExist": false,
+            "notes": [],
+            "codeShareMessage": "",
+            "segments": [
+              {
+                "searchCode": "<SEARCH_CODE>",
+                "sequenceNumber": 1,
+                "sequenceCode": "<SEQUENCE_CODE>",
+                "providerCode": "<PROVIDER_CODE_REDACTED>",
+                "flightNumber": "583",
+                "airlines": {
+                  "code": "EK",
+                  "full": "Emirates",
+                  "short": "Emirates",
+                  "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/EK.png"
+                },
+                "marketingAirline": "EK",
+                "operatedBy": "EK",
+                "aircraft": {
+                  "code": "77W",
+                  "model": "BOEING 777-300ER"
+                },
+                "origin": {
+                  "airport": "Hazrat Shahjalal International Airport",
+                  "city": "Dhaka",
+                  "code": "DAC",
+                  "country": "Bangladesh"
+                },
+                "departureDateTime": {
+                  "date": "2027-01-20",
+                  "time": "12:30:00",
+                  "timezone": "6"
+                },
+                "originTerminal": "1",
+                "destination": {
+                  "airport": "Dubai International Airport",
+                  "city": "Dubai",
+                  "code": "DXB",
+                  "country": "United Arab Emirates"
+                },
+                "arrivalDateTime": {
+                  "date": "2027-01-20",
+                  "time": "15:55:00",
+                  "timezone": "4"
+                },
+                "destinationTerminal": "3",
+                "duration": 325,
+                "transitTime": 0,
+                "hiddenStop": null,
+                "notes": [],
+                "hiddenStopAirport": "",
+                "marriageGrp": "I",
+                "baggage": {
+                  "unit": "kg",
+                  "weight": 25
+                },
+                "infantBaggage": {
+                  "unit": "kg",
+                  "weight": 0
+                },
+                "mealCode": "M",
+                "cabin": "Economy",
+                "cabinCode": "Y",
+                "resBookDesigCode": "L",
+                "amenities": [
+                  {
+                    "type": "beverage",
+                    "free": true,
+                    "amenityRefId": "FLT_BEV",
+                    "details": "non alcoholic"
+                  },
+                  {
+                    "type": "entertainment",
+                    "free": true,
+                    "amenityRefId": "FLT_ENT",
+                    "details": "on-demand"
+                  },
+                  {
+                    "type": "food",
+                    "free": true,
+                    "amenityRefId": "FLT_MEL",
+                    "details": "meal"
+                  },
+                  {
+                    "type": "layout",
+                    "free": true,
+                    "amenityRefId": "FLT_LYT",
+                    "details": "3-4-3"
+                  },
+                  {
+                    "type": "power",
+                    "free": true,
+                    "amenityRefId": "FLT_PWR",
+                    "details": "power/usb-a"
+                  },
+                  {
+                    "type": "seat",
+                    "free": true,
+                    "amenityRefId": "FLT_SET",
+                    "details": "above average legroom"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "isBrandFareAvailable": true,
+        "isSeatSelectionAllowed": true
+      },
+      {
+        "providerCode": "<PROVIDER_CODE_REDACTED>",
+        "sequenceCode": "<SEQUENCE_CODE>",
+        "isFromCache": false,
+        "isCombo": false,
+        "isSelfTransfer": false,
+        "deal": "PREFERED",
+        "notes": [],
+        "occupation": "",
+        "isBookNowPayLater": true,
+        "departStartDate": {
+          "date": "2027-01-20",
+          "time": "10:45:00",
+          "timezone": "6"
+        },
+        "totalDuration": 1145,
+        "attachment": false,
+        "attachmentMessage": "",
+        "feedNotes": null,
+        "domestic": false,
+        "isForexDeclarationRequired": false,
+        "isRefundable": true,
+        "refundableMsg": "Partially Refundable",
+        "instantPurchase": true,
+        "points": {
+          "earn": 33
+        },
+        "currency": "BDT",
+        "promotionalCoupon": {
+          "couponCode": "CBCINT1226",
+          "coupon": "CBCINT1226",
+          "discount": 5,
+          "discountType": "Percentage",
+          "finalPriceAfterDiscount": 43236,
+          "logo": null,
+          "operatorLogo": null
+        },
+        "displayPrice": {
+          "discount": 10,
+          "perAdultBreakdown": {
+            "currency": "BDT",
+            "base": 33487,
+            "tax": 14771,
+            "total": 48258
+          },
+          "perChildBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "perInfantBreakdown": {
+            "currency": "BDT",
+            "base": 0,
+            "tax": 0,
+            "total": 0
+          },
+          "totalFare": {
+            "currency": "BDT",
+            "base": 33487,
+            "tax": 14771,
+            "total": 48258,
+            "advanceIncomeTax": 130,
+            "promotionalAmount": 44910
+          },
+          "miniRules": {
+            "success": true,
+            "rules": {
+              "summary": {
+                "refund": {
+                  "before": {
+                    "refundable": true,
+                    "amount": 17493,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "refundable": true,
+                    "amount": 17493,
+                    "currency": "BDT"
+                  }
+                },
+                "exchange": {
+                  "before": {
+                    "changeable": true,
+                    "amount": 9996,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "changeable": true,
+                    "amount": 9996,
+                    "currency": "BDT"
+                  }
+                }
+              },
+              "adult": {
+                "refund": {
+                  "before": {
+                    "refundable": true,
+                    "amount": 17493,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "refundable": true,
+                    "amount": 17493,
+                    "currency": "BDT"
+                  }
+                },
+                "exchange": {
+                  "before": {
+                    "changeable": true,
+                    "amount": 9996,
+                    "currency": "BDT"
+                  },
+                  "after": {
+                    "changeable": true,
+                    "amount": 9996,
+                    "currency": "BDT"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "legs": [
+          {
+            "searchCode": "<SEARCH_CODE>",
+            "sequenceCode": "<SEQUENCE_CODE>",
+            "providerCode": "<PROVIDER_CODE_REDACTED>",
+            "airlines": {
+              "code": "QR",
+              "full": "Qatar Airways (Q.C.S.C.)",
+              "short": "Qatar Airways",
+              "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/QR.png"
+            },
+            "marketingAirline": "QR",
+            "operatedBy": "QR",
+            "aircraft": "77W",
+            "aircraftCode": "BOEING 777-300ER",
+            "origin": {
+              "airport": "Hazrat Shahjalal International Airport",
+              "city": "Dhaka",
+              "code": "DAC",
+              "country": "Bangladesh"
+            },
+            "departureDateTime": {
+              "date": "2027-01-20",
+              "time": "10:45:00",
+              "timezone": "6"
+            },
+            "destination": {
+              "airport": "Dubai International Airport",
+              "city": "Dubai",
+              "code": "DXB",
+              "country": "United Arab Emirates"
+            },
+            "arrivalDateTime": {
+              "date": "2027-01-21",
+              "time": "03:50:00",
+              "timezone": "4"
+            },
+            "duration": 1145,
+            "dayCount": "1",
+            "layoverDuration": 705,
+            "layoverIataList": [
+              "DOH"
+            ],
+            "stop": 1,
+            "stopSegment": [],
+            "isHiddenStopExist": false,
+            "notes": [],
+            "codeShareMessage": "",
+            "segments": [
+              {
+                "searchCode": "<SEARCH_CODE>",
+                "sequenceNumber": 1,
+                "sequenceCode": "<SEQUENCE_CODE>",
+                "providerCode": "<PROVIDER_CODE_REDACTED>",
+                "flightNumber": "641",
+                "airlines": {
+                  "code": "QR",
+                  "full": "Qatar Airways (Q.C.S.C.)",
+                  "short": "Qatar Airways",
+                  "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/QR.png"
+                },
+                "marketingAirline": "QR",
+                "operatedBy": "QR",
+                "aircraft": {
+                  "code": "77W",
+                  "model": "BOEING 777-300ER"
+                },
+                "origin": {
+                  "airport": "Hazrat Shahjalal International Airport",
+                  "city": "Dhaka",
+                  "code": "DAC",
+                  "country": "Bangladesh"
+                },
+                "departureDateTime": {
+                  "date": "2027-01-20",
+                  "time": "10:45:00",
+                  "timezone": "6"
+                },
+                "originTerminal": "1",
+                "destination": {
+                  "airport": "Hamad International Airport",
+                  "city": "Doha",
+                  "code": "DOH",
+                  "country": "Qatar"
+                },
+                "arrivalDateTime": {
+                  "date": "2027-01-20",
+                  "time": "13:45:00",
+                  "timezone": "3"
+                },
+                "destinationTerminal": "",
+                "duration": 360,
+                "transitTime": 705,
+                "hiddenStop": null,
+                "notes": [],
+                "hiddenStopAirport": "",
+                "marriageGrp": "O",
+                "baggage": {
+                  "unit": "kg",
+                  "weight": 25
+                },
+                "infantBaggage": {
+                  "unit": "kg",
+                  "weight": 0
+                },
+                "mealCode": "M",
+                "cabin": "Economy",
+                "cabinCode": "Y",
+                "resBookDesigCode": "O",
+                "amenities": [
+                  {
+                    "type": "beverage",
+                    "free": true,
+                    "amenityRefId": "FLT_BEV",
+                    "details": "non alcoholic"
+                  },
+                  {
+                    "type": "entertainment",
+                    "free": true,
+                    "amenityRefId": "FLT_ENT",
+                    "details": "on-demand"
+                  },
+                  {
+                    "type": "food",
+                    "free": true,
+                    "amenityRefId": "FLT_MEL",
+                    "details": "meal"
+                  },
+                  {
+                    "type": "layout",
+                    "free": true,
+                    "amenityRefId": "FLT_LYT",
+                    "details": "3-4-3"
+                  },
+                  {
+                    "type": "power",
+                    "free": true,
+                    "amenityRefId": "FLT_PWR",
+                    "details": "power/usb-a"
+                  },
+                  {
+                    "type": "seat",
+                    "free": true,
+                    "amenityRefId": "FLT_SET",
+                    "details": "standard legroom"
+                  },
+                  {
+                    "type": "wifi",
+                    "free": true,
+                    "amenityRefId": "FLT_WFI",
+                    "details": "wifi"
+                  }
+                ]
+              },
+              {
+                "searchCode": "<SEARCH_CODE>",
+                "sequenceNumber": 2,
+                "sequenceCode": "<SEQUENCE_CODE>",
+                "providerCode": "<PROVIDER_CODE_REDACTED>",
+                "flightNumber": "1002",
+                "airlines": {
+                  "code": "QR",
+                  "full": "Qatar Airways (Q.C.S.C.)",
+                  "short": "Qatar Airways",
+                  "logo": "https://cdn-tbbd-flight.sharetrip.net/airlines-logo/QR.png"
+                },
+                "marketingAirline": "QR",
+                "operatedBy": "QR",
+                "aircraft": {
+                  "code": "77W",
+                  "model": "BOEING 777-300ER"
+                },
+                "origin": {
+                  "airport": "Hamad International Airport",
+                  "city": "Doha",
+                  "code": "DOH",
+                  "country": "Qatar"
+                },
+                "departureDateTime": {
+                  "date": "2027-01-21",
+                  "time": "01:30:00",
+                  "timezone": "3"
+                },
+                "originTerminal": "",
+                "destination": {
+                  "airport": "Dubai International Airport",
+                  "city": "Dubai",
+                  "code": "DXB",
+                  "country": "United Arab Emirates"
+                },
+                "arrivalDateTime": {
+                  "date": "2027-01-21",
+                  "time": "03:50:00",
+                  "timezone": "4"
+                },
+                "destinationTerminal": "1",
+                "duration": 80,
+                "transitTime": 0,
+                "hiddenStop": null,
+                "notes": [],
+                "hiddenStopAirport": "",
+                "marriageGrp": "I",
+                "baggage": {
+                  "unit": "kg",
+                  "weight": 25
+                },
+                "infantBaggage": {
+                  "unit": "kg",
+                  "weight": 0
+                },
+                "mealCode": "M",
+                "cabin": "Economy",
+                "cabinCode": "Y",
+                "resBookDesigCode": "O",
+                "amenities": [
+                  {
+                    "type": "beverage",
+                    "free": true,
+                    "amenityRefId": "FLT_BEV",
+                    "details": "non alcoholic"
+                  },
+                  {
+                    "type": "entertainment",
+                    "free": true,
+                    "amenityRefId": "FLT_ENT",
+                    "details": "on-demand"
+                  },
+                  {
+                    "type": "food",
+                    "free": true,
+                    "amenityRefId": "FLT_MEL",
+                    "details": "meal"
+                  },
+                  {
+                    "type": "layout",
+                    "free": true,
+                    "amenityRefId": "FLT_LYT",
+                    "details": "3-4-3"
+                  },
+                  {
+                    "type": "power",
+                    "free": true,
+                    "amenityRefId": "FLT_PWR",
+                    "details": "power/usb-a"
+                  },
+                  {
+                    "type": "seat",
+                    "free": true,
+                    "amenityRefId": "FLT_SET",
+                    "details": "above average legroom"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "isBrandFareAvailable": true,
+        "isSeatSelectionAllowed": true
+      }
+    ],
+    "filters": {
+      "maxPrice": 763935,
+      "minPrice": 34172,
+      "airlines": [
+        {
+          "code": "BS",
+          "short": "US-Bangla Airlines",
+          "full": "US-Bangla Airlines Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BS.png",
+          "count": 10,
+          "minPrice": 34515
+        },
+        {
+          "code": "SQ",
+          "short": "Singapore Airlines",
+          "full": "Singapore Airlines Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/SQ.png",
+          "count": 3,
+          "minPrice": 396551
+        },
+        {
+          "code": "UL",
+          "short": "SriLankan Airlines",
+          "full": "SriLankan Airlines Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/UL.png",
+          "count": 3,
+          "minPrice": 34172
+        },
+        {
+          "code": "BG",
+          "short": "Biman Bangladesh Airlines",
+          "full": "Biman Bangladesh Airlines Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/BG.png",
+          "count": 39,
+          "minPrice": 34520
+        },
+        {
+          "code": "AI",
+          "short": "Air India",
+          "full": "Air India Limited",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/AI.jpeg",
+          "count": 72,
+          "minPrice": 41992
+        },
+        {
+          "code": "FZ",
+          "short": "flydubai",
+          "full": "flydubai",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/FZ.png",
+          "count": 10,
+          "minPrice": 47232
+        },
+        {
+          "code": "QR",
+          "short": "Qatar Airways",
+          "full": "Qatar Airways (Q.C.S.C.)",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/QR.png",
+          "count": 95,
+          "minPrice": 44910
+        },
+        {
+          "code": "SV",
+          "short": "Saudia Airlines",
+          "full": "Saudi Arabian Airlines",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/SV.png",
+          "count": 84,
+          "minPrice": 50540
+        },
+        {
+          "code": "EK",
+          "short": "Emirates",
+          "full": "Emirates",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/EK.png",
+          "count": 31,
+          "minPrice": 52425
+        },
+        {
+          "code": "KU",
+          "short": "Kuwait Airways",
+          "full": "Kuwait Airways",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/KU.png",
+          "count": 3,
+          "minPrice": 65039
+        },
+        {
+          "code": "WY",
+          "short": "Oman Air",
+          "full": "Oman Air (S.A.O.C.)",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/WY.png",
+          "count": 15,
+          "minPrice": 67105
+        },
+        {
+          "code": "GF",
+          "short": "Gulf Air",
+          "full": "Gulf Air B.S.C. (c)",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/GF.jpg",
+          "count": 27,
+          "minPrice": 69956
+        },
+        {
+          "code": "H9",
+          "short": "Himalaya Airlines",
+          "full": "Himalaya Airlines Pvt. Ltd",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/H9.png",
+          "count": 6,
+          "minPrice": 78574
+        },
+        {
+          "code": "ET",
+          "short": "Ethiopian Airlines",
+          "full": "Ethiopian Airlines Enterprise",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/ET.png",
+          "count": 7,
+          "minPrice": 91019
+        },
+        {
+          "code": "TK",
+          "short": "Turkish Airlines",
+          "full": "Turkish Airlines Inc.",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/TK.png",
+          "count": 32,
+          "minPrice": 132294
+        },
+        {
+          "code": "MH",
+          "short": "Malaysia Airlines",
+          "full": "Malaysia Airlines Berhad / Malaysia Airline",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/MH.png",
+          "count": 2,
+          "minPrice": 250167
+        },
+        {
+          "code": "PR",
+          "short": "Philippine Airlines",
+          "full": "Philippine Airlines, Inc.",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/PR.png",
+          "count": 1,
+          "minPrice": 371121
+        },
+        {
+          "code": "EY",
+          "short": "Etihad Airways",
+          "full": "Etihad Airways",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/EY.png",
+          "count": 63,
+          "minPrice": 34990
+        },
+        {
+          "code": "HR",
+          "short": "Hahn Air Lines",
+          "full": "Hahn Air Lines Gmbh",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/HR.png",
+          "count": 0,
+          "minPrice": 91944
+        },
+        {
+          "code": "J9",
+          "short": "Jazeera Airways",
+          "full": "Jazeera Airways",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/J9.png",
+          "count": 16,
+          "minPrice": 78226
+        },
+        {
+          "code": "6E",
+          "short": "IndiGo",
+          "full": "Interglobe Aviation Ltd. / Indigo",
+          "logo": "https://tbbd-flight.s3.ap-southeast-1.amazonaws.com/airlines-logo/6E.png",
+          "count": 42,
+          "minPrice": 43832
+        }
+      ],
+      "aircrafts": [
+        {
+          "code": "320",
+          "model": "AIRBUS"
+        },
+        {
+          "code": "321",
+          "model": "AIRBUS"
+        },
+        {
+          "code": "330",
+          "model": "AIRBUS"
+        },
+        {
+          "code": "332",
+          "model": "AIRBUS INDUSTRIE A330-200"
+        },
+        {
+          "code": "333",
+          "model": "AIRBUS INDUSTRIE 330-300"
+        },
+        {
+          "code": "350",
+          "model": "AIRBUS A350"
+        },
+        {
+          "code": "351",
+          "model": "AIRBUS A351"
+        },
+        {
+          "code": "359",
+          "model": "AIRBUS A359"
+        },
+        {
+          "code": "388",
+          "model": "AIRBUS INDUSTRIE A380-800"
+        },
+        {
+          "code": "737",
+          "model": "BOEING 737"
+        },
+        {
+          "code": "738",
+          "model": "BOEING 737-800"
+        },
+        {
+          "code": "773",
+          "model": "BOEING 777-300"
+        },
+        {
+          "code": "777",
+          "model": "BOEING 777"
+        },
+        {
+          "code": "787",
+          "model": "BOEING 787"
+        },
+        {
+          "code": "788",
+          "model": "BOEING 787-8"
+        },
+        {
+          "code": "789",
+          "model": "BOEING 787-9"
+        },
+        {
+          "code": "7M8",
+          "model": "Boing 7M8"
+        },
+        {
+          "code": "77W",
+          "model": "BOEING 777-300ER"
+        },
+        {
+          "code": "32N",
+          "model": "Airbus 32N"
+        },
+        {
+          "code": "32Q",
+          "model": "Airbus A321NEO"
+        },
+        {
+          "code": "32A",
+          "model": "AIRBUS INDUSTRIE A320 SHARKLETS"
+        },
+        {
+          "code": "73H",
+          "model": "BOEING 737 800"
+        },
+        {
+          "code": "DH8",
+          "model": "DEHAVILLAND DASH 8"
+        },
+        {
+          "code": "7M9",
+          "model": "Boeing 737MAX 9 Passenger"
+        },
+        {
+          "code": "BUS",
+          "model": "BUS"
+        },
+        {
+          "code": "32S",
+          "model": "AIRBUS INDUSTRIE A321"
+        }
+      ],
+      "layovers": [
+        {
+          "airport": "Singapore Changi Airport",
+          "city": "Singapore",
+          "code": "SIN",
+          "country": "Singapore"
+        },
+        {
+          "airport": "Chhatrapati Shivaji International Airport",
+          "city": "Mumbai",
+          "code": "BOM",
+          "country": "India"
+        },
+        {
+          "airport": "Bandaranaike International Colombo Airport",
+          "city": "Colombo",
+          "code": "CMB",
+          "country": "Sri Lanka"
+        },
+        {
+          "airport": "Indira Gandhi International Airport",
+          "city": "Delhi",
+          "code": "DEL",
+          "country": "India"
+        },
+        {
+          "airport": "Hamad International Airport",
+          "city": "Doha",
+          "code": "DOH",
+          "country": "Qatar"
+        },
+        {
+          "airport": "Cochin International Airport",
+          "city": "Kochi",
+          "code": "COK",
+          "country": "India"
+        },
+        {
+          "airport": "King Abdulaziz International Airport",
+          "city": "Jeddah",
+          "code": "JED",
+          "country": "Saudi Arabia"
+        },
+        {
+          "airport": "Shah Amanat International Airport",
+          "city": "Chattogram",
+          "code": "CGP",
+          "country": "Bangladesh"
+        },
+        {
+          "airport": "Jaipur International Airport",
+          "city": "Jaipur",
+          "code": "JAI",
+          "country": "India"
+        },
+        {
+          "airport": "Kuwait International Airport",
+          "city": "Kuwait",
+          "code": "KWI",
+          "country": "Kuwait"
+        },
+        {
+          "airport": "Muscat International Airport",
+          "city": "Muscat",
+          "code": "MCT",
+          "country": "Oman"
+        },
+        {
+          "airport": "Bahrain International Airport",
+          "city": "Bahrain",
+          "code": "BAH",
+          "country": "Bahrain"
+        },
+        {
+          "airport": "Tribhuvan International Airport",
+          "city": "Kathmandu",
+          "code": "KTM",
+          "country": "Nepal"
+        },
+        {
+          "airport": "Netaji Subhash Chandra Bose International Airport",
+          "city": "Kolkata",
+          "code": "CCU",
+          "country": "India"
+        },
+        {
+          "airport": "Prince Mohammad Bin Abdulaziz Airport",
+          "city": "Madinah",
+          "code": "MED",
+          "country": "Saudi Arabia"
+        },
+        {
+          "airport": "Addis Ababa Bole International Airport",
+          "city": "Addis Ababa",
+          "code": "ADD",
+          "country": "Ethiopia"
+        },
+        {
+          "airport": "Istanbul",
+          "city": "Istanbul(All)",
+          "code": "IST",
+          "country": "Turkey"
+        },
+        {
+          "airport": "Don Mueang International Airport",
+          "city": "Bangkok",
+          "code": "DMK",
+          "country": "Thailand"
+        },
+        {
+          "airport": "King Fahd International Airport",
+          "city": "Dammam",
+          "code": "DMM",
+          "country": "Saudi Arabia"
+        },
+        {
+          "airport": "Kuala Lumpur International Airport",
+          "city": "Kuala Lumpur",
+          "code": "KUL",
+          "country": "Malaysia"
+        },
+        {
+          "airport": "King Khaled International Airport",
+          "city": "Riyadh",
+          "code": "RUH",
+          "country": "Saudi Arabia"
+        },
+        {
+          "airport": "Guangzhou Baiyun International Airport",
+          "city": "Guangzhou",
+          "code": "CAN",
+          "country": "China"
+        },
+        {
+          "airport": "Ninoy Aquino International Airport",
+          "city": "Manila",
+          "code": "MNL",
+          "country": "Philippines"
+        },
+        {
+          "airport": "Velana International Airport",
+          "city": "Male",
+          "code": "MLE",
+          "country": "Maldives"
+        },
+        {
+          "airport": "Chennai International Airport",
+          "city": "Chennai",
+          "code": "MAA",
+          "country": "India"
+        },
+        {
+          "airport": "Abu Dhabi International Airport",
+          "city": "Abu Dhabi",
+          "code": "AUH",
+          "country": "United Arab Emirates"
+        },
+        {
+          "airport": "Hyderabad International Airport Ltd",
+          "city": "Hyderabad",
+          "code": "HYD",
+          "country": "India"
+        }
+      ],
+      "numberOfStops": [
+        {
+          "label": "Non-Stop",
+          "value": 0
+        },
+        {
+          "label": "1 Stop",
+          "value": 1
+        },
+        {
+          "label": "2 Stops",
+          "value": 2
+        }
+      ],
+      "baggagePolicies": [
+        {
+          "weight": 30,
+          "unit": "Kg"
+        },
+        {
+          "weight": 35,
+          "unit": "Kg"
+        },
+        {
+          "weight": 40,
+          "unit": "Kg"
+        },
+        {
+          "weight": 25,
+          "unit": "Kg"
+        },
+        {
+          "weight": 1,
+          "unit": "Pieces"
+        },
+        {
+          "weight": 2,
+          "unit": "Pieces"
+        },
+        {
+          "weight": 50,
+          "unit": "Kg"
+        },
+        {
+          "weight": 20,
+          "unit": "Kg"
+        },
+        {
+          "weight": 45,
+          "unit": "Kg"
+        },
+        {
+          "weight": 60,
+          "unit": "Kg"
+        }
+      ],
+      "isRefundable": [
+        {
+          "key": "Non Refundable",
+          "value": 0
+        },
+        {
+          "key": "Refundable",
+          "value": 1
+        }
+      ],
+      "isCombo": false,
+      "schedule": {
+        "schedules": [
+          {
+            "label": "12 AM-06 AM",
+            "from": "00:00",
+            "to": "06:00"
+          },
+          {
+            "label": "06 AM-12 PM",
+            "from": "06:00",
+            "to": "12:00"
+          },
+          {
+            "label": "12 PM-06 PM",
+            "from": "12:00",
+            "to": "18:00"
+          },
+          {
+            "label": "06 PM-12 AM",
+            "from": "18:00",
+            "to": "24:00"
+          }
+        ],
+        "departureCities": [
+          {
+            "code": "DAC",
+            "airport": "Hazrat Shahjalal International Airport",
+            "city": "Dhaka"
+          }
+        ],
+        "arrivalCities": [
+          {
+            "code": "DXB",
+            "airport": "Dubai International Airport",
+            "city": "Dubai"
+          }
+        ]
+      },
+      "sort": {
+        "earliestFlightTime": "01:00 AM",
+        "fastestDuration": 325,
+        "cheapestPrice": 34172
+      }
+    }
+  },
+  "internationalNotes": "International results add layovers[] and more baggagePolicies; matched flight adds isBrandFareAvailable and isSeatSelectionAllowed; displayPrice.miniRules is populated for some carriers."
+}

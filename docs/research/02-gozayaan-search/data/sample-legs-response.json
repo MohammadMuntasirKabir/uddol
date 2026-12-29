@@ -1,0 +1,287 @@
+{
+  "_note": "Captured POST /api/flight/v4.0/search/legs/ response (DAC->DXB city search). Trimmed: 3 of 15 fares, 3 of 15 legs, 4 of 21 segments; full lists were larger. Polling continues with identical body {search_id, leg_type:\"L1\"}; batches of up to 15 fares; status stays PROCESSING while progress < expected_progress. One earlier poll returned {\"error\":{\"message\":\"Too many failures at a time. Please try again after a minute.\",\"code\":400},\"result\":null,\"status\":false}.",
+  "request": {
+    "search_id": "<search-id>",
+    "leg_type": "L1"
+  },
+  "response": {
+    "error": {
+      "message": null,
+      "code": null
+    },
+    "status": true,
+    "result": {
+      "fares": [
+        {
+          "id": "4062896622042875221",
+          "hash_str": "SV|DAC-JED-2027-01-20-SV-805-773|JED-DXB-2027-01-21-SV-568-321",
+          "hash": "10842625064598389052",
+          "leg_hashes": [
+            "10842625064598389052"
+          ],
+          "fare_type": "PUBLIC",
+          "currency": "BDT",
+          "total_tax_amount": 13017,
+          "total_base_amount": 34068,
+          "total_fare_amount": 47085,
+          "expires_at": "2026-12-29 20:37:17"
+        },
+        {
+          "id": "4062896622042875224",
+          "hash_str": "QR|DAC-DOH-2027-01-20-QR-639-77W|DOH-DXB-2027-01-21-QR-1022-359",
+          "hash": "8970981751216818662",
+          "leg_hashes": [
+            "8970981751216818662"
+          ],
+          "fare_type": "PUBLIC",
+          "currency": "BDT",
+          "total_tax_amount": 14771,
+          "total_base_amount": 34112,
+          "total_fare_amount": 48883,
+          "expires_at": "2026-12-29 20:37:17"
+        },
+        {
+          "id": "4062896622042875223",
+          "hash_str": "QR|DAC-DOH-2027-01-20-QR-639-77W|DOH-DXB-2027-01-21-QR-1006-359",
+          "hash": "619293562359578228",
+          "leg_hashes": [
+            "619293562359578228"
+          ],
+          "fare_type": "PUBLIC",
+          "currency": "BDT",
+          "total_tax_amount": 14771,
+          "total_base_amount": 34112,
+          "total_fare_amount": 48883,
+          "expires_at": "2026-12-29 20:37:17"
+        }
+      ],
+      "legs": [
+        {
+          "id": "3978669465897273121",
+          "hash": "619293562359578228",
+          "segment_hashes": [
+            "11389333706137017181",
+            "12578911456186678195"
+          ],
+          "travel_time": 1000,
+          "marketing_carrier": "QR",
+          "arrival_date_time": "2027-01-21T09:55:00",
+          "departure_date_time": "2027-01-20T19:15:00",
+          "lay_over_details": [
+            {
+              "duration": 560,
+              "layover_type": "LONG"
+            }
+          ]
+        },
+        {
+          "id": "3978669444489545406",
+          "hash": "4751608048283650732",
+          "segment_hashes": [
+            "11424456482986064631",
+            "3702631598420819261"
+          ],
+          "travel_time": 1750,
+          "marketing_carrier": "6E",
+          "arrival_date_time": "2027-01-21T20:25:00",
+          "departure_date_time": "2027-01-20T17:15:00",
+          "lay_over_details": [
+            {
+              "duration": 1335,
+              "layover_type": "LONG"
+            }
+          ]
+        },
+        {
+          "id": "3978669444531488448",
+          "hash": "7011460609554655786",
+          "segment_hashes": [
+            "11424456482986064631",
+            "1030426840563201371"
+          ],
+          "travel_time": 1150,
+          "marketing_carrier": "6E",
+          "arrival_date_time": "2027-01-21T10:25:00",
+          "departure_date_time": "2027-01-20T17:15:00",
+          "lay_over_details": [
+            {
+              "duration": 740,
+              "layover_type": "LONG"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "id": "3978669461812020337",
+          "equipment": "Airbus 321",
+          "hash": "356466548009949342",
+          "origin": "JED",
+          "destination": "DXB",
+          "arrival_date_time": "2027-01-21T13:00:00",
+          "departure_date_time": "2027-01-21T09:15:00",
+          "flight_time": 165,
+          "flight_number": "568",
+          "operating_carrier": "SV",
+          "marketing_carrier": "SV",
+          "arrival_terminal": "1",
+          "departure_terminal": "1"
+        },
+        {
+          "id": "3978669443281586127",
+          "equipment": "Airbus 321",
+          "hash": "1030426840563201371",
+          "origin": "DEL",
+          "destination": "DXB",
+          "arrival_date_time": "2027-01-21T10:25:00",
+          "departure_date_time": "2027-01-21T07:40:00",
+          "flight_time": 255,
+          "flight_number": "1461",
+          "operating_carrier": "6E",
+          "marketing_carrier": "6E",
+          "arrival_terminal": "1",
+          "departure_terminal": "3"
+        },
+        {
+          "id": "4042533555882952397",
+          "equipment": "Boeing 77W",
+          "hash": "3337289997351437166",
+          "origin": "DOH",
+          "destination": "DXB",
+          "arrival_date_time": "2027-01-21T21:15:00",
+          "departure_date_time": "2027-01-21T18:55:00",
+          "flight_time": 80,
+          "flight_number": "1018",
+          "operating_carrier": "QR",
+          "marketing_carrier": "QR",
+          "arrival_terminal": "1",
+          "departure_terminal": null
+        },
+        {
+          "id": "3978669443600353233",
+          "equipment": "Airbus 321",
+          "hash": "3702631598420819261",
+          "origin": "DEL",
+          "destination": "DXB",
+          "arrival_date_time": "2027-01-21T20:25:00",
+          "departure_date_time": "2027-01-21T17:35:00",
+          "flight_time": 260,
+          "flight_number": "1463",
+          "operating_carrier": "6E",
+          "marketing_carrier": "6E",
+          "arrival_terminal": "1",
+          "departure_terminal": "3"
+        }
+      ],
+      "airports": [
+        {
+          "name": "Chhatrapati Shivaji International Airport",
+          "country": "India",
+          "city": "Mumbai",
+          "code": "BOM"
+        },
+        {
+          "name": "Cochin International Airport",
+          "country": "India",
+          "city": "Kochi",
+          "code": "COK"
+        },
+        {
+          "name": "Dubai International Airport",
+          "country": "United Arab Emirates",
+          "city": "Dubai",
+          "code": "DXB"
+        },
+        {
+          "name": "Hamad International Airport",
+          "country": "Qatar",
+          "city": "Doha",
+          "code": "DOH"
+        },
+        {
+          "name": "Hazrat Shahjalal International Airport",
+          "country": "Bangladesh",
+          "city": "Dhaka",
+          "code": "DAC"
+        },
+        {
+          "name": "Indira Gandhi International Airport",
+          "country": "India",
+          "city": "Delhi",
+          "code": "DEL"
+        },
+        {
+          "name": "King Abdulaziz International Airport",
+          "country": "Saudi Arabia",
+          "city": "Jeddah",
+          "code": "JED"
+        }
+      ],
+      "carriers": [
+        {
+          "id": 49,
+          "code": "6E",
+          "name": "IndiGo",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/6E.png"
+        },
+        {
+          "id": 18,
+          "code": "AI",
+          "name": "Air India",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/AI.png"
+        },
+        {
+          "id": 36,
+          "code": "EK",
+          "name": "Emirates",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/EK.png"
+        },
+        {
+          "id": 79,
+          "code": "FZ",
+          "name": "flydubai",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/FZ.png"
+        },
+        {
+          "id": 464,
+          "code": "IX",
+          "name": "Air India Express",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/IX.png"
+        },
+        {
+          "id": 4,
+          "code": "QR",
+          "name": "Qatar Airways",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/QR.png"
+        },
+        {
+          "id": 37,
+          "code": "SV",
+          "name": "Saudia",
+          "logo": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/SV.png"
+        }
+      ],
+      "marketing_carriers": [
+        "QR",
+        "EK",
+        "FZ",
+        "6E",
+        "AI",
+        "SV"
+      ],
+      "search_ttl": "2026-12-29 14:40:17.519528Z",
+      "server_now": "2026-12-29 14:37:30.926713Z",
+      "progress": 9,
+      "expected_progress": 9,
+      "status": "PROCESSING",
+      "counts_in_full_response": {
+        "fares": 15,
+        "legs": 15,
+        "segments": 21,
+        "airports": 7,
+        "carriers": 7,
+        "marketing_carriers": 6
+      }
+    }
+  }
+}

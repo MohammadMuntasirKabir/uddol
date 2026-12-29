@@ -1,0 +1,63 @@
+{
+  "flightSearchResults": {
+    "domesticOneWay": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&destination=CXB&destinationAirport=Bangladesh%2C%20Cox%27s%20Bazar%20Airport%20%28CXB%29&destinationCity=Cox%27s%20Bazar&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=OneWay",
+    "internationalOneWay": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&destination=DXB&destinationAirport=United%20Arab%20Emirates%2C%20Dubai%20International%20Airport%20%28DXB%29&destinationCity=Dubai&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=OneWay",
+    "domesticRoundTrip": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&depart=2027-01-25&destination=CXB&destinationAirport=Bangladesh%2C%20Cox%27s%20Bazar%20Airport%20%28CXB%29&destinationCity=Cox%27s%20Bazar&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=Return",
+    "params": [
+      "adult",
+      "child",
+      "child2To5Count",
+      "child6To12Count",
+      "class",
+      "depart (repeated for return)",
+      "destination",
+      "destinationAirport",
+      "destinationCity",
+      "infant",
+      "occupation",
+      "origin",
+      "originAirport",
+      "originCity",
+      "tripType"
+    ],
+    "tripTypeValues": {
+      "oneWay": "OneWay",
+      "roundTrip": "Return (two depart params, depart[] appears twice)"
+    },
+    "classValues": [
+      "Economy",
+      "Premium Economy",
+      "Business",
+      "First Class (per cabin popover; URL class=Economy observed)"
+    ],
+    "occupationValues": {
+      "regular": "NOT_SELECTED",
+      "student": "STUDENT",
+      "umrah": "UMRAH"
+    }
+  },
+  "flightBookingGate": {
+    "pattern": "https://sharetrip.net/flight-booking?searchId=<SEARCH_ID>&sequenceCode=<SEQUENCE_CODE>",
+    "note": "Every result card \"Select\" link points here; logged-out browser sees the five-step booking shell with a sign-in gate."
+  },
+  "hotelSearchResults": {
+    "url": "https://sharetrip.net/hotel-search?checkInDate=2026-12-31&checkOutDate=2027-01-02&cityName=Cox%27s%20Bazar&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=956",
+    "params": [
+      "checkInDate",
+      "checkOutDate",
+      "cityName",
+      "countryName",
+      "currency",
+      "limit",
+      "nationality",
+      "numberOfGuestsInRooms (JSON array string)",
+      "offset",
+      "regionId"
+    ]
+  },
+  "landing": [
+    "https://sharetrip.net/",
+    "https://sharetrip.net/flight",
+    "https://sharetrip.net/hotel"
+  ]
+}

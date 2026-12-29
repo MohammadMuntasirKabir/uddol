@@ -1,0 +1,71 @@
+{
+  "desktop_domestic": {
+    "trigger": "View Fares button on flight card; expands a light panel below the card; button becomes Hide Fares with up-chevron.",
+    "heading": "Select Your Fare",
+    "cards": [
+      "Economy Class | BDT 4,849 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | star go | BDT 6,349 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | star easy | BDT 9,000 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | star prime | BDT 12,050 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More"
+    ],
+    "fare_families": [
+      {
+        "label": "Economy Class",
+        "price_bdt": "4,849"
+      },
+      {
+        "label": "Star Go",
+        "price_bdt": "6,349"
+      },
+      {
+        "label": "Star Easy",
+        "price_bdt": "9,000"
+      },
+      {
+        "label": "Star Prime",
+        "price_bdt": "12,050"
+      }
+    ],
+    "cta": "Select (yellow) — navigates to /flight/booking"
+  },
+  "mobile_domestic": {
+    "trigger": "Tap the flight card to expand fares (no separate View Fares button on mobile).",
+    "cards": [
+      "Economy Class | BDT 4,849 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | Economy Saver | BDT 6,349 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | Economy Value | BDT 9,000 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More",
+      "Economy Class | Economy Flex | BDT 12,050 | 1 Traveler, Only DAC - CXB | Select | Carry-on 1 Pc x 7kg/Adult | Checked 20kg/Adult | Refundable with Charges | Changeable with Charges | View More"
+    ]
+  },
+  "desktop_international": {
+    "cards": [
+      {
+        "text": "Economy Class | BDT 35,737 | 1 Traveler, Only DAC - DXB | Select | Baggage | Carry-on Baggage: 1 Pc x 7kg/Adult | Checked Baggage: 30kg/Adult | Policies | Refundable with Charges | Cancellation charge: from BDT 23,366 | Change charge: from BDT 20,617 | View More",
+        "cls": "fare-wrapper fare-card",
+        "styles": {
+          "bg": "rgb(255, 255, 255)",
+          "border": "rgb(2, 39, 56)",
+          "radius": "12px",
+          "w": 345,
+          "h": 395
+        }
+      }
+    ],
+    "fare_card_style": {
+      "bg": "rgb(255,255,255)",
+      "radius": "12px",
+      "width_px": 345,
+      "height_px": 395
+    }
+  },
+  "view_more_drawer": {
+    "layout": "Right-side drawer over dimmed page; dark-blue header with cabin name and X; tabs Baggage / Policies / Fare Breakdown.",
+    "baggage_tab": "Departure Flight | DAC -> DXB | Adult | Carry-on Baggage: 1 Pc x 7kg/Adult | Checked Baggage: 30kg/Adult",
+    "policies_tab": "Cancellation Charge Per Traveler\nFlight | Request Time | Adult Tickets\nDAC-DXB | Before Departure | BDT 23,366\nNo Show | Non-Refundable\nChange Charge Per Traveler\nDAC-DXB | Before Departure | BDT 20,617\nNo Show | BDT 20,617\nService Charge: BDT 1,000 service charge applicable for cancellation or change of this flight booking; applies to every cancellation/change.",
+    "fare_breakdown_tab": "Departure Flight DAC -> DXB\nAdult BDT 35,737 x 1\nBase Fare BDT 20,867\nTaxes BDT 14,870\nTotal BDT 35,737"
+  },
+  "flight_details_cta": {
+    "layout": "Also opens the right-side drawer (not inline): Departure Flight with segment timeline, terminals, operating carrier, flight number, aircraft type, layovers.",
+    "observed_text": "Flight Details\nDeparture Flight\nSrilankan Airlines\nDhaka (DAC) - Dubai (DXB)\n\n20 Jan, 2027  14:10 - 21:50 (9h 40m, 1 Stop)\n\n14:10\n\n20 Jan, 2027\n\n 3h 25m\n17:05\n\n20 Jan, 2027\n\nDhaka (DAC)\n\nHazrat Shahjalal International Airport, Dhaka\n\nTerminal 1\n\nSrilankan Airlines\n\nUL 190 | Airbus 332\n\nColombo (CMB)\n\nBandaranaike International Colombo Airport, Colombo\n\n1h 35m\n\nChange Aircraft\n18:40\n\n20 Jan, 2027\n\n 4h 40m\n21:50\n\n20 Jan, 2027\n\nColombo (CMB)\n\nBandaranaike International Colombo Airport, Colombo\n\nSrilankan Airlines\n\nUL 225 | Airbus 332\n\nDubai (DXB)\n\nDubai International Airport, Dubai\n\nTerminal 1"
+  }
+}

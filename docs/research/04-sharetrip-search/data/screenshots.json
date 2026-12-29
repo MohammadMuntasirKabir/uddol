@@ -1,0 +1,55 @@
+{
+  "desktop": "1440x900",
+  "mobile": "390x844 @2x",
+  "curated": [
+    {
+      "file": "01-flight-landing-desktop.png",
+      "state": "Flight landing / search widget (desktop)"
+    },
+    {
+      "file": "07-results-loading-desktop.png",
+      "state": "Results loading skeleton + promo carousel (desktop)"
+    },
+    {
+      "file": "08-results-domestic-desktop.png",
+      "state": "DAC->CXB results, cheapest sort, default filters (desktop)"
+    },
+    {
+      "file": "09-card-detail-expanded-desktop.png",
+      "state": "View Detail expanded: itinerary + Baggage/Policy tabs (desktop)"
+    },
+    {
+      "file": "11-filtered-airline-desktop.png",
+      "state": "US-Bangla airline filter active; 10 of 29 flights; Clear 1 Filters (desktop)"
+    },
+    {
+      "file": "15-direct-flight-booking.png",
+      "state": "Logged-out /flight-booking?searchId&sequenceCode: five-step shell with \"Please Sign in\" gate (desktop)"
+    },
+    {
+      "file": "19-results-international-desktop.png",
+      "state": "DAC->DXB international results, Cheapest tab, Best/Preferred Deal cards, 1-stop layover display (desktop)"
+    },
+    {
+      "file": "24-roundtrip-results-desktop.png",
+      "state": "DAC->CXB->DAC round-trip results: paired legs in one card, combined price, Flight Type filter (desktop)"
+    },
+    {
+      "file": "30-mobile-flight-landing.png",
+      "state": "Flight landing (mobile)"
+    },
+    {
+      "file": "32-mobile-results-domestic.png",
+      "state": "Mobile results: blue header + orange countdown, All Filters, sticky sort bar, orange Select (mobile)"
+    },
+    {
+      "file": "33-mobile-filter-sheet.png",
+      "state": "Mobile \"All Filters\" full-screen sheet: Sort By radios, price slider, schedule windows, Show 24 Flight footer (mobile)"
+    },
+    {
+      "file": "42-hotel-results-desktop.png",
+      "state": "Hotel results peek: Cox's Bazar 31 Dec-2 Jan, 21 hotels, filter sidebar, hotel cards (desktop)"
+    }
+  ],
+  "alsoCapturedNotKept": "date picker (05), search-filled states (06,16,23), policy tab (10), non-stop filter (12), earliest sort (13), select-bounce sequences (14*,21,25), international loader (17,18b), international detail (20), direct hotel landing (40,41), mobile search form (31), mobile international (35,36), mobile hotel (43). Raw data/DOM behind these is in raw/."
+}

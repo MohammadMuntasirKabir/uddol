@@ -1,0 +1,226 @@
+{
+  "search": {
+    "origin": "DAC",
+    "destination": "CXB",
+    "date": "2027-01-20",
+    "trip_type": "One Way",
+    "adults": 1,
+    "child": 0,
+    "infant": 0,
+    "cabin_class": "Economy"
+  },
+  "url": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+  "page_title": "Flight Search | GoZayaan",
+  "results_count_on_page": 10,
+  "cards_default_order_cheapest": [
+    {
+      "airline": "US Bangla",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "15:10",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "16:15",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "Air Astra",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "13:45",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "14:50",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "US Bangla",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "14:00",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "15:05",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "Air Astra",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "10:30",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "11:35",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "Air Astra",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "13:20",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "14:25",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "US Bangla",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "10:25",
+      "duration": "55m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "11:20",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "Air Astra",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "11:15",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "12:20",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "US Bangla",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "19:20",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "20:25",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "Air Astra",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "07:10",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "08:15",
+      "price_bdt": "4,849"
+    },
+    {
+      "airline": "Air Astra",
+      "departure_date": "Wed, 20 Jan '27",
+      "departure_time": "19:50",
+      "duration": "1h 5m",
+      "stops": "Non Stop",
+      "arrival_date": "Wed, 20 Jan '27",
+      "arrival_time": "20:55",
+      "price_bdt": "4,849"
+    }
+  ],
+  "sort_options": [
+    {
+      "label": "Cheapest",
+      "selected": true,
+      "from_price_bdt": "4,849",
+      "input_value": "total_fare_amount"
+    },
+    {
+      "label": "Fastest",
+      "selected": false,
+      "from_price_bdt": "4,849",
+      "input_value": "total_travel_time"
+    }
+  ],
+  "filter_groups": [
+    {
+      "group": "Airlines",
+      "options": [
+        "US Bangla",
+        "Air Astra",
+        "Biman Bangladesh Airlines"
+      ]
+    },
+    {
+      "group": "Stops",
+      "options": [
+        "Non-Stop",
+        "1 Stop",
+        "2 Stops or more"
+      ]
+    },
+    {
+      "group": "Price Range",
+      "min": "BDT 4,849",
+      "max": "BDT 4,849",
+      "note": "dual-handle slider; all 10 results priced identically so slider is collapsed to one value"
+    },
+    {
+      "group": "Flight Time > Departure Time",
+      "options": [
+        "00-06",
+        "06-12",
+        "12-18",
+        "18-00"
+      ]
+    },
+    {
+      "group": "Layover Time",
+      "options": [
+        "0h-5h",
+        "5h-10h",
+        "10h-15h",
+        "15h+"
+      ]
+    }
+  ],
+  "fare_date_strip": {
+    "dates": [
+      "Sat 16 Jan",
+      "Sun 17 Jan",
+      "Mon 18 Jan",
+      "Tue 19 Jan",
+      "Wed 20 Jan",
+      "Thu 21 Jan",
+      "Fri 22 Jan",
+      "Sat 23 Jan",
+      "Sun 24 Jan"
+    ],
+    "price_each": "BDT 4,849",
+    "selected": "Wed 20 Jan",
+    "extra_control": "Explore Fares (chart icon) opens fare table/graph modal"
+  },
+  "fare_families_expanded_first_card": [
+    {
+      "label": "Economy Class",
+      "price_bdt": "4,849"
+    },
+    {
+      "label": "Economy Class | Star Go",
+      "price_bdt": "6,349"
+    },
+    {
+      "label": "Economy Class | Star Easy",
+      "price_bdt": "9,000"
+    },
+    {
+      "label": "Economy Class | Star Prime",
+      "price_bdt": "12,050"
+    }
+  ],
+  "fare_family_note": "Desktop expanded card displayed star-suite names for the Air Astra flight (API fare_family Star Go/Star Easy/Star Prime). Mobile expanded US Bangla card displayed Economy Saver/Value/Flex for the same price ladder — names are carrier-specific.",
+  "fare_card_common_terms": {
+    "traveler_line": "1 Traveler, Only DAC - CXB",
+    "carry_on": "1 Pc x 7kg/Adult",
+    "checked": "20kg/Adult",
+    "policies": [
+      "Refundable with Charges",
+      "Changeable with Charges"
+    ],
+    "cta": "Select",
+    "link": "View More"
+  },
+  "fare_card_texts_observed": [
+    "Economy Class | BDT 4,849 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More",
+    "Economy Class | star go | BDT 6,349 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More",
+    "Economy Class | star easy | BDT 9,000 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More",
+    "Economy Class | star prime | BDT 12,050 | 1 Traveler, Only DAC - CXB | Select | Baggage | Carry-on Baggage: | 1 Pc x 7kg/Adult | Checked Baggage: | 20kg/Adult | Policies | Refundable with Charges | Changeable with Charges | View More"
+  ],
+  "cta": "View Fares -> Hide Fares (expands fare-family cards); Select -> /flight/booking"
+}

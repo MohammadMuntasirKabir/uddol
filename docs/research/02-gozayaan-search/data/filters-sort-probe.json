@@ -781,14 +781,14 @@
     },
     {
       "method": "GET",
-      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/messages?visitorId=77f58767-e10b-4986-b6c4-0e41aaffff31",
+      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/messages?visitorId=<redacted>",
       "status": 200,
       "postData": null,
       "resp": "{\"messages\":[],\"hasMoreBefore\":false,\"businessReadAt\":null}"
     },
     {
       "method": "GET",
-      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/messages?visitorId=77f58767-e10b-4986-b6c4-0e41aaffff31",
+      "url": "https://fastcom.ascendai.site/app/api/web-chat/a1c0ed96-e33d-4c03-bcea-7aef7e7d0cf6/messages?visitorId=<redacted>",
       "status": 200,
       "postData": null,
       "resp": "{\"messages\":[],\"hasMoreBefore\":false,\"businessReadAt\":null}"

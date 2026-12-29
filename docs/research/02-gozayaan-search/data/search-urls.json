@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-12-29 (Asia/Dhaka)",
+  "home": "https://gozayaan.com/?search=flight",
+  "results_page": "https://gozayaan.com/flight/list",
+  "query_params": {
+    "adult": "1",
+    "child": "0",
+    "child_age": "(empty when 0 children)",
+    "infant": "0",
+    "cabin_class": "Economy (widget offers Economy, Business)",
+    "trips": "{origin},{origin_type},{destination},{destination_type},{YYYY-MM-DD} — repeated/concatenated per leg, comma-separated without encoding"
+  },
+  "examples": {
+    "domestic_one_way_DAC_CXB_2027-01-20": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20",
+    "international_one_way_DAC_to_Dubai_city_2027-01-20": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,DXB,city,2027-01-20",
+    "domestic_round_trip_2027-01-20_2027-01-25": "https://gozayaan.com/flight/list?adult=1&child=0&child_age=&infant=0&cabin_class=Economy&trips=DAC,airport,CXB,airport,2027-01-20,CXB,airport,DAC,airport,2027-01-25"
+  },
+  "notes": [
+    "Each one-way leg serialises to 5 comma-separated fields: origin, origin_type, destination, destination_type, date. Additional legs append another 5 fields to the same trips value.",
+    "origin_type/destination_type observed: airport | city. Choosing the city suggestion \"Dubai, DXB\" produced trips=DAC,airport,DXB,city,2027-01-20 and returned DXB + DWC + XNB (Dubai Bus Station) results.",
+    "cabin_class is a display label in the URL (\"Economy\"); request payload sends same.",
+    "Sort, filters, fare expansion and fare selection do NOT change the results URL and are not stored in query params (Vuex in-memory state).",
+    "Selecting a fare navigates to https://gozayaan.com/flight/booking with no query string or hash; booking state is kept client-side (lost on reload, not deep-linkable).",
+    "Reloading a results URL starts a new POST /flight/v4.0/search/ with a new search_id."
+  ],
+  "booking_page": "https://gozayaan.com/flight/booking"
+}

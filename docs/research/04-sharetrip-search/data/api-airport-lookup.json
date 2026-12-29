@@ -1,0 +1,65 @@
+{
+  "endpoint": "GET /api/v1/flight/search/airport?name=<keyword>",
+  "httpStatusObserved": 201,
+  "example": {
+    "url": "https://api.sharetrip.net/api/v1/flight/search/airport?name=Dubai",
+    "response": {
+      "code": "SUCCESS",
+      "message": "Airport found",
+      "response": [
+        {
+          "city": "Dubai",
+          "iata": "DXB",
+          "name": "United Arab Emirates, Dubai International Airport (DXB)"
+        },
+        {
+          "city": "Dubai",
+          "iata": "DWC",
+          "name": "United Arab Emirates, Al Maktoum International Airport (DWC)"
+        },
+        {
+          "city": "Dubai",
+          "iata": "XNB",
+          "name": "United Arab Emirates, Dubai Airport(XNB) (XNB)"
+        }
+      ],
+      "traceId": ""
+    }
+  },
+  "behaviour": "Typing \"Dubai\" in the destination combobox fired this endpoint and returned DXB, DWC, XNB. Focusing an empty combobox shows a popular-airports list (DAC, CXB, JFK, BKK, KUL ...).",
+  "cabinPopover": {
+    "control": "Economy dropdown",
+    "options": [
+      "Economy",
+      "Premium Economy",
+      "Business",
+      "First Class"
+    ],
+    "source": "raw/cabin-traveller-popovers.json"
+  },
+  "travellerPopover": {
+    "sections": [
+      {
+        "label": "Adults",
+        "sub": "12 years & above",
+        "count": 1
+      },
+      {
+        "label": "Children",
+        "sub": "From 5 to under 12",
+        "count": 0
+      },
+      {
+        "label": "Kids",
+        "sub": "From 2 to under 5",
+        "count": 0
+      },
+      {
+        "label": "Infants",
+        "sub": "Under 2 years",
+        "count": 0
+      }
+    ],
+    "confirm": "Done"
+  }
+}

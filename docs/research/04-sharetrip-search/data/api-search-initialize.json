@@ -1,0 +1,47 @@
+{
+  "capturedAt": "2026-12-29 (Asia/Dhaka)",
+  "baseUrl": "https://api.sharetrip.net",
+  "endpoint": "GET /api/v2/flight/search/initialize",
+  "httpStatusObserved": 201,
+  "auth": "anonymous; no Authorization header or cookie required for the search endpoints observed",
+  "request": {
+    "method": "GET",
+    "queryTemplate": {
+      "cabinClass": "ECONOMY",
+      "currency": "BDT",
+      "departureDates[]": "2027-01-20",
+      "destinations[]": "CXB",
+      "numOfAdult": 1,
+      "numOfChild": 0,
+      "numOfInfant": 0,
+      "numOfKid": 0,
+      "occupation": "NOT_SELECTED",
+      "origins[]": "DAC",
+      "tripType": "ONEWAY"
+    },
+    "capturedUrls": {
+      "domesticOneWay": "https://api.sharetrip.net/api/v2/flight/search/initialize?cabinClass=ECONOMY&currency=BDT&departureDates[]=2027-01-20&destinations[]=CXB&numOfAdult=1&numOfChild=0&numOfInfant=0&numOfKid=0&occupation=NOT_SELECTED&origins[]=DAC&tripType=ONEWAY",
+      "internationalOneWay": "https://api.sharetrip.net/api/v2/flight/search/initialize?cabinClass=ECONOMY&currency=BDT&departureDates[]=2027-01-20&destinations[]=DXB&numOfAdult=1&numOfChild=0&numOfInfant=0&numOfKid=0&occupation=NOT_SELECTED&origins[]=DAC&tripType=ONEWAY",
+      "domesticRoundTrip": "https://api.sharetrip.net/api/v2/flight/search/initialize?cabinClass=ECONOMY&currency=BDT&departureDates[]=2027-01-20&departureDates[]=2027-01-25&destinations[]=CXB&destinations[]=DAC&numOfAdult=1&numOfChild=0&numOfInfant=0&numOfKid=0&occupation=NOT_SELECTED&origins[]=DAC&origins[]=CXB&tripType=RETURN"
+    },
+    "roundTripNotes": "tripType=RETURN; origins[]=DAC&origins[]=CXB; destinations[]=CXB&destinations[]=DAC; departureDates[]=2027-01-20&departureDates[]=2027-01-25"
+  },
+  "response": {
+    "code": "SUCCESS",
+    "message": "data fetched",
+    "sample": {
+      "code": "SUCCESS",
+      "message": "data fetched",
+      "response": {
+        "searchId": "<SEARCH_ID>",
+        "timeInterval": 5,
+        "createdAt": "2026-12-29T14:34:25.979Z"
+      },
+      "traceId": ""
+    },
+    "notes": [
+      "searchId is an opaque UUID issued by initialize and required by available-flights.",
+      "timeInterval=5 is the page polling cadence (page polled available-flights roughly every 5s until progressBar reached 1)."
+    ]
+  }
+}

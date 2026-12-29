@@ -1,0 +1,25 @@
+{
+  "initialize": {
+    "searchId": "<SEARCH_ID>",
+    "timeInterval": 5,
+    "createdAt": "2026-12-29T14:52:27.327Z"
+  },
+  "displayed": {
+    "url": "https://sharetrip.net/flight-search?adult=1&child=0&child2To5Count=0&child6To12Count=0&class=Economy&depart=2027-01-20&depart=2027-01-25&destination=CXB&destinationAirport=Bangladesh%2C%20Cox%27s%20Bazar%20Airport%20%28CXB%29&destinationCity=Cox%27s%20Bazar&infant=0&occupation=NOT_SELECTED&origin=DAC&originAirport=Bangladesh%2C%20Hazrat%20Shahjalal%20International%20Airport%20%28DAC%29&originCity=Dhaka&tripType=Return",
+    "totalFlightsCount": 214,
+    "cheapest": "BDT 9,118",
+    "earliest": "07:10 AM",
+    "fastest": "1 Hr 50 Min",
+    "priceRange": "BDT 9,118 - BDT 14,189"
+  },
+  "apiShape": "Each matchedFlight has legs[] with 2 entries (outbound DAC-CXB and return CXB-DAC); totalDuration and price cover both legs; filters.numberOfStops lists 0 only in this sample; UI adds Flight Type (Regular Flight / Multi Flight).",
+  "filtersObservedInUi": [
+    "Price Range",
+    "Flight Schedules (Departure Dhaka + Departure Cox's Bazar)",
+    "Airlines",
+    "Refundability",
+    "Flight Type (Any / Regular Flight / Multi Flight)",
+    "Number of Stops",
+    "Baggage Policy"
+  ]
+}

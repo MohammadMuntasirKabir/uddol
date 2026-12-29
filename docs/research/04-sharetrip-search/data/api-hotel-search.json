@@ -1,0 +1,552 @@
+{
+  "capturedAt": "2026-12-29 (Asia/Dhaka)",
+  "baseUrl": "https://api.sharetrip.net",
+  "auth": "anonymous for search",
+  "endpoints": [
+    {
+      "step": 1,
+      "method": "POST",
+      "path": "/api/v2/hotel/available-hotel/search-start",
+      "httpStatusObserved": 201,
+      "requestBody": {
+        "checkInDate": "2026-12-31",
+        "checkOutDate": "2027-01-02",
+        "currency": "BDT",
+        "nationality": "BD",
+        "numberOfGuestsInRooms": [
+          {
+            "numberOfadults": 2,
+            "childAges": []
+          }
+        ],
+        "regionId": "956"
+      },
+      "response": {
+        "session": {
+          "id": "<HOTEL_SESSION_ID>",
+          "createdAt": "2026-12-29T14:59:02.661Z",
+          "expiresAt": "2026-12-29T15:29:02.661Z"
+        }
+      },
+      "notes": "regionId 956 = Cox's Bazar (from hotel place-autocomplete); session lives 30 minutes."
+    },
+    {
+      "step": 2,
+      "method": "POST",
+      "path": "/api/v2/hotel/available-hotel/session",
+      "httpStatusObserved": 201,
+      "requestBody": {
+        "sessionId": "<HOTEL_SESSION_ID>"
+      },
+      "responseExcerpt": {
+        "searchFinished": true,
+        "availableFilters": {
+          "priceRange": [
+            {
+              "maxPrice": 29445,
+              "minPrice": 3013
+            }
+          ],
+          "priceRanges": [
+            {
+              "minPrice": 3013,
+              "maxPrice": 8299
+            },
+            {
+              "minPrice": 8300,
+              "maxPrice": 13585
+            },
+            {
+              "minPrice": 13586,
+              "maxPrice": 18871
+            },
+            {
+              "minPrice": 18872,
+              "maxPrice": 24157
+            },
+            {
+              "minPrice": 24158,
+              "maxPrice": 29443
+            }
+          ],
+          "starRatings": [
+            {
+              "count": 15,
+              "starRating": 3
+            },
+            {
+              "count": 4,
+              "starRating": 4
+            },
+            {
+              "count": 2,
+              "starRating": 5
+            }
+          ],
+          "cancellationPolicy": [
+            {
+              "count": 21,
+              "isRefundable": false
+            }
+          ],
+          "distanceRanges": [
+            {
+              "maxDistance": 62
+            },
+            {
+              "maxDistance": 124
+            },
+            {
+              "maxDistance": 186
+            },
+            {
+              "maxDistance": 248
+            },
+            {
+              "maxDistance": 309
+            }
+          ],
+          "propertyTypes": [
+            {
+              "count": 1,
+              "propertyType": {
+                "id": "hostel",
+                "name": "Hostel"
+              }
+            },
+            {
+              "count": 19,
+              "propertyType": {
+                "id": "hotel",
+                "name": "Hotel"
+              }
+            },
+            {
+              "count": 1,
+              "propertyType": {
+                "id": "resort",
+                "name": "Resort"
+              }
+            }
+          ],
+          "amenityGroups": [
+            {
+              "id": "free-wi-fi",
+              "name": "Free Wi-Fi"
+            },
+            {
+              "id": "in-room-internet",
+              "name": "In-room internet"
+            },
+            {
+              "id": "internet-access",
+              "name": "Internet access"
+            },
+            {
+              "id": "wi-fi",
+              "name": "Wi-Fi"
+            },
+            {
+              "id": "free-internet",
+              "name": "Free internet"
+            },
+            {
+              "id": "air-conditioning",
+              "name": "Air conditioning"
+            },
+            {
+              "id": "smoke-free-property",
+              "name": "Smoke-free property"
+            },
+            {
+              "id": "newspapers",
+              "name": "Newspapers"
+            },
+            {
+              "id": "garden",
+              "name": "Garden"
+            },
+            {
+              "id": "doorman",
+              "name": "Doorman"
+            },
+            {
+              "id": "fire-extinguisher",
+              "name": "Fire Extinguisher"
+            },
+            {
+              "id": "reception-desk",
+              "name": "Reception desk"
+            },
+            {
+              "id": "security-guard",
+              "name": "Security guard"
+            },
+            {
+              "id": "24-hour-reception",
+              "name": "24-hour reception"
+            },
+            {
+              "id": "smoking-areas",
+              "name": "Smoking areas"
+            },
+            {
+              "id": "terrace",
+              "name": "Terrace"
+            },
+            {
+              "id": "english",
+              "name": "English"
+            },
+            {
+              "id": "non-smoking-rooms",
+              "name": "Non-smoking rooms"
+            },
+            {
+              "id": "room-service",
+              "name": "Room service"
+            },
+            {
+              "id": "cable-tv",
+              "name": "Cable TV"
+            },
+            {
+              "id": "tv",
+              "name": "TV"
+            },
+            {
+              "id": "minibar",
+              "name": "Minibar"
+            },
+            {
+              "id": "shower-bathtub",
+              "name": "Shower/Bathtub"
+            },
+            {
+              "id": "wardrobe-closet",
+              "name": "Wardrobe/Closet"
+            },
+            {
+              "id": "bathrobe",
+              "name": "Bathrobe"
+            },
+            {
+              "id": "slippers",
+              "name": "Slippers"
+            },
+            {
+              "id": "safe-in-room",
+              "name": "Safe (in room)"
+            },
+            {
+              "id": "toiletries",
+              "name": "Toiletries"
+            },
+            {
+              "id": "shower",
+              "name": "Shower"
+            },
+            {
+              "id": "locker",
+              "name": "Locker"
+            },
+            {
+              "id": "soundproof-rooms",
+              "name": "Soundproof rooms"
+            },
+            {
+              "id": "allergy-free-rooms",
+              "name": "Allergy-free rooms"
+            },
+            {
+              "id": "iron-and-board",
+              "name": "Iron and board"
+            },
+            {
+              "id": "ironing",
+              "name": "Ironing"
+            },
+            {
+              "id": "safe-deposit-box",
+              "name": "Safe-deposit box"
+            },
+            {
+              "id": "telephone",
+              "name": "Telephone"
+            },
+            {
+              "id": "iron",
+              "name": "Iron"
+            },
+            {
+              "id": "coffee-tea-for-guests",
+              "name": "Coffee/tea for guests"
+            },
+            {
+              "id": "breakfast",
+              "name": "Breakfast"
+            },
+            {
+              "id": "restaurant",
+              "name": "Restaurant"
+            },
+            {
+              "id": "breakfast-lunch-to-go",
+              "name": "Breakfast/lunch to go"
+            },
+            {
+              "id": "bottled-water",
+              "name": "Bottled water"
+            },
+            {
+              "id": "kettle",
+              "name": "Kettle"
+            },
+            {
+              "id": "bottled-water-at-extra-charge",
+              "name": "Bottled water (at extra charge)"
+            },
+            {
+              "id": "parking",
+              "name": "Parking"
+            },
+            {
+              "id": "free-parking",
+              "name": "Free parking"
+            },
+            {
+              "id": "free-parking-on-premises",
+              "name": "Free Parking on Premises"
+            },
+            {
+              "id": "spa",
+              "name": "Spa"
+            },
+            {
+              "id": "first-aid-kit",
+              "name": "First Aid Kit"
+            },
+            {
+              "id": "outdoor-pool",
+              "name": "Outdoor pool"
+            },
+            {
+              "id": "beach-pool-towels",
+              "name": "Beach/pool towels"
+            },
+            {
+              "id": "beach-facilities",
+              "name": "Beach facilities"
+            },
+            {
+              "id": "next-to-the-beach",
+              "name": "Next to the beach"
+            },
+            {
+              "id": "rooftop-pool",
+              "name": "Rooftop pool"
+            },
+            {
+              "id": "pool-facilities",
+              "name": "Pool facilities"
+            },
+            {
+              "id": "temperature-control-for-guests",
+              "name": "Temperature control for guests"
+            },
+            {
+              "id": "transfer-services",
+              "name": "Transfer services"
+            },
+            {
+              "id": "karaoke",
+              "name": "Karaoke"
+            },
+            {
+              "id": "bike-rental",
+              "name": "Bike rental"
+            },
+            {
+              "id": "free-bicycle-rental",
+              "name": "Free bicycle rental"
+            },
+            {
+              "id": "event-facilities",
+              "name": "Event facilities"
+            },
+            {
+              "id": "meeting-and-presentation-facilities",
+              "name": "Meeting and presentation facilities"
+            },
+            {
+              "id": "conference-hall",
+              "name": "Conference Hall"
+            },
+            {
+              "id": "fitness-facilities",
+              "name": "Fitness facilities"
+            },
+            {
+              "id": "gym",
+              "name": "Gym"
+            },
+            {
+              "id": "swimming-pool",
+              "name": "Swimming pool"
+            },
+            {
+              "id": "infinity-pool",
+              "name": "Infinity pool"
+            },
+            {
+              "id": "spa-and-wellness-amenities",
+              "name": "Spa & Wellness Amenities"
+            },
+            {
+              "id": "on-site-gourmet-restaurants-and-bars",
+              "name": "On-site gourmet restaurants and bars"
+            },
+            {
+              "id": "interconnecting-rooms-available",
+              "name": "Interconnecting rooms available"
+            },
+            {
+              "id": "welcome-drinks",
+              "name": "Welcome Drinks"
+            },
+            {
+              "id": "virtual-reality-vr-and-augmented-reality-ar-experiences",
+              "name": "Virtual Reality (VR) and Augmented Reality (AR) Experiences"
+            }
+          ],
+          "mealTypes": [
+            {
+              "count": 1,
+              "mealType": {
+                "hasMeal": true,
+                "id": "room-only",
+                "type": "Room Only"
+              }
+            },
+            {
+              "count": 1,
+              "mealType": {
+                "hasMeal": true,
+                "id": "breakfast-new-years-eve-gala-dinner",
+                "type": "Breakfast & New Year’s Eve Gala Dinner"
+              }
+            },
+            {
+              "count": 18,
+              "mealType": {
+                "hasMeal": true,
+                "id": "breakfast-included",
+                "type": "Breakfast Included"
+              }
+            },
+            {
+              "count": 1,
+              "mealType": {
+                "hasMeal": true,
+                "id": "breakfast-31st-dec-gala-dinner-program-entry-ticket",
+                "type": "Breakfast, 31st Dec Gala Dinner & Program Entry Ticket"
+              }
+            }
+          ],
+          "roomAmenities": [],
+          "bedTypes": [],
+          "bedrooms": [],
+          "chains": [],
+          "districts": [],
+          "landmarks": [],
+          "metroDistances": [],
+          "reviewScores": []
+        }
+      }
+    },
+    {
+      "step": 3,
+      "method": "POST",
+      "path": "/api/v2/hotel/available-hotel/search",
+      "httpStatusObserved": 201,
+      "requestBody": {
+        "sessionId": "<HOTEL_SESSION_ID>",
+        "filters": {},
+        "pagination": {
+          "page": 1
+        },
+        "sort": {}
+      },
+      "responseExcerpt": {
+        "searchFinished": true,
+        "totalHotelsInRegion": 75,
+        "totalAvailableHotelsWithoutFilter": 21,
+        "totalAvailableHotelsWithFilter": 21,
+        "isLastPage": false
+      },
+      "sampleHotel": {
+        "id": "HSTHC1b90c11fa83f414f8aa6ff2b3e7f57b4",
+        "name": "Hotel Kollol by J&Z Group",
+        "starRating": 3,
+        "address": {
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              91.9739232,
+              21.4284349
+            ]
+          },
+          "distanceFromCityCenter": 1.558079194220451,
+          "fullAddress": "Laboni Beach Point, Coxs Bazar, 4700, Bangladesh.",
+          "city": {
+            "name": "Cox's Bazar",
+            "location": {
+              "type": "Point",
+              "coordinates": [
+                91.978455,
+                21.441797
+              ]
+            }
+          },
+          "country": {
+            "name": "Bangladesh",
+            "code": "BD"
+          }
+        }
+      }
+    },
+    {
+      "step": 0,
+      "method": "GET",
+      "path": "/api/v2/hotel/place-autocomplete?keyword=<kw>",
+      "httpStatusObserved": 200,
+      "notes": "Returns city/hotel suggestions: {\"type\":\"city\",\"name\":\"Cox's Bazar\",\"id\":\"956\",\"countryName\":\"Bangladesh\",...}"
+    }
+  ],
+  "uiResults": {
+    "url": "https://sharetrip.net/hotel-search?checkInDate=2026-12-31&checkOutDate=2027-01-02&cityName=Cox%27s%20Bazar&countryName=Bangladesh&currency=BDT&limit=10&nationality=BD&numberOfGuestsInRooms=%5B%7B%22adults%22%3A2%2C%22children%22%3A%5B%5D%7D%5D&offset=0&regionId=956",
+    "heading": "21 Available Hotels",
+    "filters": [
+      "Search by property name",
+      "Price per Night",
+      "Distance from City Center",
+      "Star Category",
+      "Meal Plans",
+      "Refundability",
+      "Facilities and Services"
+    ],
+    "sortTabs": "none visible on desktop first load (search request sends sort:{})",
+    "card": [
+      "photo",
+      "name + star icons",
+      "type + distance + city",
+      "amenities (+ N more)",
+      "room type",
+      "Non Refundable",
+      "Breakfast Included",
+      "Starts From price + strike price",
+      "Per Night/Room",
+      "Details"
+    ]
+  }
+}

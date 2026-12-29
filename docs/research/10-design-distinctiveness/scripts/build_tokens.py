@@ -507,7 +507,7 @@ Y = {
         "localization": "English only; BDT fares + BDT 15,600 promo"
     },
     "trust": {
-        "on_home": ["partner/member badges + payment logos in footer", "Top Airlines row", "support email", "app badges ('Upcoming App')"],
+        "on_home": ["APPROVED BY / REGISTERED AT badges + WE ACCEPT payment logos in footer", "Top Airlines row", "support email", "app badges ('Upcoming App')"],
         "licences": "none visible",
         "social_proof": "Popular/New badges on destinations; no reviews"
     },
@@ -516,7 +516,7 @@ Y = {
         "layout": "solid purple header; pale #F3F4F6 page; centered white 16px card; logo above title; footer visible below",
         "login_title": "Welcome back — Sign in to continue your journey",
         "fields": ["Email Address", "Password"],
-        "signup_fields": ["Individual/Business segmented", "First Name", "Last Name", "Email Address + Verify", "Create Password + Auto Generate", "Confirm Password (rule: 8+ chars, upper, lower, number, special)", "Mobile (+880, 10 digits) + Verify", "Terms checkbox"],
+        "signup_fields": ["Individual/Business segmented", "First Name", "Last Name", "Email Address + Verify", "Create Password + Auto Generate", "Confirm Password (rule: 8+ chars, upper, lower, number, special)", "Mobile (+880, 10 digits) + Verify"],
         "social": ["Google (login only)"],
         "cta": "purple full-width 'Sign In →' / 'Create My Account →'",
         "helpers": ["Remember me", "Forgot password?", "Don't have an account? Create a new travel profile", "Already have an account? Sign In", "BY CONTINUING, YOU AGREE TO OUR TERMS AND PRIVACY."],

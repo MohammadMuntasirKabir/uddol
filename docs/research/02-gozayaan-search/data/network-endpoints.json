@@ -1,0 +1,240 @@
+{
+  "captured_at": "2026-12-29 (Asia/Dhaka)",
+  "api_host": "https://production.gozayaan.com",
+  "site_host": "https://gozayaan.com",
+  "endpoints": [
+    {
+      "purpose": "flight search init (one-way/round/multi)",
+      "method": "POST",
+      "path": "/api/flight/v4.0/search/",
+      "request_fields": [
+        "adult",
+        "child",
+        "child_age",
+        "infant",
+        "cabin_class",
+        "trips[{origin,origin_type,destination,destination_type,preferred_time}]",
+        "currency (BDT)",
+        "region (BD)",
+        "platform_type (GZ_WEB)",
+        "segment_id (uuid)",
+        "trip_type (\"One Way\" | \"Round Way\" | \"Multi City\")"
+      ],
+      "response": "envelope {error:{message,code}, result:{search_id, search_params{...origin_details/destination_details strings...}, message:\"Flight search initiated\"}, status:true}"
+    },
+    {
+      "purpose": "poll flight legs / fares for a search",
+      "method": "POST",
+      "path": "/api/flight/v4.0/search/legs/",
+      "request_fields": [
+        "search_id",
+        "leg_type (\"L1\"; likely L2 for extra legs)"
+      ],
+      "response_fields": [
+        "fares[]",
+        "legs[]",
+        "segments[]",
+        "airports[]",
+        "carriers[]",
+        "marketing_carriers[]",
+        "search_ttl",
+        "server_now",
+        "progress",
+        "expected_progress",
+        "status (\"PROCESSING\")"
+      ],
+      "notes": "Re-polled every few seconds while the search streams; each poll returns another batch (up to 15 fares). Error envelope can carry HTTP-style code 400 with status:false."
+    },
+    {
+      "purpose": "fare rules/families for an expanded flight",
+      "method": "POST",
+      "path": "/api/flight/v4.0/search/legs/fares/",
+      "request_fields": [
+        "search_id",
+        "leg_type",
+        "leg_hash"
+      ],
+      "response_fields": [
+        "fares[] each with leg_wise_fare_rules.{leg_hash}.ADT{fare_basis, cabin_class, fare_family, booking_code, changeable, refundable, baggage_policy{unit,carry_on_quantity,check_in_quantity,carry_on_piece_count,check_in_piece_count}, cancel_fee_ind}, pax_wise_fare, total_base_amount, total_tax_amount, total_fare_amount, expires_at"
+      ]
+    },
+    {
+      "purpose": "fare calendar min-price per date",
+      "method": "POST",
+      "path": "/api/flight/trip-wise-min-fare/",
+      "request_fields": [
+        "from_date, currency, region, platform_type, trip_typ, adult, child, child_age, trips[{origin,destination,preferred_time}], data_type (\"CALENDAR_VIEW\" | \"GRID_VIEW\")"
+      ],
+      "response_fields": [
+        "result.{legIndex}[] = {date, total_fare_amount}"
+      ]
+    },
+    {
+      "purpose": "flight campaigns attached to search",
+      "method": "GET",
+      "path": "/api/business_rules/get_flight_campaigns/?search_id={search_id}"
+    },
+    {
+      "purpose": "feature flags / services",
+      "method": "GET",
+      "path": "/api/flight/services/?limit=50"
+    },
+    {
+      "purpose": "server date (ms epoch)",
+      "method": "GET",
+      "path": "/api/date/ on gozayaan.com"
+    },
+    {
+      "purpose": "offers / ads (site shell)",
+      "method": "GET",
+      "paths": [
+        "/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+        "/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+        "/api/business_rules/brand_banners/?region=BD&platform_type=GZ_WEB",
+        "/api/gozayaan_campaign/user_featured_ad/?region=BD&platform_type=GZ_WEB",
+        "/api/gozayaan_campaign/users_sales_ad/?region=BD&platform_type=GZ_WEB"
+      ]
+    },
+    {
+      "purpose": "booking review page preload",
+      "method": "GET",
+      "paths": [
+        "/api/loyalty_program/user/tier_settings/?currency=BDT",
+        "/api/tour/get_country_list/"
+      ]
+    }
+  ],
+  "js_bundle_endpoint_map": {
+    "mainApi": {
+      "flight_search": "flight/v2.0/search/",
+      "flight_search_v4": "flight/v4.0/search/",
+      "flight_leg": "flight/v4.0/search/legs/",
+      "flight_fare": "flight/v4.0/search/legs/fares/",
+      "flight_filter": "flight/filter/",
+      "flight_booking": "flight/booking/",
+      "flight_booking_v4": "flight/v4.0/booking/"
+    },
+    "bizApi": {
+      "flight_search_v4": "flight/v4.0/biz_search/",
+      "flight_leg": "flight/v4.0/biz_search/legs/",
+      "flight_fare": "flight/v4.0/biz_search/legs/fares/"
+    },
+    "note": "mainApi/bizApi from app JS chunk 7c43da3.js; bizApi used when isCorporateUser. Endpoints are called with the host https://production.gozayaan.com and a short prefix not visible in the bundle snippet (observed full path /api/flight/...)."
+  },
+  "other_hosts": {
+    "search_base_from_nuxt_config": "https://search.gozayaan.com/ (not observed in flight UI network calls)",
+    "airline_logos": "https://storage.googleapis.com/gz-static-prod/carrier/airline-logos/{IATA}.png",
+    "cdn": "https://cdn.gozayaan.com",
+    "analytics_seen": [
+      "segment",
+      "mixpanel",
+      "google gtm/analytics/doubleclick",
+      "adjust",
+      "hotjar",
+      "datadog rum",
+      "vmax ads",
+      "fastcom chat (ascendai.site)"
+    ]
+  },
+  "observed_api_calls": [
+    {
+      "method": "GET",
+      "url_path": "/api/flight/services/?limit=50",
+      "sample_query": "limit=50",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/business_rules/brand_banners/?region=BD&platform_type=GZ_WEB",
+      "sample_query": "region=BD&platform_type=GZ_WEB",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/gozayaan_campaign/users_sales_ad/?region=BD&platform_type=GZ_WEB",
+      "sample_query": "region=BD&platform_type=GZ_WEB",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/gozayaan_campaign/user_featured_ad/?region=BD&platform_type=GZ_WEB",
+      "sample_query": "region=BD&platform_type=GZ_WEB",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/business_rules/get_all_offers/?platform_type=GZ_WEB&currency=BDT&region=BD",
+      "sample_query": "platform_type=GZ_WEB&currency=BDT&region=BD",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/business_rules/offer_section/?region=BD&platform_type=GZ_WEB",
+      "sample_query": "region=BD&platform_type=GZ_WEB",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "POST",
+      "url_path": "/api/flight/trip-wise-min-fare/",
+      "sample_query": "",
+      "status": 200,
+      "req_bytes": 243
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/date/",
+      "sample_query": "",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "POST",
+      "url_path": "/api/flight/v4.0/search/",
+      "sample_query": "",
+      "status": 200,
+      "req_bytes": 279
+    },
+    {
+      "method": "POST",
+      "url_path": "/api/flight/v4.0/search/legs/",
+      "sample_query": "",
+      "status": 200,
+      "req_bytes": 51
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/business_rules/get_flight_campaigns/?search_id=4062888064270206518",
+      "sample_query": "search_id=4062888064270206518",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "POST",
+      "url_path": "/api/flight/v4.0/search/legs/fares/",
+      "sample_query": "",
+      "status": 200,
+      "req_bytes": 85
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/loyalty_program/user/tier_settings/?currency=BDT",
+      "sample_query": "currency=BDT",
+      "status": 200,
+      "req_bytes": 0
+    },
+    {
+      "method": "GET",
+      "url_path": "/api/tour/get_country_list/",
+      "sample_query": "",
+      "status": 200,
+      "req_bytes": 0
+    }
+  ],
+  "redaction": "Cookies, auth headers, visitor chat ids and client UUIDs redacted; only public anonymous search data shown."
+}

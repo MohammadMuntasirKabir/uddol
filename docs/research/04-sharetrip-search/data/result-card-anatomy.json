@@ -1,0 +1,55 @@
+{
+  "desktopCardOrder": [
+    "Top-left ribbon (only when deal != empty): green \"Best Deal\" for deal=BEST, purple \"Preferred Deal\" for deal=PREFERED",
+    "Row 1: airline logo | route \"DAC - CXB\" + airline short name (truncated) + duration | departure time + date + airport (truncated) | arrival time + date (+1 suffix when next day) + airport | stops (\"Non-Stop\" or \"1 Stop\" + layover airport code(s) + layover duration) + destination/arrival code",
+    "Right-hand pale-blue price panel: booking-partner/offer tag (FLYINSIDE domestic / CBCINT1226 international) | final price ৳ | struck-through pre-discount price | \"Select\" pill button",
+    "Footer strip: refundability pill (\"Partially Refundable\"/\"Non Refundable\") | yellow coin + points number | \"Pay Later\" when isBookNowPayLater | right-aligned \"View Detail\" expander",
+    "Optional in-feed ad card (marked \"AD\") inserted between result cards"
+  ],
+  "mobileCardOrder": [
+    "Benefit row on top: Partially Refundable, BEST / PREFERRED badge, Pay Later",
+    "White itinerary panel: departure time + airport code + date | duration + route line + airline logo + non-stop | arrival time + airport code + date",
+    "Bottom row: FLYINSIDE | ৳ price + struck-through | coin + points | orange Select pill"
+  ],
+  "detailExpansion": {
+    "trigger": "\"View Detail\" text link toggles to \"Hide Detail\"",
+    "content": [
+      "Departure terminal + airport + city",
+      "Flight timeline: route, duration, dep/arr times, airline, aircraft, \"Flight no : <number>\", \"Class : <booking class>\"",
+      "Destination terminal + airport",
+      "Tabs: Baggage | Policy",
+      "Baggage: per-segment \"DAC-CXB\" | \"DEPARTURE\" | \"Checked Baggage\" | \"Max. weight: <n> kg\"",
+      "Policy: refund/date-change explanation + \"Show More Information\" link"
+    ],
+    "apiFieldsBehindIt": [
+      "legs[].segments[].flightNumber",
+      "legs[].segments[].aircraft",
+      "legs[].segments[].cabin/resBookDesigCode",
+      "legs[].segments[].originTerminal/destinationTerminal",
+      "legs[].segments[].baggage",
+      "displayPrice.miniRules (international)"
+    ],
+    "internationalDifference": "International detail shows aircraft model (\"Boeing 777-300ER\"), class \"ECONOMY-Y (L)\", terminal numbers; miniRules present for some carriers."
+  },
+  "badgeMapping": {
+    "price": "displayPrice.totalFare.promotionalAmount (final) vs displayPrice.totalFare.total (struck through); displayPrice.discount is a % integer",
+    "deal": "deal = BEST | PREFERED | empty -> Best Deal | Preferred Deal | no ribbon",
+    "points": "points.earn -> coin icon number (domestic 3, round trip 6 = sum of both legs, international up to 46+). Not labelled \"points\" in UI.",
+    "refundability": "isRefundable + refundableMsg (\"Partially Refundable\"/\"Non Refundable\")",
+    "payLater": "isBookNowPayLater",
+    "providerBadge": "promotionalCoupon.couponCode (FLYINSIDE domestic, CBCINT1226 international)"
+  },
+  "cta": {
+    "label": "Select >",
+    "element": "anchor (next/link)",
+    "href": "/flight-booking?searchId=<SEARCH_ID>&sequenceCode=<SEQUENCE_CODE>",
+    "desktopStyle": "bg #1882FF, white, radius 32px, 34px tall, 14px/475",
+    "mobileStyle": "bg #F27D00, white, radius 32px, 28px tall, 12px/475"
+  },
+  "sortTabs": [
+    "Cheapest <min price>",
+    "Earliest <earliest departure time>",
+    "Fastest <shortest duration>"
+  ],
+  "airlineQuickStrip": "Horizontal carousel of airline logo + IATA + lowest fare chips; clicking filters by airline (BS selected state observed)."
+}

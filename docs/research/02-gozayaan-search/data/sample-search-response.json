@@ -1,0 +1,49 @@
+{
+  "_note": "Envelope: {error:{message,code}, result:{...}, status}. Public anonymous search data only.",
+  "response": {
+    "error": {
+      "message": null,
+      "code": null
+    },
+    "result": {
+      "search_id": "4062888064270206518",
+      "search_params": {
+        "adult": 1,
+        "child": 0,
+        "child_age": [],
+        "infant": 0,
+        "cabin_class": "Economy",
+        "trips": [
+          {
+            "origin": "DAC",
+            "destination": "CXB",
+            "preferred_time": "2027-01-20",
+            "origin_details": {
+              "city": "Dhaka",
+              "country": "Bangladesh",
+              "code": "BD",
+              "name": "Hazrat Shahjalal International Airport",
+              "iata_code": "DAC",
+              "type": "airport"
+            },
+            "destination_details": {
+              "city": "Cox's Bazar",
+              "country": "Bangladesh",
+              "code": "BD",
+              "name": "Cox's Bazar Airport",
+              "iata_code": "CXB",
+              "type": "airport"
+            }
+          }
+        ],
+        "platform_type": "GZ_WEB",
+        "currency": "BDT",
+        "region": "BD",
+        "flight_type": "DOM",
+        "trip_type": "One Way"
+      },
+      "message": "Flight search initiated"
+    },
+    "status": true
+  }
+}

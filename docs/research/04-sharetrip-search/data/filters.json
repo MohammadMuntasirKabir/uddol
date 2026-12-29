@@ -1,0 +1,126 @@
+{
+  "domesticOneWay": {
+    "sidebarExtras": [
+      "Time Remaining countdown card",
+      "Notify Price Changes row (greyed, bell+ icon)"
+    ],
+    "groups": [
+      {
+        "name": "Price Range",
+        "control": "dual-handle range slider",
+        "helper": "Starts from ৳ 4,559 - ৳ 8,574 against your search. Price is a subject to change.",
+        "show": "BDT 4,559 - BDT 8,574"
+      },
+      {
+        "name": "Flight Schedules",
+        "control": "Departure|Arrival tabs + 2x2 time-window buttons (12 AM-06 AM, 06 AM-12 PM, 12 PM-06 PM, 06 PM-12 AM) with sun/moon icons; \"Anytime\" reset",
+        "extra": "Departure Dhaka: Anytime"
+      },
+      {
+        "name": "Airlines",
+        "control": "checkbox list, name + min fare; \"Any\" / Reset link",
+        "options": [
+          "Biman Bangladesh Airlines ৳5,615",
+          "US-Bangla Airlines ৳4,559",
+          "NOVOAIR ৳5,081",
+          "Air Astra ৳4,640"
+        ],
+        "values": "IATA codes (BG, BS, VQ, 2A)"
+      },
+      {
+        "name": "Refundability",
+        "control": "radio",
+        "options": [
+          "Non Refundable (0)",
+          "Refundable (1)"
+        ],
+        "sendKey": "isRefundable"
+      },
+      {
+        "name": "Number of Stops",
+        "control": "checkbox",
+        "options": [
+          "Non-Stop (0)"
+        ],
+        "sendKey": "numberOfStops[]"
+      },
+      {
+        "name": "Baggage Policy",
+        "control": "checkbox",
+        "options": [
+          "20 Kg",
+          "20 Kgs"
+        ],
+        "values": "{\"weight\":20,\"unit\":\"Kg\"} / {\"unit\":\"Kgs\"}",
+        "note": "duplicate-looking labels come from supplier data"
+      }
+    ],
+    "activeState": "Heading changes \"Any\" -> \"1 Selected\" + Reset; results header shows green \"Clear 1 Filters\"; quick strip highlights selected airline; count updates."
+  },
+  "internationalOneWay": {
+    "additionalGroups": [
+      {
+        "name": "Layover City",
+        "optionsFirstFive": [
+          "Singapore Changi Airport",
+          "Chhatrapati Shivaji International Airport",
+          "Bandaranaike International Colombo Airport",
+          "Indira Gandhi International Airport",
+          "Hamad International Airport"
+        ],
+        "more": "Show 22 More",
+        "apiKey": "layovers"
+      },
+      {
+        "name": "Number of Stops",
+        "options": [
+          "Non-Stop (0)",
+          "1 Stop (1)",
+          "2 Stops (2)"
+        ]
+      },
+      {
+        "name": "Baggage Policy",
+        "optionsFirstFive": [
+          "30 Kg",
+          "35 Kg",
+          "40 Kg",
+          "25 Kg",
+          "1 Pieces"
+        ],
+        "more": "Show 5 More",
+        "apiKey": "baggagePolicies"
+      }
+    ],
+    "airlines": "5 visible then \"Show 16 More\" (21 total); includes US-Bangla, Singapore Airlines, SriLankan, Biman, Air India, flydubai, Qatar, Saudia, Emirates, Kuwait, Oman Air, Gulf Air, Himalaya, Ethiopian, Turkish, Malaysia, Philippine, Etihad, Hahn Air, Jazeera, IndiGo.",
+    "fetchMorePattern": "\"Show N More\" expands checkbox lists (client-side truncation of filters from the API)."
+  },
+  "roundTrip": {
+    "additionalGroups": [
+      {
+        "name": "Flight Type",
+        "options": [
+          "Regular Flight",
+          "Multi Flight"
+        ]
+      }
+    ],
+    "schedule": "Two departure time sections: \"Departure Dhaka: Anytime\" and \"Departure Cox's Bazar: Anytime\" (each 4 windows)."
+  },
+  "mobile": {
+    "presentation": "Header icons only: bell (price alert) + \"All Filters\" pill -> full-screen \"Filters\" bottom sheet; sticky orange footer button \"Show N Flight\".",
+    "sheetOrder": [
+      "Sort By (Cheapest/Earliest/Fastest radios with values)",
+      "Price Range",
+      "Flight Schedules",
+      "Airlines",
+      "Refundability",
+      "Number of Stops",
+      "Baggage Policy",
+      "..."
+    ],
+    "sortAlsoAsStickyBottomBar": [
+      "Earliest / Cheapest / Fastest"
+    ]
+  }
+}

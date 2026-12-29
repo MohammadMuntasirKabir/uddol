@@ -49,7 +49,7 @@
 | Muted | `#6E6B7B` | `#5A6573` | `#767676` | `#767676` | `#6B7280` / `#9CA3AF` |
 | Footer | deep navy (observed) | white | dark slate `#263340` (observed) | white | pale lavender `#F2EEF9` |
 
-Two facts stand out. First, **three of five are cool-blue-dominant** (GoZayaan, ShareTrip, TakeoffBD) and the other two are still saturated primaries (red, violet) with orange/yellow CTAs — there is no muted, earthy, paper or pastel-neutral system in the set. Second, **white is the only surface colour**: every card, search panel and auth card is pure `#FFFFFF` on a pale blue-grey canvas. No reference uses cream, tinted paper, dark surfaces or editorial neutrals.
+Two facts stand out. First, **three of five are cool-blue-dominant** (GoZayaan, ShareTrip, TakeoffBD) and the other two are still saturated primaries (red, violet) with orange/yellow CTAs — there is no muted, earthy, paper or pastel-neutral system in the set. Second, **white is the only surface colour**: every card, search panel and auth card is pure `#FFFFFF` on a pale blue-grey canvas. No reference uses cream, tinted paper or a dark page canvas; dark tones appear only in headers and footers.
 
 ### 2.2 Typography
 
@@ -89,7 +89,7 @@ All five put the *white card over the bottom edge of the hero*, all five default
 
 - **Radius norms:** GoZayaan 5px controls / 8–10px cards; ShareTrip 8px controls, 12px cards, 32px pills; Firsttrip and TakeoffBD 16px cards, 8px inputs, full pills; Flyghuri 8px inputs, 12px buttons, 16px card, pill chips.
 - **Shadows:** all soft and diffuse — GoZayaan `rgba(0,0,0,.04) 0 10px 10px 3px`; ShareTrip `rgba(0,0,0,.12) 0 16px 32px -16px`; Firsttrip `rgba(16,24,40,.08) 0 8px 40px`; TakeoffBD `rgba(23,54,83,.06) 0 8px 40px`. Nothing hard-edged, nothing brutalist.
-- **Buttons:** three of five use **icon-only search** (ShareTrip orange square, Firsttrip red square, TakeoffBD orange square); GoZayaan uses a wide gold pill-ish "Search"; Flyghuri a purple uppercase "SEARCH". Auth buttons are pills on ShareTrip/Firsttrip/TakeoffBD, 5px rectangles on GoZayaan, 12px on Flyghuri.
+- **Buttons:** three of five use **icon-only search** (ShareTrip orange square, Firsttrip red square, TakeoffBD orange square); GoZayaan uses a wide gold "Search" (10px radius); Flyghuri a purple uppercase "SEARCH". Auth buttons are pills on ShareTrip/Firsttrip/TakeoffBD, 5px rectangles on GoZayaan, 12px on Flyghuri.
 - **Offer cards:** all five use a 3-up carousel of full-bleed promo creatives, generally 2:1 or 3:2, 12–16px radius, with brand/bank logos baked into the image and no card captions. ShareTrip, Firsttrip and GoZayaan also run wide "ad" banners with an `AD` disclosure.
 
 ### 2.6 Nav pattern
@@ -112,13 +112,13 @@ All five: brand block left → 3–4 link columns → contact → payment-logo s
 | ShareTrip | White | Licence block (MoCAT/IATA/DBID), Explore/Services/We accept, two offices (Banani + Chattogram), **7-group badge row** (Accredited Member, Verified by Google, Partners, Authorised by, Registered at, Certified By, Awarded by), hotline 12301 |
 | Firsttrip | Dark slate | Licence block, Explore, Useful Links, Contact + map, Authorized by / Verified by badges, payment logos, copyright with US-Bangla tagline |
 | TakeoffBD | White | Licence block, Contact, Discover, Help & Support, Authorized/Verified/Partner/Accredited + Pay with rows; **airline logo wall directly above** |
-| Flyghuri | Pale lavender | Brand + tagline, Quick Links, Policies, Contact, "Upcoming App" store badges (only site with app badges), Member/Partner + We Accept rows; **24-tile airline grid above** |
+| Flyghuri | Pale lavender | Brand + tagline, Quick Links, Policies, Contact, "Upcoming App" store badges (only site with app badges), Approved by / Registered at / We Accept rows; **24-tile airline grid above** |
 
 ### 2.8 Imagery, tone, trust
 
 - **Imagery:** destination photography (GoZayaan, Firsttrip, ShareTrip hero), aviation photography (TakeoffBD), and one custom flat-vector hero (Flyghuri). Offer art is overwhelmingly co-branded bank/MFS creatives; Flyghuri mixes in AI-generated promo photos (`alt` text literally reads "ChatGPT Image Sep 30, 2026…"). No site uses illustration as a system.
 - **Tone:** practical/service-led (GoZayaan), promotional/e-commerce (ShareTrip), warm story + deals (Firsttrip), aspirational (TakeoffBD), plain-language (Flyghuri). All rely on English UI with occasional Bengali ad/hero copy; GoZayaan and Firsttrip have Bengali content, TakeoffBD and Flyghuri are English-only.
-- **Trust:** licence numbers + IATA/ATAB/DBID + "Verified by Google" badges (ShareTrip, Firsttrip, TakeoffBD), payment logo grids (all), 24/7 phone/support, airline logo walls. **Almost no human social proof** — no reviews, ratings, traveller counts or testimonials above the fold on any site.
+- **Trust:** licence numbers + IATA/DBID + "Verified by Google" badges (ShareTrip, Firsttrip, TakeoffBD), payment logo grids (all), 24/7 phone/support, airline logo walls. **Almost no human social proof** — no reviews, ratings, traveller counts or testimonials above the fold on any site.
 
 ### 2.9 Side-by-side comparison matrix
 
@@ -185,7 +185,7 @@ All five: brand block left → 3–4 link columns → contact → payment-logo s
 | App promo | GoZayaan (app-install bar), ShareTrip (section), Firsttrip (section), Flyghuri (footer "Upcoming App" badges) | Install CTA, QR-less banner, store badges | TakeoffBD has no app promo |
 | Support FAB / chat | All five (GoZayaan chat panel; others floating circles) | Opens chat/help | Overlaps content on mobile in several captures |
 | Currency selector | ShareTrip only | BD flag + BDT in header | Others hard-code BDT |
-| Trust badge row | ShareTrip (7 groups), Firsttrip, TakeoffBD, Flyghuri (Member/Partner), GoZayaan (payments only) | Static logo/badge grid in footer | Most pages load the badge images from their CDN |
+| Trust badge row | ShareTrip (7 groups), Firsttrip, TakeoffBD, Flyghuri (Approved by / Registered at), GoZayaan (payments only) | Static logo/badge grid in footer | Most pages load the badge images from their CDN |
 | Auth method chooser | Firsttrip, TakeoffBD | Sign-in card first asks Email Address vs Mobile Number | One extra tap before any field appears |
 | Social login | All five | Google on all; Facebook on ShareTrip + Firsttrip; Apple on Firsttrip (+ TakeoffBD sign-in) | Flyghuri uses Google on sign-in only |
 | OTP signup | Firsttrip, TakeoffBD (`Send OTP`); Flyghuri (`Verify` on email/mobile) | Code entry on next step (not submitted) | ShareTrip signup is email+mobile+password; GoZayaan has no signup route |
@@ -202,9 +202,9 @@ Full field dumps: `data/auth-forms.json`, `data/computed-*-auth*.json`. Visual: 
 |---|---|---|---|---|---|---|---|---|
 | GoZayaan | Overlay on home (`.auth-page`) | Centered white card, pale page, header+footer visible | "Login with Google / Sign in with Google / OR / Sign In" | Email, Password | Google | none | "Forgot Password?" | none on card |
 | ShareTrip | `/login`, `/signup` | White header; pale-blue line-art travel illustration behind centered white card (12px) | "Please Sign in" / "You need to Sign in first to continue"; signup "Let's Get Started" / "Create an account and get the Deals & Promotions news" | Email, Password; signup adds Mobile Number (+880, `01812-345678`) | Google + Facebook (2-up buttons above form) | none on screen | "Forgot Password?" | "By Signing up you agree to the Terms and Conditions" |
-| Firsttrip | `/signin`, `/signup` | Full-bleed flat-vector road-trip/airport illustration; centered white 24px card; white header | "Sign In" / "Sign in to your account"; signup "Sign up" / "Create an account" | Sign-in: **Email Address / Mobile Number method buttons** (no password field); signup: Email*, Mobile (+880, `xxxx-xxxxxxx`), **Send OTP** | Google, Facebook, Apple (icon row) | Signup only (`Send OTP`) | not visible | "By signing up you agree to our Terms & Conditions and Privacy Policy." |
-| TakeoffBD | `/signin`, `/signup` | Same template as Firsttrip, themed navy/gold with landmark line-art illustration | Same headings | Same as Firsttrip (Email/Mobile method buttons; signup Email* + Mobile + Send OTP) | Google, Apple | Signup only (`Send OTP`) | not visible | Same legal line |
-| Flyghuri | `/auth/login`, `/auth/signup` | Solid purple header; pale `#F3F4F6` page; centered white 16px card; footer visible | "Welcome back" / "Sign in to continue your journey"; signup "Create your account" | Login: Email Address, Password, Remember me; signup: **Individual/Business** segmented, First/Last name, Email + **Verify**, Create Password + **Auto Generate**, Confirm Password, Mobile (+880, 10 digits) + **Verify**, terms checkbox | Google (login only; none on signup) | Email/mobile **Verify** buttons; no OTP screen captured | "Forgot password?" | "BY CONTINUING, YOU AGREE TO OUR TERMS AND PRIVACY."; signup trust chips "SECURE ENCRYPTION / INSTANT CONFIRMATION / 24/7 SUPPORT" |
+| Firsttrip | `/signin`, `/signup` | Full-bleed flat-vector road-trip/airport illustration; centered white 24px card; white header | "Sign In" / "Sign in to your account"; signup "Sign up" / "Create an account" | Sign-in: **Email Address / Mobile Number method buttons** (no password field on this screen); signup: Email*, Mobile (+880, `xxxx-xxxxxxx`), **Send OTP** | Google, Facebook, Apple (icon row) | Signup only (`Send OTP`) | not visible | "By signing up you agree to our Terms & Conditions and Privacy Policy." |
+| TakeoffBD | `/signin`, `/signup` | Same template as Firsttrip, themed navy/gold with landmark line-art illustration | Same headings | Same as Firsttrip (Email/Mobile method buttons; signup Email* + Mobile + Send OTP) | Google, Apple (icons, unlabeled; observed) | Signup only (`Send OTP`) | not visible | Same legal line |
+| Flyghuri | `/auth/login`, `/auth/signup` | Solid purple header; pale `#F3F4F6` page; centered white 16px card; footer visible | "Welcome back" / "Sign in to continue your journey"; signup "Create your account" | Login: Email Address, Password, Remember me; signup: **Individual/Business** segmented, First/Last name, Email + **Verify**, Create Password + **Auto Generate**, Confirm Password, Mobile (+880, 10 digits) + **Verify** | Google (login only; none on signup) | Email/mobile **Verify** buttons; no OTP screen captured | "Forgot password?" | "BY CONTINUING, YOU AGREE TO OUR TERMS AND PRIVACY."; signup trust chips "SECURE ENCRYPTION / INSTANT CONFIRMATION / 24/7 SUPPORT" |
 
 **Observations.**
 - 4/5 use a centered white card; 2/5 (Firsttrip, TakeoffBD) put it over a full-bleed commissioned illustration, 1/5 (ShareTrip) over pale line art, 1/5 (Flyghuri) on flat grey, 1/5 (GoZayaan) as a modal over the live homepage.
@@ -284,7 +284,7 @@ Machine-readable: `data/content-inventory.json`, `data/footers.json`, `data/desi
 | Product verticals in nav/search | 5 (Flight, Hotel, Tour, Visa, Gift Card) | 12 (Flight, Hotel, Holiday, Umrah, Lounge, Visa, eSIM, Shop, Airport Transfer, Medical, Recharge, Pay Bill) | 8 (Flight, Hotel, Holiday, Visa, Umrah, Promotions, Business Class, FT Club) | 3 (Flight, Promotions, Business Class) | 2 (Flight, Hotel) |
 | Offer cards on home | 2 carousels (Hot Deals 6+, Special Offers 6+) | 11+ exclusive offers + 8+ hot deals | 3 + 4 packages | 3 | 3 + 4 deal tiles + 5 destinations |
 | Airlines named | none (bank partners) | "Search Top Airlines" section | 16 carriers | 10 carriers | 24 carriers |
-| Licences in footer | none | MoCAT 0012432 · IATA 42340012 · DBID 402489389 | MoCAT 0013925 · IATA 42343383 · DBID 815634356 | MoCAT 0000972 · IATA 42310273 · DBID 476189542 | none (member/partner badges) |
+| Licences in footer | none | MoCAT 0012432 · IATA 42340012 · DBID 402489389 | MoCAT 0013925 · IATA 42343383 · DBID 815634356 | MoCAT 0000972 · IATA 42310273 · DBID 476189542 | none (Approved by / Registered at badges) |
 | Payment logos | Visa, Amex, Mastercard, UnionPay, Nexus, DBBL, bKash, Nagad, upay, Bangla QR, Google Pay | card + MFS strip (Visa/Mastercard/bKash/Nagad…) | card + MFS strip (Visa/Mastercard/Amex/bKash/Nagad/Rocket/Upay…) | bKash/Nagad + Visa/Mastercard | bKash/wallets + Visa/Mastercard |
 | App / loyalty | Club Limitless + app-install bar | D3 Trophy + "all-in-one Travel App" | FT Club + "Ultimate Travel App" | none | "Upcoming App" store badges |
 | Contact | info@gozayaan.com · +88 09678 332211 | ask@sharetrip.net · hotline 12301 · Dhaka + Chattogram offices | ask@firsttrip.com · 09613131415 · Banani | support@takeoffbd.com · +88 01779999938 / 09647778899 · Banani · 24/7 | support@flyghuri.com |

@@ -1,0 +1,82 @@
+{
+  "session": "DAC-CXB 2027-01-20 one-way, page 1, limit 10 (interactive run; counts move between sessions)",
+  "calls": [
+    {
+      "sortBy_or_initial": "{\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 0,
+      "matchedOnPage": 0,
+      "progressBar": 0
+    },
+    {
+      "sortBy_or_initial": "{\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 24,
+      "matchedOnPage": 10,
+      "progressBar": 0.94
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 24,
+      "matchedOnPage": 10,
+      "progressBar": 0.94
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"airlines\":[\"BS\"],\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 10,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"numberOfStops\":[0],\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"isRefundable\":true,\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"EARLIEST\",\"isRefundable\":true,\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"FASTEST\",\"isRefundable\":true,\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    },
+    {
+      "sortBy_or_initial": "{\"sortBy\":\"CHEAPEST\",\"isRefundable\":true,\"page\":1,\"limit\":10}",
+      "status": 200,
+      "totalFlightsCount": 29,
+      "matchedOnPage": 10,
+      "progressBar": 1
+    }
+  ]
+}

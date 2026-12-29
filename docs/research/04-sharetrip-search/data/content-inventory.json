@@ -1,0 +1,190 @@
+{
+  "nav": [
+    {
+      "label": "Flight",
+      "href": "/flight"
+    },
+    {
+      "label": "Hotel",
+      "href": "/hotel"
+    },
+    {
+      "label": "Shop",
+      "href": "/shop"
+    },
+    {
+      "label": "Holiday",
+      "href": "/holiday"
+    },
+    {
+      "label": "Gift Card",
+      "href": "/gift-card"
+    },
+    {
+      "label": "Visa",
+      "href": "/visa"
+    },
+    {
+      "label": "Others",
+      "href": "menu"
+    },
+    {
+      "label": "D3 Trophy",
+      "href": "https://d3trophy.com/"
+    }
+  ],
+  "productTabs": [
+    "Flight",
+    "Hotel",
+    "Holiday",
+    "Umrah (New)",
+    "Lounge (New)",
+    "Visa",
+    "eSIM",
+    "Shop",
+    "Airport Transfer",
+    "Medical",
+    "Recharge",
+    "Pay Bill"
+  ],
+  "flightSearchForm": {
+    "tripTypes": [
+      "One Way",
+      "Round Trip",
+      "Multi City"
+    ],
+    "defaults": "Round Trip, DAC -> CXB, depart tomorrow, return +1 month default (30 Dec 2026 / 01 Jan 2027 observed), 1 Traveller, Economy, Regular Fare",
+    "routeInputs": "two comboboxes both labelled \"Flying from Airport/City\"; swap button; airport lookup API; popular-airport dropdown on empty focus",
+    "dateControl": "react-dates; one-way single month picker, round-trip two-month range picker; days have aria-label \"Choose <weekday>, <Month> <d>, <year> as your check-in date\"; past dates disabled",
+    "travellers": [
+      "Adults 12 years & above (1)",
+      "Children From 5 to under 12 (0)",
+      "Kids From 2 to under 5 (0)",
+      "Infants Under 2 years (0)"
+    ],
+    "cabinClasses": [
+      "Economy",
+      "Premium Economy",
+      "Business",
+      "First Class"
+    ],
+    "fareTypes": [
+      {
+        "label": "Regular Fare",
+        "value": "NOT_SELECTED"
+      },
+      {
+        "label": "Student Fare",
+        "value": "STUDENT"
+      },
+      {
+        "label": "Umrah Fare",
+        "value": "UMRAH"
+      }
+    ],
+    "searchButton": "56x56 orange (#F27D00) rounded-square icon-only button with white magnifier; desktop at right of fields; full-width orange button on mobile (\"Search Flight\" partially visible under popup)"
+  },
+  "faqOnFlightLanding": [
+    "Q. What is ShareTrip's Flight?",
+    "Q. Why do you book the flight by ShareTrip?",
+    "Q. How does ShareTrip find low flight prices?",
+    "Q. How do I find the best flight deals on ShareTrip?",
+    "Q. Does ShareTrip have cheaper flights than competitors?",
+    "Q. What details do you need to book a flight on ShareTrip?"
+  ],
+  "footerLinks": [
+    "About",
+    "FAQ",
+    "Terms",
+    "Privacy",
+    "Payment Security",
+    "Promotions",
+    "Travel Guide",
+    "Visa Guide",
+    "Holiday",
+    "Shop",
+    "Gift Card",
+    "Hotel Sitemap"
+  ],
+  "trustLogosFromShell": {
+    "accredited": [
+      "BASIS",
+      "e-CAB",
+      "PATA"
+    ],
+    "authorised": [
+      "IATA"
+    ],
+    "certified": [
+      "ISO"
+    ],
+    "awarded": [
+      "Superbrand"
+    ],
+    "registered": [
+      "Dun & Bradstreet"
+    ],
+    "verified": [
+      "Comodo"
+    ],
+    "payments": [
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Diners Club",
+      "bKash",
+      "Nagad",
+      "upay",
+      "OK",
+      "Tap",
+      "stPay",
+      "DBBL",
+      "UnionPay",
+      "PCI DSS"
+    ]
+  },
+  "contactFromShell": {
+    "email": "ask@sharetrip.net",
+    "socials": [
+      "facebook.com/sharetrip.net",
+      "instagram.com/sharetripapp",
+      "linkedin.com/company/sharetrip"
+    ],
+    "chat": "Let's Chat Now widget"
+  },
+  "bookingSteps": [
+    "1 Booking Details",
+    "2 Add-On Services",
+    "3 Baggage Add-On",
+    "4 Seat Selection",
+    "5 Review & Payment"
+  ],
+  "bookingGateFields": [
+    "Sign in with Google",
+    "Sign in with Facebook",
+    "Email",
+    "Password",
+    "Forgot Password?",
+    "Sign In",
+    "Sign Up link"
+  ],
+  "funnelTerminology": {
+    "currency": "৳ / BDT",
+    "priceNote": "*Price Includes VAT & Tax",
+    "urgency": "Time Remaining 29:xx countdown (search sessions API timeRemaining=1803s)",
+    "dealRibbons": [
+      "Best Deal",
+      "Preferred Deal"
+    ],
+    "promoBadges": [
+      "FLYINSIDE (domestic)",
+      "CBCINT1226 (international)"
+    ],
+    "sortTabs": [
+      "Cheapest",
+      "Earliest",
+      "Fastest"
+    ],
+    "pointsBadge": "coin icon + points.earn (unlabelled)"
+  }
+}

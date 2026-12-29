@@ -1,0 +1,28 @@
+{
+  "_note": "Captured POST body to https://production.gozayaan.com/api/flight/v4.0/search/ for DAC->CXB one-way 2027-01-20. segment_id redacted.",
+  "method": "POST",
+  "url": "https://production.gozayaan.com/api/flight/v4.0/search/",
+  "headers_shape": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "adult": 1,
+    "child": 0,
+    "child_age": [],
+    "infant": 0,
+    "cabin_class": "Economy",
+    "trips": [
+      {
+        "origin": "DAC",
+        "origin_type": "airport",
+        "destination": "CXB",
+        "destination_type": "airport",
+        "preferred_time": "2027-01-20"
+      }
+    ],
+    "currency": "BDT",
+    "region": "BD",
+    "platform_type": "GZ_WEB",
+    "trip_type": "One Way"
+  }
+}

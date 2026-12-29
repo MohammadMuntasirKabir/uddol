@@ -179,7 +179,10 @@ uddol/
 
 ## Research (`docs/research/`)
 
-Ten parallel reverse-engineering reports on the references and the provider:
+Ten parallel reverse-engineering reports on the references and the provider — all ten delivered.
+Start with [`docs/research/SYNTHESIS.md`](docs/research/SYNTHESIS.md): the shared "house style"
+all five references copy, the patterns we adopted, the weaknesses we beat, the provider reality,
+and a numbered backlog. Then read the individual reports:
 
 | # | Folder | Focus |
 |---|---|---|

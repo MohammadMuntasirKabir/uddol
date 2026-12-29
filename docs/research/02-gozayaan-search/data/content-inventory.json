@@ -1,0 +1,85 @@
+{
+  "airlines_domestic_results": [
+    "US Bangla (BS)",
+    "Air Astra (2A)",
+    "Biman Bangladesh Airlines (BG)",
+    "NOVOAIR (VQ) appeared after expanding airline filter in one session"
+  ],
+  "airlines_international_results": [
+    "US Bangla",
+    "IndiGo",
+    "Oman Air",
+    "Jazeera Airways",
+    "Etihad Airways",
+    "Qatar Airways",
+    "Biman Bangladesh Airlines",
+    "Air India",
+    "Srilankan Airlines",
+    "flydubai",
+    "Saudia"
+  ],
+  "airlines_from_legs_response_sample": [
+    "2A Air Astra",
+    "BG Biman Bangladesh Airlines",
+    "BS US Bangla",
+    "6E IndiGo",
+    "AI Air India",
+    "EK Emirates",
+    "EY Etihad Airways",
+    "FZ flydubai",
+    "IX Air India Express",
+    "J9 Jazeera Airways",
+    "QR Qatar Airways",
+    "SV Saudia",
+    "UL Srilankan Airlines"
+  ],
+  "offers_homepage": [
+    "Up to 18% Discount on Int’l Flight Bookings — On base fare, for City Bank American Express Platinum & Gold credit cards. Till 31 Dec’26 — AMEX0126",
+    "On Int’l Flight Bookings — On base fare, for bKash payment. Till 28 February 2027 — ABKASH27",
+    "On Domestic Flight Bookings — On base fare, for all EBL Visa credit cards. Till Jan 9 2027 — EDOM1226",
+    "Up to BDT 10,000 Discount on Any Flight Bookings — On total fare, for UCB credit cards. Min. purchase value BDT 10,000. Till 31 Dec’26 — UCBF1226",
+    "On Domestic and Int’l Flight Bookings — On base fare, for all Mastercard Debit & Credit Cards. Till 31 January 2027 — FLYMC1126",
+    "Up to BDT 30,000 Discount on Int’l Flight Bookings — On total fare, for City Bank American Express Ultramarine credit cards. Min. purchase BDT 50,000. Till 30 Sept’27 — AMEXU0926"
+  ],
+  "offers_results_page_titles": [
+    "On Domestic Flight Bookings",
+    "Up to BDT 10,000 Discount on Any Flight Bookings",
+    "On Domestic and Int’l Flight Bookings",
+    "On Domestic & International Flight Bookings",
+    "Special Deal for GP Star",
+    "On Domestic Flight Booking",
+    "On Domestic Flight Booking for Mobile Banking",
+    "On Domestic Flight Booking for Selected Cards"
+  ],
+  "payment_methods_footer_visible": [
+    "VISA",
+    "AMEX",
+    "Mastercard",
+    "UnionPay",
+    "DBBL",
+    "Nagad",
+    "bKash",
+    "Rocket"
+  ],
+  "footer_links": [
+    "Home",
+    "Terms",
+    "Talent & Culture",
+    "About Us",
+    "Refund Policy",
+    "EMI Policy",
+    "Privacy Policy",
+    "Corporate Solutions"
+  ],
+  "support": {
+    "phone": "+88 09678 332211",
+    "email": "info@gozayaan.com",
+    "messenger": "m.me/GoZayaanBD",
+    "socials": [
+      "facebook.com/GoZayaanBD",
+      "youtube.com/channel/UCPcc3SEA1Ig3QMqNaW91-Ng",
+      "instagram.com/gozayaan/"
+    ]
+  },
+  "notes": "Content recorded as data only; do not copy copy/brand assets."
+}
