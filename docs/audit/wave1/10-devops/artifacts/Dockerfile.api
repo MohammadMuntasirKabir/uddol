@@ -1,0 +1,34 @@
+# syntax=docker/dockerfile:1
+# Copy to repo root as `Dockerfile.api`. Build context = repo root.
+# Requires backend/pyproject.toml + backend/uv.lock (see DEPLOYMENT.md).
+FROM ghcr.io/astral-sh/uv:0.12.9 AS uv
+FROM python:3.14-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    UV_COMPILE_BYTECODE=1 \
+    UV_LINK_MODE=copy
+
+WORKDIR /app
+COPY --from=uv /uv /usr/local/bin/uv
+
+# Dependencies first (layer cache). --no-dev keeps pytest/ruff out of the image.
+COPY backend/pyproject.toml backend/uv.lock ./
+RUN uv sync --frozen --no-dev --no-install-project
+
+COPY backend/app ./app
+
+RUN useradd --create-home --uid 10001 --shell /usr/sbin/nologin uddol \
+    && chown -R uddol:uddol /app
+USER uddol
+
+EXPOSE 8000
+
+HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 \
+  CMD ["/app/.venv/bin/python", "-c", "import urllib.request,sys; r=urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=2); sys.exit(0 if r.status == 200 else 1)"]
+
+# ONE worker on purpose: OTP guard + rate limits are in-process (main.py, guard.py,
+# ratelimit.py). See DEPLOYMENT.md before adding --workers or replicas.
+# --proxy-headers + FORWARDED_ALLOW_IPS (set by compose to the Caddy/private network)
+# are required so the limiter sees the real client IP, not the proxy's.
+CMD ["/app/.venv/bin/uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers", "--no-server-header"]

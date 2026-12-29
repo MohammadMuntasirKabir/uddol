@@ -1,0 +1,63 @@
+# Proposed backend/pyproject.toml — replaces requirements.txt, requirements-dev.txt
+# and pytest.ini as the single source of truth once adopted.
+#
+# Migration (wave 2, run from backend/):
+#   uv lock            # creates backend/uv.lock — COMMIT IT
+#   uv sync --frozen   # creates/updates .venv from the lock
+#   git rm requirements.txt requirements-dev.txt pytest.ini
+# Then update README quick start to: cd backend && uv sync --frozen && uv run uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+[project]
+name = "uddol-api"
+version = "0.1.0"
+description = "Uddol travel platform gateway API (FastAPI)"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
+    "pydantic[email]>=2.7",
+    "pydantic-settings>=2.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.1",
+    "ruff>=0.9",
+    # Deliberately NOT pytest-asyncio: all 29 tests are sync TestClient tests
+    # (`grep -c 'async def test_' tests/test_api.py` == 0) and the plugin's
+    # unconfigured default loop scope breaks `pytest -W error`.
+    # If async tests are added later, re-add it and set
+    # asyncio_default_fixture_loop_scope = "function" below.
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "error",
+    # Starlette TestClient currently warns about httpx; upstream deprecation,
+    # not actionable in this repo. Drop this ignore when Starlette moves on.
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+extend-exclude = [".venv", "__pycache__", ".pytest_cache", ".ruff_cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+# Formatter owns line length; E501 would fight it on strings/comments.
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

@@ -1,0 +1,207 @@
+{
+  "role": "03-a11y",
+  "findings": [
+    {
+      "id": "A11Y-01",
+      "severity": "P1",
+      "area": "forms & validation",
+      "title": "Bind signup, login and search validation errors to their fields; expose required state",
+      "evidence": "Signup empty submit produces 17 field errors plus 1 form-level alert (18 p.text-clay) but 0 aria-describedby on any control; only 5 of the 18 controls get aria-invalid (#signup-title, #signup-password, #signup-division, #signup-district, #signup-zone). #signup-firstName, #signup-lastName, #signup-email, #signup-companyName, #signup-nidNumber, #signup-address, #signup-zip, #signup-terms etc. have no aria-invalid, error <p>s have no id, and #signup-terms has no aria-describedby (src/components/auth/signup-form.tsx:149-171, 522-529, 551-571, 829-851; src/components/auth/password-field.tsx:39). Login empty submit shows role=alert but #login-email/#login-password aria-invalid are null and focus stays on the submit button (src/components/auth/login-form.tsx:139-146). Search from==to shows role=alert but both comboboxes have aria-invalid null and focus stays on 'Search flights' (src/components/search/search-widget.tsx:114-123, 283-292). No signup field has required/aria-required.",
+      "fix": "Give every field error a stable id (e.g. `${id}-error`), render it with that id, and set aria-invalid={Boolean(error)} plus aria-describedby on every input/select/PasswordField and the terms checkbox (password errors included). Add required/aria-required='true' or an explicit 'All fields are required' instruction linked via aria-describedby. Keep the existing focus-first-error but extend it to login and search (mark the offending fields and move focus to the first invalid control). Keep a single live region (do not nest role=alert inside aria-live=polite).",
+      "effort": "M",
+      "files": [
+        "src/components/auth/signup-form.tsx",
+        "src/components/auth/password-field.tsx",
+        "src/components/auth/login-form.tsx",
+        "src/components/search/search-widget.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-02",
+      "severity": "P1",
+      "area": "screen reader names",
+      "title": "Give every results Select button a flight-specific accessible name",
+      "evidence": "On /flights/search?from=DAC&to=CXB&depart=2027-01-15&tripType=one_way... all 10 article buttons expose the accessible name 'Select' (aria-pressed=false); in round-trip the chosen state is also just 'Selected'. A screen-reader button list has ten identical entries (src/components/flights/flight-card.tsx:108-128).",
+      "fix": "Add aria-label (or aria-labelledby referencing the card's airline, flight number, times and price nodes) such as 'Select Biman Bangladesh Airlines BG 748, 06:20 to 07:22, BDT 5,400 total for 1 adult'. Keep the visible 'Select'/'Selected' text; aria-pressed can stay. Apply to both outbound and return cards and to the booking-adjacent CTAs.",
+      "effort": "S",
+      "files": [
+        "src/components/flights/flight-card.tsx",
+        "src/components/flights/flight-results.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-03",
+      "severity": "P1",
+      "area": "live regions & loading states",
+      "title": "Announce result loading, filtering, sorting and round-trip selection; fix invalid loader aria-label and bar overlap",
+      "evidence": "axe 4.10.2 on the results loading state flags serious aria-prohibited-attr: `div.mt-5.space-y-3[aria-busy=true][aria-label='Loading flights']` has no role (src/components/flights/flight-results.tsx:301-307). After filtering 10→8 the count text changes but the results page has zero [aria-live] or role=status elements; sorting reorders cards silently; the fetch-error block has no role (309-333). Round-trip selection updates the fixed bar text ('Outbound BG 748 · 06:20') with no live region (373-406); at 1440×900 the last card's Select button occupies y=808–848 while the fixed bar starts at y=827 (21 px covered).",
+      "fix": "Render the count in a role=status/aria-live=polite region ('Showing 8 of 10 flights') or a visually-hidden live region; add role=status and aria-busy=true to the loading wrapper (remove the role-less aria-label or add role=status); make fetch errors role=alert; announce filter/sort changes, round-trip selections and Continue enablement via a polite live region. Add scroll-margin-bottom ≥ bar height (73 px) to result cards/buttons or reserve space so the fixed bar never covers a focused row.",
+      "effort": "M",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/flight-card.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-04",
+      "severity": "P1",
+      "area": "colour contrast",
+      "title": "Fix palette contrast for metadata, placeholders, focus rings, numerals, alerts and badges",
+      "evidence": "axe 4.10.2 color-contrast (serious) appears in 17 of 18 states, e.g.: ink-mute #7a847d on paper #f6f0e4 = 3.41 and on paper-soft #fbf7ee = 3.62 for 11–14 px text (inactive search tabs `[role=tab]:nth-child(2..4)`, signup tabs/hints/checklist, booking metadata, terms eyebrow, offer valid text); footer headings `.text-paper/45` = 4.04 at 11px; trust numerals `.text-[36px].text-marigold` = 2.29; signup alert `.border-clay/30 bg-clay/10 text-clay` = 4.09 at 13px; results `+1d` badge `.bg-clay/10` = 4.31 at 10px; airline badge white on #C98A00 = 2.94; home CTA eyebrow `.text-ink/60` on marigold = 3.16; auth aside copyright `.text-paper/40` = 3.46; wordmark Bengali `.font-bengali.opacity-55` = 3.65; 404 watermark `.text-[clamp(5rem,16vw,11rem)]` = 1.17. `inputClass` placeholder `placeholder:text-ink-mute/70` computes to lab(54.1 -4.9 2.5 / 0.7) ≈ 2.32:1 (src/components/ui/styles.ts:2). Focus ring marigold #e8922e on paper = 2.16:1; inputs use `outline-none` + `ring-marigold/40` (airport-combobox.tsx:180, travellers-popover.tsx:53).",
+      "fix": "Add a text-safe token `--color-ink-meta: #5f6b63` (4.9:1 on paper, 5.2:1 on paper-soft) and use it for all text currently using ink-mute; use `placeholder:text-ink-meta` without alpha. Use text-paper/65 for footer column headings, text-clay or #9c5a12 for the trust numerals, text-ink for the marigold CTA eyebrow, solid paper background with text-clay for alert/error banners and the +1d badge, and a luminance-based ink/white choice for airline code badges. Mark the 404 watermark aria-hidden (decorative) or darken it; set auth aside copyright to paper/65. Replace focus-visible:outline-marigold with 2px ink or clay outlines (offset 2px) everywhere and give inputs a 2px focus-visible outline instead of only outline-none + a 40%-alpha ring.",
+      "effort": "M",
+      "files": [
+        "src/app/globals.css",
+        "src/components/ui/styles.ts",
+        "src/components/site-footer.tsx",
+        "src/app/(site)/page.tsx",
+        "src/components/wordmark.tsx",
+        "src/components/flights/flight-card.tsx",
+        "src/components/auth/signup-form.tsx",
+        "src/components/search/airport-combobox.tsx",
+        "src/components/search/travellers-popover.tsx",
+        "src/app/not-found.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-05",
+      "severity": "P1",
+      "area": "password feedback",
+      "title": "Expose password-rule status in text and a live region, not colour alone",
+      "evidence": "`ul[aria-label='Password requirements']` items only switch class text-ink-mute ↔ text-moss and show an aria-hidden CheckIcon; the li text is only the rule name ('8+ characters'), there is no 'met/not met' text and no live region (src/components/auth/signup-form.tsx:651-672; src/components/icons.tsx:13). With 'Abcd1234!' all five items become .text-moss but assistive output is unchanged. Auto-generate fills both fields and marks all five met with zero live messages (signup-form.tsx:615-636).",
+      "fix": "Append visually hidden '(met)' / '(not met)' text (or set aria-label on each li) and toggle it with state; add one aria-live='polite' summary for rule transitions (debounced), link the list to the password field via aria-describedby='signup-password-rules', and announce 'Strong password generated and filled in both fields' after auto-generate. Keep the check icon aria-hidden.",
+      "effort": "S",
+      "files": [
+        "src/components/auth/signup-form.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-06",
+      "severity": "P1",
+      "area": "responsive navigation",
+      "title": "Show primary navigation or the menu button at 768–1023 px",
+      "evidence": "At 820×900 computed styles: `nav[aria-label=Primary]` is display:none (hidden lg:flex, src/components/site-header.tsx:42) and the menu toggle is display:none (md:hidden, site-header.tsx:106). Visible header links are only wordmark, 'Sign in' and 'Create account'; Flights/Stays/Holidays/Visa/Offers are unreachable in the header across the 768–1023 px range.",
+      "fix": "Use one breakpoint. Either show the nav at md (`hidden md:flex`) and the toggle at md:hidden, or (simpler) keep the nav hidden until lg and change the toggle to `lg:hidden`; if the desktop auth block is shown at md, hide it until lg too (`hidden lg:flex`) so the mobile menu owns all links in that range. Test 768, 820 and 1024 px.",
+      "effort": "S",
+      "files": [
+        "src/components/site-header.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-07",
+      "severity": "P1",
+      "area": "landmarks & bypass blocks",
+      "title": "Add main/header landmarks and correct heading order on auth pages; add a skip link site-wide",
+      "evidence": "axe 4.10.2 reports landmark-one-main (moderate) and region (28–33 nodes) on /auth/signup, /auth/login and /auth/forgot-password. The auth layout has no <main> and no <header>; its landmarks are an unlabelled <aside> and a form, and the DOM heading order is H2 ('One account for flights…') before H1 (form) on all three (src/app/auth/layout.tsx:14-93). Site pages have header/nav/main/footer, but the first 8 Tab stops are wordmark + 5 nav links + Sign in + Create account before any page content; no skip link exists (site-header.tsx:39-98).",
+      "fix": "Wrap the auth form column in `<main id=\"main\">`, the mobile top bar in `<header>`, label the aside (`aria-label='About Uddol accounts'`), and reorder so the H1 precedes the aside H2 (or turn the aside headline into a non-heading/paragraph). Add a 'Skip to main content' link as the first focusable element in the site layout (visually hidden until focus, target #main) and id='main' on <main>. While editing, add aria-current='page' to the active nav link.",
+      "effort": "S",
+      "files": [
+        "src/app/auth/layout.tsx",
+        "src/app/(site)/layout.tsx",
+        "src/components/site-header.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-08",
+      "severity": "P1",
+      "area": "popover keyboard behaviour",
+      "title": "Manage focus and labelling in the travellers dialog",
+      "evidence": "The trigger's accessible name is '1 traveller · Economy'; the visible 'Travellers' span is not associated and the trigger has no aria-label/aria-controls (src/components/search/travellers-popover.tsx:47-54). Opening leaves focus on the trigger; the role=dialog has no focus move (64-69). With focus on 'Add one adult', pressing Escape closes the dialog and document.activeElement becomes BODY, so the next Tab restarts at the top of the page (30-43). +/- changes are silent (87-89).",
+      "fix": "Add id='travellers-dialog' + aria-controls on the trigger and aria-labelledby pointing at the visible 'Travellers' label (or aria-label='Travellers and cabin class'). On open, move focus to the first enabled control or the dialog container (tabIndex=-1); wrap Tab inside while open; on Escape, Done and outside-click restore focus to the trigger. Add role=status/aria-live='polite' for the summary count or include the new count in each button's announcement.",
+      "effort": "M",
+      "files": [
+        "src/components/search/travellers-popover.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-09",
+      "severity": "P2",
+      "area": "ARIA tabs",
+      "title": "Implement real tab semantics or drop role=tab in the search widget and signup account-type switch",
+      "evidence": "Search: role=tablist (aria-label 'What are you booking?') with four role=tab buttons, all tabindex=null (all are Tab stops), no aria-controls and zero role=tabpanel; ArrowRight while focused on Flights leaves focus and aria-selected on Flights; Tab moves to Stays (src/components/search/search-widget.tsx:128-152). Signup: role=tablist 'Account type' with two tabs, no panel, ArrowRight does nothing, Tab moves to Individual (src/components/auth/signup-form.tsx:467-498).",
+      "fix": "Either implement the APG tabs pattern: selected tab tabIndex=0, others -1, ArrowLeft/Right/Home/End move focus and selection, aria-controls=panel id, panel role=tabpanel aria-labelledby=tab id; or remove tab roles and use plain buttons with aria-pressed plus a labelled region. The latter is more honest because the whole panel swaps. Do not leave role=tab without a tabpanel.",
+      "effort": "M",
+      "files": [
+        "src/components/search/search-widget.tsx",
+        "src/components/auth/signup-form.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-10",
+      "severity": "P2",
+      "area": "mobile menu keyboard",
+      "title": "Close the mobile menu on Escape and fix the aria-controls reference",
+      "evidence": "At 390×844 opening the menu sets aria-expanded=true; pressing Escape leaves the menu present with aria-expanded=true. While closed, the toggle's aria-controls='mobile-menu' points to an element that is not rendered (conditional menu, src/components/site-header.tsx:100-113). Focus remains on the toggle after opening; Tab then reaches the Flights link in a sensible order.",
+      "fix": "Add a keydown handler for Escape while open that closes the menu and returns focus to the toggle; keep the menu container mounted (hidden when closed) or set aria-controls only while open so the reference resolves; keep aria-expanded and the Open/Close menu label.",
+      "effort": "S",
+      "files": [
+        "src/components/site-header.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-11",
+      "severity": "P2",
+      "area": "combobox ARIA lifecycle",
+      "title": "Fix combobox ARIA lifecycle: stale activedescendant, missing listbox target, unannounced status",
+      "evidence": "Closed: aria-controls references a listbox ID that does not exist. After Enter commits 'Cox's Bazar (CXB)', aria-expanded=false but aria-activedescendant still points at the removed option (src/components/search/airport-combobox.tsx:162-165, 104-110). Loading ('Looking up airports…'), error ('Could not load airports…') and empty ('No airports match …') are bare <li> elements inside role=listbox with no role=status or live region and no role=option (191-201).",
+      "fix": "Always render the listbox element and hide it with hidden while closed (or only set aria-controls when open); clear aria-activedescendant on close/commit; add an aria-live='polite' status node for loading/result-count/empty/error and mark those <li> role='presentation'; add aria-haspopup='listbox'; make ArrowUp with no active option select the last option.",
+      "effort": "M",
+      "files": [
+        "src/components/search/airport-combobox.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-12",
+      "severity": "P2",
+      "area": "motion",
+      "title": "Stop loading skeleton pulses under prefers-reduced-motion",
+      "evidence": "With prefers-reduced-motion: reduce emulated: .rise and .drift compute animation-name:none and html scroll-behavior:auto (src/app/globals.css:118-126, good). Results loading still has five .animate-pulse skeletons with animationName:'pulse' (2s); the results and account/booking loading placeholders also use animate-pulse (src/components/flights/flight-card.tsx:136; flight-results.tsx:301-307, 482-495; account-view.tsx:18; booking-view.tsx:79).",
+      "fix": "Add motion-reduce:animate-none to every animate-pulse (and any spinner), or add a global @media (prefers-reduced-motion: reduce) { .animate-pulse { animation: none; } } rule. Keep the skeleton layout static.",
+      "effort": "S",
+      "files": [
+        "src/app/globals.css",
+        "src/components/flights/flight-card.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/components/account-view.tsx",
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-13",
+      "severity": "P2",
+      "area": "language",
+      "title": "Mark Bengali text with lang=\"bn\"",
+      "evidence": "<html lang='en'> is correct for the English UI, but the three .font-bengali spans on / (header and footer wordmark, hero stamp 'উড়াল') and the two on /auth/signup have no lang attribute (src/components/wordmark.tsx:23; src/app/(site)/page.tsx:69; src/app/auth/layout.tsx:73 via Wordmark). Screen readers will pronounce Bengali with the English voice.",
+      "fix": "Add lang='bn' to every Bengali span, including the wordmark. Since the wordmark link already has aria-label='Uddol — home', the decorative Bengali glyphs inside it may be aria-hidden; keep the hero stamp lang='bn' (or aria-hidden if purely decorative). Verify pronunciation in NVDA/VoiceOver.",
+      "effort": "S",
+      "files": [
+        "src/components/wordmark.tsx",
+        "src/app/(site)/page.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-14",
+      "severity": "P2",
+      "area": "input purpose",
+      "title": "Add autocomplete and name attributes to booking passenger fields",
+      "evidence": "In /flights/book, #book-first, #book-last, #book-email and #book-phone have no autocomplete and no name attributes (src/components/flights/booking-view.tsx:148-193); signup already sets given-name, family-name, email and tel-national. WCAG 1.3.5 Identify Input Purpose (AA) applies to these personal-data fields.",
+      "fix": "Add name and autocomplete: first name given-name, last name family-name, email email, mobile tel-national (or tel with the +880 hint); keep the disabled 'Continue to payment' button but associate visible explanation text via aria-describedby if it becomes focusable later.",
+      "effort": "S",
+      "files": [
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-15",
+      "severity": "P2",
+      "area": "OTP step (static)",
+      "title": "Harden OTP-step error/status association and step focus (static review; not runtime-tested)",
+      "evidence": "Static only (OTP is unreachable without POST /api/auth/register, which must not hit the live provider): src/components/auth/signup-form.tsx:358-453. Four inputs have aria-label='Digit n of 4', a fieldset/legend and autocomplete='one-time-code' on the first only (good), but no aria-invalid or aria-describedby link to formError; infoMessage (resend success) has no role=status; the success step and 'Use a different email' return move no focus; error path does not focus the first OTP box; demo-code hint has no live role.",
+      "fix": "Give OTP error/info paragraphs ids and wire aria-describedby on all four inputs; set aria-invalid on all four when the code is rejected and focus the first box; add role=status to infoMessage and the demo hint; on form→otp→done and back transitions move focus to the step's h1 (tabIndex=-1). Verify against a local mock backend, never the live register endpoint.",
+      "effort": "M",
+      "files": [
+        "src/components/auth/signup-form.tsx"
+      ]
+    }
+  ]
+}

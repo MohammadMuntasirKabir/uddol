@@ -1,0 +1,22 @@
+# Append to repo root `.gitignore`
+# (existing file already ignores node_modules, .next, backend/.venv, __pycache__,
+#  .pytest_cache, .env* with .env.example exceptions, *.tsbuildinfo, next-env.d.ts)
+
+# python tooling
+backend/.ruff_cache/
+backend/.mypy_cache/
+**/*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# playwright / e2e
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# logs & editors
+*.log
+.idea/
+.vscode/

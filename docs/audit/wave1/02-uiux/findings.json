@@ -1,0 +1,229 @@
+{
+  "role": "02-uiux",
+  "findings": [
+    {
+      "id": "UI-01",
+      "severity": "P1",
+      "area": "state design / honesty",
+      "title": "Forgot-password form is fully enabled with no 'not connected' notice",
+      "evidence": "src/components/auth/forgot-password-form.tsx:45-81 has no /api/meta check and an enabled submit; backend/app/routers/auth.py:72-77 always returns 501 'Password reset is not connected yet...'. Login (login-form.tsx:84-90) does show an upfront live-mode notice; forgot-password does not. Rendered copy on /auth/forgot-password only says 'Pop in the email...'.",
+      "fix": "Mirror the login flow: fetch /api/meta in ForgotPasswordForm (same effect as login-form.tsx:23-34) and, when meta && !meta.loginAvailable, render the marigold availability notice, disable the submit button with aria-describedby pointing at the reason, and do not POST. Extract a shared <AvailabilityNotice> component reused by login/forgot/signup. Keep the working form for mock mode.",
+      "effort": "S",
+      "files": [
+        "src/components/auth/forgot-password-form.tsx",
+        "src/components/auth/login-form.tsx"
+      ]
+    },
+    {
+      "id": "UI-02",
+      "severity": "P1",
+      "area": "error state / copy",
+      "title": "Results network-error state exposes developer instructions ('Is the FastAPI backend running on port 8000?')",
+      "evidence": "src/lib/api.ts:57-64 builds \"Could not reach the Uddol API. Is the FastAPI backend running on port 8000?\"; src/components/flights/flight-results.tsx:309-333 renders state.error verbatim as the page's main error panel. Reproduced by aborting /api/flights/search in Playwright (results-error-d.jpg).",
+      "fix": "Keep diagnostics out of customer UI: in api.ts map abort/timeout/network failures to user copy (e.g. \"We couldn't load flights just now. Check your connection and try again.\" / \"This is taking longer than usual — please try again.\") and log status/URL detail with console.error only outside production. In FlightResults, render a curated message for network errors and keep server envelopes only when res.status is true. Add a 'Retry' button that re-runs the request (already present).",
+      "effort": "S",
+      "files": [
+        "src/lib/api.ts",
+        "src/components/flights/flight-results.tsx"
+      ]
+    },
+    {
+      "id": "UI-03",
+      "severity": "P1",
+      "area": "mobile ergonomics / overlays",
+      "title": "Travellers popover opens mostly below the viewport on mobile",
+      "evidence": "src/components/search/travellers-popover.tsx:46,64-68 uses absolute right-0 top-full mt-2. At 390x844 the dialog measured {x:53,y:786,w:300,h:345} — only the 58px top edge (Adults row) is visible; Done/cabin/children/infants sit off-screen (popover-m.jpg). No collision detection or max-height.",
+      "fix": "Portal the dialog to document.body and make it viewport-aware: below sm render as a fixed bottom sheet (fixed inset-x-4 bottom-4 z-50 max-h-[70dvh] overflow-auto rounded-2xl), on sm+ anchor below the trigger but flip above when space below < dialog height and clamp bottom to innerHeight-16. Lock body scroll while open, move focus into the first stepper, restore focus on close, keep Escape/outside-click handlers.",
+      "effort": "M",
+      "files": [
+        "src/components/search/travellers-popover.tsx"
+      ]
+    },
+    {
+      "id": "UI-04",
+      "severity": "P1",
+      "area": "loading state / CLS",
+      "title": "Results loading skeleton is near-invisible and its layout does not match loaded cards",
+      "evidence": "src/components/flights/flight-card.tsx:134-151: blocks are bg-paper-deep #ECE1CC on bg-paper-soft #FBF7EE (1.21:1) inside a container animated with animate-pulse (opacity 0.5); flight-results.tsx:301-307 renders 5 skeletons. Measured skeleton card = 122px at 1440 and at 390; loaded FlightCard = 146px desktop, 255px mobile, 10 cards. Loading copy is absent (results-loading-d.jpg).",
+      "fix": "Rebuild FlightCardSkeleton to mirror FlightCard's responsive anatomy (carrier/timeline/price+Cta columns at md+, 4 stacked zones below md) so heights match 146/255px; render 10 (or the previous result count). Raise block contrast with a dedicated skeleton token (e.g. #D9C9AD on paper-soft) and animate only a shimmer overlay, never container opacity. Add a visible 'Searching sample fares…' status in an aria-live region above the list.",
+      "effort": "M",
+      "files": [
+        "src/components/flights/flight-card.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/app/globals.css"
+      ]
+    },
+    {
+      "id": "UI-05",
+      "severity": "P1",
+      "area": "mobile ergonomics / localization",
+      "title": "Departure date is shown twice in conflicting formats ('12 Jan 2027' label vs '01/12/2027' input)",
+      "evidence": "src/components/search/search-widget.tsx:229-246 labels the field 'Departure · 12 Jan 2027' (formatDateShort) while the native input (lines 239-244, type=date, value 2027-01-12) renders '01/12/2027' in Chromium; home-m2.jpg shows the pair. For a DD/MM reader that reads as 1 December.",
+      "fix": "Remove the date from the label (just 'Departure') and show one explicit, consistent value: render the chosen date as visible text ('Tue, 12 Jan 2027') in a button/custom control and keep the native date input visually hidden inside the same relative wrapper (or call input.showPicker()), retaining ISO state for the API. Do not show the raw mm/dd/yyyy text at all. Test at 390px and in en-GB/en-US locale.",
+      "effort": "M",
+      "files": [
+        "src/components/search/search-widget.tsx",
+        "src/lib/format.ts"
+      ]
+    },
+    {
+      "id": "UI-06",
+      "severity": "P1",
+      "area": "colour / contrast",
+      "title": "Secondary and placeholder text fails AA across tokens, alpha whites and airline badges",
+      "evidence": "Computed WCAG ratios: ink-mute #7A847D = 3.41:1 on paper, 3.62:1 on paper-soft (globals.css:9) yet used at 11-13px for inactive search tabs (search-widget.tsx:142), popover hints (travellers-popover.tsx:75), signup checklist (signup-form.tsx:658), login fine print (login-form.tsx:156,169), booking meta (booking-view.tsx:19,58); placeholder:text-ink-mute/70 = 2.32:1 (styles.ts:2). Alpha text: footer eyebrow paper/45 = 4.05:1 at 11px (site-footer.tsx:26,42), auth © paper/40 = 3.46:1 (auth/layout.tsx:67), CTA-band eyebrow ink/60 on marigold = 3.16:1 (home page.tsx:233), error banners text-clay on clay/10 = 4.09-4.33:1 at 13px (login-form.tsx:141-143). White 11px badge text on carrier colours fails: VQ #C98A00 2.95:1, GF #B08D2E 3.14:1, SQ #B8860B 3.25:1 (flight-card.tsx:9-14, airline-strip.tsx:46-51). Marigold text on paper = 2.16:1 (signup step numbers signup-form.tsx:179).",
+      "fix": "Darken --color-ink-mute to ~#5F6B63 (4.91:1 on paper, 5.21:1 on paper-soft) and replace placeholder:text-ink-mute/70 with placeholder:text-ink-mute. Stop using opacity for text: footer/auth eyebrows and copyright to text-paper/70, CTA-band eyebrow to text-ink/80, error banners to text-[#8F3D1F] or ink text on clay/[0.07]. Never use marigold as text on paper (use clay); reserve marigold for ink surfaces. Add a luminance helper for airline badges (choose #142019 when white contrast <4.5, else paper) or use a neutral ink badge with a colour swatch. Re-check all token pairs with a contrast script + axe.",
+      "effort": "M",
+      "files": [
+        "src/app/globals.css",
+        "src/components/ui/styles.ts",
+        "src/components/search/search-widget.tsx",
+        "src/components/search/travellers-popover.tsx",
+        "src/components/auth/login-form.tsx",
+        "src/components/auth/signup-form.tsx",
+        "src/components/auth/forgot-password-form.tsx",
+        "src/components/site-footer.tsx",
+        "src/app/auth/layout.tsx",
+        "src/components/flights/booking-view.tsx",
+        "src/components/flights/flight-card.tsx",
+        "src/components/home/airline-strip.tsx"
+      ]
+    },
+    {
+      "id": "UI-07",
+      "severity": "P2",
+      "area": "mobile layout / first fold",
+      "title": "Homepage primary CTA sits 2px from the 390x844 fold and is below the fold on 375x667/360x640",
+      "evidence": "Measured on / at 390x844: Search flights button y=794, bottom=842 (viewport 844), card bottom 953; at 375x667 and 360x640 the same CTA bottom=842 is 175/202px below the fold. Hero + 633px search card consume the screen (src/app/(site)/page.tsx:50-86, search-widget.tsx:175-310).",
+      "fix": "Compress the mobile hero: pt-5 pb-6, h1 clamp(2.1rem,10.5vw,2.6rem), blurb text-[14.5px] leading-snug max 2 lines; card mt-5, body p-3.5, form gap-2.5. On >=380px place Departure and Travellers side by side (both fit in 2 cols) to save ~70px. Acceptance: at 390x844 CTA bottom <=780; at 375x667 the full CTA is visible.",
+      "effort": "S",
+      "files": [
+        "src/app/(site)/page.tsx",
+        "src/components/search/search-widget.tsx"
+      ]
+    },
+    {
+      "id": "UI-08",
+      "severity": "P2",
+      "area": "typography system / line length",
+      "title": "No typographic scale: 26 arbitrary px sizes, 12 clamp() variants and body copy running 92-115 characters per line",
+      "evidence": "grep: 26 distinct text-[Npx] values (10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17.5,19,22,24,26,27,28,30,33,34,36,112) and 12 distinct clamp expressions; buttons mix 13/13.5/14px (styles.ts:11-18, search-widget.tsx:204, flight-card.tsx:112). Measured chars/line: /about 92-95 (15.5px, 649-670px), /terms 96-105, /faq 97-104, /flights/book lead 100; all from max-w-2xl (672px) at 14.5-15.5px (legal-page.tsx:37, faq/page.tsx:30, about/page.tsx:14, page-header.tsx:18).",
+      "fix": "Define type tokens in globals.css @theme (e.g. --text-2xs 11px, --text-xs 12px, --text-sm 13px, --text-base 15px, --text-md 17px) plus 3 display steps, and replace arbitrary px values and the 12 clamps with them; collapse button/label sizes to three steps. Wrap prose in max-w-[65ch] (about 560px at 15.5px) and raise legal/FAQ/QA body to 15.5-16px with leading-relaxed; PageHeader lead max-w-[60ch]. Target <=8 text sizes and <=75 chars/line on prose.",
+      "effort": "M",
+      "files": [
+        "src/app/globals.css",
+        "src/components/ui/styles.ts",
+        "src/components/page-header.tsx",
+        "src/components/legal-page.tsx",
+        "src/app/(site)/faq/page.tsx",
+        "src/app/(site)/about/page.tsx",
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "UI-09",
+      "severity": "P2",
+      "area": "component consistency / hierarchy / distinctiveness",
+      "title": "Primary actions, selected states and the ticket motif share the same black-fill/pill language, and radius/elevation rules drift",
+      "evidence": "Black fill is used for selected trip type (search-widget.tsx:175-179), active sort (flight-results.tsx:284-286), filter pills (filter-panel.tsx:50-54), quick routes (search-widget.tsx:290-294), every Select button (flight-card.tsx:112-116) and primary CTAs; 52 rounded-full usages across 17 files vs 33 rounded-2xl, plus one-off 28px/22px radii; hard ink offset shadows (globals.css:74-76, page.tsx:126, flight-card.tsx:42, booking-view.tsx:208) coexist with soft blur shadows on combobox/popover (airport-combobox.tsx:189, travellers-popover.tsx:68) and no shadow on most cards. Results cards/filters use none of the ticket/perforation/folio motif (flight-card.tsx).",
+      "fix": "Tokenise roles: primary = solid ink fill only for one submit/Select/Search/Continue per view; selected = paper fill + ink border + marigold 2px underline/dot/check (trip type, sort, filter pills, quick routes); hover = marigold. Demote per-card Select to an outline button that fills on hover/focus, or make the whole card the select target with one CTA. Set radius tokens (cards 20px, inputs 12px, pills only for chips/actions) and remove one-off 28px/22px radii. Pick one elevation rule: paper surfaces (ticket, fare summary, offer cards, selected flight, popovers) use the 3-5px hard ink offset shadow; replace soft-blur popover shadows with ink border + hard offset. Carry the ticket motif into FlightCard (perforation/dashed tear line between itinerary and price, folio section numbers on results).",
+      "effort": "M",
+      "files": [
+        "src/components/ui/styles.ts",
+        "src/app/globals.css",
+        "src/components/search/search-widget.tsx",
+        "src/components/flights/filter-panel.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/flight-card.tsx",
+        "src/components/search/travellers-popover.tsx",
+        "src/components/search/airport-combobox.tsx"
+      ]
+    },
+    {
+      "id": "UI-10",
+      "severity": "P2",
+      "area": "mobile results / state controls",
+      "title": "Mobile 'Filters & sorting' accordion mislabels its content, is 610px tall and has no apply/count bar; sort scrolls away",
+      "evidence": "src/components/flights/flight-results.tsx:265-270 summary says 'Filters & sorting' but contains only FilterPanel (sort lives outside at 272-291). At 390x844 the opened details measured 610px tall ending at y=918 (below the 844 fold); no result count or close/apply inside; 10 cards make the page 4251px with no sticky sort/filter. results-filters-m.jpg.",
+      "fix": "Rename summary to 'Filters' with an active-count badge (e.g. 'Filters · 2'). Put sort into a sticky mobile sub-header (sticky top-[70px] z-20 bg-paper/95 backdrop-blur) beside a Filters button so both stay reachable. Inside the opened panel show 'N of M flights' at the top and a sticky bottom bar with 'Show N flights' (closes) + 'Reset'. Cap the panel at max-h-[70dvh] overflow-auto or use a bottom sheet. Render only one FilterPanel instance at a time (currently desktop + mobile copies both mount).",
+      "effort": "M",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/filter-panel.tsx"
+      ]
+    },
+    {
+      "id": "UI-11",
+      "severity": "P2",
+      "area": "mobile ergonomics / touch targets",
+      "title": "Core mobile controls are 32-40px tall with 4px gaps",
+      "evidence": "Measured at 390x844: trip-type pills 79-91 x 32px (search-widget.tsx:175), sort pills h-8 32px (flight-results.tsx:284), filter pills h-8 32px (filter-panel.tsx:50), traveller steppers 32x32 (travellers-popover.tsx:83,95), show-password 32x32 (password-field.tsx:50), Select 101x40 (flight-card.tsx:112). Popular route chips 33px tall.",
+      "fix": "Use h-11 (44px) at mobile and md:h-8/9 on pointer devices for trip-type, sort, filter pills and quick routes; Select button h-11 md:h-10; steppers h-11 w-11 md:h-8 md:w-8; password reveal h-11 w-11; ensure >=8px gap between adjacent pills. Verify all interactive rects on search/results at 390px are >=44x44.",
+      "effort": "S",
+      "files": [
+        "src/components/search/search-widget.tsx",
+        "src/components/flights/filter-panel.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/flight-card.tsx",
+        "src/components/search/travellers-popover.tsx",
+        "src/components/auth/password-field.tsx"
+      ]
+    },
+    {
+      "id": "UI-12",
+      "severity": "P2",
+      "area": "state design / honesty",
+      "title": "Unavailable preview actions look enabled ('Multi city', 'Use it' on sample offers) and sample-fare disclosure is low-salience",
+      "evidence": "Multi city is a normal pill (search-widget.tsx:32-36) and only errors after submit ('Multi-city search is coming soon', line 93; reproduced home-multicity-error-d.jpg). Home sample-offer cards render an active 'Use it' link that only scrolls to search (page.tsx:193-198) though offers are 'sample rewards only, no live promotion'. Results disclosure 'sample fares' is appended to the 12.5px count line (flight-results.tsx:292-298). Booking's disabled 'Continue to payment' reason lives only in a notice above the form/title attribute (booking-view.tsx:138-142,195-203; on mobile CTA at y=1130).",
+      "fix": "Disable Multi city with an inline 'Soon' badge and aria-disabled (remove post-submit error); replace offer 'Use it' with a non-link 'Sample only' or relabel to 'Search flights'; add a visible chip/notice 'Sample fares — not bookable' in the results search-summary card; on /flights/book put a short reason directly beneath the disabled button wired via aria-describedby and keep the amber notice. Rule: no enabled control on preview surfaces may imply a working transaction.",
+      "effort": "S",
+      "files": [
+        "src/components/search/search-widget.tsx",
+        "src/app/(site)/page.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "UI-13",
+      "severity": "P2",
+      "area": "voice / copy consistency",
+      "title": "Customer-facing unconnected states read like engineering status notes, and the booking H1 promises progress",
+      "evidence": "Visible strings: 'Booking and payment switch on once the provider's booking endpoints are connected' and 'flybookingbd's booking and payment endpoints are supplied' with H1 'Almost ready for take-off.' (booking-view.tsx:125-131,138-142); 'The provider's login endpoint has not been supplied, so this form will report that until it is configured' (login-form.tsx:84-90); 'The flybookingbd registration endpoint connected today onboards travel agencies' (signup-form.tsx:504-509); 'sign in with the details the provider mails you' (signup-form.tsx:463-464); 'Agency registration and OTP verification already run through flybookingbd' (auth/layout.tsx:8).",
+      "fix": "Rewrite customer-visible status copy in the site voice while staying explicit: Book H1 'Review your trip.' + 'Online booking isn't open yet. This is a sample fare for preview — nothing is charged.'; Login 'Online sign-in opens once our booking partner's login service is live. Agency registration and email verification already work.'; Signup Individual 'Individual traveller accounts open next. Today's live registration is for travel agencies...'. Move endpoint/flybookingbd/API details to README or a 'Technical status' disclosure. grep user-facing components for 'endpoint|provider|API|flybookingbd' and clear.",
+      "effort": "S",
+      "files": [
+        "src/components/flights/booking-view.tsx",
+        "src/components/auth/login-form.tsx",
+        "src/components/auth/signup-form.tsx",
+        "src/app/auth/layout.tsx"
+      ]
+    },
+    {
+      "id": "UI-14",
+      "severity": "P2",
+      "area": "desktop layout / auth",
+      "title": "Signup split panel stretches to the 1534px form height, leaving a ~450px void and scrolling away",
+      "evidence": "Measured at 1440x900 on /auth/signup: aside height 1534px; logo y=56, headline block y=568-825, benefits list y=1306-1477 (src/app/auth/layout.tsx:15, 33-78, lg:justify-between). Form is 1490px tall (17 fields), so the ink panel content is spread over the scroll length and the benefits/© start below the fold.",
+      "fix": "Make the aside a sticky viewport panel: add lg:sticky lg:top-0 lg:h-screen (or wrap its content in a sticky h-screen flex column with justify-between) and keep the right column as the only scrolling region. At >=1024px verify logo, headline and the 3 points all sit within 0-900px with no gap >180px; keep the mobile layout unchanged.",
+      "effort": "S",
+      "files": [
+        "src/app/auth/layout.tsx"
+      ]
+    },
+    {
+      "id": "UI-15",
+      "severity": "P2",
+      "area": "form error states",
+      "title": "Signup/login error presentation is generic and inconsistently wired (summary without links, 5 of 16 controls aria-invalid, alert below checkbox)",
+      "evidence": "Empty submit on /auth/signup shows 16 field errors but only one generic role=alert line (signup-form.tsx:221-231, 522-530) with no list/links; probe found aria-invalid on only 5 controls (title, password, division, district, zone) while text inputs only get a red border (inputWithError, lines 173-175; Field lines 149-167 has no aria-describedby). On /auth/login the single alert sits after 'Remember me' (login-form.tsx:139-146) for email/password errors with no aria-invalid on the fields; alert contrast 4.09-4.33:1.",
+      "fix": "Add an error summary component: on failed validation render a focusable role=alert box (tabIndex=-1) that lists every invalid field as an anchor (#signup-firstName...) and focus it instead of the first input; in Field pass an id to the error <p>, set aria-describedby and aria-invalid on every control (not only selects/password). On login show field-level errors under each field (or the same summary) and mark aria-invalid. Restyle error banners to >=4.5:1 (text-[#8F3D1F] on bg-clay/[0.07] or clay text on paper) and keep consistent placement.",
+      "effort": "M",
+      "files": [
+        "src/components/auth/signup-form.tsx",
+        "src/components/auth/login-form.tsx",
+        "src/components/ui/styles.ts"
+      ]
+    }
+  ]
+}

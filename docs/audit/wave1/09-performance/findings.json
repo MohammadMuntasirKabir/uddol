@@ -1,0 +1,200 @@
+{
+  "role": "09-performance",
+  "findings": [
+    {
+      "id": "PERF-01",
+      "severity": "P1",
+      "area": "fonts / page weight",
+      "title": "Replace the 80 KB Bengali webfont used for five glyphs with a subset or SVG wordmark",
+      "evidence": ".next/static/media/2e926f53d3369a1a-s.p.21ixzhv4cc4nf.woff2 = 79,996 B (Noto Sans Bengali, mapped to declared weights 400/500/600); prod mobile home (390x844, 1.6 Mbps/150 ms RTT, 4x CPU): 4 font files = 136,356 B of 313,180 B subresource transfer (43.5%) and the Bengali file is fetched at t=171 ms; only usage is the 5-glyph mark 'উড়াল' at src/components/wordmark.tsx:23 and src/app/(site)/page.tsx:69; blocking that file moved API start 1,961→1,676 ms, load 1,914→1,627 ms, total transfer 313,180→251,728 B.",
+      "fix": "Subset Noto Sans Bengali to the used codepoints (U+0989 U+09A1 U+09BC U+09BE U+09B2; e.g. `pyftsubset NotoSansBengali.ttf --unicodes='U+0989,U+09A1,U+09BC,U+09BE,U+09B2' --flavor=woff2`) and self-host via next/font/local with a single 400 weight, or render the mark as inline SVG with aria-label='উড়াল'. If SVG, remove the Google font declaration in src/app/layout.tsx:19-25 and the --font-noto-bengali variable from src/app/globals.css. Expected: −76 KB (~25% of mobile transfer) and ~0.3 s earlier hydration/API start on throttled mobile.",
+      "effort": "M",
+      "files": [
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/components/wordmark.tsx",
+        "src/app/(site)/page.tsx"
+      ]
+    },
+    {
+      "id": "PERF-02",
+      "severity": "P1",
+      "area": "layout shift / booking funnel",
+      "title": "Reserve booking-page height so the client sessionStorage skeleton swap stops causing CLS 0.21–0.46",
+      "evidence": "src/components/flights/booking-view.tsx:71-82: a h-64 skeleton renders until useEffect reads sessionStorage, then the full itinerary/form replaces it. Prod desktop: CLS 0.2076 (one shift at t=98 ms, source FOOTER); prod mobile throttled: CLS 0.4609 (t=2,071 ms, source FOOTER), FCP 860 ms, LCP 2,096 ms on the late 'Booking is not connected yet' block (DOM 182).",
+      "fix": "Keep the footer below the fold while loading: give the booking loading state (and the page's <main>) a min-height of calc(100svh - 70px), and replace the single h-64 block with skeletons mirroring the final layout (summary card ~380 px + passenger form ~800 px). Remove the window.setTimeout(..., 0) wrapper around setSelection and read the selection through useSyncExternalStore (serverSnapshot null) so the first client render is stable. Expected: CLS < 0.02 on /flights/book, LCP no longer a late hydration block.",
+      "effort": "S",
+      "files": [
+        "src/components/flights/booking-view.tsx",
+        "src/app/(site)/flights/book/page.tsx",
+        "src/app/globals.css"
+      ]
+    },
+    {
+      "id": "PERF-03",
+      "severity": "P1",
+      "area": "LCP / request waterfall",
+      "title": "Server-render flight results so LCP no longer waits for hydration plus a client fetch",
+      "evidence": "src/app/(site)/flights/search/page.tsx renders client-only <FlightResults> inside Suspense; the SSR response for /flights/search?from=DAC&to=CXB&depart=2027-01-20... contains aria-busy='true' and no results text. Prod mobile throttled: FCP 844 ms, /api/flights/search starts at 1,998 ms (after hydration; main JS ends ~1,836 ms), LCP 2,092 ms on H2 'Departing flightsDhaka → Cox's Bazar'. Prod desktop: FCP 36 ms, API fetch 74 ms, LCP 116 ms.",
+      "fix": "Make page.tsx an async Server Component that reads searchParams, fetches the sample search server-side (or calls the sample inventory function directly) with short revalidation, and passes initialData/initialQuery to FlightResults; have FlightResults skip its mount fetch when initial data matches and only refetch on query edits/reload. Keep filters/sort/round-trip selection client-side. This removes the post-hydration RTT and places the results heading (and cards) in the initial HTML; expected mobile LCP ≈ FCP (≤0.9 s).",
+      "effort": "M",
+      "files": [
+        "src/app/(site)/flights/search/page.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/lib/api.ts"
+      ]
+    },
+    {
+      "id": "PERF-04",
+      "severity": "P2",
+      "area": "LCP / CLS on login",
+      "title": "Render the login availability notice before hydration (server-fetch /api/meta) or reserve its space",
+      "evidence": "src/components/auth/login-form.tsx:24-32 fetches /api/meta after mount and inserts the notice above the form. Prod mobile throttled: FCP 828 ms, /api/meta starts at 1,917 ms, LCP 1,952 ms is DIV 'Sign-in is not connected yet. …', CLS 0.0628 (source FORM.mt-6 space-y-4); desktop CLS 0.0065.",
+      "fix": "Fetch /api/meta in the login Server Component (dynamic or revalidate 30 s) and pass meta as a prop so the notice is in the initial HTML; alternatively render a fixed-height notice slot with identical min-height while meta loads. Expected: LCP becomes the static H2 at ~0.83 s on throttled mobile and CLS → 0.",
+      "effort": "S",
+      "files": [
+        "src/app/auth/login/page.tsx",
+        "src/components/auth/login-form.tsx"
+      ]
+    },
+    {
+      "id": "PERF-05",
+      "severity": "P2",
+      "area": "request count / prefetch",
+      "title": "Stop duplicate RSC prefetches from the header and footer Link sets",
+      "evidence": "Prod desktop resource entries: home 15 `?_rsc=` requests for 7 unique routes (28,198 B transfer, 85,438 B decoded); results 15/7 (28,198 B); book 25/12 (43,134 B, 119,014 B decoded); faq 21/10 (37,276 B); each destination is fetched twice because header (site-header.tsx:44-56, 84-95) and footer (site-footer.tsx:30-35) each render a Link, and '/' three times (header wordmark, footer brand, etc.). Linked-route JS is also pre-pulled on unrelated pages: SignupForm 1mh-964xf30ha.js (9,566 B gz, 30,208 B raw) and login chunks 2-ue40fbvxqhl.js (3,658 B) + 3gbne0h0ane6w.js (4,658 B) start at t=134-135 ms on home; signup page pulls SiteHeader/SearchWidget chunks after load.",
+      "fix": "Set prefetch={false} on the footer links (site-footer.tsx:30), the duplicate brand/wordmark link, and any secondary link already prefetched by the header; keep default prefetch only on the 4-5 primary header nav items. Expected: home/results 15→7 RSC requests, book 25→12, faq 21→10; saves ~15-25 KB transfer and 8-13 requests per page and removes contention with the results API fetch on slow links.",
+      "effort": "S",
+      "files": [
+        "src/components/site-footer.tsx",
+        "src/components/wordmark.tsx",
+        "src/components/site-header.tsx"
+      ]
+    },
+    {
+      "id": "PERF-06",
+      "severity": "P2",
+      "area": "fonts / loading strategy",
+      "title": "Preload only above-the-fold fonts: stop preloading Instrument Serif italic everywhere and drop unused Bengali weights",
+      "evidence": "Every route's HTML head contains four <link rel='preload' as='font'> tags (2e926… 79,996 B, 82450… 24,436 B, d902bc… 15,040 B, e63b65… 15,684 B = 136,356 B). Prod results page uses only Instrument normal/Manrope/Bengali per document.fonts, yet e63b65… italic (15,684 B) is still fetched via preload. src/app/layout.tsx:19-25 declares Noto Sans Bengali weights ['400','500','600'] but the built CSS maps all three to the same 79,996 B file (only 400 is used); on throttled mobile the font preloads start at t=171-182 ms alongside the 72,558 B main JS chunk.",
+      "fix": "Keep preload for Manrope and Instrument Serif normal only; split italic into a separate next/font declaration with preload:false plus a dedicated italic utility/class (or accept synthetic italic) so pages with no <em> do not fetch it. Remove weights 500/600 from Noto Sans Bengali (or remove the family entirely with PERF-01). Expected: −15.7 KB and one fewer high-priority preload on results/book/login/signup/faq; less bandwidth starvation of JS on 1.6 Mbps links.",
+      "effort": "S",
+      "files": [
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/components/wordmark.tsx"
+      ]
+    },
+    {
+      "id": "PERF-07",
+      "severity": "P2",
+      "area": "request waterfall / home",
+      "title": "Server-render the airline strip and initial airport labels instead of fetching them after hydration",
+      "evidence": "Prod home: /api/catalog/airports?q=DAC, ?q=CXB and /api/catalog/airlines start at 100 ms desktop and 1,996-1,998 ms on throttled mobile, all after LCP (908 ms). src/components/home/airline-strip.tsx:24-34 fetches in useEffect and swaps the hard-coded 10-airline FALLBACK for the API list; src/components/search/airport-combobox.tsx:53-69 resolves the default DAC/CXB labels after mount (SSR shows codes, then swaps to city labels).",
+      "fix": "Make the airline strip a Server Component: read the sample airline list on the server (or make it static) and pass it to a small client marquee (or render statically if no animation needed). Pass initial airport labels for DAC/CXB from the search page Server Component (e.g. airportsByCode prop) so the combobox renders 'Dhaka (DAC)'/'Cox's Bazar (CXB)' in SSR HTML; keep the API only for typing. Expected: zero post-hydration home API fetches, no list/label swap, 2 RTTs removed.",
+      "effort": "M",
+      "files": [
+        "src/components/home/airline-strip.tsx",
+        "src/app/(site)/page.tsx",
+        "src/components/search/airport-combobox.tsx",
+        "src/components/search/search-widget.tsx"
+      ]
+    },
+    {
+      "id": "PERF-08",
+      "severity": "P2",
+      "area": "caching",
+      "title": "Allow HTTP caching for GET catalog/meta responses; remove the blanket cache:no-store",
+      "evidence": "src/lib/api.ts:23 passes cache: 'no-store' on every request including GET catalog calls; curl -D headers on FastAPI /api/catalog/airlines, /api/catalog/airports?q=DAC, /api/flights/search and /api/meta show no Cache-Control or ETag (only CORS headers). Static Next assets are already optimal: HTML Cache-Control: s-maxage=31536000; chunks/CSS/fonts public, max-age=31536000, immutable. Home therefore repeats all 3 catalog requests on every visit; login repeats /api/meta.",
+      "fix": "Add a cache option to apiFetch (default 'no-store' only for POST/auth; use default/force-cache for GET catalog, meta and sample flights) and set response headers in FastAPI: catalog → Cache-Control: public, max-age=3600, stale-while-revalidate=86400 with ETag; meta → max-age=30 (or private) with ETag; add Access-Control-Max-Age: 600 to CORSMiddleware so auth preflights cache. Keep auth POST responses no-store. Expected: repeat visits send 0 catalog requests (saves ~1.6 KB and 2 RTTs), plus lower API load.",
+      "effort": "S",
+      "files": [
+        "src/lib/api.ts",
+        "backend/app/routers/catalog.py",
+        "backend/app/main.py"
+      ]
+    },
+    {
+      "id": "PERF-09",
+      "severity": "P2",
+      "area": "LCP / animation",
+      "title": "Remove the opacity:0 hero entrance animation; it excludes the H1 from LCP and fades in the headline over 650 ms",
+      "evidence": "src/app/globals.css:90-111 defines @keyframes uddol-rise from {opacity:0; transform:translateY(14px)} and .rise applies it to the hero wrapper at src/app/(site)/page.tsx:52. Prod desktop default run: LCP = P 'Sample fares on this site are illustrative…' (6,868 px area) at 76 ms; with prefers-reduced-motion:reduce (animation off) the same page reports LCP = H1 'A little lift for every journey.' (112,439 px) at 116 ms. Chrome excludes opacity-0 elements from LCP, and the headline is only partially painted during the 0.65 s animation.",
+      "fix": "Animate transform only (keyframes from {transform: translateY(14px)} to {transform: translateY(0)} with opacity staying 1), or drop .rise from the above-the-fold hero and keep it for below-the-fold sections. Keep the prefers-reduced-motion override. Expected: the real H1 is the LCP candidate at first contentful paint (116 ms desktop / ~848 ms throttled mobile), with no 650 ms fade-in of the primary message.",
+      "effort": "S",
+      "files": [
+        "src/app/globals.css",
+        "src/app/(site)/page.tsx"
+      ]
+    },
+    {
+      "id": "PERF-10",
+      "severity": "P2",
+      "area": "dev environment / hydration",
+      "title": "Add 127.0.0.1 to allowedDevOrigins — dev pages never hydrate at the documented 127.0.0.1:3200 URL",
+      "evidence": ".next/dev/logs/next-development.log: WARN 'Blocked cross-origin request to Next.js dev resource /_next/hmr from \"127.0.0.1\"… add it to allowedDevOrigins'; probe at http://127.0.0.1:3200: home date input value='' , zero React root markers on body, results page has 0 fetch entries and stays on the aria-busy skeleton; identical build at http://localhost:3200: date value='2027-01-12', React root present, /api/flights/search fetched, results rendered. Console logs WebSocket ERR_INVALID_HTTP_RESPONSE for /_next/hmr. next.config.ts has no allowedDevOrigins.",
+      "fix": "Add allowedDevOrigins: ['127.0.0.1', 'localhost'] to next.config.ts and restart next dev; add a Playwright smoke check that asserts hydration (e.g. date input populated / results cards visible) on both hostnames. Expected: interactive dev app at both URLs; dev E2E and manual QA unblocked.",
+      "effort": "S",
+      "files": [
+        "next.config.ts",
+        "README.md"
+      ]
+    },
+    {
+      "id": "PERF-11",
+      "severity": "P2",
+      "area": "SSR / hydration",
+      "title": "Emit default search dates in SSR HTML instead of filling them after hydration",
+      "evidence": "src/lib/use-today.ts:8-11 returns '' as the server snapshot, so prod HTML for / contains <input type='date' … value=''/>; after hydration the value becomes '2027-01-12'. src/components/search/search-widget.tsx:73-76 derives default dates only once today is set; src/components/flights/flight-results.tsx:81-85 initializes today=null and updates it in a setTimeout(0) effect before apiQuery can resolve (relevant when a results URL omits depart). On throttled mobile hydration lands at ~1.8 s, leaving date fields blank until then.",
+      "fix": "Compute the date on the server (todayISO() in the Server Component) and pass today as a prop to SearchWidget/FlightResults (or provide a real server snapshot via a server-rendered value) so addDays(today, 14) renders in HTML; remove the setTimeout(...,0) wrappers around setToday/setSelection and around the results fetch so the first effect can run immediately. Expected: dates present at FCP, no post-hydration input mutation, results fetch no longer gated by an extra render when depart is absent.",
+      "effort": "S",
+      "files": [
+        "src/lib/use-today.ts",
+        "src/components/search/search-widget.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/app/(site)/page.tsx"
+      ]
+    },
+    {
+      "id": "PERF-12",
+      "severity": "P3",
+      "area": "JS allocations",
+      "title": "Reuse a single Intl.NumberFormat instead of constructing one per fare",
+      "evidence": "src/lib/format.ts:25-27 does `new Intl.NumberFormat(\"en-IN\")` on every formatBDT call. formatBDT is called once per FlightCard (10 cards per results render, re-sorted/filtered on every sort/filter click), 4× on home destination cards and 3× on booking totals.",
+      "fix": "Hoist `const BDT = new Intl.NumberFormat(\"en-IN\");` at module scope and use `BDT.format(Math.round(amount))`. Expected: 10-20 fewer Intl formatter constructions per results render/sort; small main-thread and GC saving during hydration and filtering.",
+      "effort": "S",
+      "files": [
+        "src/lib/format.ts"
+      ]
+    },
+    {
+      "id": "PERF-13",
+      "severity": "P3",
+      "area": "animation / paint cost",
+      "title": "Pause the offscreen airline marquee and replace backdrop-blur/blur-3xl decorations with cheaper paint",
+      "evidence": "Computed styles on prod home: 1 element with filter:blur (460 px decorative circle, src/app/(site)/page.tsx:21-24), 1 with backdrop-filter (sticky header, src/components/site-header.tsx:38), 6 box-shadow elements, 1 infinitely running animation uddol-drift (airline-strip.tsx:40; row duplicated in DOM 10→20 pills at line 36, 38 s linear infinite, never paused); no will-change. Scripted 120-frame scroll test: p50 16.7 ms / p95 16.8 ms, 0 frames >33 ms on desktop and on 4x-throttled mobile — no measured jank, so this is battery/compositor and paint-area hygiene rather than a frame-rate problem.",
+      "fix": "Pause .drift when the strip is offscreen (IntersectionObserver toggling animation-play-state) and render the duplicate loop row via a CSS/aria-hidden clone with fewer keyed nodes, or make the strip static under reduced bandwidth; swap the header's bg-paper/90 backdrop-blur-md for opaque bg-paper (removes per-scroll backdrop sampling); render the hero glow as a radial-gradient background instead of a filter: blur layer. Keep existing prefers-reduced-motion handling. Expected: no continuous offscreen compositing, smaller paint areas on mid-range phones; no visual regression.",
+      "effort": "S",
+      "files": [
+        "src/components/site-header.tsx",
+        "src/app/(site)/page.tsx",
+        "src/components/home/airline-strip.tsx",
+        "src/app/globals.css"
+      ]
+    },
+    {
+      "id": "PERF-14",
+      "severity": "P3",
+      "area": "hydration / header",
+      "title": "Split the static header shell from the session-aware client island and remove the auth placeholder shift",
+      "evidence": "src/components/site-header.tsx:1 is 'use client' and runs usePathname/useSession + open state on every route; its chunk 010-22iy6t8lq.js (6,466 B gzip) is loaded on all pages; lines 61-62 render an empty h-10 w-40 span until ready, which is the source of the 0.0004 CLS shift on home/offers/faq (DIV.hidden items-center gap-4 md:flex).",
+      "fix": "Move Wordmark + desktop nav links into a Server Component and isolate only the session-dependent links (sign in / create account / account + sign out) and the mobile menu button/toggle in a client island. Render signed-out links as the SSR default inside a fixed-width slot so hydration does not resize the group. Expected: removes header hydration and the placeholder shift from all static pages; modest JS win because the header chunk is small.",
+      "effort": "M",
+      "files": [
+        "src/components/site-header.tsx",
+        "src/components/wordmark.tsx",
+        "src/lib/use-session.ts"
+      ]
+    }
+  ]
+}

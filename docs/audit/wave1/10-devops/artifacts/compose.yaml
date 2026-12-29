@@ -1,0 +1,87 @@
+# Copy to repo root as `compose.yaml`.
+# Topology: Caddy (public 80/443) -> /api/* api:8000, everything else web:3000.
+# Neither api nor web publish host ports. See DEPLOYMENT.md for the full rationale.
+name: uddol
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      ENVIRONMENT: production
+      # Safe default: mock. Set UDDOL_MODE=live in the deployment env to proxy
+      # the real provider (registration + OTP only; login stays 501).
+      FLYBOOKING_MODE: ${UDDOL_MODE:-mock}
+      FLYBOOKING_API_BASE: https://api.flybookingbd.com/v1
+      FLYBOOKING_LOGIN_PATH: ""
+      FRONTEND_ORIGINS: ${UDDOL_PUBLIC_ORIGIN:-https://uddol.example}
+      # Trust proxy headers only because 8000 is not published and only Caddy is
+      # on this network. Do NOT publish 8000 while this is "*".
+      FORWARDED_ALLOW_IPS: "*"
+    expose:
+      - "8000"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/app/.venv/bin/python",
+          "-c",
+          "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=2).status == 200 else 1)",
+        ]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 10s
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+      args:
+        # Same-origin: browser calls https://<domain>/api/*, Caddy routes to api.
+        NEXT_PUBLIC_API_BASE_URL: ""
+    environment:
+      NODE_ENV: production
+    expose:
+      - "3000"
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 10s
+
+  caddy:
+    image: caddy:2
+    environment:
+      UDDOL_DOMAIN: ${UDDOL_DOMAIN:-localhost}
+      UDDOL_PUBLIC_ORIGIN: ${UDDOL_PUBLIC_ORIGIN:-https://uddol.example}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+      web:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

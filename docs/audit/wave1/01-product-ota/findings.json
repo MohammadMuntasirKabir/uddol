@@ -1,0 +1,155 @@
+{
+  "role": "01-product-ota",
+  "findings": [
+    {
+      "id": "PROD-01",
+      "severity": "P0",
+      "area": "trust & compliance",
+      "title": "Remove the unverifiable 'Licensed & accountable' / 'accredited airlines' claim",
+      "evidence": "src/content/home.ts:27-28 ('Licensed & accountable' / 'We work with accredited airlines and licensed travel partners, and say so in writing'); src/content/pages.ts:45 (Terms: company details pending); src/content/site.ts:45-49 (placeholder contact); live home DOM shows the claim with no licence number, issuer or registered entity anywhere (grep ATAB|TOAB|IATA in src only hits signup fields).",
+      "fix": "Replace trust point 03 with a factual non-regulatory process promise (e.g. 'Fare rules before payment') until the client supplies the registered entity, trade licence, ATAB/TOAB/IATA (if any) and civil aviation licence numbers. Add a typed `trust` block in src/content/site.ts with optional proof rows {label, value, issuer, verifiedOn, url}; render proof rows in the home trust strip and footer only when present, and never render a licence/accreditation claim without matching proof. Acceptance: grep 'Licensed & accountable|accredited' in src = 0 until proof data exists; when supplied, licence number + issuer appear in footer and /about with a checked date.",
+      "effort": "S",
+      "files": ["src/content/home.ts", "src/content/site.ts", "src/content/pages.ts", "src/app/(site)/page.tsx", "src/components/site-footer.tsx"]
+    },
+    {
+      "id": "PROD-02",
+      "severity": "P0",
+      "area": "legal / privacy",
+      "title": "Live agency signup collects NID/passport/licence data under placeholder Terms and Privacy",
+      "evidence": "src/components/auth/signup-form.tsx:112-124,128-147 requires company, trade licence, civil aviation licence, NID, passport, mobile, address and POSTs to /api/auth/register; backend is live mode (GET :8000/api/meta -> {\"mode\":\"live\"}); src/content/pages.ts:40,67 ('Placeholder draft · final legal text pending'), 72-82 (no controller identity, no named processor beyond 'the booking provider', retention 'pending'); login-form.tsx:169-178 'By continuing you agree to our Terms' links to placeholder text.",
+      "fix": "Before more live PII collection: (a) publish a minimum viable privacy notice naming the Uddol legal entity + address, categories collected (incl. NID/passport/licence), purposes, recipients (flybookingbd/FarhanTrip as registration provider), international transfer, retention and rights/contact; (b) name the provider and link its privacy notice on the signup step next to the consent checkbox; (c) state plainly that registration is live while sign-in is not yet available; (d) if (a) cannot land this week, gate the live form behind a config flag (NEXT_PUBLIC_REGISTRATION_OPEN or API meta) showing a 'registration is paused' state. Acceptance: /privacy no longer says controller/retention are pending; signup names the provider; or the live form is gated.",
+      "effort": "M",
+      "files": ["src/content/pages.ts", "src/components/auth/signup-form.tsx", "src/content/site.ts", "src/app/(site)/privacy/page.tsx", "src/app/(site)/terms/page.tsx"]
+    },
+    {
+      "id": "PROD-03",
+      "severity": "P1",
+      "area": "positioning / IA",
+      "title": "Consumer travel promises wrap an agency-only, mostly 'coming soon' product",
+      "evidence": "src/content/home.ts:7-8 ('Flights, stays, holidays and visas — arranged with care…'); header CTA 'Create account' -> /auth/signup; signup-form.tsx:462-464 'Register your travel agency'; 500-510 Individual tab 'Coming soon'; src/content/site.ts:7-13 primary nav lists Stays/Holidays/Visa; pages.ts:87-103 all three are 'coming soon'; account-view.tsx:32-33 'open a new travel agency account'.",
+      "fix": "State the release audience explicitly. Recommended: position this build as the agency desk — header CTA 'Agency sign in' + 'Register agency' (or an 'Agencies' badge); one line under the home search card: 'Agency accounts are live; traveller accounts open with the booking API.'; move Stays/Holidays/Visa out of primary nav (footer 'Coming soon') or add a visible 'Soon' chip to nav items and search tabs; use agency wording on /account and drop 'bookings' promises. Acceptance at 1440 and 390: a first-time user can tell within 5 seconds who accounts are for and which products are live; no primary nav item lands on a page whose only content is 'coming soon' without a 'Soon' cue.",
+      "effort": "M",
+      "files": ["src/content/site.ts", "src/content/home.ts", "src/components/site-header.tsx", "src/components/account-view.tsx", "src/components/auth/signup-form.tsx", "src/components/search/search-widget.tsx"]
+    },
+    {
+      "id": "PROD-04",
+      "severity": "P1",
+      "area": "funnel / honesty",
+      "title": "Live signup funnel dead-ends at an unavailable sign-in; login/reset forms stay active",
+      "evidence": "src/components/auth/signup-form.tsx:334-345 success step says 'Check your inbox for the login information sent by the provider' and primary CTA 'Go to sign in' (/auth/login); login-form.tsx:81-87 shows banner 'Sign-in is not connected yet' while inputs and submit remain enabled and POST /api/auth/login (501 in live mode); forgot-password-form.tsx:26 POSTs /api/auth/forgot-password (501); account-view.tsx:31-33 promises 'agency profile and bookings' with a Sign in CTA; DOM walk: login submit enabled with banner visible.",
+      "fix": "1) Success step: replace the primary 'Go to sign in' with a 'What happens next' block (keep the provider email credentials; sign-in opens when the login endpoint is supplied; contact support) and a secondary 'Back to home'. 2) When meta.loginAvailable === false render /auth/login as an honest unavailable state: banner first, inputs disabled or hidden, submit disabled with reason + aria-describedby; never accept credentials that cannot be verified. Apply the same meta gate to /auth/forgot-password. 3) /account signed-out: remove 'bookings', explain sign-in availability, and make the CTA reflect it. Mock mode (loginAvailable=true) must still work. Acceptance: with live /api/meta no POST is possible from login/forgot; no signup success CTA lands on a form the site itself declares disabled.",
+      "effort": "S",
+      "files": ["src/components/auth/signup-form.tsx", "src/components/auth/login-form.tsx", "src/components/auth/forgot-password-form.tsx", "src/components/account-view.tsx"]
+    },
+    {
+      "id": "PROD-05",
+      "severity": "P1",
+      "area": "honesty / sample-data labelling",
+      "title": "Sample-fare labelling is too quiet on the pages that show prices",
+      "evidence": "Results: only marker is 12.5px text '10 of 10 flights · sample fares' (src/components/flights/flight-results.tsx:292-297; DOM top=280, color rgb(71,84,76)); no banner above fares (results-oneway.jpg); Home: 12px note at y=843-863 in a 900px viewport (src/content/home.ts:11, src/app/(site)/page.tsx:82-85), below fold at 390x844; destination cards show 'from ৳5,600' with no inline sample marker; offers and airline strip are labelled but prices are not.",
+      "fix": "Add a persistent `SampleNotice` banner (marigold-soft surface, border, 13-14px, icon + link to FAQ) at the top of /flights/search below the search summary and above sort/filters, visible at 390px before the first card; add a 'sample' chip inside price blocks on results and home destination cards; enlarge/reposition the home aside note so it sits with the search card (inside it on mobile). Render only when data.sampleData is true. Acceptance: screenshot tests at 390x844 and 1440x900 show a sample notice above the first fare and within the first viewport on home; contrast AA for the notice text.",
+      "effort": "S",
+      "files": ["src/components/flights/flight-results.tsx", "src/app/(site)/page.tsx", "src/components/search/search-widget.tsx", "src/content/home.ts"]
+    },
+    {
+      "id": "PROD-06",
+      "severity": "P1",
+      "area": "trust / support availability",
+      "title": "Support promise ('people who pick up the phone') exceeds reality; phone link is broken",
+      "evidence": "src/content/home.ts:8 ('backed by people who pick up the phone'), 22-24 ('A human on the line'); contact hours 'Saturday to Thursday · 9:00 – 21:00 (BST)' (src/content/pages.ts:16); contact details placeholders (src/content/site.ts:45-49); src/app/(site)/contact/page.tsx:31 renders href=tel:+8801 from '+880 1XXX-XXXXXX' (verified DOM: tel:+8801); site-footer.tsx:52 prints phone as plain text; account-view.tsx:131-133 says 'get in touch with support' with no link; no support link in header or footer beyond Contact page.",
+      "fix": "Create one `support` content object in src/content/site.ts: {availability, hours, channels:[{label, href, note}], responseTime, placeholder}. Render it in the footer (compact), /contact, FAQ 'Still stuck', /account ('Talk to us' link), and error states. Only render tel:/mailto: when the value matches a real pattern (e.g. /^\\+8801\\d{9}$/); otherwise render text with a 'placeholder' marker. Change hero/trust copy to what is live: if no phone line exists, promise email support during launch and drop 'pick up the phone'; remove or label invented hours. Acceptance: no href equals tel:+8801; /account has a working path to support; every support claim maps to a channel that exists or is labelled planned.",
+      "effort": "S",
+      "files": ["src/content/site.ts", "src/content/pages.ts", "src/app/(site)/contact/page.tsx", "src/components/site-footer.tsx", "src/components/account-view.tsx"]
+    },
+    {
+      "id": "PROD-07",
+      "severity": "P1",
+      "area": "pricing clarity",
+      "title": "No fare breakdown; multi-traveller totals hide per-person and child pricing",
+      "evidence": "src/components/search/search-widget.tsx:154 'Taxes and fees included in every fare.'; src/components/flights/booking-view.tsx:226-229 shows 'Taxes & fees: Included' with no amount; backend/app/catalog.py:207-208 returns only price and totalPrice (no base/taxes/fees/per-pax); API DAC-CXB 2 adults + 1 child -> card '৳12,600 · total for 2 adults, 1 child' (DOM); catalog.py:154 prices children at 0.75 and infants at 0.1 with no UI explanation; booking summary shows a single total for '3 travellers'.",
+      "fix": "Extend the Itinerary price model to {perPax:[{type,count,unitFare,taxes,fees}], baseFare, taxes, fees, total, currency} from /api/flights/search (keep price/totalPrice for compatibility). Results card: show per-person from-price prominently with 'total for N travellers' secondary; /flights/book: itemise per passenger type (base + taxes + fees) plus explicit 'Total payable' and a 'what is included' line. Until provider tax data exists label the breakdown 'sample breakdown'. Acceptance: a unit test proves sum(line items) == total; a 2-adult+1-child search displays unit fares and the child share; no static 'taxes included' claim without an amount.",
+      "effort": "M",
+      "files": ["backend/app/catalog.py", "src/lib/types.ts", "src/components/flights/flight-card.tsx", "src/components/flights/booking-view.tsx", "src/components/flights/flight-results.tsx"]
+    },
+    {
+      "id": "PROD-08",
+      "severity": "P1",
+      "area": "fare families / rules",
+      "title": "Fare families are cosmetic: only Saver/Smart exist, zero refundable fares, dead filter, no rules",
+      "evidence": "backend/app/catalog.py:101 fare names Saver/Smart/Flex/Premium Flex; 184-205 refundable = fareName in {Flex, Premium Flex}; factor max 1.3 makes Flex effectively unreachable; sweep of 8 routes x 5 dates = 450 itineraries, 0 refundable, fare counts {'Saver':265,'Smart':185}; UI 'Refundable fares only' (filter-panel.tsx:155-159) yields '0 of 10 flights / No flights match these filters' (DOM); cards show only '20 kg · Non-refundable'; no change/cancel/cabin-bag info or rules link (flight-card.tsx:91-98, booking-view.tsx:58-61).",
+      "fix": "Model fare families explicitly: per itinerary return 2-3 options (e.g. Saver/Smart/Flex) each with {name, cabinBag, checkedBag, refundable, changeFee, cancellationTerms, seatSelection, fareRulesUrl?}. Generate deterministically in sample inventory so Flex/refundable exist (fix the factor-to-name mapping); make the refundable filter operate over families and verify non-zero results; add an expandable 'Fare details' on cards and a family comparison table on /flights/book; include a 'Fare rules (sample)' anchor until provider URLs exist. Do not add Student/Umrah/Senior fare labels until the provider exposes fare types (track as deferred). Acceptance: every search returns >=2 families per itinerary and >=1 refundable option for every route/date; filter counts accurate; baggage/change/refund terms readable before the disabled payment step.",
+      "effort": "L",
+      "files": ["backend/app/catalog.py", "src/lib/types.ts", "src/components/flights/flight-card.tsx", "src/components/flights/booking-view.tsx", "src/components/flights/filter-panel.tsx", "src/components/flights/flight-results.tsx"]
+    },
+    {
+      "id": "PROD-09",
+      "severity": "P2",
+      "area": "conversion feature gap",
+      "title": "No fare-per-date strip",
+      "evidence": "No fare-calendar component or API support in src/components/flights/flight-results.tsx or backend/app/routers/catalog.py:33-46; only a single depart date; docs/research/SYNTHESIS.md §3 lists 'Fare-per-date strip / Explore Fares' as an unshipped P2 pattern; results DOM shows no date strip.",
+      "fix": "Add GET /api/flights/fare-calendar?from&to&depart&days=3&cabin&adults&children&infants returning per-date cheapest totalPrice from the same deterministic sample generator (flag sampleData). Render a 7-chip horizontal date strip under the search summary on /flights/search (price + weekday/date, selected state, keyboard scroll, 'sample' label); selecting updates `depart` in the URL and refetches. Acceptance: strip price for a date equals the cheapest first-card totalPrice for that date; 7 chips scroll horizontally at 390px with no page overflow; pytest covers determinism and days bounds.",
+      "effort": "M",
+      "files": ["backend/app/routers/catalog.py", "backend/app/catalog.py", "src/components/flights/flight-results.tsx", "src/lib/api.ts"]
+    },
+    {
+      "id": "PROD-10",
+      "severity": "P2",
+      "area": "retention / state",
+      "title": "No recent searches; filters and sort reset on reload/back",
+      "evidence": "src/components/flights/flight-results.tsx:140-147 keeps filters and sort only in React state; only the search query is in the URL (src/lib/search-query.ts:16-30); no recent-search store in src/lib (session.ts/selection.ts only cover auth and booking selection); reload resets sort to Cheapest and filters to defaults; docs/research/SYNTHESIS.md notes all five references lose filters/sort on reload.",
+      "fix": "1) Serialise filters+sort into URL params (e.g. sort=cheapest&stops=0&airlines=BG,BS&window=morning&refundable=1) with parse/format helpers in src/lib/search-query.ts; initialise state from URL and router.replace on change. 2) Recent searches: store last 5 queries in localStorage key `uddol.recentSearches` (from/to/dates/pax only, no PII), render chips under the home search card with a Clear action; chips replay the search. Acceptance: reload/back restores identical result order/filters; recent chips appear after a search and Clear empties them; no server-side storage of search history.",
+      "effort": "M",
+      "files": ["src/components/flights/flight-results.tsx", "src/components/search/search-widget.tsx", "src/lib/search-query.ts"]
+    },
+    {
+      "id": "PROD-11",
+      "severity": "P2",
+      "area": "pricing consistency",
+      "title": "Home 'from' prices do not match the sample inventory and are unlabelled",
+      "evidence": "src/content/home.ts:41-44 static from prices 5,600 (CXB) / 5,100 (ZYL) / 39,000 (BKK) / 62,000 (DXB); /api/flights/search for depart=2027-01-12 returns minima 4,690 / 4,480 / 34,350 / 53,050; home cards carry no per-card sample marker (DOM walk home).",
+      "fix": "Derive destination 'from' prices from the sample generator for the same default date (server-side helper or ISR component with build-time fallback) OR relabel cards 'sample fares from' and align numbers to a printed fixed date. Add a consistency test asserting each card's from-price equals the min API totalPrice for that default date. Acceptance: clicking any destination card shows a cheapest fare <= the card price on the default date; no hard-coded numbers in src/content/home.ts regress out of sync.",
+      "effort": "S",
+      "files": ["src/content/home.ts", "src/app/(site)/page.tsx", "backend/app/catalog.py"]
+    },
+    {
+      "id": "PROD-12",
+      "severity": "P2",
+      "area": "honesty / dark-pattern risk",
+      "title": "Fabricated scarcity: every sample flight says 'N seats left'",
+      "evidence": "backend/app/catalog.py:206 seatsLeft = rng.randint(2, 9); src/components/flights/flight-card.tsx:97 and booking-view.tsx:60 render '{seatsLeft} seats left'; results show 7/4/4 seats left for generated inventory; docs/research/SYNTHESIS.md notes urgency patterns were deliberately avoided.",
+      "fix": "Stop showing seat counts for sample data: add `availabilitySample: true` to the API payload (or derive from sampleData) and hide '{n} seats left' in cards and booking summary when set; show 'Sample availability' with tooltip if the row needs content. When the provider returns real availability, render the real count without urgency styling. Acceptance: no 'seats left' text on sample results/book; grep shows seatsLeft only behind the flag; a fixture with availabilitySample=false renders the count.",
+      "effort": "S",
+      "files": ["backend/app/catalog.py", "src/components/flights/flight-card.tsx", "src/components/flights/booking-view.tsx", "src/lib/types.ts"]
+    },
+    {
+      "id": "PROD-13",
+      "severity": "P2",
+      "area": "search validation / error states",
+      "title": "Past dates accepted, travellers silently clamped, 422 errors offer a futile retry",
+      "evidence": "backend/app/catalog.py:216-241 has no depart < today validation; GET /api/flights/search?from=DAC&to=CXB&depart=2026-01-01&tripType=one_way&adults=1 returns 10 itineraries and the page renders 'One way · Thu, 1 Jan 2026'; src/lib/search-query.ts:38-42 clamps adults=0 to 1 so URL adults=0 displays '1 traveller'; from=ZZZ renders h1 'ZZZ → CXB' with an error card whose first action is 'Try again' (DOM walk).",
+      "fix": "Backend: return 422 with a field code for depart < today (Asia/Dhaka), return < depart, unknown airport, adults < 1 and pax caps; include `field` in the envelope. Frontend: map 4xx to an inline input-fix state with 'Edit search' as the primary action and no 'Try again'; keep retry only for network/5xx; replace the 'ZZZ → CXB' heading with the query summary/'Unknown airport' wording; show validation instead of silently clamping pax. Acceptance: past-date URL yields an input error state, not flights; adults=0 produces a validation message; simulated 500 still offers Try again.",
+      "effort": "M",
+      "files": ["backend/app/catalog.py", "backend/app/routers/catalog.py", "src/components/flights/flight-results.tsx", "src/lib/search-query.ts"]
+    },
+    {
+      "id": "PROD-14",
+      "severity": "P2",
+      "area": "offers presentation",
+      "title": "Offers are coupon-shaped but not redeemable; no terms, validity or path",
+      "evidence": "src/app/(site)/offers/page.tsx:31,41 renders three 'Sample offer' cards with codes FIRSTLIFT / WEEKENDER / STEADY and 'Sample offer · terms to be confirmed' (src/content/home.ts:47-69); the third card has no code; home 'Use it' links to /#search-ticket (src/app/(site)/page.tsx:193-198); offers page has no per-card CTA; nothing on /flights/book references offers.",
+      "fix": "Choose one coherent model: (a) 'Offers open with live booking' explainer with three illustrative cards labelled 'Example only — not redeemable' and no code chips; or (b) if the client supplies real offers, move them to src/content/offers.ts with {code, title, description, eligibility, validityStart, validityEnd, terms, redemptionPath, status}, render redeem instructions and show a disabled 'Promo code (opens with payment)' row on /flights/book. Remove 'Use it' unless a code can be applied. Acceptance: no code chip appears without a validity window and named redemption path; every offer CTA states what happens next.",
+      "effort": "S",
+      "files": ["src/app/(site)/offers/page.tsx", "src/content/home.ts", "src/app/(site)/page.tsx"]
+    },
+    {
+      "id": "PROD-15",
+      "severity": "P2",
+      "area": "content hygiene",
+      "title": "Internal placeholder notes and provider brand are shown to end users on auth/FAQ",
+      "evidence": "src/app/auth/layout.tsx:53 'Sample copy for the account side of the platform — final wording arrives with your content pack.' is visible in the desktop auth sidebar; layout.tsx:8 'Agency registration and OTP verification already run through flybookingbd.'; src/content/pages.ts:22 FAQ names 'flybookingbd API'; signup-form.tsx:507-508 'The flybookingbd registration endpoint connected today…'; observed on /auth/signup, /auth/login, /faq (DOM walk, signup.jpg/login.jpg).",
+      "fix": "Remove internal build notes from customer-facing UI (keep them in docs or gate by NODE_ENV). Replace provider naming with a single configurable string such as 'our booking partner' in layout.tsx, FAQ and the Individual panel; keep flybookingbd specifics in README/docs and client-facing honesty notes with a documented reason. Acceptance: rendered /auth/*, /faq and home contain none of 'content pack', 'final wording', 'flybookingbd' at desktop and mobile; FAQ links to /about for partner context.",
+      "effort": "S",
+      "files": ["src/app/auth/layout.tsx", "src/content/pages.ts", "src/components/auth/signup-form.tsx"]
+    }
+  ]
+}

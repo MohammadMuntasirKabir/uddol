@@ -1,0 +1,155 @@
+{
+  "role": "04-frontend",
+  "findings": [
+    {
+      "id": "FE-01",
+      "severity": "P1",
+      "area": "responsive navigation",
+      "title": "Restore primary navigation between 768 and 1023 px",
+      "evidence": "src/components/site-header.tsx:42 hides the desktop nav below lg (`hidden ... lg:flex`) while :106 renders the hamburger with `md:hidden` and :113 hides the mobile panel with `md:hidden`. Playwright computed-style probe on http://localhost:3200/ at 700/800/900/1023/1024 px: at 700 menu button visible; at 800, 900 and 1023 `nav[aria-label=Primary]` display:none AND the menu button display:none; at 1024 the desktop nav reappears.",
+      "fix": "Keep the desktop nav at `lg:flex`, but change the hamburger button and `#mobile-menu` panel from `md:hidden` to `lg:hidden` (and consider hiding the `md:flex` auth cluster until `lg` so the 768–1023 px range uses the mobile menu consistently). Re-test the width matrix 767/768/900/1023/1024 px.",
+      "effort": "S",
+      "files": ["src/components/site-header.tsx"]
+    },
+    {
+      "id": "FE-02",
+      "severity": "P1",
+      "area": "dev experience / Next 16 config",
+      "title": "Page never hydrates at 127.0.0.1:3200 — allow the dev origin",
+      "evidence": "next.config.ts has no `allowedDevOrigins`. Runtime comparison in headless Chromium: http://127.0.0.1:3200/auth/login never hydrates — no `/api/meta` request, `#login-email._valueTracker` false, `framenavigated` count 2 within 9 s (reload), HMR socket fails with `ERR_INVALID_HTTP_RESPONSE`; the same build at http://localhost:3200 hydrates (tracker true, `/api/meta` 200, client validation alert fires). node_modules/next/dist/docs/app/api-reference/config/next-config-js/allowedDevOrigins.md: the dev server only allows `localhost`/subdomains and the hostname it was started with.",
+      "fix": "Add `allowedDevOrigins: [\"127.0.0.1\"]` to next.config.ts (or standardise every documented and E2E URL on `http://localhost:3200`) so HMR and dev assets are served to the 127.0.0.1 origin named in the README/audit brief. Verify the page hydrates with no reload loop at both hostnames.",
+      "effort": "S",
+      "files": ["next.config.ts"]
+    },
+    {
+      "id": "FE-03",
+      "severity": "P1",
+      "area": "networking / error handling",
+      "title": "Align client timeout with the 20 s upstream budget and stop discarding caller AbortSignals",
+      "evidence": "src/lib/api.ts:16 defaults `timeoutMs = 15000`; :20-22 always overwrites the caller's `signal` with its own controller; :50-59 reports a client-side abort as `status_code: 504`. Backend upstream budget is 20 s per phase (backend/app/config.py:16 `flybooking_timeout_s: float = 20.0`, README:50). Register/verify/resend (src/components/auth/signup-form.tsx:235,256,273) call `postJson` with no timeout override, so a slow-but-valid provider response at 16–20 s is aborted in the browser while the gateway still holds the per-email single-flight lock.",
+      "fix": "Raise the default to 30 s or pass `timeoutMs: 30_000` from `postJson` for register/verify; accept a caller signal via `AbortSignal.any([init.signal, controller.signal])`; return a discriminant (`kind: \"timeout\" | \"network\" | \"http\"`) and keep `504` only for real gateway responses. Add a fake-timer unit test where fetch resolves at 18 s.",
+      "effort": "S",
+      "files": ["src/lib/api.ts", "src/components/auth/signup-form.tsx"]
+    },
+    {
+      "id": "FE-04",
+      "severity": "P2",
+      "area": "forms / race conditions",
+      "title": "Airport combobox discards an exact IATA code typed then blurred quickly",
+      "evidence": "src/components/search/airport-combobox.tsx:47-49 clears `options` while `optionState.query !== query`; :112-130 `handleBlur` only commits from the currently loaded `options`; :74-80 sets `loading` true inside a timer whose cleanup can cancel the fetch without resetting `loading`. Runtime (localhost): focus From, fill `BKK`, press Tab immediately → `#...-from` value ends as `\"\"` (other combobox still `Cox's Bazar (CXB)`). Waiting >160 ms + response and repeating commits `Bangkok (BKK)`.",
+      "fix": "In `handleBlur`/Enter, when `draft.trim()` matches `/^[A-Za-z]{3}$/`, resolve and commit that code directly (cache hit, else exact-code lookup) instead of depending on loaded options; only clear unmatched free text. Reset `setLoading(false)` in effect cleanup or track a request id. Cover type+Tab in a test.",
+      "effort": "S",
+      "files": ["src/components/search/airport-combobox.tsx"]
+    },
+    {
+      "id": "FE-05",
+      "severity": "P2",
+      "area": "validation / URL state",
+      "title": "Impossible dates pass URL validation and render `99 undefined 2026`",
+      "evidence": "src/lib/search-query.ts:39-41 `isIsoDate` is regex-only; src/lib/format.ts:51-57 indexes `MONTHS_SHORT[m-1]` with no guard. Runtime: `/flights/search?from=DAC&to=CXB&depart=2026-13-99&tripType=one_way&adults=1` renders heading meta `One way · Fri, 99 undefined 2026 · 1 traveller · Economy` and fires a search that fails with backend 422 text inside the generic error card. `SearchWidget.validate` (src/components/search/search-widget.tsx:88-99) never checks `depart >= today` because the form is `noValidate`.",
+      "fix": "Make `isIsoDate` round-trip via UTC (`const t = Date.parse(v + 'T00:00:00Z'); !Number.isNaN(t) && new Date(t).toISOString().slice(0,10) === v`). When URL params are invalid, fall back to the default depart (or render an inline invalid-search state) without calling the API. Add `depart >= today` and `returnDate >= depart` checks to the widget and guard month lookups in `format.ts`.",
+      "effort": "S",
+      "files": ["src/lib/search-query.ts", "src/lib/format.ts", "src/components/search/search-widget.tsx"]
+    },
+    {
+      "id": "FE-06",
+      "severity": "P2",
+      "area": "state modelling",
+      "title": "FlightResults conflates invalid search, fetch error and missing return inventory",
+      "evidence": "src/components/flights/flight-results.tsx:104-138 treats missing from/to as a fetch failure and resets `state` inside `setTimeout(…, 0)` so a query change paints old results for one tick under the new heading; :309-333 always renders `Try again`, which only bumps `reloadKey` (a no-op when no request was made); :235-237 renders `→` with empty cities. :159 `isRound = data?.query?.tripType === \"round_trip\" && returns.length > 0`, so a round-trip with zero return offers is labelled one-way and :198-209 pushes `/flights/book` without a return leg. Runtime: bare `/flights/search` shows h1 `→` and `We could not fetch these flights. / Choose a departure and destination airport to search. / Try again`.",
+      "fix": "Use a discriminated state (`idle | invalid | loading | success | error`) keyed by `apiQuery` (same key pattern already used for filters/selection at :140-154) so loading resets synchronously; for missing from/to render a neutral 'Start a flight search' panel or the SearchWidget and hide `Try again` when nothing was fetched; derive `isRound` from `query.tripType === 'round_trip'` and show an empty 'Returning flights' section when `returns` is empty.",
+      "effort": "M",
+      "files": ["src/components/flights/flight-results.tsx"]
+    },
+    {
+      "id": "FE-07",
+      "severity": "P2",
+      "area": "auth session / state model",
+      "title": "Login session is not real: Remember me ignored, fake token created",
+      "evidence": "src/components/auth/login-form.tsx:19,47-51 sends `remember` (backend LoginRequest accepts it then ignores it: backend/app/schemas.py:39-44, backend/app/routers/auth.py:62), but :66 always calls `setSession` which always writes localStorage (src/lib/session.ts:30-34). :60-66 fabricates `token: \"session\"` and an email-only user whenever `res.status` is true without `access_token`/`token`.",
+      "fix": "Honour `remember`: localStorage when true, sessionStorage when false (give `setSession` a persistence argument and read from both in `getSession`, with localStorage taking precedence; clear both on sign-out). Remove the `\"session\"` fallback: if a success envelope has no string token, do not create a session — show an explicit 'sign-in response is incomplete' error/gate it on a future meta capability. Type `LoginData` to make the token required.",
+      "effort": "S",
+      "files": ["src/components/auth/login-form.tsx", "src/lib/session.ts", "src/lib/types.ts"]
+    },
+    {
+      "id": "FE-08",
+      "severity": "P2",
+      "area": "storage / resilience",
+      "title": "Client storage is unguarded and unversioned; corrupt data reaches render math",
+      "evidence": "src/lib/session.ts:11-28 accepts any truthy `token`/`user` (a string user passes) and :30-40 calls `localStorage.setItem/removeItem` unguarded — in a storage-denied browser a successful login throws at login-form.tsx:66, leaving `submitting` true and no error. src/lib/selection.ts:19-27 validates only `parsed.outbound && parsed.query`; booking-view.tsx:110-112 then computes `query.adults + query.children + query.infants` and prices, so a stale/corrupt entry renders `NaN` travellers and `৳ NaN`.",
+      "fix": "Wrap all storage operations (including clear) in try/catch and return success booleans; make login handle a write failure. Version keys (`uddol.session.v1`, `uddol.selection.v2`) and add small type guards (user object with string email; selection with finite numeric pax and price fields + query.from/to); discard payloads that fail and fall back to empty states. Add tests with corrupt JSON/missing fields.",
+      "effort": "M",
+      "files": ["src/lib/session.ts", "src/lib/selection.ts", "src/components/auth/login-form.tsx", "src/components/flights/booking-view.tsx"]
+    },
+    {
+      "id": "FE-09",
+      "severity": "P2",
+      "area": "error handling / rate limits",
+      "title": "429 responses carry retry_after but the UI never shows or enforces a cooldown",
+      "evidence": "src/lib/api.ts:7-10,36-38 drops response headers and only spreads the body envelope. Backend rate-limit response includes `retry_after` in the body and a `Retry-After` header (backend/app/main.py:100-108; header exposed via CORS at backend/app/main.py:166). All auth forms render only `message` and leave submit enabled (login-form.tsx:53-55; signup-form.tsx:242-244,278-280; forgot-password-form.tsx:28-32), so a throttled user can immediately re-POST.",
+      "fix": "Add `retryAfter?: number` to `ApiResult` (body `retry_after`, else numeric `Retry-After` header). In register/verify/resend/login/forgot handlers, when `httpStatus === 429`, disable the action and show a live countdown ('Try again in N s'); keep the button disabled until expiry.",
+      "effort": "M",
+      "files": ["src/lib/api.ts", "src/components/auth/signup-form.tsx", "src/components/auth/login-form.tsx", "src/components/auth/forgot-password-form.tsx"]
+    },
+    {
+      "id": "FE-10",
+      "severity": "P2",
+      "area": "honesty / content boundary",
+      "title": "Availability and pricing claims are hard-coded in chrome instead of content/meta",
+      "evidence": "src/app/auth/layout.tsx:6-10 hardcodes 'Agency registration and OTP verification already run through flybookingbd' (provider name + live status); src/components/vertical-placeholder.tsx:7-22 hardcodes 'Agency registration is already live'; src/components/search/search-widget.tsx:153-155 hardcodes 'Taxes and fees included in every fare.'; src/components/site-footer.tsx:17-20 adds marketing copy outside src/content. These become false in mock mode or when pricing changes, and break the content rule in docs/audit/README.md (Non-negotiables 4).",
+      "fix": "Move these strings into src/content (home/pages/site). Drive register/login state from `/api/meta` (extend meta with `registerAvailable`/`forgotPasswordAvailable` rather than embedding provider status) and render the points/claims conditionally; remove or source the tax claim when provider fare rules arrive.",
+      "effort": "M",
+      "files": ["src/app/auth/layout.tsx", "src/components/vertical-placeholder.tsx", "src/components/search/search-widget.tsx", "src/components/site-footer.tsx", "src/content/pages.ts", "src/content/home.ts", "src/content/site.ts"]
+    },
+    {
+      "id": "FE-11",
+      "severity": "P2",
+      "area": "error handling / Next 16",
+      "title": "No App Router error boundaries anywhere",
+      "evidence": "No `error.tsx`, `global-error.tsx`, or route-level error UI exists under src/app (only not-found.tsx). Client pages read localStorage/sessionStorage/API envelopes directly (account-view.tsx:48-50, booking-view.tsx:109-112, flight-results.tsx:156-178), so any malformed payload or render exception blanks the whole route in production in place of a recoverable state.",
+      "fix": "Add `src/app/error.tsx` ('use client', friendly message, `reset()` and home link) and `src/app/global-error.tsx` with `<html><body>`. Optionally add `(site)/flights/search/error.tsx` and `auth/error.tsx` if route-specific recovery copy is wanted. Keep copy honest ('Something went wrong — try again').",
+      "effort": "S",
+      "files": ["src/app/error.tsx", "src/app/global-error.tsx"]
+    },
+    {
+      "id": "FE-12",
+      "severity": "P2",
+      "area": "security / forms",
+      "title": "Password auto-generate uses Math.random and hides the generated value",
+      "evidence": "src/components/auth/signup-form.tsx:79-93 picks characters and shuffles with `Math.random()`. :615-637 writes the result into `password` and `confirmPassword` PasswordFields whose `visible` state defaults to false (src/components/auth/password-field.tsx:27); there is no copy or reveal action on the result, so the user cannot read what was generated.",
+      "fix": "Use `crypto.getRandomValues(new Uint32Array(n))` with rejection sampling (helper in a testable lib module) for characters and shuffle. After generating, reveal the password (or add a Copy button in the field's `action` slot) so the user can store it. Confirm character-set/length policy with the provider before imposing the five rules.",
+      "effort": "S",
+      "files": ["src/components/auth/signup-form.tsx", "src/components/auth/password-field.tsx"]
+    },
+    {
+      "id": "FE-13",
+      "severity": "P2",
+      "area": "maintainability / testability",
+      "title": "SignupForm is an 869-line monolith whose live-flow logic cannot be tested",
+      "evidence": "src/components/auth/signup-form.tsx is 869 lines (~16% of all src). `validate` (:95-126), `payloadFrom` (:128-147), `PASSWORD_CHECKS` (:67-73) and `generatePassword` (:79-93) are module-private; one component holds form, OTP and done branches with 11 `useState` atoms (:196-209). package.json has no test script/runner, so the only live registration flow has no unit coverage.",
+      "fix": "Extract pure logic into `src/lib/signup.ts` (validate, payloadFrom, PASSWORD_CHECKS, passwordIsStrong, generatePassword, OTP digit/paste reducer) and split the three step views into `AgencyForm`, `OtpStep`, `SignupDone`. Add Vitest (+ React Testing Library) and test the validation matrix, the exact 16-key payload order/shape, and OTP advance/paste.",
+      "effort": "M",
+      "files": ["src/components/auth/signup-form.tsx", "package.json"]
+    },
+    {
+      "id": "FE-14",
+      "severity": "P3",
+      "area": "cleanup / dead code",
+      "title": "Remove dead exports, duplicated validation/banner styles and hex colour literals",
+      "evidence": "Unused exports: `selectClass`/`cardClass` (src/components/ui/styles.ts:4,19), `dateParts`/`formatDateLong` (src/lib/format.ts:41,60). `toApiQuery` deletes then re-sets `tripType` (src/lib/search-query.ts:26-31). Email regex duplicated at login-form.tsx:37, forgot-password-form.tsx:19, signup-form.tsx:100. Error-banner class string repeated across four forms; hand-rolled secondary buttons instead of `secondaryButtonClass` at login-form.tsx:162-167 and signup-form.tsx:347-352. 20 hard-coded hex colours in TSX (auth/layout.tsx:23,26,34; (site)/page.tsx:34,42; flight-card.tsx:11; booking-view.tsx:26; filter-panel.tsx:140,157; signup-form.tsx:836; login-form.tsx:134; airline-strip.tsx:9-18) bypass the @theme tokens in globals.css.",
+      "fix": "Create `src/lib/validation.ts` with `EMAIL_RE`/`isEmail`; add `errorBannerClass`/`successBannerClass` to ui/styles.ts; delete unused exports; simplify `toApiQuery` to `buildSearchParams(q).toString()`; use button constants; replace hex values with `var(--color-*)`/token classes (`accent-ink`, `text-marigold`, SVG `currentColor`/CSS vars).",
+      "effort": "S",
+      "files": ["src/components/ui/styles.ts", "src/lib/format.ts", "src/lib/search-query.ts", "src/components/auth/login-form.tsx", "src/components/auth/signup-form.tsx", "src/components/auth/forgot-password-form.tsx", "src/app/auth/layout.tsx", "src/app/(site)/page.tsx", "src/components/flights/flight-card.tsx", "src/components/flights/booking-view.tsx", "src/components/flights/filter-panel.tsx", "src/components/home/airline-strip.tsx"]
+    },
+    {
+      "id": "FE-15",
+      "severity": "P3",
+      "area": "type safety / data contract",
+      "title": "Tighten wire types, thread currency and fix layout/tsconfig type gaps",
+      "evidence": "src/lib/types.ts:55-61 `SearchResultsData.query` intersects `SearchQuery` (tripType allows 'multi_city', has `returnDate`) with `{ return: string | null }`, which does not describe the server echo. `apiFetch<T>` casts JSON with no runtime guard (src/lib/api.ts:12-14,37). `formatBDT` hardcodes ৳/en-IN (src/lib/format.ts:25-27) while prices and the response carry `currency` (types.ts:36-37,57); booking-view.tsx:212 renders cabin with `query.cabin.replace('_', ' ')` (lowercase vs CABIN_OPTIONS labels). `LayoutProps<\"/\">` is used on non-root layouts (auth/layout.tsx:12, (site)/layout.tsx:4). tsconfig.json:7 enables `allowJs` though all sources are TS; no `noUncheckedIndexedAccess` (would have caught the month lookup bug).",
+      "fix": "Define a dedicated `SearchResultsQuery` wire type; add `formatMoney(amount, currency)` using `Intl.NumberFormat(..., { style: 'currency', currency })` and pass `itinerary.totalPrice.currency`/`data.currency` everywhere (flight-card, booking-view); map cabin from CABIN_OPTIONS; use `LayoutProps<'/auth'>` in the auth layout (and keep `'/'` only for the root); remove `allowJs`, enable `noUncheckedIndexedAccess` with guarded lookups, and add a tiny guard for `data.itineraries`/`return_itineraries` arrays before trusting the response.",
+      "effort": "M",
+      "files": ["src/lib/types.ts", "src/lib/format.ts", "src/lib/api.ts", "src/components/flights/flight-card.tsx", "src/components/flights/booking-view.tsx", "src/app/auth/layout.tsx", "src/app/(site)/layout.tsx", "tsconfig.json"]
+    }
+  ]
+}

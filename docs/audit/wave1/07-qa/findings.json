@@ -1,0 +1,155 @@
+{
+  "role": "07-qa",
+  "findings": [
+    {
+      "id": "QA-01",
+      "severity": "P1",
+      "area": "auth / signup state",
+      "title": "Reload or Back on the OTP step wipes the entire signup and cannot resume verification",
+      "evidence": "Mock stack (:3201): after valid agency signup reached 'Check your inbox.' (4 OTP boxes); reload -> h1 'Open your Uddol desk.', #signup-email/firstName/company all '', 0 OTP boxes; page.goBack() -> /auth/login. Evidence: docs/audit/scratch/qa/auth-edge.json (reloadLoss, backFromOtp). Source: src/components/auth/signup-form.tsx:197-210 (step/form only in React state), 269-281 (resend re-POSTs register), 328-454.",
+      "fix": "Make the OTP step recoverable: (1) reflect step in URL, e.g. /auth/signup?step=otp&email=<encoded>, and keep a sessionStorage draft of the non-secret form fields (do not persist password/NID/passport beyond the tab; keep payload in memory when possible); (2) on reload with step=otp, render the OTP form for that email and allow Verify/Resend without the original form; (3) store the pending registration payload in sessionStorage (tab-scoped, cleared on success/change email) so 'Send a new code' still works after reload; (4) if live resend returns an 'already registered/pending' error, treat it as recoverable ('a code was already sent — enter it or request a new one') instead of a dead end; (5) guard browser Back from the OTP step using history state/beforeunload. Add Playwright tests: reload at OTP, back at OTP, resend after reload, success clears draft.",
+      "effort": "M",
+      "files": ["src/components/auth/signup-form.tsx", "src/app/auth/signup/page.tsx"]
+    },
+    {
+      "id": "QA-02",
+      "severity": "P1",
+      "area": "booking / persisted state validation",
+      "title": "Structurally invalid uddol.selection crashes /flights/book with a client-side exception",
+      "evidence": "Mock/live :3200 with sessionStorage uddol.selection = {query:{}, outbound:{...valid...}} -> TypeError: Cannot read properties of undefined (reading 'replace'); outbound:{} -> TypeError: Cannot read properties of undefined (reading 'amount'); page renders 'This page couldn't load'. Evidence: docs/audit/scratch/qa/booking.json (structurally_bad_outbound, missing_query_fields). Source: src/lib/selection.ts:19-27 (only truthiness checks), src/components/flights/booking-view.tsx:111-112, 212.",
+      "fix": "Add a runtime guard/validator in src/lib/selection.ts (hand-written type predicates or zod) requiring: query.tripType in {one_way,round_trip,multi_city}; from/to 3-letter uppercase strings; depart ISO date; returnDate string; adults 1-9, children 0-8, infants 0-4 integers; cabin in allowed set; outbound/returning objects with airline{code,name,color}, flightNumber, departure/arrival{airport,city,at}, durationMinutes/stops numbers, baggageKg/seatsLeft numbers, refundable boolean and price/totalPrice.amount finite numbers + currency string. readSelection() must validate before returning, remove the corrupt key on failure and return null ('No flight selected yet.'). Also validate `user` in session.ts (object with string email) so parseable-but-empty sessions do not show a broken signed-in header. Add an error boundary around BookingView and unit tests for every malformed fixture plus valid one-way/round-trip.",
+      "effort": "S",
+      "files": ["src/lib/selection.ts", "src/components/flights/booking-view.tsx", "src/lib/session.ts"]
+    },
+    {
+      "id": "QA-03",
+      "severity": "P1",
+      "area": "api client / auth contract resilience",
+      "title": "Any 2xx non-envelope response is treated as success; a 200 HTML login creates a fake signed-in session",
+      "evidence": "Mock stack: route fulfilled POST /api/auth/login with 200 text/html '<html>OK</html>' -> redirected to /account, h1 'Welcome back, traveller.', localStorage.uddol.session = {\"token\":\"session\",\"user\":{\"email\":\"qa.fake@example.com\"}}. Same for POST /api/auth/register 200 HTML -> advances to OTP step. Live :3200 search with 200 HTML -> error block shows 'Request successful.'; {status:true,status_code:200,message:'OK',data:null} -> error block shows 'OK'. Evidence: docs/audit/scratch/qa/auth-edge.json (login200Html, register200Html), results-states.json (http_200_html, status_true_data_null). Source: src/lib/api.ts:36-48, 49-59; src/components/auth/login-form.tsx:53-66.",
+      "fix": "In apiFetch, only accept responses that parse as JSON AND are objects with typeof status === 'boolean' and typeof message === 'string'; otherwise return {status:false, status_code: res.status, message: 'The server returned an unexpected response.', httpStatus: res.status, networkError:false} even for 2xx. Never synthesize status:true from res.ok. In LoginForm require res.status === true, typeof res.data?.access_token === 'string' && non-empty before setSession (remove the 'session' token fallback) and show a clear error otherwise. In SignupForm require res.status === true before advancing to OTP. Add unit/E2E tests for 200 HTML, 204 empty, 200 JSON without envelope, and envelope with data:null; verify no redirect and no storage write.",
+      "effort": "S",
+      "files": ["src/lib/api.ts", "src/components/auth/login-form.tsx", "src/components/auth/signup-form.tsx"]
+    },
+    {
+      "id": "QA-04",
+      "severity": "P1",
+      "area": "results / round-trip state coverage",
+      "title": "Round trip with zero return itineraries silently becomes one-way selection and books without a return",
+      "evidence": "Route-intercepted round_trip payload with return_itineraries: [] (10 outbound) renders only 'Departing flights', no 'Returning flights', no sticky bar, header still 'Round trip' (without end date); first Select navigates to /flights/book with selection.query.tripType='round_trip' and returning=null; booking shows only OUTBOUND. Evidence: docs/audit/scratch/qa/results-states.json (roundtrip_no_return_items). Also curl '/api/flights/search?from=DAC&to=CXB&depart=2026-12-30&tripType=round_trip&adults=1' -> 200 with 10 itineraries, 0 return_itineraries (backend does not require return date). Source: src/components/flights/flight-results.tsx:159 (isRound includes returns.length>0), 198-215 (selectLeg), 351-367; backend/app/catalog.py:240-241, 270-274; backend/app/routers/catalog.py:38-48.",
+      "fix": "Frontend: derive trip mode from tripType (query/data) rather than return inventory presence; when tripType is round_trip always render the 'Returning flights' LegSection and sticky bar; if returns.length===0 show 'No return flights found for this date' with Edit search/Reset, keep Continue disabled, and make selectLeg never call the one-way branch for round_trip. Keep isRound semantics for layout in a separate variable. Backend: for trip_type=='round_trip', require a return date (raise SearchError -> 422 envelope) and add contract tests for missing/equal return dates; add an E2E test intercepting empty returns.",
+      "effort": "M",
+      "files": ["src/components/flights/flight-results.tsx", "backend/app/catalog.py", "backend/app/routers/catalog.py"]
+    },
+    {
+      "id": "QA-05",
+      "severity": "P2",
+      "area": "search validation / dates",
+      "title": "Past departure dates are accepted by the search widget and URL and return flight results",
+      "evidence": "Widget: programmatically set date input to 2020-01-01 and submit -> /flights/search?...depart=2020-01-01..., 10 cards, header 'Dhaka → Cox's Bazar / Fri, 10 Jan 2020'. Direct URL depart=2020-01-10 -> 200, 10 cards. Evidence: docs/audit/scratch/qa/search-widget.json (past_date_widget), search-edges.json (past_date). Source: src/components/search/search-widget.tsx:88-99 (no min-date validation; form is noValidate), src/lib/search-query.ts:39-48 (regex only), backend/app/catalog.py:240-241 (only return<depart checked).",
+      "fix": "Widget validate(): if (!effectiveDepart) ...; if (effectiveDepart < today) return 'Pick a departure date from today onwards.' (compare ISO strings against today; today can be empty during hydration -> skip until loaded). Results/URL parsing: if parsed.depart is in the past, render a friendly validation error instead of fetching (or clamp+notify). Backend search_flights: accept an injectable today (default date.today()) and raise SearchError('Departure date cannot be in the past.') for depart < today; add tests for yesterday/today/tomorrow and update E2E matrix.",
+      "effort": "S",
+      "files": ["src/components/search/search-widget.tsx", "src/lib/search-query.ts", "src/components/flights/flight-results.tsx", "backend/app/catalog.py"]
+    },
+    {
+      "id": "QA-06",
+      "severity": "P2",
+      "area": "search URL contract",
+      "title": "URL parser silently coerces invalid input; impossible dates produce raw Pydantic text; round-trip without return double-fetches",
+      "evidence": "docs/audit/scratch/qa/search-edges.json: cabin=supersonic -> economy results; from=DACX&to=CXBZ -> DAC/CXB results (silent slice, search-query.ts:52-53); children=99&infants=99 -> 8/4 and adults=9&children=8&infants=4 -> '21 travellers'; depart=2026-02-31 -> header 'Tue, 31 Feb 2026' + error 'depart: Input should be a valid date or datetime, day value is outside expected range'; roundtrip_no_return issues 2 API calls (first without return, then invented +5 days, flight-results.tsx:87-93).",
+      "fix": "Replace silent coercion with explicit validation and canonical URLs: validate real calendar dates (`new Date(y,m-1,d)` round-trip check) in parseSearchQuery or a validateSearchQuery returning errors; reject/slice errors instead of truncating codes (require /^[A-Za-z]{3}$/ and known airport); validate cabin strictly (unknown -> error, not economy), pax ranges and total <=9 with infants <= adults (or document chosen policy); for round_trip without return show 'Pick a return date' instead of inventing one, and avoid the two-phase fetch by computing defaults only after today is known (or accepting depart/return in query state). Map backend 422 loc/messages to user-friendly copy and never show raw Pydantic text. Add the 24-case URL matrix as E2E tests asserting a single request and friendly error copy.",
+      "effort": "M",
+      "files": ["src/lib/search-query.ts", "src/components/flights/flight-results.tsx", "backend/app/catalog.py", "backend/app/routers/catalog.py"]
+    },
+    {
+      "id": "QA-07",
+      "severity": "P2",
+      "area": "honesty / forgot-password",
+      "title": "Forgot-password is an enabled unconnected action with no upfront notice; it only reports 501 after submit",
+      "evidence": "Live :3200 and mock :3201 /auth/forgot-password: initial page has no 'not connected'/'coming soon' text and submit enabled; after dummy email submit -> 501 alert 'Password reset is not connected yet. The provider's reset endpoint has not been supplied.' Evidence: docs/audit/scratch/qa/live-misc.json (liveForgot), auth-edge.json (forgotInitial, forgotSubmit). Source: src/components/auth/forgot-password-form.tsx:45-81; /api/auth/forgot-password is always 501 (backend/app/routers/auth.py:72-78); login already uses /api/meta for its notice.",
+      "fix": "Follow the login-page pattern: fetch /api/meta on mount (extend MetaData with resetAvailable:false or derive from mode/config) and render a marigold notice 'Password reset is not connected yet. The provider's reset endpoint has not been supplied.' above the form; disable the submit button with title/aria-describedby reason (or replace the form with the notice + contact link) until configured. Keep 501 handling as fallback. Add a Playwright test asserting disabled state and notice before any request is sent; if reset later becomes available, test the success path.",
+      "effort": "S",
+      "files": ["src/components/auth/forgot-password-form.tsx", "src/app/auth/forgot-password/page.tsx", "src/lib/types.ts"]
+    },
+    {
+      "id": "QA-08",
+      "severity": "P2",
+      "area": "auth / session persistence",
+      "title": "The 'Remember me on this device' checkbox has no effect; session always persists in localStorage",
+      "evidence": "Mock login with checkbox unchecked (request body remember:false) writes localStorage uddol.session and /account remains signed in after reload; checked behaves identically. Evidence: docs/audit/scratch/qa/auth-main.json (reqs login remember:false, afterLogin.storage, accountAfterReload.signedIn true). Source: src/components/auth/login-form.tsx:19, 47-51, 66; src/lib/session.ts:30-40 (always localStorage); MockProvider.login ignores remember.",
+      "fix": "Define intended semantics and implement: remember=true -> localStorage; remember=false -> sessionStorage (per-tab) or no persistence. Update getSession/setSession/clearSession to read/write both stores and clear both on sign out; keep subscribeSession working for storage events. Expose remember on Session if needed for future server sessions. If real session semantics are not yet decided, hide the checkbox until login is connected. Add tests (mock): unchecked -> reload signed out/new tab signed out; checked -> reload signed in; sign out clears both stores.",
+      "effort": "S",
+      "files": ["src/lib/session.ts", "src/components/auth/login-form.tsx"]
+    },
+    {
+      "id": "QA-09",
+      "severity": "P2",
+      "area": "booking navigation / deep links",
+      "title": "Booking 'Back to results' uses router.back(); deep-linked or single-entry visits leave the app or do nothing",
+      "evidence": "Direct load of /flights/book with a valid sessionStorage selection (new tab, no in-app history) then click 'Back to results' navigates to about:blank; without any history router.back() is a no-op. Evidence: docs/audit/scratch/qa/booking.json (valid_selection_deeplink_back.before/afterUrl). Source: src/components/flights/booking-view.tsx:116-122, 139-145 (selection contains full query).",
+      "fix": "Replace the router.back() button with a Next <Link> to `/flights/search?${buildSearchParams(query).toString()}` (import buildSearchParams from src/lib/search-query.ts) so the search state is reconstructed deterministically from the stored query, with a fallback href '/flights/search' if query missing. Optionally keep router.back() only when history length > 1, but the Link is preferred. Add Playwright tests: direct entry + click; after search→book + click; assert results URL contains from/to/depart/tripType/pax/cabin and results load.",
+      "effort": "S",
+      "files": ["src/components/flights/booking-view.tsx"]
+    },
+    {
+      "id": "QA-10",
+      "severity": "P2",
+      "area": "results state persistence",
+      "title": "Round-trip selections, filters and sort are lost on Back from booking and on reload",
+      "evidence": "Round trip select both -> Continue -> /flights/book -> browser Back: results render 16 cards but 0 selected (aria-pressed true count 0), Continue disabled, though sessionStorage still holds both legs. Reload results after Non-stop + Fastest (8 of 10) -> 10 of 10 + Cheapest default (filters/sort not in URL). Evidence: docs/audit/scratch/qa/flows.json (backFromBook), live-misc.json (refreshState). Source: src/components/flights/flight-results.tsx:140-154 (filters/sort/selection useState keyed by apiQuery), 149-154; no readSelection on mount.",
+      "fix": "On results mount (once data/query is ready), initialize selState from readSelection() when the stored query matches the current apiQuery (compare normalized query string) and both selected IDs exist in the loaded itineraries; keep React state in sync thereafter. Serialize filters and sort into URL params (e.g. stops=0, window=morning, airlines=BG,BS, refundable=1, sort=fastest) via router.replace with scroll:false and parse them on load (also covers the SYNTHESIS backlog item 4). Add regression tests for back from booking, reload, and direct URL with filter/sort params.",
+      "effort": "M",
+      "files": ["src/components/flights/flight-results.tsx", "src/lib/search-query.ts", "src/lib/selection.ts"]
+    },
+    {
+      "id": "QA-11",
+      "severity": "P2",
+      "area": "dev environment / testability",
+      "title": "Dev app on 127.0.0.1:3200 never hydrates because Next 16 blocks /_next/hmr for that origin",
+      "evidence": ".next/dev/logs/next-development.log: 'Blocked cross-origin request to Next.js dev resource /_next/hmr from \"127.0.0.1\" ... add it to allowedDevOrigins'. At http://127.0.0.1:3200/: date input blank, clicking Round trip leaves aria-pressed false, no React handlers run; same source at http://localhost:3200/: date '2027-01-12', click toggles aria-pressed true. Source: next.config.ts (no allowedDevOrigins); backend CORS default (backend/app/config.py:11) allows http://127.0.0.1:3200 and the audit baseline URL is 127.0.0.1:3200.",
+      "fix": "Add `allowedDevOrigins: [\"127.0.0.1\", \"localhost\"]` to next.config.ts and restart dev servers. Optionally standardise README/scripts/E2E baseURL on one hostname; doing both is safest. Add a smoke check in the E2E/dev docs that loads 127.0.0.1 and asserts hydration (date populated). Verify no HMR block warning in dev log.",
+      "effort": "S",
+      "files": ["next.config.ts", "README.md", ".env.example"]
+    },
+    {
+      "id": "QA-12",
+      "severity": "P2",
+      "area": "error copy / environments",
+      "title": "Network-error copy leaks the local FastAPI port 8000 and is wrong when the API base is configured elsewhere",
+      "evidence": "API network abort on results and on login (mock base http://127.0.0.1:8010) displays 'Could not reach the Uddol API. Is the FastAPI backend running on port 8000?'. Evidence: docs/audit/scratch/qa/results-states.json (network_abort), auth-edge.json (loginAbort). Source: src/lib/api.ts:49-59 (hard-coded message).",
+      "fix": "Use neutral user-facing copy, e.g. 'We couldn't reach Uddol. Check your connection and try again.' and keep endpoint/technical detail in console.error for developers. If offline vs server-down differentiation is desired, branch on navigator.onLine but never mention ports/hosts. Add tests asserting the network-error message contains neither '8000' nor 'FastAPI' when NEXT_PUBLIC_API_BASE_URL points at a non-default port.",
+      "effort": "S",
+      "files": ["src/lib/api.ts"]
+    },
+    {
+      "id": "QA-13",
+      "severity": "P2",
+      "area": "testing / CI",
+      "title": "No automated frontend/E2E suite or CI gates; the defects above are untested paths",
+      "evidence": "package.json has no test script; README.md line 16: 'No CI, no frontend unit/E2E test suite yet'; all bridge flows (URL parsing, error states, selection, storage corruption, mock auth) currently rely on manual verification. Backend pytest (29 tests) passes but covers no browser behaviour.",
+      "fix": "Add Playwright E2E (playwright.config.ts + e2e/ with page objects) running against mock backend (FLYBOOKING_MODE=mock, fixed clock via page.clock or injectable today), plus a CI workflow that runs backend pytest, npm run typecheck, lint, build and E2E. Minimum suite (details in report §3.1): route smoke/404/overflow; home search validation; search URL matrix; results interception states (500/429/abort/slow/zero/round-trip empty/200 HTML); sort/filter property checks; round-trip selection to booking and back/refresh; booking with missing/corrupt/valid selection + deep-link back; mock auth validation/OTP/wrong OTP/attempt cap/resend/duplicate 409/login 401/429/remember/sign out; auth 200-HTML rejection; storage corruption/XSS text; request_id contract. Fail tests on pageerror/console error. Add npm scripts `test:e2e`, `test:e2e:ui`.",
+      "effort": "L",
+      "files": ["package.json", "playwright.config.ts", "e2e/", ".github/workflows/ci.yml"]
+    },
+    {
+      "id": "QA-14",
+      "severity": "P3",
+      "area": "API error envelope / supportability",
+      "title": "Search-domain 422 envelopes omit request_id despite the documented contract; UI shows no incident reference",
+      "evidence": "curl 'http://127.0.0.1:8000/api/flights/search?from=XXX&to=YYY&depart=2026-12-30&tripType=one_way' -> 422 body {\"status\":false,\"status_code\":422,\"message\":\"Unknown airport code. Pick an origin and destination from the list.\"} while response header x-request-id: 211d7c...; Pydantic validation 422 (depart=2026-02-31) does include request_id. README.md:83 claims error envelopes carry request_id. Source: backend/app/routers/catalog.py:45-53 (SearchError JSONResponse lacks request_id); frontend flight-results.tsx:126-130 only renders message.",
+      "fix": "Inject `request: Request` into flight_search and include `\"request_id\": getattr(request.state, 'request_id', None)` in the SearchError JSONResponse (and any other hand-built error replies in catalog.py), matching the auth/validation handlers. Add a backend test comparing body request_id to X-Request-Id for unknown airport, same airport, return-before-depart and bad cabin. On the frontend, render a subtle 'Reference: <request_id>' line in the results error block when the envelope contains one (Envelope type already allows string index).",
+      "effort": "S",
+      "files": ["backend/app/routers/catalog.py", "backend/tests/test_api.py", "src/components/flights/flight-results.tsx"]
+    },
+    {
+      "id": "QA-15",
+      "severity": "P3",
+      "area": "dead links / placeholder content",
+      "title": "Contact page placeholder phone number is an active dead tel:+8801 link",
+      "evidence": "Link crawl found href 'tel:+8801' on /contact; src/app/(site)/contact/page.tsx:31 builds it from site.contact.phone '+880 1XXX-XXXXXX' (src/content/site.ts:47) by stripping non-digits, yielding +8801. Page copy says details are placeholders, but the anchor is still clickable. Evidence: docs/audit/scratch/qa/routes.json links.",
+      "fix": "Do not render the phone as a link while it is a placeholder: either output plain text for the phone until a real number is configured, or extend site.contact with optional `phoneHref`/`emailHref` fields and conditionally wrap in <a>. Keep visible placeholder text and the 'placeholders' note. Add a link-check test asserting no tel: href matches /^tel:\\+?8801?$/ and that mailto uses a configured address.",
+      "effort": "S",
+      "files": ["src/app/(site)/contact/page.tsx", "src/content/site.ts"]
+    }
+  ]
+}

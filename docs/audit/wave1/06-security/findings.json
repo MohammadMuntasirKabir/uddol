@@ -1,0 +1,165 @@
+{
+  "role": "06-security",
+  "findings": [
+    {
+      "id": "SEC-01",
+      "severity": "P2",
+      "area": "network identity / rate limiting",
+      "title": "Make the trusted-proxy contract explicit; uvicorn trusts loopback X-Forwarded-For",
+      "evidence": "backend/app/main.py:81 keys rate limits on request.client.host. uvicorn 0.58 defaults proxy_headers=True with forwarded_allow_ips='127.0.0.1,::1' (uvicorn/config.py:224-227,365-368,546-547) and the process runs with no override. Direct probe from untrusted peer 127.0.0.9 with six distinct X-Forwarded-For values gave 5x422 then 429 (XFF ignored there); an isolated ProxyHeadersMiddleware check with the same version rewrote peer 127.0.0.1 + XFF 203.0.113.50 to client ('203.0.113.50', 0), and peer 127.0.0.9 was unchanged. So any local process (and a same-host proxy that passes client-supplied XFF through) can rotate buckets; conversely --no-proxy-headers behind a proxy collapses all clients into one bucket. IPv6: the server is IPv4-only today (untestable); when exposed on IPv6, keys use the full /128 address, so a client with a /64 can rotate addresses to bypass per-IP quotas.",
+      "fix": "Add TRUSTED_PROXIES (comma-separated IPs, default empty) to Settings. Default deployment: run uvicorn with --no-proxy-headers if directly exposed, or --forwarded-allow-ips=<reverse-proxy IP> when behind one. Require the proxy to overwrite X-Forwarded-For with $remote_addr (nginx: proxy_set_header X-Forwarded-For $remote_addr;), never append client input. Derive client_ip in one helper that uses forwarded headers only when the socket peer is in TRUSTED_PROXIES, otherwise the peer; normalise IPv6 addresses to their /64 prefix for keying. Add tests for trusted vs untrusted peers, a chained header 'spoof, real' resolving to the real client, and IPv6 /64 grouping; document in docs/SECURITY.md.",
+      "effort": "S",
+      "files": ["backend/app/main.py", "backend/app/config.py", "backend/.env.example", "README.md"]
+    },
+    {
+      "id": "SEC-02",
+      "severity": "P1",
+      "area": "rate limiting",
+      "title": "Per-email rate limit bypassed by non-lowercase Content-Type",
+      "evidence": "backend/app/main.py:83 checks content-type with a case-sensitive startswith('application/json'). Live probe from 127.0.0.6 to /api/auth/register with email sec-probe@example.invalid: JSON requests 1-3 -> 422, request 4 -> 429 (email cap 3/h), then request 5 with the same body and Content-Type: Application/JSON -> 422 (email bucket skipped; IP bucket was request #5), request 6 -> 429. FastAPI parses the uppercase media type and also accepts +json suffixes.",
+      "fix": "Normalise the media type once before keying: media_type = (request.headers.get('content-type') or '').split(';', 1)[0].strip().lower(); treat 'application/json' and values ending in '+json' as JSON. Prefer enforcing accepted types (return 415 envelope for anything else) and parse the body in exactly one place rather than twice. Add parametrised tests covering 'Application/JSON', 'application/json; charset=utf-8', 'application/ld+json', and missing Content-Type, asserting the per-email cap still returns 429.",
+      "effort": "S",
+      "files": ["backend/app/main.py", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "SEC-03",
+      "severity": "P1",
+      "area": "authentication / OTP",
+      "title": "OTP attempt cap is fail-open, per-process and resettable by resend",
+      "evidence": "backend/app/guard.py:37-50 returns 0 attempts when no pending record exists, so the cap is skipped after a restart, with multiple workers, or when registration was handled by another worker. backend/app/routers/auth.py:37 calls guard.note_otp_sent() on every successful register, resetting attempts to 0; the signup UI's resend path re-POSTs register (src/components/auth/signup-form.tsx:269-281) and test_api.py:324-339 explicitly asserts the reset. The captured provider OTP is 4 digits (docs/api/flybookingbd-auth.md:64). State is in-process only (guard.py:20-24).",
+      "fix": "Move OTP attempt accounting to a shared TTL store (Redis INCR+EXPIRE keyed by sha256(email)), or a single-worker persistent store at minimum. Increment atomically before the upstream verify call and reject once an email-level rolling budget (e.g. 5 per 15 min and 10 per 24 h) is exceeded. On resend, start a new code-epoch key but never reset the email-level budget. Fail closed (429) if the store is unavailable. Confirm the provider's TTL, attempt limit, and whether resend invalidates the old code; add tests simulating restart/second worker and resend-then-guess. Treat this as P0 once login is connected if the provider has no own attempt cap.",
+      "effort": "M",
+      "files": ["backend/app/guard.py", "backend/app/routers/auth.py", "backend/app/config.py", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "SEC-04",
+      "severity": "P1",
+      "area": "browser hardening / clickjacking",
+      "title": "No security headers or CSP; auth and account pages are frameable",
+      "evidence": "curl -I http://127.0.0.1:3200/ and /auth/login return no Content-Security-Policy, X-Frame-Options, Referrer-Policy, Permissions-Policy, X-Content-Type-Options or Strict-Transport-Security and leak X-Powered-By: Next.js. Playwright: a file:// page embedding http://127.0.0.1:3200/auth/login in an iframe loaded it successfully (frame_h1 'Sign in to Uddol.', #login-email visible) — docs/audit/scratch/06-security/probe-results.json and iframe-clickjack.jpg. next.config.ts:3-13 defines no headers().",
+      "fix": "In next.config.ts set poweredByHeader: false and headers() for all routes: X-Content-Type-Options: nosniff; Referrer-Policy: strict-origin-when-cross-origin; Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(); X-Frame-Options: DENY; Strict-Transport-Security: max-age=63072000; includeSubDomains; preload (production only). Add src/middleware.ts with a per-request nonce (Buffer.from(crypto.randomUUID()).toString('base64')), set x-nonce and Content-Security-Policy on the request headers and the CSP on the response: default-src 'self'; script-src 'self' 'nonce-<N>' 'strict-dynamic'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://<api-host>; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests. Next reads the nonce from the request CSP header and stamps its inline RSC scripts (dev HTML has a ~48 KB inline self.__next_f script; fonts are self-hosted woff2 and CSS is one same-origin file). Relax script-src with 'unsafe-eval' and connect-src ws: only for dev/Turbopack HMR, or emit strict CSP only in production. Optionally remove the three inline style props (src/components/home/airline-strip.tsx:48, src/components/flights/flight-card.tsx:11, src/components/flights/booking-view.tsx:26) to drop 'unsafe-inline' from style-src. Add header tests plus a Playwright assertion that the frame is blocked.",
+      "effort": "M",
+      "files": ["next.config.ts", "src/middleware.ts", "src/components/home/airline-strip.tsx", "src/components/flights/flight-card.tsx", "src/components/flights/booking-view.tsx"]
+    },
+    {
+      "id": "SEC-05",
+      "severity": "P2",
+      "area": "rate limiting / availability",
+      "title": "Invalid bodies consume another user's email quota (targeted lockout)",
+      "evidence": "backend/app/main.py:83-96 extracts email and increments the per-email bucket before Pydantic validation runs. Probe from 127.0.0.6: three POSTs to /api/auth/register with only {\"email\":\"sec-probe@example.invalid\"} all returned 422 but exhausted rl_register_email_per_hour=3; the next request for that email got 429 with retry_after=3600. A known address can be locked out of registration (3/h) and, once wired, login (10 per 15 min) by anyone who knows it.",
+      "fix": "Do email-keyed accounting only after schema validation (a dependency or inside the handler) so malformed/spoofed payloads count against IP only; or only increment the email bucket when an upstream call is actually attempted, with a higher email threshold. Add tests that invalid bodies do not consume another email's quota while valid wrong-credential attempts still trip the cap.",
+      "effort": "M",
+      "files": ["backend/app/main.py", "backend/app/routers/auth.py", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "SEC-06",
+      "severity": "P2",
+      "area": "session management",
+      "title": "Session is a forgeable localStorage object; no server validation; remember-me ignored",
+      "evidence": "src/lib/session.ts:22-23 accepts any stored object with truthy token and user; :30-34 persists it in localStorage key uddol.session. login-form.tsx:60-66 falls back to token 'session'; account-view.tsx:48-56 renders stored user fields. Playwright on http://localhost:3200/account with a forged session showed h1 'Welcome back, <img src=x onerror=\"window.__xss=1\">.' and 'Audit Probe Agency', with no server request; the tag rendered escaped (window.__xss undefined) — scratch/06-security/probe-account-2.json. The 'Remember me' checkbox (login-form.tsx:129-137) is sent but storage/persistence is identical either way. README.md:94 documents the localStorage/no-server-session design.",
+      "fix": "When FLYBOOKING_LOGIN_PATH is supplied, have FastAPI issue an httpOnly, Secure, SameSite=Lax (Strict if same-site) cookie and keep access tokens out of JS; rotate on login and revoke on logout; add a CSRF token if cross-site cookies are ever needed. Until then, shape-validate the stored object (allow-listed keys, string length caps), label /account as a demo/unverified session when mode=mock, and either honour 'remember' (sessionStorage vs localStorage) or remove the control. Pair with SEC-04 CSP so any future XSS cannot exfiltrate a token; set CORS allow_credentials=true only for exact production origins.",
+      "effort": "M",
+      "files": ["src/lib/session.ts", "src/components/auth/login-form.tsx", "src/components/account-view.tsx", "backend/app/routers/auth.py"]
+    },
+    {
+      "id": "SEC-07",
+      "severity": "P2",
+      "area": "resource exhaustion / state",
+      "title": "No request body cap; limiter and guard dictionaries grow without bound; state is per-process",
+      "evidence": "backend/app/main.py:80-89 awaits request.json() for any JSON POST on auth routes before validation and never checks Content-Length; a 1,048,626-byte JSON POST to /api/auth/register was parsed and answered 422 (no 413). ratelimit.py:9,13 keeps one deque per email/IP forever; guard.py:24 keeps one lock per email forever; nothing evicts. Both stores are per worker, so multi-worker multiplies quotas and splits OTP state.",
+      "fix": "Add an ASGI middleware that rejects Content-Length > 16 KiB and streams with a hard byte cap, returning a 413 envelope with request_id before any JSON parse; mirror at nginx with client_max_body_size 16k. Bound limiter/guard maps (periodic TTL sweep or max key count) or move both to Redis; hash email keys; document that security controls require a single worker or shared store. Add tests for 413 and for eviction of expired keys.",
+      "effort": "M",
+      "files": ["backend/app/main.py", "backend/app/ratelimit.py", "backend/app/guard.py", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "SEC-08",
+      "severity": "P2",
+      "area": "deployment safety / mock provider",
+      "title": "Mock mode is an auth-bypass foot-gun and stores mock passwords in plaintext",
+      "evidence": "backend/app/mock_provider.py:9-12 hashes with unsalted SHA-256; :23 sets demo OTP '1234' and returns it in the message; :30,:46 keep the raw register payload (including password, NID, passport) in process memory; :65 issues tokens that never expire and are never validated. FLYBOOKING_MODE selects mock (config.py:14,39-41) and /api/meta advertises the mode; nothing blocks FLYBOOKING_MODE=mock in production.",
+      "fix": "In create_app raise a startup error when settings.mode == 'mock' and settings.environment is production/prod; keep mock for dev/test only. In MockProvider store a salted secrets.token_bytes hash via secrets.compare_digest (or store no real credential at all), drop NID/passport fields from retained state, and give tokens a TTL. Add tests that production+mock refuses to start and that /api/meta never reports mock in production.",
+      "effort": "S",
+      "files": ["backend/app/mock_provider.py", "backend/app/config.py", "backend/app/main.py", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "SEC-09",
+      "severity": "P2",
+      "area": "API hardening / deployment baseline",
+      "title": "Disable docs in production, add baseline API headers, document the deployment security baseline",
+      "evidence": "/docs, /redoc and /openapi.json all return 200 on :8000; FastAPI(title=...) at backend/app/main.py:67 passes no docs_url/redoc_url/openapi_url and Settings.environment (backend/app/config.py:10) is unused outside tests. /api/health exposes data.mode; API responses carry no X-Content-Type-Options, Cache-Control or Referrer-Policy and expose Server: uvicorn. README.md has a dev-only quick start with no TLS, trusted-proxy, worker-model or secrets guidance.",
+      "fix": "When settings.environment is production/prod, create FastAPI with docs_url=None, redoc_url=None, openapi_url=None (keep docs in dev/staging). Add middleware setting X-Content-Type-Options: nosniff, Cache-Control: no-store on /api/auth/* and all error responses, Referrer-Policy: no-referrer; hide mode from unauthenticated /api/health in production or move it behind an ops token. Add docs/SECURITY.md covering TLS termination/HSTS at the edge, production FRONTEND_ORIGINS, TRUSTED_PROXIES/--forwarded-allow-ips, worker count and shared state, secrets via env only, mock-mode ban, docs gating, dependency-audit cadence. Tests: production settings return 404 for docs and carry the headers.",
+      "effort": "S",
+      "files": ["backend/app/main.py", "backend/app/config.py", "README.md", "docs/SECURITY.md"]
+    },
+    {
+      "id": "SEC-10",
+      "severity": "P2",
+      "area": "dev exposure",
+      "title": "Next dev server is reachable on the LAN (*:3200)",
+      "evidence": "ss -ltnp shows next-server listening on *:3200 while uvicorn correctly listens on 127.0.0.1:8000; curl http://192.168.68.108:3200/ from this host returned 200. package.json:8 runs 'next dev -p 3200' without a host flag.",
+      "fix": "Change the dev script to 'next dev -H 127.0.0.1 -p 3200' (or always pass -H 127.0.0.1 in docs) so HMR/dev tooling/source are loopback-only. Document that production 'next start' sits behind a TLS reverse proxy and firewall, and add a smoke check that the dev listener is not 0.0.0.0.",
+      "effort": "S",
+      "files": ["package.json", "README.md"]
+    },
+    {
+      "id": "SEC-11",
+      "severity": "P2",
+      "area": "security logging / detection",
+      "title": "No security event logging; unhandled exceptions are swallowed without a log line",
+      "evidence": "No logging or print calls exist anywhere in backend/app; backend/app/main.py:127-137 returns a generic 500 without logging exc; backend/app/routers/auth.py records nothing for OTP failures, 429s or upstream errors. Only uvicorn access logs exist (method/path/status, no outcomes or body), so brute-force, lockout and upstream-abuse attempts are invisible.",
+      "fix": "Add structured JSON logging (stdlib logging + formatter) and emit events: auth.register.success/fail, auth.otp.fail/cap, rate_limit.trip, upstream.timeout/error, unhandled_exception — with request_id, route, outcome, client_ip and sha256(email)[:16]; never log passwords, OTPs, NID/passport/licence numbers, full emails or bodies. Put X-Request-Id into access logs and set alert thresholds on 429 and OTP-failure rates. Add caplog tests asserting the PII strings never appear.",
+      "effort": "M",
+      "files": ["backend/app/main.py", "backend/app/routers/auth.py", "backend/app/logging_config.py"]
+    },
+    {
+      "id": "SEC-12",
+      "severity": "P2",
+      "area": "third-party risk",
+      "title": "Provider appears to email login credentials; Uddol repeats that instruction",
+      "evidence": "Captured provider success response says 'OTP Verification successfull. Please check your mail for login information.' (docs/api/flybookingbd-auth.md:55). Uddol copy says 'Check your inbox for the login information sent by the provider.' (src/components/auth/signup-form.tsx:339-341) and 'then sign in with the details the provider mails you' (:462-464). The login/token scheme is still an open question (README.md:202).",
+      "fix": "Ask the client/provider whether that email contains the password or a one-time temporary credential, its TTL and whether it can be used more than once. Do not build password-reset or login copy that normalises emailed credentials. Until confirmed, change UI copy to a neutral 'check your inbox for the next step' and record the risk and accept decision in docs/SECURITY.md; recommend a reset-link or OTP-based login instead.",
+      "effort": "S",
+      "files": ["src/components/auth/signup-form.tsx", "docs/api/flybookingbd-auth.md", "docs/SECURITY.md"]
+    },
+    {
+      "id": "SEC-13",
+      "severity": "P2",
+      "area": "supply chain",
+      "title": "Python dependencies are unpinned with no lockfile; audits are not reproducible from the repo",
+      "evidence": "backend/requirements.txt:1-5 uses open lower bounds (fastapi>=0.115, uvicorn>=0.30, httpx>=0.27, pydantic[email]>=2.7, pydantic-settings>=2.3) and there is no uv.lock or requirements.lock in the repo. npm audit (prod and full) and uvx pip-audit -r requirements.txt both reported 0 known vulnerabilities on 2026-12-29, but pip-audit resolves floating versions rather than the committed set.",
+      "fix": "Run uv lock (or pip-compile --generate-hashes) and commit exact pins including transitive dependencies; install with uv sync --frozen. Keep package-lock.json and use npm ci. Add CI jobs running npm audit --omit=dev --audit-level=high and uvx pip-audit against the lock, plus Dependabot or Renovate for both ecosystems.",
+      "effort": "S",
+      "files": ["backend/requirements.txt", "backend/requirements-dev.txt", "uv.lock", ".github/workflows/ci.yml"]
+    },
+    {
+      "id": "SEC-14",
+      "severity": "P3",
+      "area": "request tracing",
+      "title": "Request IDs are client-supplied and missing from some error paths",
+      "evidence": "backend/app/main.py:76-77 accepts any client X-Request-Id matching [A-Za-z0-9-]{8,64} and echoes it, so callers can fix or collide correlation IDs. The header is only added after await call_next (main.py:111-113), so the generic 500 handler (main.py:127-137) and CORSMiddleware 400 preflight responses lack it; HTTPException 404/405 return {\"detail\": ...} without request_id (observed on /api/nope and DELETE /api/auth/login).",
+      "fix": "Generate request IDs server-side (or accept a client ID only from trusted proxies and prefix/normalise it), and set X-Request-Id inside a pure-ASGI middleware plus every exception handler so all responses including 500 and CORS failures carry it. Add an HTTPException handler emitting the standard envelope with request_id for 404/405. Tests for 404, 405, preflight and simulated 500 headers.",
+      "effort": "S",
+      "files": ["backend/app/main.py", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "SEC-15",
+      "severity": "P3",
+      "area": "password handling",
+      "title": "Password generator uses Math.random and the password policy is enforced only in the browser",
+      "evidence": "src/components/auth/signup-form.tsx:79-93 builds 16-char passwords with Math.random() and a Math.random shuffle (not a CSPRNG); the 8+/upper/lower/digit/symbol rules live only in client code (:67-77,106-108). backend/app/schemas.py:12 only enforces min_length=8, max_length=128, so the API accepts weak passwords the UI rejects (README.md:72 notes the provider policy is unknown).",
+      "fix": "Replace Math.random with crypto.getRandomValues using modulo-bias-free selection (rejection sampling) for each character. Once the provider confirms its password policy, enforce the same rules in RegisterRequest with a field_validator (keep max_length=128) so the API is the security boundary, and add a backend test asserting weak passwords are rejected.",
+      "effort": "S",
+      "files": ["src/components/auth/signup-form.tsx", "backend/app/schemas.py"]
+    },
+    {
+      "id": "SEC-16",
+      "severity": "P3",
+      "area": "placeholder hygiene",
+      "title": "Use reserved example domains in input placeholders",
+      "evidence": "hello@uddol.example (src/content/site.ts:46) correctly uses a reserved TLD, but the auth input placeholders use 'you@agency.com' (src/components/auth/login-form.tsx:102, src/components/auth/signup-form.tsx:584, src/components/auth/forgot-password-form.tsx:58); agency.com is a real domain not controlled by Uddol. No real PII is embedded anywhere in src/content or components (grep for emails/phones/URLs).",
+      "fix": "Change the placeholder text to 'you@agency.example' (or 'name@example.com') across the three auth forms; keep the real contact address in src/content/site.ts once supplied by the client.",
+      "effort": "S",
+      "files": ["src/components/auth/login-form.tsx", "src/components/auth/signup-form.tsx", "src/components/auth/forgot-password-form.tsx"]
+    }
+  ]
+}

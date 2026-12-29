@@ -1,0 +1,155 @@
+{
+  "role": "10-devops",
+  "findings": [
+    {
+      "id": "DVO-01",
+      "severity": "P1",
+      "area": "ci",
+      "title": "Add a GitHub Actions CI pipeline (backend lint+test, frontend typecheck+lint+build, E2E)",
+      "evidence": "No .github/ directory exists (ls -la .github -> No such file or directory); repo has no workflow/Makefile/pre-commit config. README.md:161-178 relies on a manual, one-off verification log ('next typegen && tsc --noEmit clean, eslint clean, next build clean') that cannot gate future changes.",
+      "fix": "Adopt artifacts/ci.yml as .github/workflows/ci.yml with three jobs: (1) backend on Python 3.14 via astral-sh/setup-uv, uv sync --frozen, ruff check, ruff format --check, pytest (FLYBOOKING_MODE=mock, RATE_LIMIT_ENABLED=false); (2) frontend on Node 26 via actions/setup-node node-version-file .nvmrc, npm ci, npm run typecheck, npm run lint, npm run build with NEXT_PUBLIC_API_BASE_URL='' ; (3) optional E2E job installing Chromium and running npm run test:e2e. Set permissions: contents: read, concurrency cancel-in-progress, job timeouts, and require the workflow on main via branch protection. Prerequisites: commit backend/pyproject.toml + uv.lock, .nvmrc, and @playwright/test in devDependencies.",
+      "effort": "M",
+      "files": [".github/workflows/ci.yml", "backend/pyproject.toml", "backend/uv.lock", ".nvmrc", "package.json"]
+    },
+    {
+      "id": "DVO-02",
+      "severity": "P1",
+      "area": "reproducibility",
+      "title": "Pin backend dependencies with pyproject.toml + uv.lock",
+      "evidence": "backend/requirements.txt:1-5 uses only lower bounds (fastapi>=0.115, uvicorn[standard]>=0.30, httpx>=0.27, pydantic[email]>=2.7, pydantic-settings>=2.3) and requirements-dev.txt:2-3 adds pytest>=8.1 / pytest-asyncio>=0.23; there is no backend/pyproject.toml or uv.lock. A fresh README install currently resolves fastapi 0.170.2, starlette 1.11.2, pytest 9.2.0 (installed in backend/.venv), so the next contributor or CI run can silently get different versions.",
+      "fix": "Add backend/pyproject.toml (artifacts/backend-pyproject.toml) with requires-python '>=3.14,<3.15', dependencies, a dev dependency-group (pytest, ruff), and [tool.pytest.ini_options]/[tool.ruff]; run `cd backend && uv lock` and commit backend/uv.lock; switch installs and CI to `uv sync --frozen`; remove requirements.txt, requirements-dev.txt and pytest.ini once the lock is committed; update README quick start accordingly.",
+      "effort": "M",
+      "files": ["backend/pyproject.toml", "backend/uv.lock", "backend/requirements.txt", "backend/requirements-dev.txt", "backend/pytest.ini", "README.md"]
+    },
+    {
+      "id": "DVO-03",
+      "severity": "P1",
+      "area": "safety",
+      "title": "Default to mock provider mode in code and .env.example, not live",
+      "evidence": "backend/app/config.py:14 `flybooking_mode: str = \"live\"`; backend/.env.example:3 `FLYBOOKING_MODE=live`; README.md:23 tells contributors `cp .env.example .env  # edit if needed (live is the default)`. Following the README and clicking signup on /auth/signup POSTs registration + OTP verification to the real https://api.flybookingbd.com/v1, violating the no-live-writes rule. Tests are unaffected because they construct Settings explicitly (backend/tests/test_api.py:44-50 for live+MockTransport, :56-60 for mock).",
+      "fix": "Change Settings.flybooking_mode default to 'mock' (config.py:14) and set FLYBOOKING_MODE=mock in backend/.env.example. Production/deploy environments set FLYBOOKING_MODE=live explicitly (compose.yaml already passes UDDOL_MODE). Add a startup log line warning when mode is live and add a README warning banner. Update README.md:23,87-94 and the Verification log note accordingly.",
+      "effort": "S",
+      "files": ["backend/app/config.py", "backend/.env.example", "README.md"]
+    },
+    {
+      "id": "DVO-04",
+      "severity": "P1",
+      "area": "deployment",
+      "title": "Define production topology and env contract: same-origin proxy, explicit API base, HTTPS/HSTS, release process",
+      "evidence": "src/lib/api.ts:3-5 falls back to `http://localhost:8000` when NEXT_PUBLIC_API_BASE_URL is unset, so a production build without the env var ships a bundle that calls localhost from every visitor's browser. Only .env.example (1 var) exists; no .env.production.example, no deployment docs, no reverse-proxy config. Backend defaults FRONTEND_ORIGINS to localhost only (config.py:11) and has no HSTS/security headers. next.config.ts lacks poweredByHeader:false (curl -I http://127.0.0.1:3200/ shows `X-Powered-By: Next.js`); uvicorn emits `server: uvicorn`. Version is duplicated (package.json 0.1.0, main.py:67 '0.1.0'), no CHANGELOG/tags.",
+      "fix": "Adopt DEPLOYMENT.md and artifacts (Caddyfile, compose.yaml, Dockerfile.*): one public origin behind Caddy/nginx, `/api/*` -> FastAPI:8000, everything else -> Next:3000, ports 8000/3000 unpublished, NEXT_PUBLIC_API_BASE_URL='' (same-origin), FRONTEND_ORIGINS=https://<domain>, HTTPS redirect + HSTS max-age=15552000, nosniff/referrer/frame headers, strip Server/X-Powered-By. Add a next.config.ts build guard that throws when NODE_ENV=production and NEXT_PUBLIC_API_BASE_URL is undefined (empty string allowed), set poweredByHeader:false, and add .env.production.example plus CHANGELOG.md and a v0.1.0 tag.",
+      "effort": "M",
+      "files": ["next.config.ts", ".env.production.example", "DEPLOYMENT.md", "Caddyfile", "compose.yaml", "README.md"]
+    },
+    {
+      "id": "DVO-05",
+      "severity": "P1",
+      "area": "observability",
+      "title": "Add backend logging; log unhandled exceptions and request context; document alerting",
+      "evidence": "`grep -rn 'logging\\|logger' backend/app backend/tests` returns 0 matches. backend/app/main.py:127-137 registers an Exception handler that returns a 500 envelope but never logs exc or the traceback, so production errors are invisible. No request duration, status or upstream-failure logging exists; /api/health (main.py:142-144) returns only mode.",
+      "fix": "Add a small logging module (stdlib logging, LOG_LEVEL env, JSON/key=value formatter to stdout). Log one completion line per request from the existing request_context middleware with request_id, method, path, status, duration_ms, mode. In unhandled_handler call logger.exception('unhandled_error request_id=%s', rid). Log upstream 502/504 with request_id, status, elapsed_ms but never bodies/PII. Define the baseline alerts in DEPLOYMENT.md §5 (5xx rate, 502/504 spikes, 429 rate, TLS expiry, synthetics).",
+      "effort": "M",
+      "files": ["backend/app/main.py", "backend/app/logging.py", "DEPLOYMENT.md"]
+    },
+    {
+      "id": "DVO-06",
+      "severity": "P1",
+      "area": "reliability",
+      "title": "Document/enforce single-worker API and proxy IP handling for in-memory limits and OTP guard",
+      "evidence": "backend/app/ratelimit.py:7-21 stores counters in an in-process dict; backend/app/guard.py:12-51 stores OTP attempts and asyncio.Lock single-flight in process memory. backend/app/main.py:81 derives the rate-limit key from request.client.host. Running uvicorn with multiple workers/replicas silently multiplies all limits and breaks the per-email lock, and behind a reverse proxy without trusted proxy headers every user is bucketed under the proxy IP (shared 429s). README:54,81 calls the state 'soft in-process' but states no deployment constraint.",
+      "fix": "Deploy FastAPI as a single worker (Dockerfile.api default) and state the constraint in README/DEPLOYMENT.md. Run uvicorn with --proxy-headers and FORWARDED_ALLOW_IPS set to the proxy IP/CIDR (compose.yaml uses '*' only because 8000 is unpublished). Document that state resets on restart. If horizontal scaling is required later, move SlidingWindowLimiter and AttemptGuard state to Redis (TTL keys) before adding replicas.",
+      "effort": "S",
+      "files": ["backend/app/main.py", "backend/app/ratelimit.py", "backend/app/guard.py", "Dockerfile.api", "compose.yaml", "DEPLOYMENT.md", "README.md"]
+    },
+    {
+      "id": "DVO-07",
+      "severity": "P1",
+      "area": "testing",
+      "title": "Add an automated Playwright E2E harness and npm scripts",
+      "evidence": "package.json:5-11 exposes only dev/build/start/lint/typecheck; @playwright/test is not in devDependencies; no playwright.config.ts or e2e/ directory exists. README.md:168-177 documents browser E2E as a manual one-off session only, so no frontend flow is regression-tested in CI.",
+      "fix": "Install @playwright/test and commit playwright.config.ts (artifacts/playwright.config.ts) whose webServer entries always launch FastAPI with FLYBOOKING_MODE=mock on 127.0.0.1:8000 and Next dev on 127.0.0.1:3200 (reuseExistingServer:false so live servers can never be targeted). Add e2e/smoke.spec.ts (artifacts/e2e-smoke.spec.ts) covering health mode=mock, deterministic DAC->CXB sample search, home render/no console errors/no horizontal overflow, and login page render. Add scripts test:e2e / test:e2e:ui and wire the optional e2e CI job. Extend with mock-auth and search->book flows in wave 2; never submit real registration.",
+      "effort": "M",
+      "files": ["package.json", "playwright.config.ts", "e2e/smoke.spec.ts", ".github/workflows/ci.yml", ".gitignore", "eslint.config.mjs"]
+    },
+    {
+      "id": "DVO-08",
+      "severity": "P2",
+      "area": "testing",
+      "title": "Configure pytest/ruff properly; fix `pytest -W error` crash from unused pytest-asyncio",
+      "evidence": "backend/pytest.ini has only pythonpath/testpaths (3 lines); no ruff config exists. `cd backend && .venv/bin/python -m pytest -q -W error` aborts with INTERNALERROR: pytest_asyncio/plugin.py:306 PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset. pytest-asyncio==1.5.0 is installed via requirements-dev.txt:3 but there are 0 async tests (`grep -c 'async def test_' tests/test_api.py` -> 0). Plain pytest also emits a StarletteDeprecationWarning about httpx.",
+      "fix": "Move pytest config into backend/pyproject.toml ([tool.pytest.ini_options]: pythonpath=['.'], testpaths=['tests'], addopts='-q', filterwarnings=['error','ignore:Using `httpx` with `starlette.testclient` is deprecated']) and drop pytest-asyncio (or set asyncio_default_fixture_loop_scope='function' if async tests are planned). Add [tool.ruff] target-version='py314', line-length=100, lint.select=['E','F','I','B','UP','SIM'] (see artifacts/backend-pyproject.toml). Verify `uv run pytest` and `uv run ruff check .` pass; run `ruff format` once.",
+      "effort": "S",
+      "files": ["backend/pyproject.toml", "backend/pytest.ini", "backend/requirements-dev.txt", "backend/tests/test_api.py"]
+    },
+    {
+      "id": "DVO-09",
+      "severity": "P2",
+      "area": "dx",
+      "title": "Add pre-commit hooks and a formatter gate",
+      "evidence": "No .pre-commit-config.yaml, .editorconfig or format script exists (ls -> No such file; package.json has no format script; README lists only typecheck/lint/build). Python style and frontend lint are only enforced if a contributor remembers to run commands manually; there is no CI yet either.",
+      "fix": "Adopt artifacts/pre-commit-config.yaml (pre-commit-hooks: whitespace/EOF/yaml/json/private-key/large-file; astral-sh/ruff-pre-commit for backend; local eslint hook on staged src files; typecheck at pre-push) and artifacts/dot-editorconfig. Document `uv tool install pre-commit && pre-commit install` in README. Run `pre-commit autoupdate` when adopting to pin current hook revisions. Keep pre-push lightweight; leave build/E2E/pytest to CI.",
+      "effort": "S",
+      "files": [".pre-commit-config.yaml", ".editorconfig", "README.md"]
+    },
+    {
+      "id": "DVO-10",
+      "severity": "P2",
+      "area": "dx",
+      "title": "Add a Makefile + package scripts and pin runtime versions (.nvmrc, .python-version, engines, packageManager)",
+      "evidence": "No Makefile, .nvmrc, .python-version, engines or packageManager fields exist; package.json scripts lack api:dev/api:test/test:e2e/check. README quick start requires ~8 manual commands across two stacks. Current environment: Node v26.14.0, npm 11.21.3, Python 3.14.10, uv 0.12.9; Next's own engines only requires node>=20.9, so CI/contributors can silently diverge.",
+      "fix": "Commit .nvmrc (26), .python-version (3.14), package.json engines {node:'>=26 <27', npm:'>=11'} + packageManager 'npm@11.21.3', the scripts from artifacts/frontend-package-changes.md (api:dev, api:dev:mock, api:test, api:lint, test:e2e, check) and artifacts/Makefile (setup, api, api-mock, web, check, e2e, clean). Update README Quick start to use `make setup` / `make api-mock` / `make web`.",
+      "effort": "S",
+      "files": ["Makefile", ".nvmrc", ".python-version", "package.json", "README.md"]
+    },
+    {
+      "id": "DVO-11",
+      "severity": "P2",
+      "area": "configuration",
+      "title": "Complete backend/.env.example and make the backend .env path independent of CWD",
+      "evidence": "backend/app/config.py:6-32 defines 18 Settings fields, but backend/.env.example documents only 7; missing ENVIRONMENT, FLYBOOKING_CONNECT_TIMEOUT_S, OTP_MAX_ATTEMPTS, RATE_LIMIT_ENABLED and all six RL_* limits (documented only in README table prose, and README omits the RL_* names). config.py:7 uses env_file='.env', resolved against the process CWD, so launching uvicorn from the repo root silently ignores backend/.env and falls back to live defaults; no .env or .env.local is currently present, which is why defaults silently drive the running dev servers.",
+      "fix": "Rewrite backend/.env.example to list every field with its default and a safety comment (FLYBOOKING_MODE=mock after DVO-03, RATE_LIMIT_ENABLED=true, RL_* values, OTP_MAX_ATTEMPTS=5, connect timeout, ENVIRONMENT=development). In config.py set env_file to an absolute path `Path(__file__).resolve().parents[1] / '.env'` so it works regardless of CWD. Add a root .env.example comment pointing to .env.local and add .env.production.example per DEPLOYMENT.md.",
+      "effort": "S",
+      "files": ["backend/.env.example", "backend/app/config.py", ".env.example", ".env.production.example", "README.md"]
+    },
+    {
+      "id": "DVO-12",
+      "severity": "P2",
+      "area": "deployment",
+      "title": "Provide container artifacts (Dockerfiles, compose, .dockerignore) or explicitly document a non-container path",
+      "evidence": "No Dockerfile, compose file or .dockerignore exists (ls -> No such file). next.config.ts lacks output:'standalone'. Deployment currently depends on an undocumented manual process (two long-running dev servers), and there is no parity between the host toolchain (Node 26/uv/Python 3.14) and a production host.",
+      "fix": "If containers are the target: adopt artifacts/Dockerfile.api (python:3.14-slim + uv sync --frozen --no-dev, non-root uid 10001, HEALTHCHECK, single worker, --proxy-headers), artifacts/Dockerfile.web (node:26-slim multi-stage, next/font builds at build time, requires output:'standalone'), artifacts/compose.yaml (Caddy 80/443 -> api/web on a private network, mock default, no published 8000/3000) and artifacts/dockerignore. If the client deploys to Vercel + managed Python instead, document that topology and skip compose; either way, don't leave deployment implicit. Trade-off: +2 images to maintain, but reproducible and rollback-able by tag.",
+      "effort": "M",
+      "files": ["Dockerfile.api", "Dockerfile.web", "compose.yaml", ".dockerignore", "next.config.ts", "DEPLOYMENT.md"]
+    },
+    {
+      "id": "DVO-13",
+      "severity": "P2",
+      "area": "legal/build",
+      "title": "Add third-party font/licence notices and address build-time Google Fonts dependency",
+      "evidence": "src/app/layout.tsx:2 imports Instrument_Serif, Manrope and Noto_Sans_Bengali from next/font/google; Next downloads and self-hosts these at build time (network required to fonts.googleapis.com/fonts.gstatic.com) and redistributes the woff2 files. No LICENSE, THIRD_PARTY_NOTICES, licenses/ directory or licence section exists in README; OFL 1.1 requires the licence notice to accompany redistributed font files.",
+      "fix": "Add THIRD_PARTY_NOTICES.md (artifacts/THIRD_PARTY_NOTICES.md) listing the three OFL 1.1 fonts and the runtime dependency licences, copy the full OFL texts to licenses/fonts/<family>/OFL.txt, and add a LICENSE or proprietary notice for the project. Decide the build policy: accept the external fetch (document that CI/build hosts need outbound HTTPS) or migrate to next/font/local with committed woff2 files for hermetic builds. Add a licence section to README.",
+      "effort": "S",
+      "files": ["THIRD_PARTY_NOTICES.md", "LICENSE", "licenses/fonts/OFL.txt", "README.md", "src/app/layout.tsx"]
+    },
+    {
+      "id": "DVO-14",
+      "severity": "P2",
+      "area": "docs",
+      "title": "Bring README up to contributor/operator standard (prerequisites, tests, deploy, safety, accurate env tables)",
+      "evidence": "README has no Prerequisites/version section and no Node/npm/uv requirement (current env Node 26.14.0/npm 11.21.3/Python 3.14.10/uv 0.12.9); no E2E/test-running section beyond one backend pytest line and 'Checks: typecheck/lint/build'; no deployment/Docker/CI/licence/contributing/troubleshooting sections; hard-codes '29 tests' (README.md:28,154) and keeps a manual 'Verification log' (161-178); recommends `npm install` (33) instead of `npm ci`; env table omits 11 Settings keys documented in prose elsewhere. Verified accurate: `cd backend && .venv/bin/python -m pytest -q` -> 29 passed; `npm run lint` -> exit 0; curl localhost:8000/api/health and localhost:3200/ -> 200.",
+      "fix": "Apply the sections in artifacts/README-sections.md: Prerequisites table (Node 26, npm 11, Python 3.14 via uv, uv 0.12.x), Makefile-based Quick start, `npm ci`, mock-mode safety banner, Tests & checks section (make check, make e2e, build), Deployment pointer to DEPLOYMENT.md, Troubleshooting, Licence. Replace hard-coded test count with commands; mark the Verification log as historical or replace with CI status once DVO-01 lands. Keep README quick-start commands copy-paste accurate after the pyproject migration.",
+      "effort": "S",
+      "files": ["README.md", "docs/deployment.md"]
+    },
+    {
+      "id": "DVO-15",
+      "severity": "P3",
+      "area": "repo-hygiene",
+      "title": "Prune/relocate large third-party research snapshots and extend .gitignore",
+      "evidence": "git ls-files counts 478 tracked files; 393 (82%) are under docs/research, 5.6 MB of 6.3 MB tracked. These include 18 captured third-party HTML/gzip snapshots such as docs/research/01-gozayaan-home/data/home.html, docs/research/03-sharetrip-home/data/raw-login.html.gz and raw-signup.html.gz, and docs/research/09-flybookingbd-api/data/flyghuri/fg_login.html. .gitignore ignores docs/research/**/screens and raw/ but not these data/*.html files. .gitignore also lacks backend/.ruff_cache/, .coverage/htmlcov, playwright-report/, test-results/, backend/.mypy_cache/. Current hygiene that is already good: no node_modules, .next, .venv, .env, or tsbuildinfo tracked (verified via git ls-files).",
+      "fix": "Decide whether raw captured reference pages belong in the product repository at all: keep reports + SYNTHESIS + derived redacted JSON in git, move raw HTML/gz captures to an external archive (or Git LFS) and add ignore patterns; scan the removed material for cookies/tokens/PII (security audit). Append artifacts/dot-gitignore-additions (ruff/mypy caches, coverage, playwright-report, test-results, *.log, editor dirs) and add playwright-report/** + test-results/** to eslint.config.mjs globalIgnores so generated reports are never linted.",
+      "effort": "S",
+      "files": [".gitignore", "eslint.config.mjs", "docs/research/"]
+    }
+  ]
+}

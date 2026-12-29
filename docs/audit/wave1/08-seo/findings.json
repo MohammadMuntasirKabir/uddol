@@ -1,0 +1,240 @@
+{
+  "role": "08-seo",
+  "findings": [
+    {
+      "id": "SEO-01",
+      "severity": "P1",
+      "area": "canonicalisation",
+      "title": "Add self-referencing canonicals and metadataBase on every route",
+      "evidence": "All 17 routes: 0 `<link rel=\"canonical\">` (curl of /, /about, /offers, /faq, /flights/search, /account, /auth/*); `src/app/layout.tsx:26-33` exports only title + description; no `metadataBase` anywhere (`grep -rn metadataBase src` → no matches).",
+      "fix": "Set `metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? \"http://localhost:3200\")` in `src/app/layout.tsx`. Do NOT put `alternates.canonical` in the root layout (it would be inherited by every route). Add `src/lib/seo.ts` `pageMetadata(key)` that sets `alternates: { canonical: path }` from `src/content/seo.ts` for every indexable route: `/` `/offers` `/stays` `/holidays` `/visa` `/about` `/contact` `/faq` `/terms` `/privacy`. Omit canonical on noindex routes. Verify each head has an absolute canonical equal to its SITE_URL + path.",
+      "effort": "M",
+      "files": [
+        "src/app/layout.tsx",
+        "src/lib/seo.ts",
+        "src/content/seo.ts",
+        "src/app/(site)/page.tsx",
+        "src/app/(site)/offers/page.tsx",
+        "src/app/(site)/about/page.tsx",
+        "src/app/(site)/faq/page.tsx"
+      ]
+    },
+    {
+      "id": "SEO-02",
+      "severity": "P1",
+      "area": "titles & descriptions",
+      "title": "Replace the shared placeholder meta description and one-word page titles with unique per-route metadata",
+      "evidence": "Every route returns the same description: \"Uddol is a Bangladesh-based travel platform for flights, stays, holidays and visas. Placeholder copy — final content pending.\" (curl of all 16 routes + 404). Page exports set title only, e.g. `src/app/(site)/faq/page.tsx:7`, `src/app/(site)/offers/page.tsx:8`, `src/app/(site)/visa/page.tsx:4`. Titles render as \"Offers · Uddol\", \"Visa · Uddol\". Home H1 (`src/app/(site)/page.tsx:57`) is \"A little lift for every journey.\" with no travel intent.",
+      "fix": "Create `src/content/seo.ts` with per-route `{ path, title, description, noindex?, inSitemap? }` (unique 50–60 char titles, 140–158 char descriptions; no 'Placeholder copy' wording; keep honest 'sample fares' where relevant; keep swappable per rule #4). Keep the existing `%s · Uddol` template and set home title as `{ absolute: \"Uddol — flights, stays and visas from Bangladesh\" }`. Suggested titles: About → \"About Uddol — a calmer way to travel from Bangladesh\"; FAQ → \"Flight, booking and account FAQs\"; Stays → \"Stays in Bangladesh & beyond\"; Holidays → \"Small-group holidays from Bangladesh\"; Visa → \"Visa support & document checklists\"; Offers → \"Launch offers & rewards (sample)\"; Contact → \"Contact Uddol\"; Terms → \"Terms & conditions\"; Privacy → \"Privacy policy\". Move the home H1 keyword into the final content pack.",
+      "effort": "M",
+      "files": [
+        "src/content/seo.ts",
+        "src/app/layout.tsx",
+        "src/app/(site)/page.tsx",
+        "src/app/(site)/about/page.tsx",
+        "src/app/(site)/contact/page.tsx",
+        "src/app/(site)/faq/page.tsx",
+        "src/app/(site)/offers/page.tsx",
+        "src/app/(site)/stays/page.tsx",
+        "src/app/(site)/holidays/page.tsx",
+        "src/app/(site)/visa/page.tsx",
+        "src/app/(site)/terms/page.tsx",
+        "src/app/(site)/privacy/page.tsx"
+      ]
+    },
+    {
+      "id": "SEO-03",
+      "severity": "P1",
+      "area": "crawl control",
+      "title": "Serve robots.txt and sitemap.xml (currently 404 HTML)",
+      "evidence": "`curl -s -o /dev/null -w '%{http_code} %{content_type}' http://127.0.0.1:3200/robots.txt` → `404 text/html`; `/sitemap.xml` → `404 text/html`; `find src/app -maxdepth 1` shows no robots.ts/sitemap.ts/manifest.ts; no `public/` directory.",
+      "fix": "Add `src/app/robots.ts` → when indexable: `{ rules: [{ userAgent: \"*\", allow: \"/\" }], sitemap: `${SITE_URL}/sitemap.xml`, host: SITE_URL }`; when not indexable: `{ rules: [{ userAgent: \"*\", disallow: \"/\" }] }`. Do not disallow noindex routes (Google must crawl them to read the meta noindex). Add `src/app/sitemap.ts` with the 10 indexable marketing routes from `src/content/seo.ts` (`/` `/offers` `/stays` `/holidays` `/visa` `/about` `/contact` `/faq` `/terms` `/privacy`), absolute URLs from `SITE_URL`, no speculative `lastModified`, and exclude `/flights/search`, `/flights/book`, `/account`, `/auth/*`. Both files are static by default; add `export const dynamic = \"force-static\"` if env reads make them dynamic.",
+      "effort": "S",
+      "files": [
+        "src/app/robots.ts",
+        "src/app/sitemap.ts",
+        "src/lib/seo.ts",
+        "src/content/seo.ts"
+      ]
+    },
+    {
+      "id": "SEO-04",
+      "severity": "P1",
+      "area": "indexation leaks",
+      "title": "Noindex the utility and dynamic pages (search, booking, account, auth)",
+      "evidence": "All routes return 200 with no `<meta name=\"robots\">`; only `/does-not-exist` carries the auto noindex. `/flights/search` returns 200 for arbitrary `from/to/depart` combinations (`?from=ZZZ&to=QQQ&depart=notadate` → 200); `/flights/book` and `/account` return 200 with a skeleton only in HTML (`<main>` text length 0, no H1); `/auth/signup`, `/auth/login`, `/auth/forgot-password` are 200 and indexable with sidebar copy; titles \"Passenger details · Uddol\", \"Your account · Uddol\".",
+      "fix": "For `/flights/search`, `/flights/book`, `/account`, `/auth/signup`, `/auth/login`, `/auth/forgot-password` return `robots: { index: false, follow: true }` from their metadata (use a `noindex: true` flag in `pageMetadata`). Exclude them from the sitemap. Keep them out of robots.txt Disallow so the noindex is discoverable. Give `/flights/book` and `/account` a server-rendered shell H1 ('Passenger details', 'Your account') outside the client-only view if these pages are ever previewed; otherwise noindex is the primary control. Do not block query strings with robots.txt as well.",
+      "effort": "S",
+      "files": [
+        "src/content/seo.ts",
+        "src/lib/seo.ts",
+        "src/app/(site)/flights/search/page.tsx",
+        "src/app/(site)/flights/book/page.tsx",
+        "src/app/(site)/account/page.tsx",
+        "src/app/auth/signup/page.tsx",
+        "src/app/auth/login/page.tsx",
+        "src/app/auth/forgot-password/page.tsx"
+      ]
+    },
+    {
+      "id": "SEO-05",
+      "severity": "P1",
+      "area": "social metadata",
+      "title": "Add Open Graph/Twitter metadata and a branded 1200×630 OG image",
+      "evidence": "0 `og:*` and 0 `twitter:*` tags on every route (head inspection of 17 URLs); no `opengraph-image.*` / `twitter-image.*`; no image assets in repo besides `src/app/icon.svg` (315 B, 64×64) and `src/app/favicon.ico`.",
+      "fix": "In root metadata add `openGraph: { type: \"website\", siteName: \"Uddol\", locale: \"en_BD\" }` and `twitter: { card: \"summary_large_image\" }`; have `pageMetadata` add `openGraph.title/description/url`, `twitter.title/description` and explicit `images: [{ url: \"/og/uddol-og.png\", width: 1200, height: 630, alt: \"Uddol — flights, stays and visas\" }]` (twitter `images: [\"/og/uddol-og.png\"]`). Generate and commit `public/og/uddol-og.png` once from a 1200×630 paper-and-ink composition (cream #F6F0E4, ink #142019, marigold #E8922E, wordmark + tagline + route motif) using `next/og` `ImageResponse` in a Node script or a Chromium screenshot; no external URLs. Explicit `images` avoids the OG image being dropped when a child page overrides `openGraph`. Per-section cards can be added later by colocating `opengraph-image.tsx`.",
+      "effort": "M",
+      "files": [
+        "src/app/layout.tsx",
+        "src/lib/seo.ts",
+        "src/content/seo.ts",
+        "public/og/uddol-og.png"
+      ]
+    },
+    {
+      "id": "SEO-06",
+      "severity": "P1",
+      "area": "structured data",
+      "title": "Add site-wide Organization + WebSite JSON-LD and a safe JsonLd component",
+      "evidence": "0 `<script type=\"application/ld+json\">` blocks across all routes (curl/grep of 17 URLs); no schema/JsonLd component exists (`grep -rn 'ld+json' src` → none).",
+      "fix": "Add `src/lib/schema.ts` + `src/components/json-ld.tsx` (server component rendering `<script type=\"application/ld+json\" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, \"\\\\u003c\") }} />`) and render one `@graph` in `src/app/layout.tsx`: Organization (`@id: ${SITE_URL}/#organization`, name \"Uddol\", alternateName \"উড়াল\", url, logo ImageObject with `${SITE_URL}/icon.svg` or a 512px PNG, areaServed `BD`) and WebSite (`@id: ${SITE_URL}/#website`, url, name, inLanguage `en-BD`, publisher ref). Do not include `sameAs`, contactPoint, ratings, offers or licence claims until real data exists. FAQPage only after final copy, generated from the same `faqs` array that is visibly rendered; BreadcrumbList only if a visible breadcrumb trail is added (IA is flat today).",
+      "effort": "M",
+      "files": [
+        "src/lib/schema.ts",
+        "src/components/json-ld.tsx",
+        "src/app/layout.tsx",
+        "src/content/seo.ts"
+      ]
+    },
+    {
+      "id": "SEO-07",
+      "severity": "P2",
+      "area": "environments & indexing gate",
+      "title": "Gate indexing by environment and add NEXT_PUBLIC_SITE_URL",
+      "evidence": "`.env.example` documents only `NEXT_PUBLIC_API_BASE_URL`; `grep -rn NEXT_PUBLIC_SITE_URL` → no matches; the running dev/preview server is indexable (no robots meta, no robots.txt); no `X-Robots-Tag` headers (HEAD / shows only Next headers).",
+      "fix": "Add `NEXT_PUBLIC_SITE_URL` (no trailing slash) and `NEXT_PUBLIC_SITE_INDEXABLE` (default off) to `.env.example` and README. Centralise in `src/lib/seo.ts`: `SITE_URL`, `IS_INDEXABLE = process.env.NEXT_PUBLIC_SITE_INDEXABLE === \"true\"`. When off: robots.ts disallows `/`, default metadata `robots: { index: false, follow: false }`, and add `X-Robots-Tag: noindex, nofollow` for `/:path*` via `next.config.ts` `headers()`. Production deploy sets `NEXT_PUBLIC_SITE_INDEXABLE=true`; staging/preview stays off. Note NEXT_PUBLIC_* values are inlined at build time.",
+      "effort": "S",
+      "files": [
+        "src/lib/seo.ts",
+        "src/app/robots.ts",
+        "next.config.ts",
+        ".env.example",
+        "README.md"
+      ]
+    },
+    {
+      "id": "SEO-08",
+      "severity": "P2",
+      "area": "heading structure / search page",
+      "title": "Fix the empty search H1, raw-code SSR heading, duplicated Filters heading and missing no-param state",
+      "evidence": "SSR `GET /flights/search` (no params) → `<title>Flight results · Uddol</title>` and `<h1>→</h1>` with only filters/skeleton and no message/empty state; with params → `<h1>DAC → CXB</h1>` (raw IATA codes; city names only after client fetch), results absent from HTML (`aria-busy=true`); `<h2>Filters</h2>` appears twice in the DOM (desktop aside + mobile `<details>`, `src/components/flights/flight-results.tsx:220-269`, `src/components/flights/filter-panel.tsx:85`).",
+      "fix": "Make the H1 server-safe: derive city names from query/server catalog or fall back to \"Search flights\" when from/to are absent; never render an empty arrow. For the no-param/invalid state render a proper empty state with H1 \"Search flights\" and a link back to the home search widget instead of a bare filter shell. Give the page `title: \"Flight search\"` via `pageMetadata` (noindex). Render FilterPanel once and reposition with CSS, or hide the duplicate heading from the outline/AT (`headingHidden` prop) so only one `<h2>Filters</h2>` exists. If route pages become indexable later, server-render results and use `generateMetadata({ searchParams })`; do not index the current sample-data search.",
+      "effort": "M",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/filter-panel.tsx",
+        "src/app/(site)/flights/search/page.tsx"
+      ]
+    },
+    {
+      "id": "SEO-09",
+      "severity": "P2",
+      "area": "heading structure / landmarks",
+      "title": "Auth pages start with an H2 and have no <main> landmark",
+      "evidence": "`/auth/signup`, `/auth/login`, `/auth/forgot-password`: rendered heading order is `<h2>` (sidebar \"One account for flights, stays and the paperwork in between.\", `src/app/auth/layout.tsx:48`) then `<h1>` (form); the auth layout has no `<main>` or `<header>` landmarks (right column is a plain `<div>`, `src/app/auth/layout.tsx:71-91`).",
+      "fix": "Change the sidebar tagline `<h2>` to `<p>` (decorative marketing copy) and wrap the right-hand content container (`src/app/auth/layout.tsx:89`) in `<main>`; optionally mark the top link row as `<header>` and the sidebar as `<aside aria-label=\"About Uddol accounts\">`. Verify the first heading in DOM order is the page H1 on all three auth pages.",
+      "effort": "S",
+      "files": [
+        "src/app/auth/layout.tsx"
+      ]
+    },
+    {
+      "id": "SEO-10",
+      "severity": "P2",
+      "area": "thin content",
+      "title": "Decide the index status of placeholder verticals and sample offers",
+      "evidence": "Main-content text after SSR: `/stays` 663 chars, `/holidays` 672, `/visa` 632, `/offers` 751 (explicit \"sample rewards only, no live promotion\"); all four are 200, indexable, linked from header/footer, with one-word titles (\"Stays · Uddol\"). `/offers` contains sample codes FIRSTLIFT/WEEKENDER.",
+      "fix": "Before launch either (a) expand `/stays`, `/holidays`, `/visa`, `/offers` to genuinely useful 300–500+ word content with distinct descriptions and keep them in the sitemap, or (b) set `noindex, follow` and keep them out of the sitemap until final content lands. Keep the honest 'sample' labelling either way and do not add Offer/Product/Review schema for sample promotions.",
+      "effort": "S",
+      "files": [
+        "src/content/pages.ts",
+        "src/content/home.ts",
+        "src/app/(site)/stays/page.tsx",
+        "src/app/(site)/holidays/page.tsx",
+        "src/app/(site)/visa/page.tsx",
+        "src/app/(site)/offers/page.tsx",
+        "src/content/seo.ts"
+      ]
+    },
+    {
+      "id": "SEO-11",
+      "severity": "P2",
+      "area": "icons & manifest",
+      "title": "Add a web manifest, apple-touch-icon and theme-color (manifest currently 404)",
+      "evidence": "`/manifest.webmanifest` → 404 text/html; head contains only `<link rel=\"icon\" href=\"/favicon.ico…\" sizes=\"48x48\">` and `<link rel=\"icon\" href=\"/icon.svg…\" sizes=\"any\">`; no `<link rel=\"manifest\">`, no apple-touch-icon, no `<meta name=\"theme-color\">`; `src/app/layout.tsx` has no `viewport` export; `src/app/icon.svg` is a 64×64 viewBox.",
+      "fix": "Add `src/app/manifest.ts` (`name: \"Uddol\"`, `short_name: \"Uddol\"`, description, `start_url: \"/\"`, `display: \"standalone\"`, `background_color`/`theme_color: \"#F6F0E4\"`, `lang: \"en-BD\"`, icons: `/icon.svg` sizes `any` + generated 192×192 and 512×512 PNGs under `public/icons/`), and reference `manifest: \"/manifest.webmanifest\"` in root metadata. Add `src/app/apple-icon.tsx` (`ImageResponse` 180×180 from the icon geometry) and `export const viewport: Viewport = { themeColor: \"#F6F0E4\", colorScheme: \"light\" }` in `src/app/layout.tsx`. Generate PNGs locally from the existing `icon.svg` (no external assets).",
+      "effort": "S",
+      "files": [
+        "src/app/manifest.ts",
+        "src/app/apple-icon.tsx",
+        "src/app/layout.tsx",
+        "src/app/icon.svg"
+      ]
+    },
+    {
+      "id": "SEO-12",
+      "severity": "P2",
+      "area": "language / BD market",
+      "title": "Mark Bengali text with lang=bn and settle the Bangla/English locale and hreflang strategy",
+      "evidence": "`<html lang=\"en\">` on every route; Bengali `উড়াল` is rendered without a language tag in `src/components/wordmark.tsx:22-23` and the home stamp (`src/content/home.ts:8`); no `alternates.languages`/`hreflang` tags, no `/bn` route, despite `Noto_Sans_Bengali` being loaded (`src/app/layout.tsx:19-24`) and a Bangladesh-first audience. No hreflang exists (correctly, since there are no translations).",
+      "fix": "Immediate: add `lang=\"bn\"` to the Bengali wordmark/stamp spans (and any other Bangla text). Do not emit hreflang for non-existent locales. Open decision: if a Bangla edition is planned, use a path prefix (`/bn/...`) with reciprocal `alternates.languages` (`en-BD`, `bn-BD`, `x-default`), translated metadata, per-locale `<html lang>`, and sitemap `alternates`; never use cookies/JS for locale SEO. If English-only, keep `lang=\"en\"` (optionally `en-BD`) and accept the Bangla-query gap. Add to client open questions.",
+      "effort": "M",
+      "files": [
+        "src/components/wordmark.tsx",
+        "src/content/home.ts",
+        "src/app/layout.tsx",
+        "src/lib/seo.ts"
+      ]
+    },
+    {
+      "id": "SEO-13",
+      "severity": "P2",
+      "area": "URL / IA strategy",
+      "title": "No indexable flights hub: primary nav 'Flights' is a fragment and search is utility-only",
+      "evidence": "`src/content/site.ts:8` and the footer link 'Flights' to `/#search-ticket`; no `/flights` route exists (`find src/app`); home destination cards link to `/flights/search?from=DAC&to=…` which is (and should be) noindex; therefore the site has no indexable landing page targeting flight demand.",
+      "fix": "Add an indexable `/flights` landing page (H1 'Flights from Bangladesh', honest sample-fares note, search entry point, popular routes, short FAQ, unique title/description), point header/footer 'Flights' to `/flights`, add it to the sitemap and canonical map. Keep the home `#search-ticket` anchor for the hero. Only add programmatic route pages (`/flights/dhaka-to-coxs-bazar`) once live inventory and unique content exist; keep query-param search noindex.",
+      "effort": "M",
+      "files": [
+        "src/app/(site)/flights/page.tsx",
+        "src/content/site.ts",
+        "src/content/seo.ts",
+        "src/app/sitemap.ts"
+      ]
+    },
+    {
+      "id": "SEO-14",
+      "severity": "P3",
+      "area": "heading structure",
+      "title": "Remove footer H2 noise and give FAQ questions heading semantics",
+      "evidence": "Every public page emits 4 footer `<h2>` ('Explore', 'Company', 'Legal', 'Say hello') via `src/components/site-footer.tsx:26,42` (e.g. `/faq` outline is H1 then 4 footer H2s); `/faq` question text lives only inside `<summary>` (`src/app/(site)/faq/page.tsx:25-35`), not H2/H3.",
+      "fix": "Replace the footer column `<h2>` with styled `<p id=\"footer-…\">` elements and associate each list via `aria-labelledby` (or wrap columns in labelled `<nav>` landmarks). For FAQ, use proper disclosure markup: `<h3><button aria-expanded aria-controls>` + region panel, or since answers are short, render `<h3>question</h3><p>answer</p>` without `<details>` so all Q&A is always visible and crawlable (also simplifies future FAQPage JSON-LD).",
+      "effort": "S",
+      "files": [
+        "src/components/site-footer.tsx",
+        "src/app/(site)/faq/page.tsx"
+      ]
+    },
+    {
+      "id": "SEO-15",
+      "severity": "P3",
+      "area": "404 metadata",
+      "title": "Custom 404 page inherits the homepage title and description",
+      "evidence": "`GET /does-not-exist` → HTTP 404 (correct) with `<title>Uddol — flights, stays and visas, arranged with care</title>`, the homepage meta description, and Next's automatic `<meta name=\"robots\" content=\"noindex\"/>`; `src/app/not-found.tsx` exports no metadata.",
+      "fix": "Export `metadata: Metadata = { title: \"Page not found\", description: \"The page you were looking for could not be found.\", alternates: { canonical: null } }` from `src/app/not-found.tsx` (root not-found supports metadata in Next 16). Verify the title renders as \"Page not found · Uddol\", the 404 status stays 404, and noindex remains automatic.",
+      "effort": "S",
+      "files": [
+        "src/app/not-found.tsx"
+      ]
+    }
+  ]
+}

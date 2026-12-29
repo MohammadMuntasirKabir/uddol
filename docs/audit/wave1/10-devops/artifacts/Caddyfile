@@ -1,0 +1,39 @@
+# Copy to repo root as `Caddyfile`. Same-origin reverse proxy + TLS + baseline headers.
+# Caddy obtains/renews Let's Encrypt certificates automatically for a real domain.
+# Required env: UDDOL_DOMAIN (e.g. uddol.example) — compose passes it through.
+{$UDDOL_DOMAIN} {
+	encode zstd gzip
+
+	log {
+		output stdout
+		format json
+	}
+
+	# HSTS is emitted only once Caddy is serving HTTPS. Keep max-age modest
+	# (6 months) until the domain/TLS setup is proven; escalate to 1 year + preload later.
+	header {
+		Strict-Transport-Security "max-age=15552000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		X-Frame-Options "DENY"
+		-Server
+	}
+
+	handle /api/* {
+		reverse_proxy api:8000 {
+			header_down -Server
+			header_down -X-Powered-By
+		}
+	}
+
+	handle {
+		reverse_proxy web:3000 {
+			header_down -Server
+			header_down -X-Powered-By
+		}
+	}
+}
+
+# Deliberately NOT set here: Content-Security-Policy. Next.js needs a nonce- or
+# hash-based policy designed together with the security audit; a copy-pasted CSP
+# will either break styles/scripts or be too loose to matter. Track it separately.
