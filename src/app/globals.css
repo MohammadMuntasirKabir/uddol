@@ -6,14 +6,17 @@
   --color-paper-deep: #ece1cc;
   --color-ink: #142019;
   --color-ink-soft: #47544c;
-  --color-ink-mute: #7a847d;
+  --color-ink-mute: #5f6b63;
   --color-line: #cfc1a8;
   --color-line-soft: #e4d8c3;
+  --color-line-strong: #8c7b65;
   --color-marigold: #e8922e;
   --color-marigold-soft: #f7d9a8;
-  --color-clay: #b04e2a;
+  --color-marigold-deep: #9c5a12;
+  --color-clay: #a64624;
   --color-moss: #2c5a43;
   --color-moss-soft: #dbe7dd;
+  --color-focus: var(--color-marigold-deep);
 
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-instrument), ui-serif, Georgia, "Times New Roman", serif;
@@ -35,6 +38,11 @@
   ::selection {
     background: var(--color-marigold);
     color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus, var(--color-marigold-deep));
+    outline-offset: 2px;
   }
 
   input[type="date"] {
@@ -115,10 +123,37 @@
   animation: uddol-drift 38s linear infinite;
 }
 
+@keyframes uddol-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton {
+  background-color: var(--color-line);
+  background-image: linear-gradient(
+    90deg,
+    transparent 20%,
+    color-mix(in srgb, var(--color-paper-soft) 75%, transparent) 50%,
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: uddol-shimmer 1.6s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .rise,
-  .drift {
+  .drift,
+  .animate-pulse,
+  .skeleton {
     animation: none;
+  }
+  .skeleton {
+    background-image: none;
   }
   html {
     scroll-behavior: auto;

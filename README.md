@@ -1,211 +1,393 @@
 # Uddol
 
-A new Bangladesh-focused travel platform: **Next.js 16** frontend + **FastAPI** backend, with the
-authentication flow wired to the **flybookingbd (FarhanTrip)** API. Built from a reverse-engineering
-study of GoZayaan, ShareTrip, Firsttrip, TakeoffBD and FlyGhuri — with an intentionally different
-identity ("paper & ink": cream canvas, deep pine ink, marigold accent, editorial serif display).
+Uddol (উড়াল) is a Bangladesh-focused travel platform: a **Next.js 16** web app
+with a **FastAPI** gateway for flight search and agency accounts. The design
+direction is "paper & ink" — a cream canvas, deep pine ink, a marigold accent
+and editorial serif headings — developed from a study of regional travel sites
+but with its own identity and copy. The brand name is a working title.
 
-> **Status:** foundation build. Search & booking run on sample inventory from our own API;
-> registration + OTP verification run live through flybookingbd. Final copy, media and the rest of
-> the provider's endpoints (login, flight search, booking) are pending from the client. Every
-> placeholder string lives in `src/content/`.
+> **Current state.** Flight search and booking previews run on clearly labelled
+> **sample inventory** from this repository's own API. The provider integration
+> covers agency registration + OTP verification only (enabled explicitly with
+> `FLYBOOKING_MODE=live`; default is `mock`, which never calls a provider).
+> Provider login, real flight search, booking and payment are not connected yet.
+> Copy, media and legal text are placeholders in `src/content/`.
 
 ---
 
-## Quick start
+## Prerequisites
 
-### 1. Backend (FastAPI, port 8000)
+| Tool | Version | Notes |
+|---|---|---|
+| Node.js | 26.x (`.nvmrc`) | `nvm use` if you use nvm |
+| npm | 11.x | ships with Node 26 |
+| Python | 3.14.x (`.python-version`) | managed by `uv` |
+| uv | 0.12.x | `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
+| GNU make | any | optional, wraps the common commands |
+
+Development ports: **3200** (Next.js) and **8000** (FastAPI). Both bind
+`127.0.0.1` only.
+
+## Quick start (mock mode by default)
 
 ```bash
+make install                       # uv sync --frozen + npm ci
+cp backend/.env.example backend/.env   # defaults to FLYBOOKING_MODE=mock
+cp .env.example .env.local             # NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
+make api-mock                      # terminal 1 — FastAPI on 127.0.0.1:8000
+make dev                           # terminal 2 — Next.js on 127.0.0.1:3200
+```
+
+Open http://localhost:3200. In mock mode the signup OTP code is `1234`; any
+valid agency form creates an in-memory account, and you can sign in afterwards
+with the same email and password. Sessions are browser-local (see
+[Security](#security)).
+
+Manual equivalent without make:
+
+```bash
+# terminal 1 — backend
 cd backend
-uv venv .venv --python 3.14
-uv pip install --python .venv/bin/python -r requirements-dev.txt
-cp .env.example .env            # edit if needed (live is the default)
-.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+uv sync --frozen
+cp .env.example .env
+uv run --frozen uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+
+# terminal 2 — repo root
+npm ci
+cp .env.example .env.local
+npm run dev
 ```
 
-- Docs: http://localhost:8000/docs · Health: `/api/health` · Meta: `/api/meta`
-- Tests: `.venv/bin/python -m pytest -q` (29 tests)
+- API docs (development only): http://localhost:8000/docs
+- Health: `GET /api/health` · capabilities: `GET /api/meta`
 
-### 2. Frontend (Next.js, port 3200)
+### Going live (provider mode)
+
+Live mode is **off by default** so local development never writes to the real
+provider. To proxy the real registration + OTP endpoints, set it explicitly in
+`backend/.env` (or the deployment environment) and restart the API:
 
 ```bash
-npm install
-cp .env.example .env.local      # NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
-npm run dev                     # http://localhost:3200
+# backend/.env
+FLYBOOKING_MODE=live
 ```
 
-Checks: `npm run typecheck` · `npm run lint` · `npm run build`
+In live mode only `POST /api/auth/register` and `POST /api/auth/verify-otp` are
+proxied to the provider. `POST /api/auth/login` returns `501` until the
+provider supplies a login endpoint (`FLYBOOKING_LOGIN_PATH`), and the UI reads
+`/api/meta` to show login / password-reset as unavailable. `FLYBOOKING_MODE=mock`
+is refused when `ENVIRONMENT=production`. Only submit registration details you
+intend to send to the provider. Production requirements are in
+[DEPLOYMENT.md](DEPLOYMENT.md).
 
 ---
 
 ## Configuration
 
-### Backend (`backend/.env`)
+### Frontend (`.env.local` in development, build args in production)
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `FLYBOOKING_MODE` | `live` | `live` proxies the real API; `mock` is an in-memory demo (OTP `1234`, verified accounts can log in) |
-| `FLYBOOKING_API_BASE` | `https://api.flybookingbd.com/v1` | Provider base URL (server-side only; never called from the browser) |
-| `FLYBOOKING_TIMEOUT_S` / `FLYBOOKING_CONNECT_TIMEOUT_S` | `20` / `5` | Per-phase timeouts |
-| `FLYBOOKING_REGISTER_PATH` | `/register` | → `POST /api/auth/register` |
-| `FLYBOOKING_VERIFY_OTP_PATH` | `/register/register_otp_verify` | → `POST /api/auth/verify-otp` |
-| `FLYBOOKING_LOGIN_PATH` | *(empty)* | Empty ⇒ `/api/auth/login` answers `501` until the provider's login endpoint is supplied |
-| `OTP_MAX_ATTEMPTS` | `5` | Per-email wrong-code cap (soft in-process guard) |
-| `RATE_LIMIT_ENABLED` + `RL_*` | on | In-memory sliding windows per IP / email on the auth POST routes |
-| `FRONTEND_ORIGINS` | `http://localhost:3200,http://127.0.0.1:3200` | CORS allow-list (no wildcard, no credentials) |
+| `NEXT_PUBLIC_API_BASE_URL` | `http://localhost:8000` | Browser-facing API base. Inlined at build time. Set `""` in production to call `/api/*` on the same origin behind the reverse proxy. |
+| `NEXT_PUBLIC_SITE_URL` | falls back to `http://localhost:3200` | Public origin used for canonical URLs, sitemap, JSON-LD and OG metadata. Also the indexing gate: pages are indexable only when this is set on a production build. Leave unset for staging/previews. |
+| `API_INTERNAL_URL` | falls back to `NEXT_PUBLIC_API_BASE_URL`, then `http://localhost:8000` | Server-side API base for SSR fetches (e.g. `/flights/search`). In containers: `http://api:8000`. Never exposed to the browser. |
+| `NEXT_TELEMETRY_DISABLED` | unset | Set to `1` in CI/Docker to disable Next.js telemetry. |
 
-### Frontend (`.env.local`)
+### Backend (`backend/.env`, process environment in production)
+
+`backend/.env.example` is the authoritative list with mock-safe defaults.
+Principal settings:
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `NEXT_PUBLIC_API_BASE_URL` | `http://localhost:8000` | FastAPI base URL used by the browser |
+| `ENVIRONMENT` | `development` | Set `production` on deployments: disables `/docs`, `/redoc` and `/openapi.json`, and refuses mock mode. |
+| `FLYBOOKING_MODE` | `mock` | `mock` = in-memory demo provider (no network); `live` = proxy the real provider for register + verify-otp. |
+| `FLYBOOKING_API_BASE` | `https://api.flybookingbd.com/v1` | Provider base URL. Server-side only. |
+| `FLYBOOKING_TIMEOUT_S` / `FLYBOOKING_CONNECT_TIMEOUT_S` | `20` / `5` | Upstream read and connect timeouts (seconds). |
+| `FLYBOOKING_REGISTER_PATH` | `/register` | → `POST /api/auth/register`. |
+| `FLYBOOKING_VERIFY_OTP_PATH` | `/register/register_otp_verify` | → `POST /api/auth/verify-otp`. |
+| `FLYBOOKING_LOGIN_PATH` | *(empty)* | Empty ⇒ `/api/auth/login` answers `501` in live mode. |
+| `FRONTEND_ORIGINS` | `http://localhost:3200,http://127.0.0.1:3200` | Exact comma-separated CORS allow-list (no wildcard, credentials disabled). Production: the public origin. |
+| `OTP_MAX_ATTEMPTS` | `5` | Cumulative per-email wrong-code cap (in-process state). |
+| `RATE_LIMIT_ENABLED` | `true` | Per-IP / per-email sliding-window limits on auth routes. Never disable in production. |
+| `RL_REGISTER_IP_PER_HOUR` | `5` | Registration attempts per client IP per hour. |
+| `RL_REGISTER_EMAIL_PER_HOUR` | `3` | Registration attempts per email per hour (counted after validation). |
+| `RL_VERIFY_EMAIL_PER_HOUR` | `10` | OTP verification attempts per email per hour. |
+| `RL_VERIFY_IP_PER_10MIN` | `20` | OTP verification attempts per IP per 10 minutes. |
+| `RL_LOGIN_IP_PER_15MIN` | `10` | Login attempts per IP per 15 minutes. |
+| `RL_LOGIN_EMAIL_PER_15MIN` | `10` | Login attempts per email per 15 minutes. |
+| `RL_FORGOT_IP_PER_HOUR` | `5` | Forgot-password attempts per client IP per hour. |
+| `RL_FORGOT_EMAIL_PER_HOUR` | `3` | Forgot-password attempts per email per hour (counted after validation). |
+| `OTP_GUARD_TTL_S` | `900` | Lifetime of an in-process OTP attempt record (seconds). |
+| `OTP_GUARD_MAX_ENTRIES` | `5000` | Maximum OTP attempt records kept in memory (oldest/expired entries are swept). |
+| `LOG_LEVEL` | `INFO` | `DEBUG` / `INFO` / `WARNING` / `ERROR` / `CRITICAL`; API logs go to stdout. |
+| `TRUSTED_PROXIES` | *(empty)* | Comma-separated proxy IPs/CIDRs trusted for `X-Forwarded-For` client-IP resolution (set to the reverse proxy in production). |
+| `APP_NAME` | `Uddol API` | Display name in API metadata. |
+
+`backend/.env.example` is the authoritative list with mock-safe defaults; if
+`backend/app/config.py` adds a setting, set it there and in the deployment
+environment too. There are no secrets in the repository; future provider
+credentials must come from the environment or a secret store.
 
 ---
 
-## flybookingbd integration
+## Scripts & Make targets
 
-Contract captured in [`docs/api/flybookingbd-auth.md`](docs/api/flybookingbd-auth.md).
+| npm script | What it does |
+|---|---|
+| `npm run dev` | Next.js dev server on `127.0.0.1:3200` |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build on `:3200` |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | `next typegen` + `tsc --noEmit` |
+| `npm run test:e2e` | Playwright E2E suite (`playwright.config.ts`) |
+| `npm run test:e2e:headed` | Same suite with a visible browser |
 
-| FastAPI route | Upstream call | Notes |
-|---|---|---|
-| `POST /api/auth/register` | `POST /v1/register` | Exact 16-key wire payload (`companyName`, `NID_Number`, …). Unknown fields are rejected at the gateway (`extra="forbid"`); the gateway only requires password ≥8 chars because the provider's policy is unknown. |
-| `POST /api/auth/verify-otp` | `POST /v1/register/register_otp_verify` | `{email, otp}`. Success/failure envelopes from the provider are passed through unchanged (the provider returns HTTP 200 with `status:false` on app errors; the UI handles both). |
-| `POST /api/auth/login` | configured `FLYBOOKING_LOGIN_PATH` | `501` in live mode until the login endpoint is known; works in `mock` mode. |
-| `POST /api/auth/forgot-password` | — | `501` placeholder ("not connected yet"). |
+| Make target | What it does |
+|---|---|
+| `make install` | `uv sync --frozen` in `backend/` and `npm ci` |
+| `make api` | FastAPI dev server on `127.0.0.1:8000` (uses `backend/.env`, default mock) |
+| `make api-mock` | FastAPI dev server forced to mock mode (no provider calls) |
+| `make dev` | Next.js dev server on `127.0.0.1:3200` |
+| `make lint` | Ruff check + format check (backend) and ESLint (frontend) |
+| `make typecheck` | Frontend typecheck |
+| `make test` | Backend pytest suite |
+| `make test-e2e` | Playwright E2E suite |
+| `make build` | Frontend production build |
+| `make check` | `lint` + `typecheck` + `test` |
+| `make clean` | Remove `.next` and test/lint caches (keeps `node_modules`, `.venv`) |
 
-Gateway behaviour (hardened from provider research, `docs/research/09-flybookingbd-api/report.md`):
+`make help` lists the targets.
 
-- Requests are server-to-server only; browser headers, cookies and authorization are never forwarded.
-- Single-flight lock per email on register/verify (prevents double-click double POSTs); no automatic retries on POSTs.
-- OTP attempt cap per email (in-process, soft state so a restart never blocks a legitimate verify).
-- Per-IP / per-email rate limits on auth routes → `429` + `Retry-After`.
-- `X-Request-Id` on every response; error envelopes carry `request_id`.
-- Request bodies (passwords, OTP, NID, passport, licences) are never logged.
-- Envelope everywhere: `{ "status": bool, "status_code": int, "message": string, ... }`.
+---
 
-### Switching to mock mode
+## Tests, E2E & CI
 
-```bash
-FLYBOOKING_MODE=mock .venv/bin/uvicorn app.main:app --port 8000
+- **Backend**: `make test` runs pytest. Tests construct `Settings` explicitly
+  with mock mode or `httpx.MockTransport`, so they never call the live provider.
+- **Frontend**: `make lint` (ESLint), `make typecheck` (`next typegen` + `tsc`),
+  `make build` (production build).
+- **E2E**: Playwright specs live in `e2e/` and are run with `make test-e2e`
+  (`npm run test:e2e`). The config targets `E2E_BASE_URL` (default
+  `http://localhost:3200`): start a mock-mode API (`make api-mock`) and the dev
+  server (`make dev`) first, or let CI's e2e job start both. Network-dependent
+  states are intercepted with `page.route`; mock-mode flows never hit the live
+  provider. Install Chromium once with `npx playwright install chromium` (or
+  point `PLAYWRIGHT_CHROMIUM_PATH` at an existing Chromium binary).
+- **CI**: `.github/workflows/ci.yml` runs three jobs on push to `main` and pull
+  requests:
+  1. **backend** — Python 3.14 via `uv`, `uv sync --frozen`, `ruff check`,
+     `ruff format --check`, `pytest` (mock env);
+  2. **frontend** — Node from `.nvmrc`, `npm ci`, `typecheck`, `lint`,
+     `build` with `NEXT_PUBLIC_API_BASE_URL=""`;
+  3. **e2e** — installs Chromium and runs `npm run test:e2e` against a
+     mock-mode API + Next server.
+
+  CI has not been executed from this environment (no GitHub remote is
+  configured); treat the first push as the first real run.
+- **Pre-commit** (optional locally): `uv tool install pre-commit &&
+  pre-commit install` runs hygiene hooks, Ruff and ESLint on staged files. Slow
+  gates live in CI and `make check`.
+
+---
+
+## Architecture
+
+```
+Browser ──HTTPS──▶ reverse proxy (production; /api/* → API, rest → web)
+   │
+   ├── Next.js 16 (App Router, React 19, Tailwind v4, TypeScript)
+   │     src/app        routes: (site) pages, auth pages, API-backed search
+   │     src/components header/footer, search widget, flight results/cards,
+   │                    booking view, auth forms, account, JSON-LD
+   │     src/content    all swappable copy and metadata
+   │     src/lib        api client, types, format, search-query, session,
+   │                    selection, SEO helpers, bangladesh geo sample data
+   │
+   └── FastAPI (Python 3.14, uvicorn)
+         backend/app    config (pydantic-settings), schemas, upstream client,
+                        mock provider, OTP guard, rate limiter, logging,
+                        routers/auth.py, routers/catalog.py, main.py
 ```
 
-Demo: any valid agency form → OTP step shows the code `1234` → verify → sign in with the same
-email/password (session is stored in `localStorage`; there is no server session in mock mode).
+- In development the browser calls FastAPI directly on `:8000`
+  (`NEXT_PUBLIC_API_BASE_URL`). In production the recommended topology is
+  same-origin: the browser calls `/api/*` on the public origin, and the proxy
+  routes `/api/*` to FastAPI. Server-side rendering of `/flights/search` calls
+  the API through `API_INTERNAL_URL`.
+- **Provider boundary**: only the FastAPI process talks to the booking provider;
+  browser headers/cookies are never forwarded. Responses use a single envelope
+  (`{ status, status_code, message, ... }`) with `X-Request-Id` and error
+  `request_id`.
+- **Mock mode** replaces the provider with an in-memory store so the full signup,
+  OTP and login UI can be exercised offline.
 
----
-
-## What works today
-
-**Frontend**
-
-- `/` — hero, flight search ticket (Flight / Stays / Holidays / Visa tabs), one-way & round-trip,
-  accessible airport combobox (API-backed, stale-result safe), date fields with formatted labels,
-  travellers/cabin popover, popular routes, trust row, destinations, offers, airline strip, CTA.
-- `/flights/search` — URL-driven results from FastAPI; cheapest/fastest/best-value sort; filters
-  (stops, departure window, airlines, refundable); one-way select → passenger page; round-trip
-  two-leg selection with sticky continue bar; loading skeletons, error and empty states; Edit
-  search; responsive down to 390 px.
-- `/flights/book` — itinerary review + passenger form + fare summary; clearly marked "booking is
-  not connected yet" (buttons disabled). Selection survives via `sessionStorage`.
-- `/auth/signup` — flyghuri-style account tabs (Travel agency / Individual), agency form mapped
-  1:1 to the flybookingbd payload (title, names, email, +880 mobile, password + auto-generate +
-  live rule checklist, company, trade & civil aviation licences, NID, passport, division →
-  district → zone cascade, address, postcode, terms), inline validation, OTP step (4 boxes, paste,
-  auto-advance, resend, change email), success step.
-- `/auth/login`, `/auth/forgot-password` — working login form (live: shows the "not connected yet"
-  notice from `/api/meta`), remember me, session in `localStorage`; account page + sign-out.
-- `/account`, `/offers`, `/stays`, `/holidays`, `/visa`, `/about`, `/contact`, `/faq`, `/terms`,
-  `/privacy`, custom 404.
-- All copy in `src/content/site.ts`, `src/content/home.ts`, `src/content/pages.ts`.
-
-**Backend**
-
-- `GET /api/health`, `GET /api/meta`
-- `POST /api/auth/register`, `POST /api/auth/verify-otp`, `POST /api/auth/login`,
-  `POST /api/auth/forgot-password`
-- `GET /api/catalog/airports?q=`, `GET /api/catalog/airlines`
-- `GET /api/flights/search?from=&to=&depart=&return=&tripType=&adults=&children=&infants=&cabin=`
-  — deterministic **sample** inventory (26 airports, 20 airlines, domestic + international
-  routes, fare families, round-trip legs); response flagged `sampleData: true`.
-- In `mock` mode the same endpoints are served with an in-memory provider.
-
-**Deliberately not built yet** (waiting on the client): real flight/booking/payment endpoints,
-individual signup (its endpoint is different in the reference), real content/media, multi-city
-search, hotels/holidays/visa flows, password reset, email/SMS support.
-
----
-
-## Project layout
+### Project layout
 
 ```
 uddol/
 ├── src/
-│   ├── app/                 Next.js App Router
-│   │   ├── (site)/          public pages with header/footer
-│   │   ├── auth/            auth pages with split-panel shell
-│   │   └── layout.tsx, globals.css, not-found.tsx
-│   ├── components/          header/footer, search widget, flights, auth, ui helpers
-│   ├── content/             placeholder copy — the one place to swap in final content
-│   └── lib/                 api client, types, format, search-query, session, bd-geo (sample data)
+│   ├── app/                  Next.js App Router (site pages, auth, icons, fonts)
+│   ├── components/           UI components (home, flights, auth, ui, json-ld)
+│   ├── content/              site.ts, home.ts, pages.ts, seo.ts — swappable copy
+│   └── lib/                  api, types, format, search-query, session, selection, seo
 ├── backend/
-│   ├── app/                 config, schemas, upstream client, mock provider, guard, ratelimit,
-│   │   └── routers/         auth.py, catalog.py
-│   └── tests/test_api.py    29 tests (contract, envelopes, rate-limit, OTP cap, catalog)
+│   ├── app/                  FastAPI app, routers, config, provider gateway
+│   ├── tests/                pytest suite (mock / MockTransport only)
+│   └── pyproject.toml, uv.lock   locked Python 3.14 environment
+├── e2e/                      Playwright specs
+├── .github/workflows/ci.yml  CI (backend, frontend, e2e)
+├── Dockerfile.api · Dockerfile.web · compose.yaml
+├── Makefile · .pre-commit-config.yaml · .nvmrc · .python-version · .editorconfig
+├── DEPLOYMENT.md             production topology, env contract, release checklist
+├── THIRD_PARTY_NOTICES.md    font (OFL 1.1) and runtime licence notices
 ├── docs/
-│   ├── api/flybookingbd-auth.md
-│   └── research/            reverse-engineering reports + evidence (see below)
+│   ├── SECURITY.md           controls, accepted risks, disclosure placeholder
+│   ├── api/                  captured provider contract notes
+│   ├── research/             10 reverse-engineering reports + SYNTHESIS.md
+│   └── audit/                quality-pass protocol, wave-1 reports, wave-2 notes
 └── PROJECT_BRIEF.md
 ```
 
-## Verification log (this build)
+---
 
-- `backend`: `pytest` → **29 passed**. Includes exact-payload forwarding tests for
-  `POST /v1/register` (all 16 keys, aliases, order) and `POST /v1/register/register_otp_verify`,
-  envelope pass-through, `504`/`502` transport mapping, request-id echo, rate-limit 429,
-  OTP attempt cap, catalog & flight-search determinism.
-- `frontend`: `next typegen && tsc --noEmit` clean · `eslint` clean · `next build` clean (20 routes).
-- Browser E2E (Playwright, Chromium):
-  - Home → combobox pick → search → 10 results → sort/filter → select → book summary (desktop + 390 px,
-    no horizontal overflow, zero page errors).
-  - Round trip: 10 outbound + 6 return, selection gating and book summary for both legs.
-  - Mock mode: agency signup → OTP (wrong code rejected, resend, demo code) → verified → login
-    (wrong password rejected) → account → sign out.
-  - **Live-mode proxy against a contract-enforcing stub upstream:** exact 16-key register payload
-    and exact verify payload forwarded, wrong-OTP envelope surfaced, no auth/cookie headers leaked,
-    login not called (`501`).
-- Visual review of home, results, mobile home and signup screenshots; fixes applied (duplicate date
-  picker icon, orphaned cabin label, mobile stacking, CTA wrapping, airline truncation, contrast).
+## Security
 
-## Research (`docs/research/`)
+See [`docs/SECURITY.md`](docs/SECURITY.md) for the full threat summary, controls
+and accepted risks. Current highlights, stated plainly:
 
-Ten parallel reverse-engineering reports on the references and the provider — all ten delivered.
-Start with [`docs/research/SYNTHESIS.md`](docs/research/SYNTHESIS.md): the shared "house style"
-all five references copy, the patterns we adopted, the weaknesses we beat, the provider reality,
-and a numbered backlog. Then read the individual reports:
+- **Headers / CSP**: `next.config.ts` disables `X-Powered-By`, sends
+  `Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy`,
+  `X-Frame-Options: DENY`, COOP and Permissions-Policy, and HSTS when
+  `NEXT_PUBLIC_SITE_URL` is HTTPS.
+  The CSP is deliberately pragmatic (`'unsafe-inline'` for Next.js scripts/styles,
+  no nonce yet).
+- **Input handling**: JSON body cap (64 KiB → `413` envelope), case-insensitive
+  Content-Type checks, Pydantic validation (`extra="forbid"` on registration)
+  and stable error envelopes with `request_id`.
+- **Auth abuse controls**: per-IP and per-email rate limits (email limits applied
+  after validation), cumulative OTP attempt guard, and single-flight per email.
+  These counters live **in the API process**: run one uvicorn worker and one API
+  replica. Restarting clears them. Redis is the documented next step before
+  scaling out.
+- **Sessions**: until the provider login endpoint is supplied, the signed-in
+  session is stored in the browser (`sessionStorage` unless "remember me" uses
+  `localStorage`) and is display-only. It is not server-authorised — see the
+  accepted-risk note in `docs/SECURITY.md`.
+- **Provider emails credentials**: the provider's verification message points
+  users to their inbox for login information; Uddol's copy stays neutral and
+  does not build flows around emailed credentials (open item with the provider).
+- **Dev exposure**: dev servers bind `127.0.0.1`; `/docs` is disabled when
+  `ENVIRONMENT=production`; mock mode is refused in production.
+- **Supply chain**: `package-lock.json` + `backend/uv.lock`, locked installs in
+  CI, ruff/eslint gates. No secrets are stored in the repository.
 
-| # | Folder | Focus |
-|---|---|---|
-| 01 | `01-gozayaan-home` | GoZayaan homepage + shell |
-| 02 | `02-gozayaan-search` | GoZayaan search → results → fare funnel |
-| 03 | `03-sharetrip-home` | ShareTrip homepage + auth |
-| 04 | `04-sharetrip-search` | ShareTrip search funnel |
-| 05 | `05-firsttrip` | Firsttrip full public surface |
-| 06 | `06-takeoffbd` | TakeoffBD full public surface |
-| 07 | `07-flyghuri-auth` | FlyGhuri signup/login deep dive + JS DTOs |
-| 08 | `08-flyghuri-site` | FlyGhuri public pages |
-| 09 | `09-flybookingbd-api` | Provider + FastAPI integration brief (landed first; gateway hardened from it) |
-| 10 | `10-design-distinctiveness` | Cross-site visual audit + original direction brief |
+---
 
-## Open questions for the client
+## Deployment
 
-1. **Login endpoint** (path + request/response + token or cookie scheme) for subsequent calls.
-2. **Flight search / fare rules / booking / payment / cancellation** endpoints and any sandbox or
-   test agency account.
-3. **Auth scheme** for authenticated calls (`Authorization: Bearer`? API key? IP allow-list?).
-4. **Individual vs agency registration:** is `/v1/register` agency-only? Which fields are optional?
-   Password policy, OTP length/TTL/resend/attempt rules.
-5. **Content pack:** brand name confirmation ("Uddol" is a working name), final copy, media,
-   licences/trust details, offers, contact channels, legal text.
-6. **Account admin:** should agents also use the provider's admin panel (`flybookingbd.com`) or
-   only Uddol's own UI?
+Production topology, environment contract, reverse-proxy (Caddy) example, TLS,
+health checks, logging/alerting, indexing gate and release checklist are in
+[`DEPLOYMENT.md`](DEPLOYMENT.md). Short version: one public HTTPS origin behind
+a reverse proxy, `/api/*` routed to FastAPI and everything else to Next.js,
+private ports 8000/3000, single API worker, `FLYBOOKING_MODE=live`,
+`ENVIRONMENT=production`, `NEXT_PUBLIC_SITE_URL=https://<domain>`,
+`NEXT_PUBLIC_API_BASE_URL=""`, `API_INTERNAL_URL=http://api:8000`,
+`FRONTEND_ORIGINS=https://<domain>`.
+
+---
+
+## Content & brand swap guide
+
+All user-facing copy is centralised so final content can replace placeholders
+without touching components:
+
+| File | Contains |
+|---|---|
+| `src/content/site.ts` | Brand name and Bengali wordmark, tagline, navigation, footer columns, contact details, payment labels. |
+| `src/content/home.ts` | Homepage hero copy, trust points, destination cards, sample offers. |
+| `src/content/pages.ts` | About, contact, FAQ, terms, privacy and the Stays / Holidays / Visa placeholder copy. |
+| `src/content/seo.ts` | Per-route titles, descriptions and noindex flags. |
+| `src/app/icon.svg`, `src/app/favicon.ico`, `public/og/uddol-og.png` | Icons and Open Graph card. |
+| `src/app/fonts/noto-sans-bengali-subset.woff2` | Bengali wordmark glyph subset. |
+
+Swap checklist:
+
+- Keep the honesty rules: sample fares stay visibly labelled; unconnected
+  actions stay disabled with the reason; no unverifiable claims, fake reviews,
+  licence numbers or provider names in user-facing copy.
+- The working brand name "Uddol" appears in `site.ts`, metadata (`src/content/seo.ts`),
+  the wordmark/Bengali subset font and email/contact placeholders; update all of
+  them together.
+- Contact placeholders use the reserved `.example` domain and a masked phone
+  number — replace with the client's monitored channels before launch.
+- Legal pages are drafts; have the client's counsel review terms/privacy before
+  launch. Adding new copy belongs in `src/content/`, not hard-coded in components.
+
+---
+
+## Honest limitations
+
+- **Not a live booking service.** Flight search returns deterministic sample
+  inventory (labelled in the UI and flagged `sampleData: true`); `/flights/book`
+  is a preview and booking/payment are disabled.
+- **Provider coverage is partial.** Only registration + OTP verification are
+  wired. Login, forgot-password, individual signup, real flight search, booking
+  and payment await provider endpoints and credentials. Live `/api/auth/login`
+  and `/api/auth/forgot-password` answer `501`.
+- **Session is browser-local** (see Security): it is not proof of identity and
+  no API route authorises requests from it yet.
+- **In-memory security state.** OTP guard and rate limits are per-process and
+  reset on restart/deploy; the API must run as a single worker/replica until a
+  shared store (Redis) is added.
+- **Placeholder content & media.** Copy, legal text, contact details, offers
+  and imagery are placeholders; the brand name is a working title.
+- **CSP is pragmatic**, with `'unsafe-inline'` for Next.js inline scripts/styles.
+- **No project licence yet** — third-party font and dependency notices are in
+  `THIRD_PARTY_NOTICES.md`; a project `LICENSE` is a client decision.
+- **Build needs network** for Instrument Serif and Manrope via Google Fonts
+  (Noto Sans Bengali is local). Offline builds require migrating those two to
+  `next/font/local`.
+- **Stays, Holidays and Visa** are informational placeholders; no booking flows
+  exist for them. Multi-city search is not connected.
+
+---
+
+## Research & audit trail
+
+- [`docs/research/SYNTHESIS.md`](docs/research/SYNTHESIS.md) — cross-site
+  synthesis and the patterns Uddol chose to adopt or reject, plus the ten
+  reference reports under `docs/research/`.
+- [`docs/api/flybookingbd-auth.md`](docs/api/flybookingbd-auth.md) — captured
+  provider auth contract (the basis for the gateway).
+- [`docs/audit/README.md`](docs/audit/README.md) — the quality-pass protocol
+  (10 audit roles, wave 1 findings, wave 2 implementation, wave 3 review).
+- `docs/audit/wave1/*/report.md` + `findings.json` — audit reports (product,
+  UI/UX, accessibility, frontend, backend, security, QA, SEO, performance,
+  DevOps).
+- `docs/audit/wave2/*.md` — implementation notes per workstream (what changed,
+  checks run, deviations, remaining risks).
+
+---
+
+## Troubleshooting
+
+- **`EADDRINUSE` on 3200 / 8000** — another server is already running; stop it
+  (`ss -ltnp | grep -E ':(3200|8000)'`).
+- **"Couldn't reach the server" in the UI** — check the backend:
+  `curl http://127.0.0.1:8000/api/health` and that `.env.local` points
+  `NEXT_PUBLIC_API_BASE_URL` at it.
+- **Signup reaches the real provider unexpectedly** — `backend/.env` has
+  `FLYBOOKING_MODE=live`; remove it or run `make api-mock`.
+- **`uv: command not found` / wrong Python** — install uv and run
+  `cd backend && uv sync --frozen`; `.python-version` selects 3.14.
+- **Node version mismatch** — `nvm use` picks the version in `.nvmrc` (26).
+- **Playwright browser missing** — `npx playwright install chromium` or set
+  `PLAYWRIGHT_CHROMIUM_PATH=/path/to/chromium`.
+- **`next build` fails fetching fonts** — the build host needs outbound HTTPS
+  to Google Fonts, or migrate Instrument Serif / Manrope to `next/font/local`.
+
+## Licence
+
+No project-wide licence has been chosen yet. Third-party components and fonts
+are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

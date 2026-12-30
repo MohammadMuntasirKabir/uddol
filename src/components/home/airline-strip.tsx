@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { apiFetch } from "@/lib/api";
 import type { Airline } from "@/lib/types";
@@ -20,6 +20,8 @@ const FALLBACK: Airline[] = [
 
 export function AirlineStrip() {
   const [airlines, setAirlines] = useState<Airline[]>(FALLBACK);
+  const [running, setRunning] = useState(false);
+  const stripRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -33,25 +35,47 @@ export function AirlineStrip() {
     };
   }, []);
 
-  const row = [...airlines, ...airlines];
+  useEffect(() => {
+    const node = stripRef.current;
+    if (!node || typeof IntersectionObserver === "undefined") {
+      setRunning(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => setRunning(entries[0]?.isIntersecting ?? false),
+      { rootMargin: "120px" },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
-      <div className="drift flex w-max gap-3 py-1">
-        {row.map((airline, index) => (
-          <div
-            key={`${airline.code}-${index}`}
-            className="flex items-center gap-2.5 rounded-full border border-line bg-paper-soft py-2 pr-4 pl-2"
-          >
-            <span
-              className="flex h-8 w-9 items-center justify-center rounded-full text-[11px] font-extrabold tracking-wide text-white"
-              style={{ backgroundColor: airline.color }}
-            >
-              {airline.code}
-            </span>
-            <span className="whitespace-nowrap text-[13px] font-semibold text-ink-soft">
-              {airline.name}
-            </span>
+    <div
+      ref={stripRef}
+      className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]"
+    >
+      <div
+        className="drift flex w-max gap-3 py-1"
+        style={{ animationPlayState: running ? "running" : "paused" }}
+      >
+        {[0, 1].map((copy) => (
+          <div key={copy} className="flex gap-3" aria-hidden={copy === 1 || undefined}>
+            {airlines.map((airline) => (
+              <div
+                key={`${copy}-${airline.code}`}
+                className="flex items-center gap-2.5 rounded-full border border-line bg-paper-soft py-2 pr-4 pl-2"
+              >
+                <span
+                  className="flex h-8 w-9 items-center justify-center rounded-full text-[11px] font-extrabold tracking-wide text-white"
+                  style={{ backgroundColor: airline.color }}
+                >
+                  {airline.code}
+                </span>
+                <span className="whitespace-nowrap text-[13px] font-semibold text-ink-soft">
+                  {airline.name}
+                </span>
+              </div>
+            ))}
           </div>
         ))}
       </div>

@@ -1,14 +1,42 @@
 "use client";
 
 import { ArrowRightIcon, CheckIcon, LuggageIcon, PlaneIcon } from "@/components/icons";
-import { dayOffset, formatBDT, formatDuration, timeOf } from "@/lib/format";
+import { dayOffset, formatDuration, formatMoney, timeOf } from "@/lib/format";
 import type { Itinerary } from "@/lib/types";
+
+const INK = "#142019";
+const PAPER = "#fbf7ee";
+
+function luminanceOf(hex: string): number | null {
+  const match = /^#([0-9a-f]{6})$/i.exec(hex.trim());
+  if (!match) return null;
+  const value = parseInt(match[1], 16);
+  const channels = [(value >> 16) & 255, (value >> 8) & 255, value & 255].map((channel) => {
+    const srgb = channel / 255;
+    return srgb <= 0.03928 ? srgb / 12.92 : ((srgb + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+}
+
+function contrast(a: number, b: number): number {
+  return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+}
+
+export function airlineBadgeColors(rawColor: string): { backgroundColor: string; color: string } {
+  const background = /^#[0-9a-f]{6}$/i.test(rawColor) ? rawColor : INK;
+  const backgroundLuminance = luminanceOf(background);
+  const inkLuminance = luminanceOf(INK) ?? 0;
+  const paperLuminance = luminanceOf(PAPER) ?? 1;
+  if (backgroundLuminance === null) return { backgroundColor: INK, color: PAPER };
+  const useInk = contrast(backgroundLuminance, inkLuminance) >= contrast(backgroundLuminance, paperLuminance);
+  return { backgroundColor: background, color: useInk ? INK : PAPER };
+}
 
 function AirlineBadge({ itinerary }: { itinerary: Itinerary }) {
   return (
     <span
-      className="flex h-9 w-11 shrink-0 items-center justify-center rounded-lg text-[11px] font-extrabold tracking-wide text-white"
-      style={{ backgroundColor: itinerary.airline.color || "#142019" }}
+      className="flex h-9 w-11 shrink-0 items-center justify-center rounded-lg text-[11px] font-extrabold tracking-wide"
+      style={airlineBadgeColors(itinerary.airline.color)}
     >
       {itinerary.airline.code}
     </span>
@@ -21,12 +49,14 @@ export function FlightCard({
   onSelect,
   ctaLabel = "Select",
   paxNote,
+  sample = false,
 }: {
   itinerary: Itinerary;
   selected?: boolean;
   onSelect: (itinerary: Itinerary) => void;
   ctaLabel?: string;
   paxNote: string;
+  sample?: boolean;
 }) {
   const extraDays = dayOffset(itinerary.departure.at, itinerary.arrival.at);
   const stopText =
@@ -35,6 +65,14 @@ export function FlightCard({
       : `${itinerary.stops} stop${itinerary.stops > 1 ? "s" : ""}${
           itinerary.stopAirports.length ? ` · ${itinerary.stopAirports.join(", ")}` : ""
         }`;
+  const flightLabel = itinerary.flightNumber
+    .toUpperCase()
+    .startsWith(itinerary.airline.code.toUpperCase())
+    ? itinerary.flightNumber
+    : `${itinerary.airline.code} ${itinerary.flightNumber}`;
+  const selectLabel = `Select ${flightLabel}, ${timeOf(itinerary.departure.at)}–${timeOf(
+    itinerary.arrival.at,
+  )}, ${formatMoney(itinerary.totalPrice.amount, itinerary.totalPrice.currency)} ${paxNote}`;
 
   return (
     <article
@@ -88,36 +126,50 @@ export function FlightCard({
           </div>
         </div>
 
-        <div className="mt-3 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[12px] font-medium text-ink-soft">
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[12px] font-medium text-ink-soft">
           <span className="inline-flex items-center gap-1">
             <LuggageIcon className="h-3.5 w-3.5" />
             {itinerary.baggageKg} kg
           </span>
-          <span>{itinerary.refundable ? "Refundable" : "Non-refundable"}</span>
-          <span>{itinerary.seatsLeft} seats left</span>
+          {itinerary.refundable ? (
+            <span className="inline-flex items-center gap-1 rounded-full border border-moss/40 bg-moss-soft px-2 py-0.5 text-[11px] font-bold text-moss">
+              <CheckIcon className="h-3 w-3" />
+              Refundable
+            </span>
+          ) : (
+            <span className="inline-flex items-center rounded-full border border-line-strong px-2 py-0.5 text-[11px] font-semibold text-ink-soft">
+              Non-refundable
+            </span>
+          )}
         </div>
       </div>
 
       <div className="flex items-end justify-between gap-4 border-t border-dashed border-line pt-3.5 md:w-[176px] md:shrink-0 md:flex-col md:items-end md:border-t-0 md:pt-0">
         <div className="md:text-right">
-          <p className="font-display text-[27px] leading-none tracking-[-0.01em]">
-            {formatBDT(itinerary.totalPrice.amount)}
+          <p className="flex items-baseline gap-1.5 font-display text-[27px] leading-none tracking-[-0.01em] md:justify-end">
+            {formatMoney(itinerary.totalPrice.amount, itinerary.totalPrice.currency)}
+            {sample && (
+              <span className="rounded-full border border-line-strong px-1.5 py-0.5 font-sans text-[10px] font-bold tracking-wide text-ink-soft uppercase">
+                Sample
+              </span>
+            )}
           </p>
           <p className="mt-1 text-[11.5px] font-medium text-ink-soft">{paxNote}</p>
         </div>
         <button
           type="button"
           onClick={() => onSelect(itinerary)}
+          aria-label={selectLabel}
           aria-pressed={selected}
-          className={`inline-flex h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-5 text-[13px] font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-marigold ${
+          className={`inline-flex h-11 shrink-0 scroll-mt-28 scroll-mb-40 items-center justify-center gap-1.5 rounded-full border-2 px-5 text-[13px] font-bold whitespace-nowrap transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:h-10 ${
             selected
-              ? "bg-marigold text-ink"
-              : "bg-ink text-paper hover:bg-marigold hover:text-ink"
+              ? "border-ink bg-paper text-ink"
+              : "border-ink/30 bg-paper text-ink hover:border-ink hover:bg-ink hover:text-paper"
           }`}
         >
           {selected ? (
             <>
-              <CheckIcon className="h-4 w-4" /> Selected
+              <CheckIcon className="h-4 w-4 text-clay" /> Selected
             </>
           ) : (
             <>
@@ -133,20 +185,47 @@ export function FlightCard({
 
 export function FlightCardSkeleton() {
   return (
-    <div className="animate-pulse rounded-2xl border border-line bg-paper-soft p-5">
-      <div className="flex items-center gap-4">
-        <div className="h-9 w-11 rounded-lg bg-paper-deep" />
-        <div className="flex-1 space-y-2">
-          <div className="h-3 w-32 rounded bg-paper-deep" />
-          <div className="h-2.5 w-20 rounded bg-paper-deep" />
+    <article
+      aria-hidden="true"
+      className="flex flex-col gap-4 rounded-2xl border border-line bg-paper-soft p-4 md:flex-row md:items-center md:gap-5 md:p-5"
+    >
+      <div className="flex items-center gap-3 md:w-[196px] md:shrink-0 md:items-start">
+        <span className="skeleton h-9 w-11 shrink-0 rounded-lg" />
+        <div className="min-w-0 flex-1 space-y-2">
+          <span className="skeleton block h-3 w-32 max-w-full rounded" />
+          <span className="skeleton block h-2.5 w-24 rounded" />
         </div>
-        <div className="hidden h-9 w-24 rounded-full bg-paper-deep md:block" />
       </div>
-      <div className="mt-4 flex items-center gap-6">
-        <div className="h-7 w-16 rounded bg-paper-deep" />
-        <div className="h-[2px] flex-1 bg-paper-deep" />
-        <div className="h-7 w-16 rounded bg-paper-deep" />
+
+      <div className="min-w-0 flex-1">
+        <div className="grid grid-cols-[auto_minmax(40px,1fr)_auto] items-center gap-2.5 md:gap-4">
+          <div className="space-y-1.5">
+            <span className="skeleton block h-7 w-14 rounded" />
+            <span className="skeleton block h-2.5 w-8 rounded" />
+          </div>
+          <div className="flex flex-col items-center gap-1.5">
+            <span className="skeleton block h-2.5 w-12 rounded" />
+            <span className="skeleton block h-[2px] w-full rounded" />
+            <span className="skeleton block h-2.5 w-14 rounded" />
+          </div>
+          <div className="flex flex-col items-end gap-1.5">
+            <span className="skeleton block h-7 w-14 rounded" />
+            <span className="skeleton block h-2.5 w-8 rounded" />
+          </div>
+        </div>
+        <div className="mt-3 flex items-center gap-3">
+          <span className="skeleton block h-3 w-16 rounded" />
+          <span className="skeleton block h-3 w-24 rounded" />
+        </div>
       </div>
-    </div>
+
+      <div className="flex items-end justify-between gap-4 border-t border-dashed border-line pt-3.5 md:w-[176px] md:shrink-0 md:flex-col md:items-end md:border-t-0 md:pt-0">
+        <div className="space-y-2 md:flex md:flex-col md:items-end">
+          <span className="skeleton block h-7 w-24 rounded" />
+          <span className="skeleton block h-2.5 w-28 rounded" />
+        </div>
+        <span className="skeleton block h-11 w-24 rounded-full md:h-10" />
+      </div>
+    </article>
   );
 }

@@ -1,7 +1,8 @@
 import { LegalPage } from "@/components/legal-page";
 import { terms } from "@/content/pages";
+import { metadataFor } from "@/lib/seo";
 
-export const metadata = { title: "Terms & conditions" };
+export const metadata = metadataFor("terms");
 
 export default function TermsPage() {
   return (

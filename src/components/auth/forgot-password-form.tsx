@@ -1,36 +1,81 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { ArrowLeftIcon, MailIcon } from "@/components/icons";
-import { inputClass, labelClass, primaryButtonClass } from "@/components/ui/styles";
-import { postJson } from "@/lib/api";
+import {
+  errorTextClass,
+  inputClass,
+  labelClass,
+  primaryButtonClass,
+} from "@/components/ui/styles";
+import { apiFetch, postJson } from "@/lib/api";
+import type { MetaData } from "@/lib/types";
+
+import { AvailabilityNotice } from "./availability-notice";
+import { ErrorSummary, type SummaryError } from "./error-summary";
+import { retryAfterSeconds, useCooldown } from "./use-cooldown";
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export function ForgotPasswordForm() {
   const [email, setEmail] = useState("");
+  const [emailError, setEmailError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [formError, setFormError] = useState<string | null>(null);
+  const [summaryToken, setSummaryToken] = useState(0);
   const [submitting, setSubmitting] = useState(false);
+  const [meta, setMeta] = useState<MetaData | null>(null);
+  const errorRef = useRef<HTMLParagraphElement>(null);
+  const cooldown = useCooldown();
+
+  useEffect(() => {
+    let cancelled = false;
+    apiFetch<MetaData>("/api/meta").then((res) => {
+      if (!cancelled && res.status && res.data) setMeta(res.data);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (formError) errorRef.current?.focus();
+  }, [formError]);
+
+  const unavailable = meta !== null && meta.resetAvailable !== true;
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
+    if (submitting || unavailable || cooldown.active) return;
     const trimmed = email.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) {
-      setError("Enter the email address you registered with.");
+    setMessage(null);
+    setFormError(null);
+    if (!EMAIL_RE.test(trimmed)) {
+      setEmailError("Enter the email address you registered with.");
+      setSummaryToken((token) => token + 1);
       return;
     }
-    setError(null);
-    setMessage(null);
+    setEmailError(null);
     setSubmitting(true);
     const res = await postJson<unknown>("/api/auth/forgot-password", { email: trimmed });
     setSubmitting(false);
     if (res.status) {
-      setMessage(res.message);
+      setMessage(res.message || "If that email is registered, reset instructions are on their way.");
     } else {
-      setError(res.message || "We could not start a password reset. Please try again.");
+      if (res.httpStatus === 429) cooldown.start(retryAfterSeconds(res));
+      setFormError(res.message || "We could not start a password reset. Please try again.");
     }
   };
+
+  const summaryErrors: SummaryError[] = emailError
+    ? [{ id: "forgot-email", message: emailError }]
+    : [];
+
+  const buttonDescription = [unavailable ? "forgot-unavailable" : "", cooldown.active ? "forgot-cooldown" : ""]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <div className="w-full max-w-[440px] py-6 lg:py-0">
@@ -39,10 +84,24 @@ export function ForgotPasswordForm() {
         Forgot your password?
       </h1>
       <p className="mt-2.5 text-[14px] leading-relaxed text-ink-soft">
-        Pop in the email you registered with and we&apos;ll point you the right way.
+        Enter the email you registered with and we&apos;ll point you the right way.
       </p>
 
-      <form onSubmit={submit} noValidate className="mt-6 space-y-4">
+      {unavailable && (
+        <AvailabilityNotice id="forgot-unavailable" title="Password reset isn't open yet.">
+          Reset will arrive together with online sign-in. Until then, agency registration and
+          email verification are the live steps.
+        </AvailabilityNotice>
+      )}
+
+      <form
+        onSubmit={submit}
+        noValidate
+        className="mt-6 space-y-4"
+        aria-describedby={unavailable ? "forgot-unavailable" : undefined}
+      >
+        <ErrorSummary errors={summaryErrors} focusToken={summaryToken} />
+
         <div>
           <label htmlFor="forgot-email" className={labelClass}>
             Email address
@@ -53,29 +112,63 @@ export function ForgotPasswordForm() {
               id="forgot-email"
               type="email"
               autoComplete="email"
+              required
+              disabled={unavailable}
               value={email}
-              onChange={(event) => setEmail(event.target.value)}
-              placeholder="you@agency.com"
-              className={`${inputClass} pl-10`}
+              onChange={(event) => {
+                setEmail(event.target.value);
+                if (emailError) setEmailError(null);
+              }}
+              placeholder="you@example.com"
+              aria-invalid={!!emailError || undefined}
+              aria-describedby={emailError ? "forgot-email-error" : undefined}
+              className={`${inputClass} pl-10 ${emailError ? "border-clay ring-2 ring-clay/20" : ""}`}
             />
           </div>
+          {emailError && (
+            <p id="forgot-email-error" className={errorTextClass}>
+              {emailError}
+            </p>
+          )}
         </div>
 
-        {error && (
+        {cooldown.active && (
           <p
-            role="alert"
-            className="rounded-xl border border-clay/30 bg-clay/10 px-4 py-3 text-[13px] font-semibold text-clay"
+            id="forgot-cooldown"
+            role="status"
+            aria-live="polite"
+            className="rounded-xl border border-clay/40 bg-paper-soft px-4 py-3 text-[13px] font-semibold text-clay"
           >
-            {error}
+            Too many attempts. Try again in {cooldown.secondsLeft} s.
+          </p>
+        )}
+
+        {formError && (
+          <p
+            ref={errorRef}
+            tabIndex={-1}
+            role="alert"
+            className="rounded-xl border border-clay/40 bg-paper-soft px-4 py-3 text-[13px] font-semibold text-clay focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus,var(--color-marigold))]"
+          >
+            {formError}
           </p>
         )}
         {message && (
-          <p className="rounded-xl border border-moss/25 bg-moss-soft px-4 py-3 text-[13px] font-semibold text-moss">
+          <p
+            role="status"
+            aria-live="polite"
+            className="rounded-xl border border-moss/25 bg-moss-soft px-4 py-3 text-[13px] font-semibold text-moss"
+          >
             {message}
           </p>
         )}
 
-        <button type="submit" disabled={submitting} className={`${primaryButtonClass} w-full`}>
+        <button
+          type="submit"
+          disabled={submitting || unavailable || cooldown.active}
+          aria-describedby={buttonDescription || undefined}
+          className={`${primaryButtonClass} w-full`}
+        >
           {submitting ? "One moment…" : "Send reset instructions"}
         </button>
       </form>

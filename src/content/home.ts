@@ -5,27 +5,30 @@ export const hero = {
   titleLead: "A little lift for",
   titleEm: "every journey.",
   blurb:
-    "Flights, stays, holidays and visas — arranged with care, priced in full, and backed by people who pick up the phone.",
+    "Flight search first, built for travel agencies: sample fares you can explore now, with live booking and traveller accounts rolling out from here.",
   stampTop: "উড়াল",
   stampBottom: "take off, gently",
-  asideNote: "Sample fares on this site are illustrative until live inventory is connected.",
+  sampleChip: "Sample fares",
+  asideNote: "Illustrative sample inventory — nothing is bookable or charged yet.",
+  audienceNote:
+    "Agency registration is open today. Traveller accounts, live fares and booking open as the booking partner is connected.",
 };
 
 export const trustPoints = [
   {
     n: "01",
     title: "The full fare, up front",
-    body: "Taxes and fees sit inside the price from the very first search — not as a surprise at checkout.",
+    body: "Every result shows one total for your whole party — what you see on the card is the number you compare.",
   },
   {
     n: "02",
-    title: "A human on the line",
-    body: "Questions about a route, a bag or a rebooking? You reach a person, not a ticket queue.",
+    title: "Fare rules in plain words",
+    body: "Each sample fare names its family and says whether it is refundable, before you pick it.",
   },
   {
     n: "03",
-    title: "Licensed & accountable",
-    body: "We work with accredited airlines and licensed travel partners, and say so in writing.",
+    title: "Straight about what's live",
+    body: "Sample fares are labelled, and steps that aren't connected yet say so instead of pretending.",
   },
 ];
 
@@ -38,32 +41,29 @@ export const destinations: {
   from: number;
   tone: DestinationTone;
 }[] = [
-  { code: "CXB", city: "Cox's Bazar", line: "Sea air, 65 minutes away", from: 5600, tone: "sun" },
-  { code: "ZYL", city: "Sylhet", line: "Tea hills and monsoon rain", from: 5100, tone: "moss" },
-  { code: "BKK", city: "Bangkok", line: "Street food, late nights", from: 39000, tone: "clay" },
-  { code: "DXB", city: "Dubai", line: "Desert skies, four hours", from: 62000, tone: "ink" },
+  { code: "CXB", city: "Cox's Bazar", line: "Sea air, 65 minutes away", from: 4690, tone: "sun" },
+  { code: "ZYL", city: "Sylhet", line: "Tea hills and monsoon rain", from: 4480, tone: "moss" },
+  { code: "BKK", city: "Bangkok", line: "Street food, late nights", from: 34350, tone: "clay" },
+  { code: "DXB", city: "Dubai", line: "Desert skies, four hours", from: 53050, tone: "ink" },
 ];
 
 export const offers = [
   {
-    code: "FIRSTLIFT",
+    id: "first-trip",
     title: "A soft landing on your first trip",
-    body: "A modest welcome credit on your first international booking made through Uddol.",
-    valid: "Sample offer · terms to be confirmed",
-    accent: "marigold",
+    body: "An example of the shape a welcome offer could take: a modest credit towards a first international booking.",
+    valid: "Sample — not redeemable",
   },
   {
-    code: "WEEKENDER",
+    id: "weekender",
     title: "Dhaka to the coast, before Sunday",
-    body: "Thursday-afternoon seats to Cox's Bazar and Chattogram, held at a friendlier fare.",
-    valid: "Sample offer · terms to be confirmed",
-    accent: "moss",
+    body: "An illustrative weekend fare idea for Thursday-afternoon seats to Cox's Bazar and Chattogram.",
+    valid: "Sample — not redeemable",
   },
   {
-    code: "STEADY",
+    id: "flexible",
     title: "Change of plan? Breathe.",
-    body: "Flexible fares with clear rebooking costs shown before you pay, not after.",
-    valid: "Sample offer · terms to be confirmed",
-    accent: "clay",
+    body: "A sketch of how flexible fares could work: clear rebooking costs shown before you pay, not after.",
+    valid: "Sample — not redeemable",
   },
 ];

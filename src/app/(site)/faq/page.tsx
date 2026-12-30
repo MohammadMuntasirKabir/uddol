@@ -1,10 +1,10 @@
 import Link from "next/link";
 
-import { ChevronDownIcon } from "@/components/icons";
 import { PageHeader } from "@/components/page-header";
 import { faqs } from "@/content/pages";
+import { metadataFor } from "@/lib/seo";
 
-export const metadata = { title: "FAQ" };
+export const metadata = metadataFor("faq");
 
 export default function FaqPage() {
   return (
@@ -16,23 +16,22 @@ export default function FaqPage() {
             Good questions, <em className="italic text-clay">plain answers.</em>
           </>
         }
-        lead="Short answers about this build and what is switching on next. Final FAQ content will replace these entries."
+        lead="Short answers about what works today and what is still being connected."
       />
 
       <section className="wrap py-14 md:py-20">
         <div className="max-w-3xl">
-          {faqs.map((item, index) => (
-            <details
-              key={item.q}
-              open={index === 0}
-              className="group border-b border-line py-5 first:border-t first:border-line"
+          {faqs.map((item) => (
+            <section
+              key={item.id}
+              id={item.id}
+              className="scroll-mt-28 border-b border-line py-6 first:border-t first:border-line"
             >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-5 text-[16px] font-extrabold tracking-[-0.005em] [&::-webkit-details-marker]:hidden">
-                {item.q}
-                <ChevronDownIcon className="h-4 w-4 shrink-0 text-ink-mute transition group-open:rotate-180" />
-              </summary>
-              <p className="mt-3 max-w-2xl text-[14.5px] leading-relaxed text-ink-soft">{item.a}</p>
-            </details>
+              <h2 className="text-[16.5px] font-extrabold tracking-[-0.005em]">{item.q}</h2>
+              <p className="mt-2.5 max-w-2xl text-[14.5px] leading-relaxed text-ink-soft">
+                {item.a}
+              </p>
+            </section>
           ))}
 
           <p className="mt-10 text-[14px] text-ink-soft">

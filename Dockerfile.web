@@ -1,0 +1,42 @@
+# syntax=docker/dockerfile:1
+# Uddol web image (Next.js). Build from the repo root:
+#   docker build -f Dockerfile.web --build-arg NEXT_PUBLIC_SITE_URL=https://uddol.example -t uddol-web .
+# NEXT_PUBLIC_* values are inlined into the build; they are build args, not runtime secrets.
+FROM node:26-slim AS deps
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+
+FROM node:26-slim AS builder
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1
+# Empty string = same-origin /api/* (recommended behind the reverse proxy).
+ARG NEXT_PUBLIC_API_BASE_URL=""
+ARG NEXT_PUBLIC_SITE_URL=""
+ENV NEXT_PUBLIC_API_BASE_URL=${NEXT_PUBLIC_API_BASE_URL} \
+    NEXT_PUBLIC_SITE_URL=${NEXT_PUBLIC_SITE_URL}
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+# Ensure public/ exists so the runner COPY below is valid even on an empty tree.
+RUN mkdir -p public && npm run build
+
+FROM node:26-slim AS runner
+WORKDIR /app
+ENV NODE_ENV=production \
+    NEXT_TELEMETRY_DISABLED=1 \
+    PORT=3000 \
+    HOSTNAME=0.0.0.0
+RUN useradd --system --uid 10001 --create-home nextjs
+# `next start` needs the production dependencies at runtime. This avoids requiring
+# `output: "standalone"` in next.config.ts (which lives outside this workstream).
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev && npm cache clean --force
+COPY --from=builder --chown=nextjs:nextjs /app/.next ./.next
+COPY --from=builder --chown=nextjs:nextjs /app/public ./public
+COPY --from=builder --chown=nextjs:nextjs /app/next.config.ts ./next.config.ts
+COPY --from=builder --chown=nextjs:nextjs /app/tsconfig.json ./tsconfig.json
+USER nextjs
+EXPOSE 3000
+HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 \
+  CMD ["node", "-e", "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+CMD ["./node_modules/.bin/next", "start", "-H", "0.0.0.0", "-p", "3000"]

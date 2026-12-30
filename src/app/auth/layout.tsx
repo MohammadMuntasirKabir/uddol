@@ -4,15 +4,18 @@ import { ArrowLeftIcon, CheckIcon } from "@/components/icons";
 import { Wordmark } from "@/components/wordmark";
 
 const POINTS = [
-  "Search sample fares today; live inventory the moment the booking API is connected.",
-  "Agency registration and OTP verification already run through flybookingbd.",
+  "Search sample fares today — live inventory arrives when booking opens.",
+  "Agency registration and email verification are open now.",
   "One account for flights, stays, holidays and visa support as each opens.",
 ];
 
 export default function AuthLayout({ children }: LayoutProps<"/">) {
   return (
     <div className="flex min-h-screen flex-col lg:flex-row">
-      <aside className="relative hidden overflow-hidden bg-ink p-10 text-paper lg:flex lg:w-[43%] lg:flex-col lg:justify-between xl:p-14">
+      <aside
+        aria-label="About Uddol accounts"
+        className="relative hidden overflow-hidden bg-ink p-10 text-paper lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[43%] lg:flex-col lg:justify-between lg:self-start xl:p-14"
+      >
         <svg
           aria-hidden
           viewBox="0 0 700 900"
@@ -44,14 +47,19 @@ export default function AuthLayout({ children }: LayoutProps<"/">) {
         </div>
 
         <div className="relative">
-          <p className="eyebrow text-marigold">Uddol travel account</p>
-          <h2 className="mt-4 max-w-md font-display text-[clamp(2.4rem,3.6vw,3.4rem)] leading-[1.02] tracking-[-0.01em]">
-            One account for flights, stays and the{" "}
-            <em className="italic text-marigold">paperwork</em> in between.
-          </h2>
+          <p className="eyebrow text-marigold-deep">
+            <span lang="bn" className="font-bengali">
+              উড়াল
+            </span>{" "}
+            · Uddol travel account
+          </p>
+          <p className="mt-4 max-w-md font-display text-[clamp(2.4rem,3.6vw,3.4rem)] leading-[1.02] tracking-[-0.01em]">
+            One account for flights, stays and the <em className="italic text-marigold-deep">paperwork</em> in
+            between.
+          </p>
           <p className="mt-5 max-w-sm text-[14px] leading-relaxed text-paper/65">
-            Sample copy for the account side of the platform — final wording arrives with your
-            content pack.
+            Agency accounts are open now. Traveller accounts, sign-in and booking are rolling out as
+            each service connects.
           </p>
         </div>
 
@@ -64,31 +72,36 @@ export default function AuthLayout({ children }: LayoutProps<"/">) {
               {point}
             </li>
           ))}
-          <li className="pt-6 text-[11.5px] text-paper/40">© {new Date().getFullYear()} Uddol</li>
+          <li className="pt-6 text-[11.5px] text-paper/65">© {new Date().getFullYear()} Uddol</li>
         </ul>
       </aside>
 
-      <div className="flex min-h-screen flex-1 flex-col">
-        <div className="flex items-center justify-between px-5 py-5 md:px-8 lg:hidden">
-          <Wordmark />
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 text-[13px] font-bold text-ink-soft hover:text-ink"
-          >
-            <ArrowLeftIcon className="h-4 w-4" /> Home
-          </Link>
-        </div>
-        <div className="hidden justify-end px-8 pt-7 lg:flex">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 rounded-sm text-[13px] font-bold text-ink-soft transition hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-marigold"
-          >
-            <ArrowLeftIcon className="h-4 w-4" /> Back to home
-          </Link>
-        </div>
-        <div className="flex flex-1 items-start justify-center px-5 pt-2 pb-16 md:px-8 lg:items-center lg:pt-4 xl:px-14">
+      <div className="flex min-h-screen min-w-0 flex-1 flex-col">
+        <header>
+          <div className="flex items-center justify-between px-5 py-5 md:px-8 lg:hidden">
+            <Wordmark />
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 text-[13px] font-bold text-ink-soft hover:text-ink"
+            >
+              <ArrowLeftIcon className="h-4 w-4" /> Home
+            </Link>
+          </div>
+          <div className="hidden justify-end px-8 pt-7 lg:flex">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 rounded-sm text-[13px] font-bold text-ink-soft transition hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-focus,var(--color-marigold))]"
+            >
+              <ArrowLeftIcon className="h-4 w-4" /> Back to home
+            </Link>
+          </div>
+        </header>
+        <main
+          id="main"
+          className="flex flex-1 items-start justify-center px-5 pt-2 pb-16 md:px-8 lg:items-center lg:pt-4 xl:px-14"
+        >
           {children}
-        </div>
+        </main>
       </div>
     </div>
   );

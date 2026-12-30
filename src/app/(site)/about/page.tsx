@@ -4,8 +4,9 @@ import { ArrowRightIcon } from "@/components/icons";
 import { PageHeader } from "@/components/page-header";
 import { primaryButtonClass } from "@/components/ui/styles";
 import { about } from "@/content/pages";
+import { metadataFor } from "@/lib/seo";
 
-export const metadata = { title: "About" };
+export const metadata = metadataFor("about");
 
 export default function AboutPage() {
   return (
@@ -18,10 +19,6 @@ export default function AboutPage() {
             {about.paragraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>
             ))}
-            <p className="text-[12.5px] text-ink-mute">
-              Placeholder copy — the full brand story, team details and photography will replace
-              this section when final content arrives.
-            </p>
           </div>
 
           <aside className="h-fit rounded-2xl border border-ink/80 bg-paper-soft p-6 shadow-[4px_4px_0_0_var(--color-ink)]">
@@ -32,16 +29,22 @@ export default function AboutPage() {
                 <dd className="mt-0.5 font-semibold">Dhaka, Bangladesh</dd>
               </div>
               <div>
-                <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Starting with</dt>
-                <dd className="mt-0.5 font-semibold">Domestic &amp; international air tickets</dd>
+                <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Open today</dt>
+                <dd className="mt-0.5 font-semibold">Sample flight search · agency registration</dd>
               </div>
               <div>
-                <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Then</dt>
+                <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Next</dt>
+                <dd className="mt-0.5 font-semibold">Live fares, booking and sign-in</dd>
+              </div>
+              <div>
+                <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Later</dt>
                 <dd className="mt-0.5 font-semibold">Stays, holidays and visa support</dd>
               </div>
               <div>
                 <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Bengali name</dt>
-                <dd className="mt-0.5 font-semibold">উড়াল — a taking-off</dd>
+                <dd className="mt-0.5 font-semibold">
+                  <span lang="bn">উড়াল</span> — a taking-off
+                </dd>
               </div>
             </dl>
             <Link href="/contact" className={`${primaryButtonClass} mt-6 w-full`}>

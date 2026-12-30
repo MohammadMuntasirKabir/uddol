@@ -14,8 +14,9 @@ export function AccountView() {
 
   if (!ready) {
     return (
-      <div className="wrap py-16">
-        <div className="h-48 max-w-2xl animate-pulse rounded-2xl border border-line bg-paper-soft" />
+      <div className="wrap py-16" role="status" aria-live="polite" aria-busy="true">
+        <span className="sr-only">Loading your account…</span>
+        <div className="h-48 max-w-2xl animate-pulse rounded-2xl border border-line bg-paper-soft motion-reduce:animate-none" />
       </div>
     );
   }
@@ -29,15 +30,15 @@ export function AccountView() {
             You&apos;re not signed in.
           </h1>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
-            Sign in to see your agency profile and bookings, or open a new travel agency account
-            in a couple of minutes.
+            Sign in to see your agency profile, or register a new travel agency. During this preview
+            a sign-in stays in the browser you used — nothing is stored on a server yet.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Link href="/auth/login" className={primaryButtonClass}>
               Sign in <ArrowRightIcon className="h-4 w-4" />
             </Link>
             <Link href="/auth/signup" className={secondaryButtonClass}>
-              Create an account
+              Register an agency
             </Link>
           </div>
         </div>
@@ -60,11 +61,17 @@ export function AccountView() {
         each service is connected.
       </p>
 
+      <div className="mt-6 max-w-2xl rounded-2xl border border-dashed border-line bg-paper-soft px-5 py-4 text-[13.5px] leading-relaxed text-ink-soft">
+        <span className="font-bold text-ink">Preview session.</span> You&apos;re signed in on this
+        browser only. The session is stored in this browser and isn&apos;t checked with a server
+        yet — signing out clears it, and other browsers or devices won&apos;t see it.
+      </div>
+
       <div className="mt-10 grid gap-6 lg:grid-cols-[1.35fr_1fr]">
         <section className="rounded-2xl border border-line bg-paper-soft p-6 md:p-7">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <p className="eyebrow text-ink-mute">Agency profile</p>
+              <p className="eyebrow text-ink-soft">Agency profile</p>
               <h2 className="mt-2 font-display text-[28px] leading-tight">
                 {name || session.user.email}
               </h2>
@@ -76,20 +83,20 @@ export function AccountView() {
 
           <dl className="mt-6 grid gap-x-8 gap-y-4 border-t border-line pt-5 text-[14px] sm:grid-cols-2">
             <div>
-              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Email</dt>
+              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-soft">Email</dt>
               <dd className="mt-1 font-semibold break-all">{session.user.email}</dd>
             </div>
             <div>
-              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Company</dt>
+              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-soft">Company</dt>
               <dd className="mt-1 font-semibold">{session.user.companyName || "—"}</dd>
             </div>
             <div>
-              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Account type</dt>
+              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-soft">Account type</dt>
               <dd className="mt-1 font-semibold">Travel agency</dd>
             </div>
             <div>
-              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-mute">Session</dt>
-              <dd className="mt-1 font-semibold">This browser</dd>
+              <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-ink-soft">Session</dt>
+              <dd className="mt-1 font-semibold">This browser only — not server-verified yet</dd>
             </div>
           </dl>
 
@@ -115,11 +122,11 @@ export function AccountView() {
             <p className="eyebrow text-clay">Coming next</p>
             <h2 className="mt-2 font-display text-[26px] leading-tight">My bookings</h2>
             <p className="mt-2 text-[14px] leading-relaxed text-ink-soft">
-              Ticketed itineraries, pending holds and refund status will live here once the
-              provider&apos;s booking endpoints are connected.
+              Ticketed itineraries, pending holds and refund status will live here once booking
+              opens.
             </p>
-            <div className="mt-4 flex items-center gap-2 text-[12.5px] font-semibold text-ink-mute">
-              <SparkIcon className="h-4 w-4 text-marigold" /> Currently showing sample inventory only
+            <div className="mt-4 flex items-center gap-2 text-[12.5px] font-semibold text-ink-soft">
+              <SparkIcon className="h-4 w-4 text-clay" /> Currently showing sample inventory only
             </div>
           </section>
 
@@ -129,8 +136,8 @@ export function AccountView() {
               <h2 className="text-[15px] font-extrabold">Keep your details safe</h2>
             </div>
             <p className="mt-2 text-[13.5px] leading-relaxed text-ink-soft">
-              Uddol never asks for your password by email or phone. If something looks off, get in
-              touch with support before sharing any details.
+              Uddol never asks for your password by email or phone. Treat any message that does as a
+              red flag and don&apos;t share your details.
             </p>
           </section>
         </div>

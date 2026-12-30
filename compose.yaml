@@ -1,0 +1,84 @@
+# Production-shaped container stack for Uddol.
+#
+# Topology: put a TLS-terminating reverse proxy (Caddy or nginx — see DEPLOYMENT.md
+# for a Caddyfile example) on this network and publish only 80/443 there:
+#   /api/*           -> api:8000
+#   everything else  -> web:3000
+# Neither api nor web publishes host ports. `docker compose up` alone therefore
+# serves nothing publicly until you attach the proxy (or uncomment the Caddy
+# service sketch in DEPLOYMENT.md).
+#
+# Required in the deployment environment:
+#   NEXT_PUBLIC_SITE_URL  public https origin, e.g. https://uddol.example
+#                         (build arg: canonical URLs, OG, indexing gate)
+# Optional:
+#   FLYBOOKING_MODE       default live (production refuses mock); set mock only
+#                         for a non-production ENVIRONMENT override
+#   FLYBOOKING_LOGIN_PATH empty until the provider supplies a login endpoint
+name: uddol
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      ENVIRONMENT: production
+      FLYBOOKING_MODE: ${FLYBOOKING_MODE:-live}
+      FLYBOOKING_API_BASE: ${FLYBOOKING_API_BASE:-https://api.flybookingbd.com/v1}
+      FLYBOOKING_LOGIN_PATH: ${FLYBOOKING_LOGIN_PATH:-}
+      FRONTEND_ORIGINS: ${NEXT_PUBLIC_SITE_URL:-https://uddol.example}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      RATE_LIMIT_ENABLED: "true"
+      # Client-IP resolution for rate limits: comma-separated proxy IPs/CIDRs.
+      # Set this to the reverse proxy's address/CIDR on the private network so
+      # per-IP limits see real clients; without it every client shares the
+      # proxy's bucket. Port 8000 stays unpublished either way.
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
+    expose:
+      - "8000"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/app/.venv/bin/python",
+          "-c",
+          "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=2).status == 200 else 1)",
+        ]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 10s
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+      args:
+        # Same-origin: the browser calls https://<domain>/api/*, the proxy routes to api.
+        NEXT_PUBLIC_API_BASE_URL: ""
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-}
+    environment:
+      NODE_ENV: production
+      # Server-side (SSR) fetch base for the Next server inside the compose network.
+      API_INTERNAL_URL: http://api:8000
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-}
+    expose:
+      - "3000"
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 10s

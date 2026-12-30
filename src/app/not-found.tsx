@@ -2,18 +2,21 @@ import Link from "next/link";
 
 import { ArrowRightIcon } from "@/components/icons";
 import { Wordmark } from "@/components/wordmark";
+import { metadataFor } from "@/lib/seo";
+
+export const metadata = metadataFor("notFound");
 
 export default function NotFound() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-hidden">
       <div
         aria-hidden
-        className="pointer-events-none absolute -top-24 right-[-100px] h-[380px] w-[380px] rounded-full bg-marigold/20 blur-3xl"
+        className="pointer-events-none absolute -top-24 right-[-100px] h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle_at_center,var(--color-marigold-soft),transparent_68%)]"
       />
       <header className="wrap relative flex h-[70px] items-center">
         <Wordmark />
       </header>
-      <main className="wrap relative flex flex-1 flex-col justify-center py-16">
+      <main id="main" className="wrap relative flex flex-1 flex-col justify-center py-16">
         <p className="font-display text-[clamp(5rem,16vw,11rem)] leading-none tracking-[-0.03em] text-ink/[0.08]">
           404
         </p>
@@ -33,7 +36,7 @@ export default function NotFound() {
           </Link>
           <Link
             href="/#search-ticket"
-            className="inline-flex h-12 items-center justify-center rounded-full border border-ink/25 px-6 text-[14px] font-bold transition hover:border-ink hover:bg-paper-deep"
+            className="inline-flex h-12 items-center justify-center rounded-full border border-line-strong px-6 text-[14px] font-bold transition hover:border-ink hover:bg-paper-deep"
           >
             Search flights
           </Link>

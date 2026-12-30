@@ -1,7 +1,11 @@
 from __future__ import annotations
 
+import asyncio
+import json
+import logging
 import re
-from contextlib import asynccontextmanager
+import time
+from contextlib import asynccontextmanager, suppress
 from uuid import uuid4
 
 import httpx
@@ -9,15 +13,35 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from starlette.datastructures import MutableHeaders
+from starlette.exceptions import HTTPException as StarletteHTTPException
+from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from .config import Settings, get_settings
-from .guard import AttemptGuard
+from .guard import AttemptGuard, SingleFlight
+from .logging_config import configure_logging, request_id_var
 from .mock_provider import MockProvider
-from .ratelimit import SlidingWindowLimiter
+from .net import parse_trusted_proxies, resolve_client_ip
+from .ratelimit import RateRule, SlidingWindowLimiter, is_json_content_type, rate_rules
 from .routers import auth, catalog
 from .upstream import FlyBookingClient
 
 _RID_RE = re.compile(r"^[A-Za-z0-9-]{8,64}$")
+MAX_BODY_BYTES = 64 * 1024
+PUBLIC_CACHE = "public, max-age=300, stale-while-revalidate=600"
+
+request_logger = logging.getLogger("uddol.request")
+app_logger = logging.getLogger("uddol.app")
+
+
+def _cache_control(method: str, path: str, status: int) -> str:
+    if status >= 400 or method == "POST" or path == "/api/health":
+        return "no-store"
+    if method == "GET" and (path == "/api/meta" or path.startswith("/api/catalog/")):
+        return PUBLIC_CACHE
+    if path.startswith("/api/auth/"):
+        return "no-store"
+    return ""
 
 
 def _first_error_message(exc: RequestValidationError) -> str:
@@ -25,29 +49,199 @@ def _first_error_message(exc: RequestValidationError) -> str:
     if not errors:
         return "The request is invalid."
     err = errors[0]
-    loc = [str(p) for p in err.get("loc", []) if p not in ("body", "query", "path")]
+    loc = [str(part) for part in err.get("loc", []) if part not in ("body", "query", "path")]
     field = ".".join(loc)
     msg = str(err.get("msg", "Invalid value"))
     if msg.startswith("Value error, "):
         msg = msg[len("Value error, ") :]
+    if msg == "Field required":
+        return f"{field} is required." if field else "A required field is missing."
+    if msg.startswith("JSON decode error"):
+        return "Request body must be valid JSON."
+    if msg.startswith("Input should be a valid integer"):
+        msg = "must be a whole number"
+    elif msg.startswith("Input should be a valid date or datetime"):
+        msg = "must be a valid date (YYYY-MM-DD)"
+    elif msg.startswith("Input should be a valid string"):
+        msg = "must be text"
     return f"{field}: {msg}" if field else msg
 
 
-def _rate_rules(settings: Settings) -> dict[str, list[tuple[str, int, float]]]:
-    return {
-        "/api/auth/register": [
-            ("ip", settings.rl_register_ip_per_hour, 3600),
-            ("email", settings.rl_register_email_per_hour, 3600),
-        ],
-        "/api/auth/verify-otp": [
-            ("ip", settings.rl_verify_ip_per_10min, 600),
-            ("email", settings.rl_verify_email_per_hour, 3600),
-        ],
-        "/api/auth/login": [
-            ("ip", settings.rl_login_ip_per_15min, 900),
-            ("email", settings.rl_login_email_per_15min, 900),
-        ],
-    }
+class RequestContextMiddleware:
+    """Request IDs, IP rate limits, JSON/body caps, cache headers and 500 envelopes."""
+
+    def __init__(
+        self,
+        app: ASGIApp,
+        *,
+        settings: Settings,
+        limiter: SlidingWindowLimiter,
+        rules: dict[str, RateRule],
+    ) -> None:
+        self.app = app
+        self.settings = settings
+        self.limiter = limiter
+        self.rules = rules
+        self.trusted_networks = parse_trusted_proxies(settings.trusted_proxies)
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] != "http":
+            await self.app(scope, receive, send)
+            return
+        if scope.get("state") is None:
+            scope["state"] = {}
+        request = Request(scope, receive)
+        supplied = request.headers.get("x-request-id", "")
+        rid = supplied if _RID_RE.fullmatch(supplied) else uuid4().hex
+        scope["state"]["request_id"] = rid
+        token = request_id_var.set(rid)
+        started = time.perf_counter()
+        method = scope.get("method", "GET")
+        path = scope.get("path", "")
+        state: dict[str, object] = {"status": 500, "response_started": False}
+        cors_headers: dict[str, str] = {}
+        origin = request.headers.get("origin")
+        if origin and origin in self.settings.origins:
+            cors_headers = {"Access-Control-Allow-Origin": origin, "Vary": "Origin"}
+        base_headers = {
+            "X-Request-Id": rid,
+            "X-Content-Type-Options": "nosniff",
+            "Referrer-Policy": "no-referrer",
+            **cors_headers,
+        }
+
+        async def send_error(
+            status: int,
+            message: str,
+            extra: dict[str, object] | None = None,
+            headers: dict[str, str] | None = None,
+        ) -> None:
+            state["status"] = status
+            state["response_started"] = True
+            payload: dict[str, object] = {
+                "status": False,
+                "status_code": status,
+                "message": message,
+                "request_id": rid,
+            }
+            if extra:
+                payload.update(extra)
+            response_headers = {
+                **base_headers,
+                "Content-Type": "application/json",
+                "Cache-Control": "no-store",
+            }
+            if headers:
+                response_headers.update(headers)
+            await send(
+                {
+                    "type": "http.response.start",
+                    "status": status,
+                    "headers": [
+                        (key.lower().encode("latin-1"), value.encode("latin-1"))
+                        for key, value in response_headers.items()
+                    ],
+                }
+            )
+            await send({"type": "http.response.body", "body": json.dumps(payload).encode("utf-8")})
+
+        try:
+            if method == "POST" and path in self.rules and self.settings.rate_limit_enabled:
+                client_ip = resolve_client_ip(
+                    scope.get("client"), request.headers, self.trusted_networks
+                )
+                rule = self.rules[path]
+                key = f"{path}:ip:{client_ip}"
+                allowed, retry_after = self.limiter.allow(key, rule.ip_limit, rule.ip_window_s)
+                if not allowed:
+                    request_logger.info(
+                        "rate_limit_hit scope=ip path=%s retry_after=%s request_id=%s",
+                        path,
+                        retry_after,
+                        rid,
+                    )
+                    await send_error(
+                        429,
+                        "Too many attempts. Please wait a moment and try again.",
+                        extra={"retry_after": retry_after},
+                        headers={"Retry-After": str(retry_after)},
+                    )
+                    return
+            if (
+                method == "POST"
+                and path in self.rules
+                and not is_json_content_type(request.headers.get("content-type", ""))
+            ):
+                await send_error(415, "Send the request as JSON (Content-Type: application/json).")
+                return
+            downstream_receive = receive
+            if method in {"POST", "PUT", "PATCH"}:
+                content_length = request.headers.get("content-length", "")
+                if content_length.isdigit() and int(content_length) > MAX_BODY_BYTES:
+                    await send_error(413, "Request body is too large.")
+                    return
+                body = bytearray()
+                while True:
+                    message = await receive()
+                    if message["type"] == "http.disconnect":
+                        return
+                    if message["type"] != "http.request":
+                        continue
+                    body.extend(message.get("body", b""))
+                    if len(body) > MAX_BODY_BYTES:
+                        await send_error(413, "Request body is too large.")
+                        return
+                    if not message.get("more_body", False):
+                        break
+                body_bytes = bytes(body)
+                replayed = False
+
+                async def replay_receive() -> Message:
+                    nonlocal replayed
+                    if not replayed:
+                        replayed = True
+                        return {"type": "http.request", "body": body_bytes, "more_body": False}
+                    return {"type": "http.disconnect"}
+
+                downstream_receive = replay_receive
+
+            async def send_wrapper(message: Message) -> None:
+                if message["type"] == "http.response.start":
+                    status = int(message["status"])
+                    state["response_started"] = True
+                    state["status"] = status
+                    headers = MutableHeaders(scope=message)
+                    headers["X-Request-Id"] = rid
+                    headers["X-Content-Type-Options"] = "nosniff"
+                    headers["Referrer-Policy"] = "no-referrer"
+                    cache = _cache_control(method, path, status)
+                    if cache:
+                        headers["Cache-Control"] = cache
+                    if cors_headers:
+                        headers["Access-Control-Allow-Origin"] = cors_headers[
+                            "Access-Control-Allow-Origin"
+                        ]
+                        headers["Vary"] = cors_headers["Vary"]
+                await send(message)
+
+            await self.app(scope, downstream_receive, send_wrapper)
+        except Exception:
+            request_logger.exception(
+                "unhandled_exception request_id=%s method=%s path=%s", rid, method, path
+            )
+            if not state["response_started"]:
+                await send_error(500, "Unexpected server error.")
+        finally:
+            duration_ms = (time.perf_counter() - started) * 1000
+            request_logger.info(
+                "request method=%s path=%s status=%s duration_ms=%.1f request_id=%s",
+                method,
+                path,
+                state["status"],
+                duration_ms,
+                rid,
+            )
+            request_id_var.reset(token)
 
 
 def create_app(
@@ -55,85 +249,106 @@ def create_app(
     transport: httpx.AsyncBaseTransport | None = None,
 ) -> FastAPI:
     settings = settings or get_settings()
-    rules = _rate_rules(settings)
+    if settings.is_production and settings.mode == "mock":
+        raise RuntimeError("FLYBOOKING_MODE=mock is not allowed when ENVIRONMENT=production")
+    configure_logging(settings.log_level)
+    rules = rate_rules(settings)
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
-        yield
-        client = getattr(app.state, "flybooking", None)
-        if client is not None:
-            await client.aclose()
+        app_logger.info("startup mode=%s environment=%s", settings.mode, settings.environment)
+        if settings.mode == "live":
+            app_logger.warning("running in LIVE mode: requests will reach the real provider")
 
-    app = FastAPI(title=settings.app_name, version="0.1.0", lifespan=lifespan)
+        async def sweeper() -> None:
+            while True:
+                await asyncio.sleep(60)
+                app.state.limiter.sweep()
+                app.state.attempts.sweep()
+                app.state.mock.sweep()
+
+        task = asyncio.create_task(sweeper())
+        try:
+            yield
+        finally:
+            task.cancel()
+            with suppress(asyncio.CancelledError):
+                await task
+            client = getattr(app.state, "flybooking", None)
+            if client is not None:
+                await client.aclose()
+
+    app = FastAPI(
+        title=settings.app_name,
+        version="0.1.0",
+        lifespan=lifespan,
+        docs_url=None if settings.is_production else "/docs",
+        redoc_url=None if settings.is_production else "/redoc",
+        openapi_url=None if settings.is_production else "/openapi.json",
+    )
     app.state.settings = settings
     app.state.flybooking = FlyBookingClient(settings, transport=transport)
     app.state.mock = MockProvider()
-    app.state.attempts = AttemptGuard(max_attempts=settings.otp_max_attempts)
+    app.state.attempts = AttemptGuard(
+        max_attempts=settings.otp_max_attempts,
+        ttl_s=settings.otp_guard_ttl_s,
+        max_entries=settings.otp_guard_max_entries,
+    )
     app.state.limiter = SlidingWindowLimiter()
-
-    @app.middleware("http")
-    async def request_context(request: Request, call_next):
-        supplied = request.headers.get("x-request-id", "")
-        rid = supplied if _RID_RE.fullmatch(supplied) else uuid4().hex
-        request.state.request_id = rid
-
-        if settings.rate_limit_enabled and request.method == "POST" and request.url.path in rules:
-            client_ip = request.client.host if request.client else "unknown"
-            email = None
-            if request.headers.get("content-type", "").startswith("application/json"):
-                try:
-                    payload = await request.json()
-                except Exception:
-                    payload = None
-                if isinstance(payload, dict) and isinstance(payload.get("email"), str):
-                    email = payload["email"].strip().lower()
-            for scope, limit, window in rules[request.url.path]:
-                if scope == "ip":
-                    key = f"{request.url.path}:ip:{client_ip}"
-                elif email:
-                    key = f"{request.url.path}:email:{email}"
-                else:
-                    continue
-                allowed, retry_after = app.state.limiter.allow(key, limit, window)
-                if not allowed:
-                    return JSONResponse(
-                        status_code=429,
-                        content={
-                            "status": False,
-                            "status_code": 429,
-                            "message": "Too many attempts. Please wait a moment and try again.",
-                            "retry_after": retry_after,
-                            "request_id": rid,
-                        },
-                        headers={"Retry-After": str(retry_after), "X-Request-Id": rid},
-                    )
-
-        response = await call_next(request)
-        response.headers["X-Request-Id"] = rid
-        return response
+    app.state.singleflight = SingleFlight()
 
     @app.exception_handler(RequestValidationError)
     async def validation_handler(request: Request, exc: RequestValidationError):
+        rid = getattr(request.state, "request_id", None)
         return JSONResponse(
             status_code=422,
             content={
                 "status": False,
                 "status_code": 422,
                 "message": _first_error_message(exc),
-                "request_id": getattr(request.state, "request_id", None),
+                "request_id": rid,
             },
+            headers={"X-Request-Id": rid} if rid else None,
+        )
+
+    @app.exception_handler(StarletteHTTPException)
+    async def http_exception_handler(request: Request, exc: StarletteHTTPException):
+        rid = getattr(request.state, "request_id", None)
+        if exc.status_code == 404:
+            message = "Not found."
+        elif exc.status_code == 405:
+            message = "Method not allowed."
+        elif isinstance(exc.detail, str) and exc.detail:
+            message = exc.detail
+        else:
+            message = "Request failed."
+        headers = dict(exc.headers or {})
+        if rid:
+            headers["X-Request-Id"] = rid
+        return JSONResponse(
+            status_code=exc.status_code,
+            content={
+                "status": False,
+                "status_code": exc.status_code,
+                "message": message,
+                "request_id": rid,
+            },
+            headers=headers or None,
         )
 
     @app.exception_handler(Exception)
     async def unhandled_handler(request: Request, exc: Exception):
+        rid = getattr(request.state, "request_id", None)
+        request_logger.exception("unhandled_exception request_id=%s path=%s", rid, request.url.path)
         return JSONResponse(
             status_code=500,
             content={
                 "status": False,
                 "status_code": 500,
                 "message": "Unexpected server error.",
-                "request_id": getattr(request.state, "request_id", None),
+                "request_id": rid,
             },
+            headers={"X-Request-Id": rid} if rid else None,
         )
 
     app.include_router(auth.router)
@@ -141,7 +356,8 @@ def create_app(
 
     @app.get("/api/health")
     async def health():
-        return {"status": True, "status_code": 200, "message": "OK", "data": {"mode": settings.mode}}
+        data = {} if settings.is_production else {"mode": settings.mode}
+        return {"status": True, "status_code": 200, "message": "OK", "data": data}
 
     @app.get("/api/meta")
     async def meta():
@@ -154,6 +370,7 @@ def create_app(
                 "mode": settings.mode,
                 "loginAvailable": settings.mode == "mock"
                 or bool(settings.flybooking_login_path.strip()),
+                "resetAvailable": False,
             },
         }
 
@@ -165,6 +382,12 @@ def create_app(
         allow_headers=["content-type", "authorization", "x-request-id"],
         expose_headers=["x-request-id", "retry-after"],
         max_age=600,
+    )
+    app.add_middleware(
+        RequestContextMiddleware,
+        settings=settings,
+        limiter=app.state.limiter,
+        rules=rules,
     )
 
     return app

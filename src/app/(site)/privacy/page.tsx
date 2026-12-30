@@ -1,7 +1,8 @@
 import { LegalPage } from "@/components/legal-page";
 import { privacy } from "@/content/pages";
+import { metadataFor } from "@/lib/seo";
 
-export const metadata = { title: "Privacy policy" };
+export const metadata = metadataFor("privacy");
 
 export default function PrivacyPage() {
   return (
