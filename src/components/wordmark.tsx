@@ -10,6 +10,9 @@ export function Wordmark({
   compact?: boolean;
 }) {
   const main = tone === "ink" ? "text-ink" : "text-paper";
+  // The small Bengali companion used to ride on opacity-55, which dropped to 4.03:1 on paper.
+  // Use solid token colours instead: ink-soft on paper (6.95:1) and paper/75 on ink (~9:1).
+  const companion = tone === "ink" ? "text-ink-soft" : "text-paper/75";
   return (
     <Link
       href="/"
@@ -24,7 +27,7 @@ export function Wordmark({
         <span
           lang="bn"
           aria-hidden
-          className="font-bengali text-[13px] leading-none opacity-55"
+          className={`font-bengali text-[13px] leading-none ${companion}`}
         >
           {site.bengali}
         </span>

@@ -55,7 +55,9 @@ def test_verify_otp_live_forwards_exact_contract():
     with client:
         res = client.post("/api/auth/verify-otp", json=payload)
     assert res.status_code == 200
-    assert res.json() == VERIFY_OK
+    body = res.json()
+    assert {key: body[key] for key in VERIFY_OK} == VERIFY_OK
+    assert body["data"] == {"verified": True, "email": "agency@example.com"}
     req = seen[0]
     assert str(req.url) == "https://api.flybookingbd.com/v1/register/register_otp_verify"
     assert json_loads(req.content) == payload
@@ -235,17 +237,33 @@ def test_invalid_zip_mobile_and_title_are_rejected():
     client = mock_client()
     with client:
         bad_zip = client.post("/api/auth/register", json={**SAMPLE_REGISTER, "zip": "x"})
-        bad_mobile = client.post(
-            "/api/auth/register", json={**SAMPLE_REGISTER, "mobile": "0000000000"}
+        short_mobile = client.post(
+            "/api/auth/register", json={**SAMPLE_REGISTER, "mobile": "123456789"}
         )
         spaced_mobile = client.post(
             "/api/auth/register", json={**SAMPLE_REGISTER, "mobile": "017 1234 5678"}
         )
         bad_title = client.post("/api/auth/register", json={**SAMPLE_REGISTER, "title": "x"})
     assert bad_zip.status_code == 422
-    assert bad_mobile.status_code == 422
+    assert short_mobile.status_code == 422
     assert spaced_mobile.status_code == 422
     assert bad_title.status_code == 422
+
+
+def test_documented_mobile_sample_and_doctor_title_are_accepted():
+    client = mock_client()
+    with client:
+        res = client.post(
+            "/api/auth/register",
+            json={
+                **SAMPLE_REGISTER,
+                "email": "doctor@example.com",
+                "mobile": "7488130556",
+                "title": "DR",
+            },
+        )
+    assert res.status_code == 200
+    assert res.json()["status"] is True
 
 
 @pytest.mark.parametrize(
@@ -318,18 +336,51 @@ def test_login_live_with_configured_path_proxies():
     assert res.json() == upstream
     req = seen[0]
     assert str(req.url) == "https://api.flybookingbd.com/v1/login"
-    assert json_loads(req.content) == {"email": "agency@example.com", "password": "ExamplePass1!"}
+    assert json_loads(req.content) == {
+        "email": "agency@example.com",
+        "password": "ExamplePass1!",
+        "remember": True,
+    }
 
 
-def test_forgot_password_reports_not_connected():
+def test_login_live_without_remember_omits_the_flag():
+    upstream = {"status": True, "status_code": 200, "message": "Login success", "data": {}}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, json=upstream)
+
+    client, seen = live_client(handler, flybooking_login_path="/login")
+    with client:
+        res = client.post(
+            "/api/auth/login",
+            json={"email": "agency@example.com", "password": "ExamplePass1!"},
+        )
+    assert res.status_code == 200
+    assert json_loads(seen[0].content) == {
+        "email": "agency@example.com",
+        "password": "ExamplePass1!",
+    }
+
+
+def test_forgot_password_mock_returns_200_and_live_unconfigured_returns_501():
     client = mock_client()
     with client:
         res = client.post("/api/auth/forgot-password", json={"email": "agency@example.com"})
-    assert res.status_code == 501
+    assert res.status_code == 200
     body = res.json()
-    assert body["status"] is False and body["status_code"] == 501
-    assert "not connected" in body["message"].lower()
-    assert body["request_id"] == res.headers["x-request-id"]
+    assert body["status"] is True and body["status_code"] == 200
+    assert body["data"] == {}
+    assert "check your inbox" in body["message"].lower()
+
+    live, _ = live_client(lambda request: httpx.Response(200, json=OK_ENVELOPE))
+    with live:
+        live_res = live.post("/api/auth/forgot-password", json={"email": "agency@example.com"})
+    assert live_res.status_code == 501
+    live_body = live_res.json()
+    assert live_body["status"] is False and live_body["status_code"] == 501
+    assert live_body["error_code"] == "CAPABILITY_UNAVAILABLE"
+    assert "not connected" in live_body["message"].lower()
+    assert live_body["request_id"] == live_res.headers["x-request-id"]
 
 
 def test_forgot_password_validates_email():
@@ -361,7 +412,12 @@ def test_mock_register_verify_login_flow():
             "/api/auth/verify-otp", json={"email": "agency@example.com", "otp": "1234"}
         )
         assert verified.status_code == 200
-        assert verified.json() == VERIFY_OK
+        verified_body = verified.json()
+        assert {key: verified_body[key] for key in VERIFY_OK} == VERIFY_OK
+        assert verified_body["data"] == {
+            "verified": True,
+            "email": "agency@example.com",
+        }
 
         dup = client.post("/api/auth/register", json=SAMPLE_REGISTER)
         assert dup.status_code == 409 and dup.json()["status"] is False
@@ -454,8 +510,32 @@ def test_meta_and_health():
         meta = client.get("/api/meta").json()
         assert meta["status"] is True and meta["data"]["mode"] == "mock"
         assert meta["data"]["loginAvailable"] is True
-        assert meta["data"]["resetAvailable"] is False
-        assert set(meta["data"]) == {"name", "mode", "loginAvailable", "resetAvailable"}
+        assert meta["data"]["resetAvailable"] is True
+        assert set(meta["data"]) == {
+            "name",
+            "mode",
+            "loginAvailable",
+            "resetAvailable",
+            "capabilities",
+        }
+        caps = meta["data"]["capabilities"]
+        assert caps["search"] is True
+        assert caps["sampleSearch"] is True
+        assert caps["calendar"] is True
+        assert caps["fareRules"] is True
+        assert caps["booking"] is True
+        assert caps["payment"] is True
+        assert caps["account"] is True
+        assert caps["reset"] is True
+        assert caps["individualSignup"] is True
+        assert caps["twoFactor"] is False
+        assert caps["social"] is True
+        assert caps["content"] is True
+        assert caps["hotels"] is True
+        assert caps["tours"] is True
+        assert caps["visa"] is True
+        assert caps["multiCity"] is True
+        assert caps["fareTypes"] == ["regular", "student", "umrah"]
         assert client.get("/api/health").json()["status"] is True
 
 
@@ -472,6 +552,98 @@ def test_meta_live_login_unavailable_until_path_configured():
     )
     with client:
         assert client.get("/api/meta").json()["data"]["loginAvailable"] is True
+
+
+def test_meta_two_factor_capability_follows_mock_login_otp():
+    client = mock_client(mock_login_otp=True)
+    with client:
+        caps = client.get("/api/meta").json()["data"]["capabilities"]
+    assert caps["twoFactor"] is True
+    assert caps["search"] is True
+    assert caps["booking"] is True
+    assert caps["individualSignup"] is True
+
+
+def test_cache_headers_on_verticals_calendar_and_no_store_search_sessions():
+    client = mock_client()
+    start = future_day(10)
+    end = future_day(12)
+    with client:
+        calendar = client.get(
+            "/api/flights/calendar",
+            params={
+                "from": "DAC",
+                "to": "CXB",
+                "departStart": start.isoformat(),
+                "departEnd": end.isoformat(),
+                "adults": "1",
+            },
+        )
+        assert calendar.status_code == 200
+        assert (
+            calendar.headers["cache-control"] == "public, max-age=300, stale-while-revalidate=600"
+        )
+
+        for path in (
+            "/api/hotels",
+            "/api/hotels/hotel-sagar-nirmal-bay",
+            "/api/tours",
+            "/api/tours/umrah-economy-9n",
+            "/api/visa",
+            "/api/visa/visa-thailand-tourist",
+        ):
+            res = client.get(path)
+            assert res.status_code == 200, path
+            assert (
+                res.headers["cache-control"] == "public, max-age=300, stale-while-revalidate=600"
+            ), path
+
+        session_cookie = client.post(
+            "/api/flights/search/sessions",
+            json={
+                "tripType": "one_way",
+                "from": "DAC",
+                "to": "CXB",
+                "depart": future_day(30).isoformat(),
+                "adults": 1,
+                "children": 0,
+                "infants": 0,
+                "cabin": "economy",
+                "fareType": "regular",
+            },
+        )
+        assert session_cookie.status_code == 200
+        assert session_cookie.headers["cache-control"] == "no-store"
+        sid = session_cookie.json()["data"]["searchId"]
+        stored = client.get(f"/api/flights/search/sessions/{sid}")
+        assert stored.status_code == 200
+        assert stored.headers["cache-control"] == "no-store"
+        search = client.get(
+            "/api/flights/search",
+            params={
+                "from": "DAC",
+                "to": "CXB",
+                "depart": future_day(30).isoformat(),
+                "tripType": "one_way",
+                "adults": "1",
+            },
+        )
+        assert search.status_code == 200
+        assert search.headers["cache-control"] == "no-store"
+
+        inquiry = client.post(
+            "/api/visa/inquiries",
+            json={
+                "visaId": "visa-thailand-tourist",
+                "name": "Test User",
+                "email": "test@example.com",
+                "mobile": "01712345678",
+                "travellers": 1,
+                "consent": True,
+            },
+        )
+        assert inquiry.status_code == 200
+        assert inquiry.headers["cache-control"] == "no-store"
 
 
 def test_cache_headers_on_catalog_meta_health_and_posts():
@@ -556,7 +728,7 @@ def test_unhandled_exception_returns_500_with_headers_and_logs_without_body(capl
         raise RuntimeError("provider blew up")
 
     app = create_app(
-        make_settings(flybooking_mode="live"),
+        make_settings(flybooking_mode="live", legal_pages_final=True),
         transport=httpx.MockTransport(handler),
     )
     origin = "http://localhost:3200"
@@ -735,11 +907,12 @@ def test_forgot_password_is_rate_limited_by_email_after_validation():
     )
     with client:
         first = client.post("/api/auth/forgot-password", json={"email": "agency@example.com"})
-        assert first.status_code == 501
+        assert first.status_code == 200
         second = client.post("/api/auth/forgot-password", json={"email": "agency@example.com"})
         assert second.status_code == 429
         assert second.headers.get("retry-after")
         assert second.json()["retry_after"] >= 1
+        assert second.json()["error_code"] == "RATE_LIMITED"
 
 
 def test_verify_otp_is_rate_limited_by_email_after_validation():
@@ -818,7 +991,9 @@ def test_single_flight_coalesces_concurrent_same_email_register():
             return httpx.Response(200, json=OK_ENVELOPE)
 
     transport = SlowTransport()
-    app = create_app(make_settings(flybooking_mode="live"), transport=transport)
+    app = create_app(
+        make_settings(flybooking_mode="live", legal_pages_final=True), transport=transport
+    )
 
     async def run():
         async_client = httpx.AsyncClient(
@@ -891,20 +1066,37 @@ def test_flight_search_returns_sorted_deterministic_results():
         first = client.get("/api/flights/search", params=params)
         second = client.get("/api/flights/search", params=params)
     assert first.status_code == 200
+    assert first.headers["cache-control"] == "no-store"
     body = first.json()
-    assert body["status"] is True and body["data"]["sampleData"] is True
-    items = body["data"]["itineraries"]
+    data = body["data"]
+    assert body["status"] is True and data["sampleData"] is True
+    assert data["status"] == "complete"
+    assert data["searchId"] and data["expiresAt"]
+    items = data["itineraries"]
     assert len(items) == 10
+    assert data["totalCount"] == 10
     prices = [i["price"]["amount"] for i in items]
     assert prices == sorted(prices)
     assert all(
         i["departure"]["airport"] == "DAC" and i["arrival"]["airport"] == "CXB" for i in items
     )
     for item in items:
-        assert "seatsLeft" not in item
+        assert item["searchId"] == data["searchId"]
+        assert item["expiresAt"] == data["expiresAt"]
+        assert isinstance(item["seatsLeft"], int) and 1 <= item["seatsLeft"] <= 9
         assert "fareBreakdown" in item
-    assert body == second.json()
-    assert body["data"]["return_itineraries"] == []
+        assert len(item["fareFamilies"]) == 4
+        assert item["segments"]
+    # Each request opens a fresh session, so only the session identifiers differ.
+    other = second.json()["data"]
+    assert other["searchId"] != data["searchId"]
+    assert [i["id"] for i in other["itineraries"]] == [i["id"] for i in items]
+    assert [i["price"]["amount"] for i in other["itineraries"]] == prices
+    assert data["return_itineraries"] == []
+    # The facade persists its session for follow-up fare/booking calls.
+    stored = client.get(f"/api/flights/search/sessions/{data['searchId']}")
+    assert stored.status_code == 200
+    assert stored.json()["data"]["totalCount"] == 10
 
 
 def test_flight_search_round_trip_has_return_leg():

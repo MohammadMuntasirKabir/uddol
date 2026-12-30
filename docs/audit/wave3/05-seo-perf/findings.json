@@ -1,0 +1,76 @@
+{
+  "findings": [
+    {
+      "id": "SEP-01",
+      "severity": "P2",
+      "title": "[REMAINING PERF-05] Header still duplicates every nav-link RSC prefetch: 15 requests for 7 unique routes on home/results/offers",
+      "evidence": "Prod build, desktop 1440x900 cold context: home, /flights/search and /offers each issue 15 `?_rsc=` requests over 7 unique paths (perf_results.json home-desktop: / x3, /stays x2, /holidays x2, /visa x2, /offers x2, /auth/login x2, /auth/signup x2; same count on results-desktop and offers-desktop). Wave-1 baseline was also 15/7. Footer (site-footer.tsx:37) and Wordmark (wordmark.tsx:16) now set prefetch={false}, but SiteHeader renders the same nav links twice in the DOM: desktop nav `hidden ... lg:flex` (src/components/site-header.tsx:61-80) and the always-mounted mobile panel (lines 136-155), both with default Next `<Link>` prefetch. Home HTML contains 3 anchors to /stays and 3 to /auth/signup; the two header copies each trigger an RSC prefetch.",
+      "fix": "Set `prefetch={false}` on the mobile-panel links (site-header.tsx:142-155 and 176-190) so only the desktop primary nav prefetches, or render one nav and reveal it with CSS/portal so each route has a single prefetching Link. Re-measure `?_rsc=` count on home/results/offers: expect <=7 requests and no duplicate path.",
+      "files": ["src/components/site-header.tsx"]
+    },
+    {
+      "id": "SEP-02",
+      "severity": "P2",
+      "title": "[REMAINING PERF-06] Instrument Serif italic is still preloaded and downloaded on every route, even where no italic is rendered",
+      "evidence": "Every route head has 4 font preloads: Manrope 24,736 B, Instrument Serif normal 15,340 B, Instrument Serif italic e63b65...woff2 15,984 B, Bengali subset 1,512 B (56.2 KB transfer total). On /flights/search desktop `document.fonts` loaded = [Instrument Serif 400 normal, Manrope, bengali] - italic is not loaded, yet e63b65...woff2 (15,984 B) is requested from the preload (perf_results.json results-desktop fontRequests). Bengali subset fix landed (1,212 B encoded / 1,512 B transfer vs 79,996 B), so this is the only remaining font waste. src/app/layout.tsx:11-17 declares Instrument_Serif with style ['normal','italic'] and default preload.",
+      "fix": "Split the italic cut into a second `Instrument_Serif({ weight: '400', style: 'italic', subsets: ['latin'], variable: '--font-instrument-italic', preload: false })` and apply its class only where italic display text exists (results, book, login have none). Keep preloads to Manrope + Instrument normal + Bengali subset. Target: <=3 preloads and no e63b65... request on /flights/search.",
+      "files": ["src/app/layout.tsx", "src/app/globals.css"]
+    },
+    {
+      "id": "SEP-03",
+      "severity": "P2",
+      "title": "[REMAINING PERF-04 / NEW REGRESSION] Availability notice inserted after client /api/meta fetch: login LCP 1,840 ms + CLS 0.0875, signup CLS 0.0941 (was 0 in wave 1)",
+      "evidence": "Throttled mobile (390x844, 1.6 Mbps/150 ms/4x CPU): /auth/login FCP 888 ms, LCP 1,840 ms on the late notice paragraph 'Agency registration and email verification already work. Sig...', CLS 0.0875 at t=1,836 ms (source FORM.mt-6 space-y-4); desktop CLS 0.0089. /auth/signup CLS 0.0941 at t=1,890 ms (mobile), 0.0247 at t=88 ms (desktop); wave-1 signup CLS was 0. Causal probe: mocking `/api/meta` to loginAvailable:true removes the notice and signup CLS drops to 0 (signup_cls_probe.cjs: live-meta 0.0941, mock 0). Both components fetch meta in useEffect (login-form.tsx:41, signup-form.tsx:266) and render AvailabilityNotice above the form (login-form.tsx:122-125, signup-form.tsx:625-634).",
+      "fix": "Fetch /api/meta in the login/signup Server Components (revalidate 30 s or force-dynamic request cache) and pass `meta` as a prop so the notice (or its absence) is in the SSR HTML; alternatively reserve a fixed min-height notice slot and keep it rendered as a placeholder until meta resolves. Re-measure: login mobile LCP should become the static H2 (~0.89 s) and both pages' CLS < 0.01.",
+      "files": ["src/components/auth/login-form.tsx", "src/components/auth/signup-form.tsx", "src/app/auth/login/page.tsx", "src/app/auth/signup/page.tsx"]
+    },
+    {
+      "id": "SEP-04",
+      "severity": "P2",
+      "title": "[REMAINING PERF-11] Home search dates are still empty in SSR HTML (value=\"\") and only filled after hydration",
+      "evidence": "`curl -s http://localhost:3200/` SSR HTML: `<input id=\"_R_...-depart\" type=\"date\" ... value=\"\"/>`; after hydration the DOM reports dates=[\"2027-01-13\"] on desktop and mobile (perf_results.json home-desktop/home-mobile). src/lib/use-today.ts:8-11 returns serverSnapshot `\"\"`, so `addDays(today, 14)` cannot render in HTML; on 1.6 Mbps mobile hydration lands ~1.8 s. Wave-1 PERF-11 verification expected `value=\"<today+14>\"` in `curl` output; still absent.",
+      "fix": "Compute today's Dhaka date in the `/` Server Component and pass `today` as a prop to SearchWidget (and through to the results page, which already computes `dhakaToday()` server-side), removing the `useToday` empty server snapshot on the home path. Verify `curl -s localhost:3200/ | grep -o 'type=\"date\"[^>]*value=\"[^\"]*\"'` shows today+14.",
+      "files": ["src/lib/use-today.ts", "src/components/search/search-widget.tsx", "src/app/(site)/page.tsx"]
+    },
+    {
+      "id": "SEP-05",
+      "severity": "P2",
+      "title": "[REMAINING PERF-07] Home still fetches 3 catalog endpoints after hydration for airline strip and airport labels",
+      "evidence": "Prod home browser requests on both desktop and mobile include `/api/catalog/airports?q=DAC`, `/api/catalog/airports?q=CXB` and `/api/catalog/airlines` (perf_results.json home-desktop/home-mobile api arrays; 3 fetches each). SSR HTML has no airline pills and the combobox renders bare codes until these resolve. Wave-1 PERF-07 target was 0 non-RSC API fetches on home. Code: airline-strip.tsx:26-28 and airport-combobox.tsx:22,98 fetch in useEffect after mount.",
+      "fix": "Server-render the airline strip (pass the sample airline list from the `/` Server Component or keep a static catalog for SSR and swap only on interaction) and pass initial `DAC`/`CXB` airport labels as props to SearchWidget/AirportCombobox; keep the API only for typing queries. Re-run: browser API requests on home should be 0.",
+      "files": ["src/components/home/airline-strip.tsx", "src/components/search/airport-combobox.tsx", "src/components/search/search-widget.tsx", "src/app/(site)/page.tsx"]
+    },
+    {
+      "id": "SEP-06",
+      "severity": "P3",
+      "title": "[NEW] 404 emits two robots meta tags and og:url=/404",
+      "evidence": "GET /does-not-exist-w3-05 returns 404 with `<meta name=\"robots\" content=\"noindex\"/>` (Next automatic) AND `<meta name=\"robots\" content=\"noindex, nofollow\"/>` from `metadataFor(\"notFound\")` (src/lib/seo.ts:30-32), plus `<meta property=\"og:url\" content=\"http://localhost:3200/404\">`. Wave-1 404 had only the single automatic noindex. No functional harm (still noindex) but duplicate tags and a synthetic /404 OG URL are sloppy for link previews.",
+      "fix": "In `metadataFor(\"notFound\")` (or the not-found page) omit `robots` (let Next inject the automatic noindex) and omit `openGraph.url`; keep title/description. Optionally special-case `key === \"notFound\"` in src/lib/seo.ts. Verify the 404 head contains a single robots meta and no og:url.",
+      "files": ["src/lib/seo.ts", "src/content/seo.ts", "src/app/not-found.tsx"]
+    },
+    {
+      "id": "SEP-07",
+      "severity": "P3",
+      "title": "[REMAINING SEO-11 partial] Web manifest has only an SVG 'any' icon; no 192/512 PNG or apple-touch-icon",
+      "evidence": "GET /manifest.webmanifest -> 200 with `icons: [{\"src\":\"/icon.svg\",\"sizes\":\"any\",\"type\":\"image/svg+xml\"}]`; head links only favicon.ico (48x48) and icon.svg; no `<link rel=\"apple-touch-icon\">` and no PNG icon files under public/ or src/app/ (SEO sweep). Wave-2 07-seo-infra notes listed this deviation (not in WS7 ownership). Chrome/Android install prompts expect 192x192 and 512x512 raster icons.",
+      "fix": "Generate 192x192 and 512x512 PNG icons from src/app/icon.svg (e.g. headless-Chromium screenshot or sharp) into public/icons/, add them to manifest.ts icons, and add src/app/apple-icon.tsx (180x180 ImageResponse) or apple-icon.png. Verify each URL returns 200 image/png with the stated dimensions.",
+      "files": ["src/app/manifest.ts", "public/icons/icon-192.png", "public/icons/icon-512.png", "src/app/apple-icon.tsx"]
+    },
+    {
+      "id": "SEP-08",
+      "severity": "P3",
+      "title": "[REMAINING SEO-04 minor] /flights/book and /account SSR HTML has no H1 or content (client-only skeleton until hydration)",
+      "evidence": "`curl -s localhost:3200/flights/book` and `/account` contain 0 `<h1>` and no body text - only `<div ... aria-busy=\"true\">` (book: 'Loading your selected flight...'). Hydrated DOM has exactly one H1: book 'Review your trip.' (or 'No flight selected yet.'), account 'You're not signed in.' (perf_focus.json). Both routes are noindex,noindex+nofollow in this build so SEO impact is minimal, but the SSR shell is blank for non-JS previews and the wave-1 SEO-04 note suggested a server-rendered shell H1.",
+      "fix": "Render a static shell heading (e.g. `<h1 class=\"sr-only\">Passenger details</h1>` / `<h1 class=\"sr-only\">Your account</h1>`) in the Server Component outside BookingView/AccountView, or have the client view render an SSR-visible H1 during its loading state. Verify `curl` sees one H1 on both routes while keeping a single H1 after hydration.",
+      "files": ["src/components/flights/booking-view.tsx", "src/components/account-view.tsx", "src/app/(site)/flights/book/page.tsx", "src/app/(site)/account/page.tsx"]
+    },
+    {
+      "id": "SEP-09",
+      "severity": "P3",
+      "title": "[REMAINING PERF-14] Header auth placeholder still causes a 0.0004 CLS on every page and SiteHeader remains a full client component",
+      "evidence": "All desktop pages measured a single 0.0004 layout shift at t~78-118 ms sourced from `DIV.hidden items-center gap-4 lg:flex` (perf_results.json home/results/offers/signup clsEntries); the header renders an empty `h-10 w-40` span until useSession is ready (site-header.tsx:83-88) and the whole header is `use client` (line 1). Below the 'good' threshold, unchanged from wave-1 PERF-14 (P3).",
+      "fix": "Render signed-out header links as the SSR default inside a fixed-width slot so hydration does not resize the cluster; optionally split static wordmark/nav into a Server Component and keep a small client island for session links/mobile toggle.",
+      "files": ["src/components/site-header.tsx"]
+    }
+  ]
+}

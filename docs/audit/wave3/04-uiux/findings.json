@@ -1,0 +1,145 @@
+{
+  "role": "wave3/04-uiux",
+  "findings": [
+    {
+      "id": "UIX-01",
+      "severity": "P1",
+      "title": "REMAINING — Departure/Return fields still display raw mm/dd/yyyy alongside the formatted caption",
+      "evidence": "Production build, 1440x900 and 390x844 on / and in the results edit form: the native date input still renders \"01/13/2027\" while the caption below reads \"Wed, 13 Jan 2027\" (screenshots docs/audit/scratch/wave3-uiux/home-d-fold.jpg, home-m-fold.jpg; results-empty-d.jpg shows \"03/12/2027\" above \"Fri, 12 Mar 2027\"). src/components/search/search-widget.tsx:333-352 keeps the native input text visible (inputClass pl-10 pr-2.5) and only adds the caption; wave-1 UI-05 explicitly required the raw mm/dd/yyyy text not be shown. A DD/MM reader sees an invalid or ambiguous date inside the control (e.g. 03/05/2027).",
+      "fix": "Show the formatted date (formatDateWithWeekday) as the visible control value and hide the native text: either render a button that opens a visually hidden/opacity-0 date input (showPicker()) or make the input text transparent and overlay the formatted string in the same padded box (pattern: input[type=date] { color: transparent } with a pointer-events-none span and calendar icon). Keep ISO state and min/max. Add a visual check for a day <= 12 (e.g. 05/03/2027) at 390px.",
+      "files": [
+        "src/components/search/search-widget.tsx",
+        "src/app/globals.css"
+      ]
+    },
+    {
+      "id": "UIX-02",
+      "severity": "P1",
+      "title": "NEW — Submitting an edited search leaves the 479px edit form open above the results, pushing loading/empty/result feedback below the fold on mobile",
+      "evidence": "Flow: /flights/search (DAC-CXB) -> Edit search -> change Departure -> Search flights, at 390x844: #search-editor remains mounted (measured height 479px, \"Close search\" still shown) and the results render below it. During a 2.5s mocked fetch, the \"Searching flights…\" status sits at y=796 and the first skeleton at y=827 on an 844px viewport (2px of skeleton visible); after load the first flight card is at y=1121 vs y=622 on the default results view (+499px scroll). On desktop the zero-results state (results-empty-d.jpg) shows the full search form card above the summary/filters, with the \"No flights found\" empty state far below. Code: showEditor state src/components/flights/flight-results.tsx:345, header toggle 536-544, editor block 547-551 — never reset on submit; SearchWidget.submit (src/components/search/search-widget.tsx:189-199) only calls router.push.",
+      "fix": "Collapse the editor when a valid query is submitted. Simplest: in FlightResults, add useEffect(() => { setShowEditor(false); }, [apiQuery]) (or pass an onSubmitted callback into SearchWidget that fires after validation passes) and scroll/focus the results summary so the loading status + skeleton are immediately in view. Keep the editor open only when validation fails. Also gate the results zero-state \"Edit search\" button so it opens the editor at the top.",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/components/search/search-widget.tsx"
+      ]
+    },
+    {
+      "id": "UIX-03",
+      "severity": "P1",
+      "title": "REGRESSION — text-marigold-deep is used on ink surfaces (3.11:1) for 11px eyebrows",
+      "evidence": "Computed styles: / section.bg-ink p.eyebrow.text-marigold-deep \"Offers\" = rgb(156,90,18) on rgb(20,32,25) = 3.11:1 at 11px/700 (src/app/(site)/page.tsx:195); /auth/signup, /auth/login, /auth/forgot-password aside p.eyebrow.text-marigold-deep \"উড়াল · UDDOL TRAVEL ACCOUNT\" = 3.11:1 at 11px (src/app/auth/layout.tsx:50, also the span lang=bn at 51-54). Requires 4.5:1 for normal text; wave-2's own token table records marigold-deep on ink as 3.11:1 (only acceptable for 3:1 focus rings). The 35-57px italic headings on the same surfaces pass as large text; the eyebrows do not. Introduced when marigold text on ink was swapped to the new marigold-deep token.",
+      "fix": "Never use marigold-deep as text on ink. On dark surfaces use --color-marigold #E8922E (6.86:1 on ink) or paper/marigold-soft; reserve marigold-deep for text on paper/paper-soft (4.76 / 5.06:1). Replace page.tsx:195 and auth/layout.tsx:50 (and document the rule next to the token in globals.css).",
+      "files": [
+        "src/app/(site)/page.tsx",
+        "src/app/auth/layout.tsx",
+        "src/app/globals.css"
+      ]
+    },
+    {
+      "id": "UIX-04",
+      "severity": "P2",
+      "title": "REMAINING — Alpha-text contrast failures outside the token migration (footer eyebrow, CTA-band eyebrow, Bengali wordmark)",
+      "evidence": "Computed contrasts measured on the production build: (1) footer p.eyebrow.text-paper/45 = lab(95 0.57 6.57 / 0.45) on ink = 4.02:1 at 11px/700 (src/components/site-footer.tsx:29,49); (2) home CTA band p.eyebrow.text-ink/60 = 3.18:1 at 11px on marigold #E8922E (src/app/(site)/page.tsx:263); (3) wordmark Bengali span.font-bengali.text-[13px].leading-none.opacity-55 = 3.67:1 at 13px on paper, measured opacity 0.55 (src/components/wordmark.tsx:27). Wave-1 UI-06 asked to stop using alpha for text and to give the Bengali lockup deliberate contrast. Footer body text (paper/60 6.12, paper/50 4.65) passes, so only the eyebrows/wordmark remain.",
+      "fix": "Replace alpha text with solid AA tokens: footer eyebrows -> text-paper/70 or a solid #C9C4B7; CTA-band eyebrow -> text-ink/85 or solid ink (ink on marigold 6.86:1); wordmark Bengali -> drop opacity-55, use text-ink-soft or text-ink-mute (7.01 / 4.91:1 on paper) at >=13px and give it intentional spacing (e.g. 14px + a hairline divider) instead of a faint suffix.",
+      "files": [
+        "src/components/site-footer.tsx",
+        "src/app/(site)/page.tsx",
+        "src/components/wordmark.tsx"
+      ]
+    },
+    {
+      "id": "UIX-05",
+      "severity": "P2",
+      "title": "REMAINING — Airline badge text still fails AA on several carrier colours (home strip 2.95-4.49:1; cards floor at 4.23:1)",
+      "evidence": "Home airline strip span.text-white (src/components/home/airline-strip.tsx:69, style backgroundColor) measured 11px/800: VQ #C98A00 = 2.95:1, SQ #B8860B = 3.25:1, GF #B08D2E = 3.14:1, AI #C2571A = 4.49:1. Flight-card badges use airlineBadgeColors (src/components/flights/flight-card.tsx:25-33) which picks the better of ink/paper, but for mid-luminance colours neither reaches 4.5: the Air Astra badge \"2A\" on #0B7FAB with paper text measures 4.23:1 in results-ow-d-fold.jpg. Wave-1 UI-06 explicitly required a luminance-aware fix that reaches 4.5.",
+      "fix": "Extract airlineBadgeColors to a shared helper used by both airline-strip and flight-card/booking-view. When max(contrast(ink), contrast(paper)) < 4.5, adjust the chip: either ink text on a 20-25% paper-tinted carrier colour, or a paper chip with a carrier-colour dot/left bar, so the 11px code always meets 4.5:1. Add a unit/visual check over all catalogue colours (incl. VQ/SQ/GF/AI/2A).",
+      "files": [
+        "src/components/home/airline-strip.tsx",
+        "src/components/flights/flight-card.tsx",
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "UIX-06",
+      "severity": "P2",
+      "title": "REMAINING — Mobile loading skeleton is 231px vs 260px loaded cards (10 x 29px jump); desktop match is now fixed",
+      "evidence": "Route-mocked 2.5s slow search on /flights/search at 390x844: 10 skeleton articles all measured 231px; loaded cards measured 260px each (mobile.json loading.heights / loadedCardHeights) — an ~11% height gap and ~290px total list growth when results arrive. At 1440x900 the skeleton is 144px vs 146px loaded (fixed) with visible .skeleton background rgb(207,193,168), uddol-shimmer and aria-busy/status text present. Skeleton markup: src/components/flights/flight-card.tsx:186-231 (FlightCardSkeleton).",
+      "fix": "Bring the mobile skeleton to 260px by mirroring the loaded card's stacked anatomy (the loaded card's 4-zone mobile layout includes wrapped airline name/price row + CTA row); add ~8px to the airline block and ~20px to the price/CTA block, or render the same box model with invisible text. Verify with a test asserting skeleton vs loaded article heights at 390/768/1440.",
+      "files": [
+        "src/components/flights/flight-card.tsx",
+        "src/components/flights/flight-results.tsx"
+      ]
+    },
+    {
+      "id": "UIX-07",
+      "severity": "P2",
+      "title": "REMAINING — Mobile homepage CTA still touches the fold at 390x844 and is 275-299px below the fold on 375x667 / 360x640",
+      "evidence": "Measured \"Search flights\" button: 390x844 y=792, bottom=840 (4px margin), search card bottom=956 (home-m-fold.jpg; vision confirms card/shadow clipped at fold); 375x667 bottom=942 (275px below fold, card stacked single-column because the Departure/Travellers 2-col grid only starts at min-[380px]); 360x640 bottom=939 (299px below). Wave-1 UI-07 target was CTA bottom <=780 at 390x844 and fully visible at 375x667; wave-2 notes acknowledged the target was not met. Source: src/app/(site)/page.tsx:54-95, src/components/search/search-widget.tsx:238-407.",
+      "fix": "Cut ~60px at 390 and ~280px at <=379px: (a) lower the 2-col Departure/Travellers breakpoint to 360px (inputs are 48px high and both fit) or put Departure/Travellers in a compact 2-col row; (b) trim hero top padding/blurb and the Sample-fares note row; (c) on mobile surface Quick routes only below the fold or collapse it; (d) reduce ticket top padding/tabs. Acceptance: CTA bottom <=780 at 390x844 and inside the viewport at 375x667.",
+      "files": [
+        "src/app/(site)/page.tsx",
+        "src/components/search/search-widget.tsx"
+      ]
+    },
+    {
+      "id": "UIX-08",
+      "severity": "P2",
+      "title": "REMAINING — No typographic scale (21 distinct sizes on home) and FAQ/Terms prose still 89-99 characters per line",
+      "evidence": "Computed font sizes on / at 1440: 21 distinct values — 9.5, 10, 10.5, 11, 12, 12.5, 13, 13.5, 14, 16.5, 17.5, 27, 28, 30, 36, 44.8, 48, 57.6, 60.8, 100.8, 112px; /flights/search 15 distinct values (10-48px); /auth/signup 12. globals.css @theme still defines only colours/fonts (no type tokens). Prose: /terms section paragraphs at 14.5px in a 672px max-w-2xl measure = 89-99 chars/line (measured 2-line paragraphs of 177/181/198 chars); /faq 94-95 chars/line. Wave-1 UI-08 asked for <=8 sizes and <=75 chars/line; PLAN scoped WS8 to tokens only, so this is still open.",
+      "fix": "Add --text-* scale tokens in @theme (e.g. 11/12/13/14/15/17 + 3 display steps) and migrate arbitrary text-[Npx] values; wrap long-form prose in max-w-[65ch] (approx 560px at 15.5px) and bump legal/FAQ body to 15.5px leading-relaxed. Verify <=8 distinct sizes on home and <=75 chars/line on /terms, /faq, /about.",
+      "files": [
+        "src/app/globals.css",
+        "src/components/legal-page.tsx",
+        "src/app/(site)/faq/page.tsx",
+        "src/app/(site)/about/page.tsx",
+        "src/components/ui/styles.ts"
+      ]
+    },
+    {
+      "id": "UIX-09",
+      "severity": "P2",
+      "title": "REMAINING — Primary solid-ink actions still mix pill and 12px radii (and 40/48px heights) across the same role",
+      "evidence": "Computed borderRadius on solid ink (rgb(20,32,25)) controls: / header \"Agency sign-up\" 40px pill, search-widget \"Search flights\" 48px pill, trip-type/quick-route active pills pill, home CTA \"Find a flight\" 48px with 12px radius (primaryButtonClass); /auth/signup \"Create my account\" 12px; / 404 \"Back to home\" 48px pill (src/app/not-found.tsx:33); travellers \"Done\" pill (src/components/search/travellers-popover.tsx:276); mobile-menu CTAs pill (src/components/site-header.tsx:162,186). Shared classes were moved to rounded-xl in wave 2 (src/components/ui/styles.ts:11) but bespoke solid buttons still use rounded-full; popovers still use soft blur shadows while cards use hard ink offset shadows (travellers-popover.tsx:190).",
+      "fix": "Pick one action radius/height token and apply it to every solid primary: either make the shared classes rounded-full (if pill is the brand choice) or migrate the bespoke rounded-full solid buttons (header, search submit, 404, travellers Done, mobile menu) to primaryButtonClass / rounded-xl h-12. Also align popover elevation with the hard offset shadow rule or document the soft-shadow exception for overlays.",
+      "files": [
+        "src/components/ui/styles.ts",
+        "src/components/site-header.tsx",
+        "src/components/search/search-widget.tsx",
+        "src/app/not-found.tsx",
+        "src/components/search/travellers-popover.tsx"
+      ]
+    },
+    {
+      "id": "UIX-10",
+      "severity": "P3",
+      "title": "REMAINING — Signup password block polish: 3+2 uneven rule grid and 36px Auto-generate button (wave-1 quick wins)",
+      "evidence": "At 1440x900 /auth/signup: password rules container className \"grid ... sm:grid-cols-2\" with 5 items measures two 293px columns -> 3 rules left / 2 right (src/components/auth/signup-form.tsx:851); Auto-generate button 104x36px (h-9, src/components/auth/signup-form.tsx:820-830) at 390px too, below the 44px touch target used elsewhere; reveal button is 44x44. Wave-1 quick win #5 asked for even rows/single column and #2 was about auto-generate placement/overlap (no overlap now: input padding-right 172px, content edge x=850 vs buttons x=861).",
+      "fix": "Use a single-column list or a 3+2 grid with explicit even rows (grid-cols-1 or flex-wrap with equal basis) and make Auto-generate h-11 at mobile (md:h-9) or move it under the field as a text link. Keep the live \"N of 5 rules met\" summary.",
+      "files": [
+        "src/components/auth/signup-form.tsx"
+      ]
+    },
+    {
+      "id": "UIX-11",
+      "severity": "P3",
+      "title": "NEW — Mobile filter sheet nests a second bordered card of the same background inside the sheet, leaving an inner border clipped above the sticky Show-N bar",
+      "evidence": "At 390x844 with filters open: #filters-panel has bg rgb(251,247,238), padding 16px (src/components/flights/flight-results.tsx:635-646) and contains FilterPanel's root div.rounded-2xl.border.border-line.bg-paper-soft.p-5 (src/components/flights/filter-panel.tsx:96) — same bg, 1px rgb(207,193,168) border, 16px radius. Screenshot results-m-filters-open.jpg shows the inner card's vertical borders running into the sticky \"Show 10 flights\" bar and ending abruptly (vision review flagged the double-container treatment).",
+      "fix": "Add an embedded/plain variant to FilterPanel (e.g. embedded prop -> \"rounded-none border-0 bg-transparent p-0\") used inside the mobile sheet so the sheet is the single surface; keep the card styling for the desktop aside. Optionally change the sheet background to bg-paper for contrast with the card.",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/components/flights/filter-panel.tsx"
+      ]
+    },
+    {
+      "id": "UIX-12",
+      "severity": "P2",
+      "title": "REMAINING — Results cards still read as generic rounded OTA cards; ticket/folio motif is limited to a dashed divider",
+      "evidence": "Flight card root is rounded-2xl border-line bg-paper-soft with no shadow (src/components/flights/flight-card.tsx:79-81), Select is a pill (line 164), sort/filter/trip controls are pills; the only ticket cue is border-t border-dashed at line 147 and a dashed route line. Wave-1 UI-09 asked to carry the ticket/perforation/folio language into FlightCard/results; wave-2 only added dashed dividers and shared radius/state colours. Vision review of results-ow-d-fold.jpg: \"structure is still standard OTA: rounded cards, pill chips, segmented control, checkbox list... paper metaphor mostly skin-deep\"; 404 (app/not-found.tsx) also remains a bare shell without header nav/footer.",
+      "fix": "Carry the existing motif into the list without new colours: perforated route-side edge or ticket stub tear line between the itinerary and price column on md+, a folio/carrier stamp treatment or hard 3-4px ink offset shadow for the selected card (already selected-state shadow exists — extend a lighter ticket-edge treatment to both states), and replace the plain Select pill with the shared primary/secondary action shape. Keep contrast and 146px height budget.",
+      "files": [
+        "src/components/flights/flight-card.tsx",
+        "src/components/flights/flight-results.tsx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "role": "02-a11y",
+  "findings": [
+    {
+      "id": "A11Y-01",
+      "severity": "P1",
+      "title": "[REMAINING] Residual WCAG 1.4.3 contrast failures: footer headings, home eyebrows, auth aside, wordmark",
+      "evidence": "axe 4.10.3 (identical to 4.10.2) color-contrast serious on every (site) route at 1440x900 and 390x844: `#footer-explore/#footer-company/#footer-legal/#footer-say-hello` (`eyebrow text-paper/45` on #142019) = 4.04:1 (src/components/site-footer.tsx:29,49); home `/`: `.eyebrow.text-marigold-deep` ('Offers') on bg-ink = 3.10:1 (src/app/(site)/page.tsx:195) and `.eyebrow.text-ink/60` ('Ready when you are') on bg-marigold = 3.16:1 (page.tsx:263) — both confirmed in axe nodes; `.opacity-55.font-bengali[lang=\"bn\"]` wordmark glyph 3.65:1 on every route (src/components/wordmark.tsx:27); computed (axe incomplete due to SVG overlay) auth aside `.eyebrow.text-marigold-deep` on bg-ink = 3.11:1 (src/app/auth/layout.tsx:50).",
+      "fix": "site-footer.tsx:29,49 `text-paper/45` → `text-paper/65` (6.92:1); page.tsx:195 and auth/layout.tsx:50 accent text on ink → `text-marigold` (6.86:1 on ink); page.tsx:263 `text-ink/60` → `text-ink/80` (4.85:1) or `text-ink`; wordmark.tsx:27 `opacity-55` → `opacity-80` (≈7:1) or `text-ink-mute` (4.91:1 on paper). Re-run axe expecting 0 color-contrast on home, auth, and all site routes.",
+      "files": [
+        "src/components/site-footer.tsx",
+        "src/app/(site)/page.tsx",
+        "src/app/auth/layout.tsx",
+        "src/components/wordmark.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-02",
+      "severity": "P2",
+      "title": "[REMAINING] Airline code badge can still land below 4.5:1 (2A #0B7FAB = 4.23, AI #C2571A = 4.20)",
+      "evidence": "axe 4.10.3 color-contrast on /flights/search (real one-way results, desktop+mobile): `article:nth-child(6) > ... > .h-9.w-11.rounded-lg` HTML `<span ... style=\"background-color:#0B7FAB;color:#fbf7ee\">2A</span>` = 4.23:1 at 11px extrabold (also article:nth-child(10)); computed for Air India #C2571A with paper = 4.20:1. `airlineBadgeColors()` (src/components/flights/flight-card.tsx:25-33) only picks the higher of ink/paper, which cannot reach 4.5 for mid-luminance colours (server list backend/app/catalog.py:301-320).",
+      "fix": "In airlineBadgeColors, if max(contrast(bg, INK), contrast(bg, PAPER)) < 4.5, darken the background until >=4.5: threshold shade verified #0B7FAB → #096E95 (5.34:1 with paper), #C2571A → #A84A15 (5.37:1); or add a darker shade per airline. Add a unit/axe check over all catalog colours.",
+      "files": [
+        "src/components/flights/flight-card.tsx",
+        "backend/app/catalog.py"
+      ]
+    },
+    {
+      "id": "A11Y-03",
+      "severity": "P2",
+      "title": "[REMAINING] 404 watermark is exposed to AT and 1.17:1 contrast",
+      "evidence": "/does-not-exist-wave3: axe color-contrast serious on `.text-[clamp(5rem,16vw,11rem)]` (#e4dfd4 on #f6f0e4 = 1.17:1). The watermark `<p>` (src/app/not-found.tsx:20) has no aria-hidden — only the decorative glow div (lines 11-13) does; measured `ariaHiddenAncestor: false`, so AT reads '404' before the H1 while low-vision users cannot see it.",
+      "fix": "Add `aria-hidden=\"true\"` to the watermark and render it via CSS background/pseudo-element or inline SVG (axe still flags visible aria-hidden text); keep the accessible 404 message in the H1/eyebrow. Re-run axe on 404 expecting 0 color-contrast.",
+      "files": [
+        "src/app/not-found.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-04",
+      "severity": "P2",
+      "title": "[NEW] Booking fare summary has invalid <dl> structure (definition-list + dlitem x2)",
+      "evidence": "/flights/book (reached by clicking a real Select on results): axe `definition-list` serious on `dl.space-y-2.text-[13px]` — direct child `div > div` not allowed; `dlitem` serious x2 on `<dt>Total payable</dt>` / `<dd>৳ 4,730</dd>` (`.pt-2 > .gap-3.justify-between.flex`). src/components/flights/booking-view.tsx:327-350 nests `<div className=\"border-t border-line pt-2\"><div className=\"flex justify-between gap-3\"><dt/><dd/></div></div>` inside `<dl>`.",
+      "fix": "Flatten the total into a direct child of `<dl>`: `<div className=\"flex justify-between gap-3 border-t border-line pt-2\"><dt/><dd/></div>`; keep BreakdownRows as direct `div` groups of dt/dd. Re-run axe on /flights/book (expect 0 definition-list/dlitem).",
+      "files": [
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-05",
+      "severity": "P1",
+      "title": "[NEW] Signup error-summary links fail WCAG 2.2 AA target size (18px tall, 23px spacing)",
+      "evidence": "/auth/signup empty submit (mocked /api/meta) at 1440x900 and 390x844: axe `target-size` serious x4 on `a[href$=\"#signup-firstName\"]` (and lastName/division/district) — links measure 136.4x18px, safe clickable diameter 23px instead of 24px. Cause: `ul.space-y-1` (4px) between 18px inline links in src/components/auth/error-summary.tsx:40-52 (`className=\"font-semibold underline ...\"`).",
+      "fix": "Give each summary link a ≥24px target and spacing: `inline-flex min-h-6 items-center` or `inline-block py-1 leading-6`, and change the list to `space-y-1.5`/`space-y-2`. Verify axe target-size = 0 on the error state at both viewports.",
+      "files": [
+        "src/components/auth/error-summary.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-06",
+      "severity": "P3",
+      "title": "[NEW] Unlabelled <aside> nested inside <main> on /about (and /flights/book)",
+      "evidence": "/about: axe best-practice `landmark-complementary-is-top-level` moderate x1 on `aside` (src/app/(site)/about/page.tsx:24, no aria-label, inside main). /flights/book renders an unlabelled `<aside>` inside main too (src/components/flights/booking-view.tsx:317).",
+      "fix": "Use `<section aria-label=\"...\">` or a plain `<div>` for these in-page side columns, or add an accessible name and keep them outside the main landmark. Re-run axe best-practice on /about and /flights/book.",
+      "files": [
+        "src/app/(site)/about/page.tsx",
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "A11Y-07",
+      "severity": "P3",
+      "title": "[NEW] Travellers trigger accessible name duplicates cabin ('Economy, Economy')",
+      "evidence": "Home, 1440x900: travellers trigger computed name 'Travellers and cabin class: 1 traveller · Economy, Economy' (src/components/search/travellers-popover.tsx:162-168): visible span renders '· {cabinLabel}' and a sr-only span appends ', {cabinLabel}'.",
+      "fix": "Drop the trailing `<span className=\"sr-only\">, {cabinLabel}</span>` (or aria-hide the visible cabin part). Assert the accessible name contains '1 traveller' once in an E2E test.",
+      "files": [
+        "src/components/search/travellers-popover.tsx"
+      ]
+    }
+  ]
+}

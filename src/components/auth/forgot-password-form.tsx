@@ -3,54 +3,65 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-import { ArrowLeftIcon, MailIcon } from "@/components/icons";
+import { ArrowLeftIcon, ArrowRightIcon, MailIcon } from "@/components/icons";
 import {
   errorTextClass,
   inputClass,
   labelClass,
   primaryButtonClass,
 } from "@/components/ui/styles";
-import { apiFetch, postJson } from "@/lib/api";
-import type { MetaData } from "@/lib/types";
+import { postJson } from "@/lib/api";
 
 import { AvailabilityNotice } from "./availability-notice";
 import { ErrorSummary, type SummaryError } from "./error-summary";
 import { retryAfterSeconds, useCooldown } from "./use-cooldown";
+import { isRegistrationPaused, useMeta } from "./use-meta";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const GENERIC_MESSAGE = "If that email is registered, reset instructions are on their way.";
 
-export function ForgotPasswordForm() {
-  const [email, setEmail] = useState("");
+type ForgotPasswordData = {
+  resetToken?: string;
+  expiresAt?: string;
+};
+
+function formatExpiry(value: string | null): string | null {
+  if (!value) return null;
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return null;
+  return date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+}
+
+export function ForgotPasswordForm({ initialEmail }: { initialEmail?: string }) {
+  const meta = useMeta();
+  const [email, setEmail] = useState(initialEmail ?? "");
   const [emailError, setEmailError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [formError, setFormError] = useState<string | null>(null);
+  const [resetToken, setResetToken] = useState<string | null>(null);
+  const [resetExpiresAt, setResetExpiresAt] = useState<string | null>(null);
+  const [resetEmail, setResetEmail] = useState("");
   const [summaryToken, setSummaryToken] = useState(0);
   const [submitting, setSubmitting] = useState(false);
-  const [meta, setMeta] = useState<MetaData | null>(null);
   const errorRef = useRef<HTMLParagraphElement>(null);
   const cooldown = useCooldown();
-
-  useEffect(() => {
-    let cancelled = false;
-    apiFetch<MetaData>("/api/meta").then((res) => {
-      if (!cancelled && res.status && res.data) setMeta(res.data);
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, []);
 
   useEffect(() => {
     if (formError) errorRef.current?.focus();
   }, [formError]);
 
-  const unavailable = meta !== null && meta.resetAvailable !== true;
+  const resetAvailable =
+    meta === null ? null : meta.resetAvailable === true || meta.capabilities?.reset === true;
+  const unavailable = resetAvailable === false;
+  const registrationPaused = isRegistrationPaused(meta);
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
     if (submitting || unavailable || cooldown.active) return;
     const trimmed = email.trim();
     setMessage(null);
+    setResetToken(null);
+    setResetExpiresAt(null);
     setFormError(null);
     if (!EMAIL_RE.test(trimmed)) {
       setEmailError("Enter the email address you registered with.");
@@ -59,10 +70,18 @@ export function ForgotPasswordForm() {
     }
     setEmailError(null);
     setSubmitting(true);
-    const res = await postJson<unknown>("/api/auth/forgot-password", { email: trimmed });
+    const res = await postJson<ForgotPasswordData>("/api/auth/forgot-password", { email: trimmed });
     setSubmitting(false);
     if (res.status) {
-      setMessage(res.message || "If that email is registered, reset instructions are on their way.");
+      const data = res.data && typeof res.data === "object" ? res.data : null;
+      const token =
+        data && typeof data.resetToken === "string" && data.resetToken ? data.resetToken : null;
+      const expiresAt =
+        data && typeof data.expiresAt === "string" && data.expiresAt ? data.expiresAt : null;
+      setResetEmail(trimmed);
+      setResetToken(token);
+      setResetExpiresAt(expiresAt);
+      setMessage(res.message || GENERIC_MESSAGE);
     } else {
       if (res.httpStatus === 429) cooldown.start(retryAfterSeconds(res));
       setFormError(res.message || "We could not start a password reset. Please try again.");
@@ -77,6 +96,13 @@ export function ForgotPasswordForm() {
     .filter(Boolean)
     .join(" ");
 
+  const resetHref = resetToken
+    ? `/auth/reset-password?token=${encodeURIComponent(resetToken)}${
+        resetEmail ? `&email=${encodeURIComponent(resetEmail)}` : ""
+      }`
+    : null;
+  const expiryLabel = formatExpiry(resetExpiresAt);
+
   return (
     <div className="w-full max-w-[440px] py-6 lg:py-0">
       <p className="eyebrow text-clay">Account help</p>
@@ -89,8 +115,9 @@ export function ForgotPasswordForm() {
 
       {unavailable && (
         <AvailabilityNotice id="forgot-unavailable" title="Password reset isn't open yet.">
-          Reset will arrive together with online sign-in. Until then, agency registration and
-          email verification are the live steps.
+          {registrationPaused
+            ? "Password reset will arrive together with online sign-in. New registrations are paused right now."
+            : "Reset will arrive together with online sign-in. Until then, registration and email verification are the live steps."}
         </AvailabilityNotice>
       )}
 
@@ -113,11 +140,17 @@ export function ForgotPasswordForm() {
               type="email"
               autoComplete="email"
               required
+              maxLength={254}
               disabled={unavailable}
               value={email}
               onChange={(event) => {
                 setEmail(event.target.value);
                 if (emailError) setEmailError(null);
+                if (message) {
+                  setMessage(null);
+                  setResetToken(null);
+                  setResetExpiresAt(null);
+                }
               }}
               placeholder="you@example.com"
               aria-invalid={!!emailError || undefined}
@@ -154,13 +187,25 @@ export function ForgotPasswordForm() {
           </p>
         )}
         {message && (
-          <p
+          <div
             role="status"
             aria-live="polite"
             className="rounded-xl border border-moss/25 bg-moss-soft px-4 py-3 text-[13px] font-semibold text-moss"
           >
-            {message}
-          </p>
+            <p>{message}</p>
+            {resetHref && (
+              <>
+                <p className="mt-2 text-[12px] font-medium leading-relaxed text-ink-soft">
+                  Demo mode — no email is sent; the reset link is shown here instead.
+                  {expiryLabel ? ` It expires at ${expiryLabel}.` : ""}
+                </p>
+                <Link href={resetHref} className={`${primaryButtonClass} mt-3 w-full`}>
+                  Continue to reset password
+                  <ArrowRightIcon className="h-4 w-4" />
+                </Link>
+              </>
+            )}
+          </div>
         )}
 
         <button
@@ -175,7 +220,7 @@ export function ForgotPasswordForm() {
 
       <Link
         href="/auth/login"
-        className="mt-6 inline-flex items-center gap-2 text-[13.5px] font-bold text-ink hover:text-clay"
+        className="mt-6 inline-flex min-h-6 items-center gap-2 text-[13.5px] font-bold text-ink hover:text-clay"
       >
         <ArrowLeftIcon className="h-4 w-4" /> Back to sign in
       </Link>

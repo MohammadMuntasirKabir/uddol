@@ -538,6 +538,7 @@ def _build_itineraries(
     *,
     count: int,
     salt: str,
+    preferred_carrier: str | None = None,
 ) -> list[dict[str, Any]]:
     rng = random.Random(_seed(origin, destination, depart.isoformat(), cabin, salt))
     origin_airport = _AIRPORT_BY_CODE[origin]
@@ -560,6 +561,8 @@ def _build_itineraries(
             stop_airports = [rng.choice(hubs)]
         carriers = _eligible_carriers(origin, destination, stop_airports, is_intl=is_intl)
         carrier_code = rng.choice(carriers)
+        if preferred_carrier and preferred_carrier in carriers:
+            carrier_code = preferred_carrier
         carrier = _AIRLINE_BY_CODE[carrier_code]
         duration = base_minutes + rng.randint(0, 8)
         if stop_airports:
@@ -762,3 +765,9 @@ def list_airports(query: str = "") -> list[dict[str, Any]]:
 
 def list_airlines() -> list[dict[str, str]]:
     return AIRLINES
+
+
+def search_flights_v2(criteria: dict[str, Any], *, today: date | None = None) -> dict[str, Any]:
+    from .flights_engine import search_flights_v2 as _search_flights_v2
+
+    return _search_flights_v2(criteria, today=today)

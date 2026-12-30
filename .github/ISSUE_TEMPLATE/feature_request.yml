@@ -1,0 +1,72 @@
+name: Feature request
+description: Propose a new capability, UX improvement, or developer-experience change.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea. Uddol runs on sample inventory in mock mode by default, and live provider coverage is partial —
+        describe the user problem and note whether the proposal is mock-only or needs a live provider contract (see `README.md` and `docs/implementation/PARITY-IMPLEMENTATION.md`).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What user or contributor problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the expected behaviour and any UI/API changes.
+    validations:
+      required: true
+  - type: input
+    id: routes
+    attributes:
+      label: Routes / screens / API endpoints
+      description: Where would this live?
+      placeholder: "/stays/[id], GET /api/catalog/airports, make verify"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Mock mode (offline sample inventory)
+        - Live mode (needs provider contract/credentials)
+        - Both / shared plumbing
+        - Tooling, CI, or docs only
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What must be true for this to be considered done? Include tests or checks where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links to docs, designs, provider notes, or related issues.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I kept sample/simulation data honesty rules in mind (no fake live-service claims).
+          required: true

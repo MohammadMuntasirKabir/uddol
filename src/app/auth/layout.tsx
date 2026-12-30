@@ -5,13 +5,19 @@ import { Wordmark } from "@/components/wordmark";
 
 const POINTS = [
   "Search sample fares today — live inventory arrives when booking opens.",
-  "Agency registration and email verification are open now.",
+  "Agency and individual registration open here once the server says they are available; email codes verify both.",
   "One account for flights, stays, holidays and visa support as each opens.",
 ];
 
 export default function AuthLayout({ children }: LayoutProps<"/">) {
   return (
     <div className="flex min-h-screen flex-col lg:flex-row">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:inline-flex focus:h-11 focus:items-center focus:rounded-full focus:bg-ink focus:px-5 focus:text-[14px] focus:font-bold focus:text-paper focus:outline-2 focus:outline-offset-2 focus:outline-marigold-deep"
+      >
+        Skip to main content
+      </a>
       <aside
         aria-label="About Uddol accounts"
         className="relative hidden overflow-hidden bg-ink p-10 text-paper lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[43%] lg:flex-col lg:justify-between lg:self-start xl:p-14"
@@ -47,19 +53,19 @@ export default function AuthLayout({ children }: LayoutProps<"/">) {
         </div>
 
         <div className="relative">
-          <p className="eyebrow text-marigold-deep">
+          <p className="eyebrow text-marigold">
             <span lang="bn" className="font-bengali">
               উড়াল
             </span>{" "}
             · Uddol travel account
           </p>
           <p className="mt-4 max-w-md font-display text-[clamp(2.4rem,3.6vw,3.4rem)] leading-[1.02] tracking-[-0.01em]">
-            One account for flights, stays and the <em className="italic text-marigold-deep">paperwork</em> in
+            One account for flights, stays and the <em className="italic text-marigold">paperwork</em> in
             between.
           </p>
-          <p className="mt-5 max-w-sm text-[14px] leading-relaxed text-paper/65">
-            Agency accounts are open now. Traveller accounts, sign-in and booking are rolling out as
-            each service connects.
+          <p className="mt-5 max-w-sm text-[14px] leading-relaxed text-paper/80">
+            Agency accounts carry licence checks; individual accounts keep it to six fields. Both
+            verify by email before sign-in.
           </p>
         </div>
 
@@ -72,7 +78,7 @@ export default function AuthLayout({ children }: LayoutProps<"/">) {
               {point}
             </li>
           ))}
-          <li className="pt-6 text-[11.5px] text-paper/65">© {new Date().getFullYear()} Uddol</li>
+          <li className="pt-6 text-[11.5px] text-paper/75">© {new Date().getFullYear()} Uddol</li>
         </ul>
       </aside>
 
@@ -98,7 +104,8 @@ export default function AuthLayout({ children }: LayoutProps<"/">) {
         </header>
         <main
           id="main"
-          className="flex flex-1 items-start justify-center px-5 pt-2 pb-16 md:px-8 lg:items-center lg:pt-4 xl:px-14"
+          tabIndex={-1}
+          className="flex flex-1 items-start justify-center px-5 pt-2 pb-16 focus:outline-none md:px-8 lg:items-center lg:pt-4 xl:px-14"
         >
           {children}
         </main>

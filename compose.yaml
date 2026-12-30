@@ -15,6 +15,8 @@
 #   FLYBOOKING_MODE       default live (production refuses mock); set mock only
 #                         for a non-production ENVIRONMENT override
 #   FLYBOOKING_LOGIN_PATH empty until the provider supplies a login endpoint
+#   LEGAL_PAGES_FINAL     default false (PH-01): live agency registration stays
+#                         paused until Terms/Privacy have final legal sign-off
 name: uddol
 
 services:
@@ -27,6 +29,12 @@ services:
       FLYBOOKING_MODE: ${FLYBOOKING_MODE:-live}
       FLYBOOKING_API_BASE: ${FLYBOOKING_API_BASE:-https://api.flybookingbd.com/v1}
       FLYBOOKING_LOGIN_PATH: ${FLYBOOKING_LOGIN_PATH:-}
+      FLYBOOKING_FORGOT_PATH: ${FLYBOOKING_FORGOT_PATH:-}
+      FLYBOOKING_RESET_PATH: ${FLYBOOKING_RESET_PATH:-}
+      # PH-01: keep false. Live agency registration returns 503
+      # REGISTRATION_LEGAL_PENDING until Terms/Privacy complete final legal
+      # review; enable only after legal sign-off (see DEPLOYMENT.md).
+      LEGAL_PAGES_FINAL: ${LEGAL_PAGES_FINAL:-false}
       FRONTEND_ORIGINS: ${NEXT_PUBLIC_SITE_URL:-https://uddol.example}
       LOG_LEVEL: ${LOG_LEVEL:-INFO}
       RATE_LIMIT_ENABLED: "true"
@@ -34,10 +42,12 @@ services:
       # Set this to the reverse proxy's address/CIDR on the private network so
       # per-IP limits see real clients; without it every client shares the
       # proxy's bucket. Port 8000 stays unpublished either way.
+      # Example: TRUSTED_PROXIES=172.18.0.2/32 (or the proxy service's subnet)
       TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
     expose:
       - "8000"
     restart: unless-stopped
+    stop_grace_period: 30s
     healthcheck:
       test:
         [
@@ -67,6 +77,7 @@ services:
     expose:
       - "3000"
     restart: unless-stopped
+    stop_grace_period: 30s
     depends_on:
       api:
         condition: service_healthy

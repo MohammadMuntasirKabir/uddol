@@ -11,8 +11,19 @@ indent_size = 2
 [*.py]
 indent_size = 4
 
+[*.{ts,tsx,js,jsx,mjs,cjs,json,css,yml,yaml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
 [Makefile]
 indent_style = tab
 
-[*.md]
+[*.sh]
+indent_style = space
+indent_size = 2
+
+[*.{png,jpg,jpeg,gif,webp,ico,woff,woff2,pdf,zip}]
+insert_final_newline = false
 trim_trailing_whitespace = false

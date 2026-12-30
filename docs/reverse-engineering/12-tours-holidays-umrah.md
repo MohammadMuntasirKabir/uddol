@@ -1,0 +1,91 @@
+# Tour, holiday and Umrah packages — live functional teardown (12)
+
+## Scope & method
+
+Anonymous, read-only capture on 2026-12-30 (Asia/Dhaka) of GoZayaan Tour, ShareTrip Holiday/package pages, FirstTrip holiday and Umrah pages, TakeoffBD `/holiday` and `/umrah`, and FlyGhuri `/holiday`, `/umrah`, `/hajj`.
+
+Playwright (`playwright-core` + `/usr/sbin/chromium`, headless) at 1440×900, one browser at a time; **25 page loads total**, plus `curl` probes of TakeoffBD and FlyGhuri. No account, login, OTP, personal data, payment or form submission; flows stopped at the submit gate. GoZayaan returned 403 on the first probe and its tour detail page stayed behind Cloudflare verification twice; no CAPTCHA bypass was attempted. Scripts, JSON captures and sparse JPEGs are under `docs/reverse-engineering/12-tours/{scripts,data}/` (gitignored). Claims marked *(state)* are inferences from framework state.
+
+## Functional spec (listing, filters, card, detail, inquiry/booking)
+
+### GoZayaan Tour
+
+- Tour tab at `https://gozayaan.com/?search=tour`: a single **LOCATION/TOUR** typeahead (default “Cox's Bazar”), **Search**, and “Need a Customized Tour? **Request Now**”. No date or traveller inputs.
+- Search rewrites to `/tour/list?location=3` (3 = Cox's Bazar autosuggestion ID; page title “Cox's Bazar | GoZayaan”). Header reads **“Destination: 39 places found”**. Result tabs: Attractions & Shows, Activities & Experiences, Sightseeing & Day-Tours, Day-Out, Packages, Adventure. Pagination 1–4.
+- Filters: **Price Range** (min/max; UI starts 0–50,000, API range 109–42,050), **Duration** (Less than 6 hours, 6–12, 12–24, 24+), **Time** (00-06, 06-12, 12-18, 18-00), **Tags** (Beach Activity, Adventure, Weddings & Honeymoons, Eco Tours, Hiking & Camping, Day Cruises, Family friendly, Outdoor Activities, Luxury Tours, Camping, glamping, Marine drive, Sightseeing, Day Tour, Lunch Cruises, Show More), and Reset Filters.
+- Cards: title, location, duration (“3 days”, “4 hours”; attractions show `00:00:00`), group size (“From 2 to 50 people”), cancellation policy or “Partially Refundable”, “Starting From” price per person, optional strike/discount (BDT 350 → 298, “15% off”) and “Get Points”. No rating or review count.
+- Card click opens a new tab: `/tour/details?id=2445&search=132523743`. Detail content was not observable because Cloudflare blocked it twice. The Nuxt store *(state)* carries `chosenTour`, `pickedOptions`, `pickedSubOption`, `selectedPickup`, `pickedAddons`, `searchId`, `passengerListFormData`, `bookingPayloadData`, `searchSummary`, `bookingId`; the bundle names `tour/biz_search/`, `tour/booking/`, `tour/go_biz/booking/`. This points to an options/add-ons/pickup/passenger booking model, but no detail sections, itinerary, inclusions, pricing tiers or reviews were verified.
+- **Inquiry (verified):** “Request Now” opens `/tour/tour-request` — “Request a Custom Tour”, three steps (Fill-out the form → Our travel expert gets back to you → Get your plan and book). Fields: Where do you want to go? (location suggestion list), When do you want to go? (date picker), Contact Details — First Name, Last Name, Phone Number (+880), Email Address, Additional Requirement; optional file input; **Request Plan**. No login gate. Not submitted.
+
+### ShareTrip Holiday and packages
+
+- `/holiday` (title “Custom Tour Packages from Bangladesh | ShareTrip Holidays”) hero carries a holiday widget: Destination (default Cox's Bazar), date (30 Dec 2026), chips **Easy Visa Destination, Popular Destination, Honeymoon, Wishlist, Umrah**, “Add another city”, Search. Below are Exclusive Offers, Hot Deals, hotels, airlines, routes, and **Our Tour Packages for You** (9 city cards with star rating/review counts, e.g. Bangkok 5★/57 reviews, Maafushi 5/29, Kathmandu 4/44) → `package-search?cityCodes=["<id>"]&offset=0&limit=10`.
+- **Listing** `/package-search?cityCodes=12826&cityNames=Kathmandu&limit=10&offset=0`: heading “KATHMANDU”, “Search by destination city”, “Search Package” input, MODIFY SEARCH, “Need Assistance in Tour Planning? REQUEST NOW” → `/package/custom-request`. Filters: **Price Range** min/max (4,510–24,251), **Filter Durations** multi-select, **Airfare** (Any / With Air Fare / Without Air Fare), RESET. Result cards are clickable `div`s (not anchors): duration (“1 Day”…“6 Day”), points (e.g. 9 · 50), “Price starts from (per person), BDT 4,510”, title, locations. Footer “Showing Results 1 - 7 of 7”.
+- **Detail** (new tab) `/package-details/<country>/<area>/<slug>/<productCode>`: 2-image carousel, title, location, “1 Days”, **Highlights** (5 bullets), sections **Itinerary** (timed narrative), Cancellation Policy, Tax, Included Service, Excluded Service, General Condition, EMI. Sticky panel: offer category **STANDARD**, Valid From 1 Jan’27, Valid Till 30 Jun’27, Departs **EVERY DAY**, per-person prices Single/Double/Twin/Triple/Quad (all BDT 4,510), “Price includes VAT & Tax”, **SELECT OFFER**, **Reserve**. No reviews on detail.
+- SELECT OFFER expands an inline booking form: “Select Your Travel Date”, **Number of Rooms** (Single/Double/Twin/Triple/Quad steppers), Arrival/Departure time, Pickup Time, Special Notes, terms checkbox, and **PROCEED TO CHECKOUT** (disabled until terms/date). No login prompt before this form; checkout/auth gate not exercised. “Reserve” alone did nothing visible.
+- **Custom request** `/package/custom-request`: title falls back to the generic site title; form Preferred Destination*, date*, First Name*, Last Name*, Phone Number (+880)*, Email*, requirements*, Submit Request; sidebar “Need More Help! Call 13071”. No login. Not submitted.
+- **Umrah:** global config has `isUmrahEnabled: true`; list items carry `isUmrahPackage` / `isFeaturedUmrahPackage`; featured destinations include Makkah/Medinah and an Umrah category; the holiday widget has an Umrah chip. No separate Umrah results page was opened.
+
+### FirstTrip
+
+- `/holiday` (title “Bangladesh Holiday Packages | Best Tour Deals”): hero/nav plus “Pick a Country” (9 countries), “Need a customised holiday? **Request Now**” → `/holiday/package/custom-package`, and four “Popular Holiday Packages” cards (Male 13,500; Kuala Lumpur 11,999; Bangkok 9,000; Singapore 18,900) linking to `/holiday/<locationId>`.
+- **Destination listing** `/holiday/<locationId>` (Kuala Lumpur): “6 Packages found”. Filters: Price (Per Person) ৳13,500–৳110,000; Package Duration (24 hr labels plus 1-2 / 3-5 / 5+ days); Flight **With Flight (0) / Without Flight (6)**; Cities; Tags with counts (Bed & Breakfast 3, Pick & Drop 6, Full Board 1, Relaxation 3, All-Inclusive 2, Local Experiences 1); “Search Locations” / “Search Tags”. Card: title, location, Suitable for (Family, Friends, Team Outings, Honeymoon), “2 Night(s) 3 Day(s)”, “Maximum number of people: 2-4”, “Availability: 01 Jun’26 - 30 Jan’27”, tag chips, “Starts from BDT 13,500 per person”, View Details → `/holiday/package/<id>`.
+- **Detail** `/holiday/package/<id>` (Maldives Coastal Escape): gallery, title, “3 Nights 4 Days”, Suitable for, pax (“2 - 15”), availability, tags; tabs **Itinerary / Package Details / Terms & Policies**. Itinerary has All/Day 1…N plus category chips **Hotel, Transfer, Explore** (Umrah adds **Activities, Flights**), day title, description, Read More, View Gallery. Package Details: accordions **Overview, Hotel Details, Inclusions/Exclusions, Locations & Surroundings, Additional Notes**; embedded content includes hotel nights and “All applicable taxes” (inclusion), “Airfare” (exclusion). Terms: Refund Policy, Other Policy; Umrah adds Child Policy. Sticky panel: “Starts from BDT 27,456 per person”, **Get Started**. No reviews.
+- **Umrah** `/umrah` (title “Umrah Packages Online | Best Packages with Firsttrip”): “1 Packages found”; filters Package Duration (1-7, 8-10, 11-14, 14+ Days), Flight (0 with / 1 without), Tags (Fulfilling 1), Search Tags. Card: “Umrah Package”, “Mecca, Saudi Arabia”, Suitable for Family/Team Outings/Friends, 7 Nights 8 Days, Availability 01 Oct’26 – 31 Dec’26, BDT 90,000 per person. Detail `/umrah/package/<id>`: Days 1–8 itinerary (Makkah/Madinah, Ziarah, transfers), Package Details overview and inclusions, Terms with Child/Refund/Other Policy.
+- **Inquiry (verified):** Get Started navigates to `/holiday/package/inquiry` or `/umrah/package/inquiry` — a 3-step stepper (Selection → Booking → Confirmation), selected-package summary with price, and fields **Full Name\*, Email\*, Mobile\* (+880), When do you plan to leave?\*, Number of travellers (1 Adult), “I want to customize this package” checkbox**, consent text, Back/Submit. No login gate. Not submitted.
+
+### TakeoffBD and FlyGhuri
+
+- TakeoffBD `/holiday` returns 200 with title “Holiday Packages & Deals | Plan Your Trip with Takeoff Travels” and meta description, but the rendered page is the flight hero + flight search widget — no package cards, filters or holiday links. `/umrah` returns 200 titled “Umrah Packages Online| Best Packages with Takeoff Travels” but shows only the empty state “Sorry! We did not find any suitable option for your search”. No booking flow exists.
+- FlyGhuri `/holiday`, `/umrah` and `/hajj` all return **404** (custom 404, title “Flyghuri - Find Your Perfect Flight”). No tour/holiday/Umrah product; prior findings (Umrah fare-type filter and “Umrah & Hajj” about copy only) still hold.
+
+## Network/API observations
+
+| Site | Trigger | Request / response |
+|---|---|---|
+| GoZayaan | Tour search `location=3` | `GET production.gozayaan.com/api/tour/?autosuggestion=3&platform_type=GZ_WEB&region=BD&currency=BDT` → `{error:{message,code}, result:{meta:{total:39,offset:0,limit:10}, results:[{id,name,tour_location{id,name,alias,latitude,longitude,type},featured_picture,duration,lat,lng,minimum_availability,maximum_availability,cancellation_text,tags,starting_price,region,currency,search_id,discount}]}}` |
+| GoZayaan | Tour filters | `GET …/api/tour/filter-params/?autosuggestion_id=3&currency=BDT&region=BD` → `{starting_price:{min:109,max:42050},currency,tags:[{id,text}]}` |
+| GoZayaan | Custom tour | `GET …/api/location/locations/?region=BD` → `[{id,name,type,tag_line}]`; post-submit endpoint not reached |
+| GoZayaan | Detail/booking *(bundle only)* | `tour/biz_search/`, `tour/booking/`, `tour/go_biz/booking/`; detail page itself Cloudflare-blocked |
+| ShareTrip | Holiday home | `GET api.sharetrip.net/api/v1/global-currency-config` (`isHolidayEnabled`, `isUmrahEnabled`), `/api/v1/package/featured-destination` → categories with `cityCode,countryName,name,imageUrl` |
+| ShareTrip | Package search | `GET /api/v1/package/list?offset=0&limit=10&cityCodes=["12826"]` → `response.data[]` with `title, productCode, duration, withAirfare, lowestPrice, discountPrice, locations[], isUmrahPackage, isFeaturedUmrahPackage, points{earning,shared,shareLink}, periods[{id,category,periodFrom,periodTo,departs,departureTime,singlePerPax,doublePerPax,twinPerPax,triplePerPax,quadPerPax, child/infant prices + discount variants, package_periods_hotels[]}], images[]` |
+| ShareTrip | Detail | SSR; no package-detail API call captured. URL key is final `productCode`; slug path includes country/area/title |
+| FirstTrip | All b2c calls | First call returns **401** `{"error_msg":"invalid attempt to access"}`; client retries and gets 200 |
+| FirstTrip | Holiday home | `GET b2c-api.firsttrip.com/tour-web/api/v1/tour-home-page/popular-destinations`; `GET …/tour-web/api/v1/location/country/search` |
+| FirstTrip | Listing / detail | SSR HTML; `GET …/tour-web/api/v1/tour-package-content/search?id=<id>` → image array `[{mimeType,path,contentType}]` (called once per card) |
+| FirstTrip | Umrah | `GET …/tour-web/api/v1/hajj-umrah-package/search` → `{categoryList:[{id,categoryName,iconPath}], priceRange:{min,max}, tagList:[{id,name,count}], packageResult:[…]}` |
+
+FirstTrip listing and detail HTML embeds the full package record (basePrice, priceAfterDiscounted, suitableFor, noOfPeopleForDisplay, inclusion HTML, exclusion HTML, cancellationText, period dates). ShareTrip details are SSR too; its booking form performed no visible API call before “PROCEED TO CHECKOUT”.
+
+## Uddol comparison (/holidays placeholder, file refs)
+
+| Capability seen in references | Uddol today | Where / gap |
+|---|---|---|
+| Holiday destination discovery, package search, filters (price/duration/airfare/tags), cards, detail, inquiry | `/holidays` is a 9-line placeholder rendering `VerticalPlaceholder` | `src/app/(site)/holidays/page.tsx`; `src/components/vertical-placeholder.tsx`; copy says “Packages and dates will be published here when they open; holidays are not bookable yet” (`src/content/pages.ts:106-110`) |
+| Nav and footer entry | “Holidays” nav has `soon: true`; footer links `/holidays`; SEO description promises packages | `src/content/site.ts:21-27,50`; `src/content/seo.ts:49-53` |
+| Holidays as a real vertical | Holiday tab reads “Coming soon” with Stays/Visa | `src/components/search/search-widget.tsx:27-33,468` |
+| Separate Umrah product | No `/umrah` route, no Umrah flag or copy anywhere in `src/app/(site)` | Missing route/content |
+| Backend catalogue | Only `GET /api/catalog/airports`, `/api/catalog/airlines`, `GET /api/flights/search` | `backend/app/routers/catalog.py`; `backend/app/catalog.py` (mock flight generator) |
+| Feature exposure | `/api/meta` returns only name, mode, loginAvailable, resetAvailable | `backend/app/main.py:362-375` |
+| Inquiry/booking entry | None | Missing |
+| SEO | `/holidays` is indexable via `seo.holidays`; no package/destination URLs exist | `src/app/sitemap.ts` |
+
+The references agree on one functional core: browse by destination, filter, view a rich package detail (itinerary by day, inclusion/exclusion, policies, price per person/occupancy, validity dates), then either an anonymous custom-trip/inquiry form or an authenticated booking path. ShareTrip and GoZayaan additionally expose package options/points and cancellation text; FirstTrip bakes inclusions/exclusions/price into SSR data.
+
+## FastAPI/backend implications
+
+1. **New catalogue domain**, separate from flights: destinations (id, slug, name, country, lat/lng, type, image); packages (id, slug, product_code, title, destination refs, nights/days or hours, min/max pax, suitable-for tags, highlights, overview, hotel details, inclusion/exclusion HTML, additional notes, cancellation/refund/child policy HTML, images, availability window, `is_umrah`, `is_featured`, points, currency); package periods/offers (valid-from/to, departure schedule and time, category/offer name, per-occupancy single/double/twin/triple/quad prices, child/infant prices, hotel links); optional options/add-ons/pickup for GoZayaan-style products.
+2. **Endpoints** (same `/api` envelope, mock-first): `GET /api/holidays/destinations?q=`; `GET /api/holidays/filters?destination=` (price/airfare/duration/tag facets with counts); `GET /api/holidays/packages?destination=&priceMin=&priceMax=&duration=&airfare=with|without&tags=&q=&limit=&offset=&sort=`; `GET /api/holidays/packages/{slug_or_code}`; `GET /api/umrah/packages` or `packages?type=umrah`. Return pagination `{total, offset, limit}` like GoZayaan/ShareTrip.
+3. **Inquiry endpoints** before booking: `POST /api/holidays/inquiries` (name, email, mobile, travel date, traveller count, package ref, customise flag, notes) and `POST /api/holidays/custom-requests` (destination/date/name/phone/email/requirements). Validate with Pydantic (`EmailStr`, BD mobile normalisation already in `schemas.py`, future date, length caps); rate-limit per IP; store or forward to the operator; never call upstream from the browser. Do not require login — all three references allow anonymous inquiry. Gate only the final checkout/booking step behind auth once a provider exists.
+4. **Caching/SSR**: cache GET catalogue/list/detail under `PUBLIC_CACHE`; no-store for inquiry POSTs. Render `/holidays`, destination and package pages server-side with real titles/descriptions so `/holidays` stops being a “coming soon” page.
+5. **Mock seed data**: Cox’s Bazar/Sajek/Sylhet domestic packages, Male/Bangkok/KL/Singapore/Kathmandu international packages, and Makkah/Madinah Umrah packages, with deterministic dates, BDT per-person prices and 3–5 day itineraries. Keep `isUmrah` so `/umrah` is a filtered view or its own route.
+6. **Meta/flags**: add `holidays: {enabled, inquiryEnabled, bookingEnabled}` and `umrah: {enabled}` to `/api/meta`; make nav “soon” flags data-driven (`src/content/site.ts`).
+7. **Testing**: contract tests for filters/facets, pagination, SSR metadata, inquiry validation/rate limiting; reuse mock patterns in `backend/tests`.
+
+## Evidence, limits & open questions
+
+**Evidence.** Live captures: `12-tours/data/st-*.json` (ShareTrip API bodies, package-list schema, detail text/screens), `ft-*.json/.log` (FirstTrip API shapes, filters, detail tabs, inquiry form), `gz-tour-*.log/json` (GoZayaan list/search/filter APIs, custom-tour form, store hints), `tk-*.html` and curl probes (TakeoffBD titles/empty state; FlyGhuri 404s); scripts in `12-tours/scripts/`.
+
+**Limits.** GoZayaan tour **detail, itinerary, inclusions/exclusions, options, pricing, reviews and booking were not observed** (Cloudflare). GoZayaan list only Cox’s Bazar; one ShareTrip destination (Kathmandu) and detail; ShareTrip checkout/login gate not reached; its detail APIs are server-side and uncaptured; Umrah page not opened. FirstTrip detail verified for one Maldives package and one Umrah package; only Kuala Lumpur listing filters; no reviews seen. TakeoffBD and FlyGhuri have no package product to test. No forms were submitted, so success/error behaviour and lead routing are unknown.
+
+**Open questions.** (1) Is Uddol selling packages (checkout/payment) or collecting inquiries only at launch? (2) Who supplies package content, images and per-occupancy pricing — provider, operator, or Uddol editorial? (3) Should Umrah be a sibling `/umrah` or a filter under `/holidays` (ShareTrip does both; FirstTrip separates it)? (4) Room-occupancy pricing (ShareTrip) or one per-person price (FirstTrip/GoZayaan) first? (5) Are GoZayaan-style options/add-ons/pickup in scope, or only fixed packages? (6) What provider/API exposes holiday inventory — none was found publicly.

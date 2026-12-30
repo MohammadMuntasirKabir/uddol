@@ -12,8 +12,13 @@
 
 # testing
 /coverage
+/coverage.xml
 /test-results/
 /playwright-report/
+.coverage
+.coverage.*
+htmlcov/
+.pip-audit-cache/
 
 # next.js
 /.next/
@@ -43,9 +48,16 @@ backend/.venv/
 **/__pycache__/
 *.pyc
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
 
 # audit scratch (screenshots, downloaded scripts, throwaway envs)
 docs/audit/scratch/
+
+# QA crawl/screenshot artifacts are local evidence only — never commit them.
+# Covers docs/reverse-engineering/qa-shots/ and any nested docs/**/qa-shots/.
+/qa-shots/
+docs/**/qa-shots/
 
 # research artifacts are large / machine-generated
 docs/research/**/raw/
@@ -53,6 +65,23 @@ docs/research/**/screens/
 docs/research/**/node_modules/
 docs/research/**/data/flyghuri/chunks/
 docs/research/**/data/probe/
+
+# reverse-engineering artifacts are large captures from third-party pages;
+# keep them out of Tailwind's source scan (invalid CSS class names in saved HTML/JS
+# otherwise break the dev CSS build).
+docs/reverse-engineering/scratch/
+docs/reverse-engineering/raw/
+docs/reverse-engineering/shots/
+docs/reverse-engineering/**/raw/
+docs/reverse-engineering/**/shots/
+docs/reverse-engineering/**/data/
+docs/reverse-engineering/**/scripts/
+docs/reverse-engineering/**/*.html
+docs/reverse-engineering/**/*.js
+docs/reverse-engineering/**/*.cjs
+docs/reverse-engineering/**/*.json
+docs/reverse-engineering/**/*.jsonl
+docs/reverse-engineering/**/*.txt
 
 # vercel
 .vercel

@@ -40,11 +40,23 @@ const seoEntries = {
     description:
       "Answers to common questions about Uddol: whether flight search is live, how agency accounts work, which payment methods are planned, and refund rules.",
   },
+  help: {
+    path: "/help",
+    title: "Help centre — booking, payments, baggage and visas",
+    description:
+      "Search answers about Uddol flight search, planned payments, changes and refunds, baggage, visa guidance and agency accounts.",
+  },
+  flights: {
+    path: "/flights",
+    title: "Flights from Bangladesh — search sample fares",
+    description:
+      "Search sample fares from Dhaka and Chattogram, compare fare families in plain words and see what is live before booking opens.",
+  },
   stays: {
     path: "/stays",
-    title: "Stays in Bangladesh and beyond",
+    title: "Stays in Bangladesh — sample hotels and resorts",
     description:
-      "Hand-picked hotels, resorts and quiet guesthouses from Cox's Bazar to Sylhet are being arranged with hotel partners. Booking opens in a later phase.",
+      "Search sample hotels, resorts and guesthouses across Bangladesh — Cox's Bazar, Sylhet, Dhaka, Bandarban and more. Rates are illustrative and hotel booking is not connected yet.",
   },
   holidays: {
     path: "/holidays",
@@ -58,6 +70,12 @@ const seoEntries = {
     description:
       "Document checklists, appointment guidance and application support for popular destinations are being prepared. Visa services are not open yet.",
   },
+  umrah: {
+    path: "/umrah",
+    title: "Umrah packages from Bangladesh (sample)",
+    description:
+      "Sample Umrah packages to Makkah and Madinah with day-by-day itineraries, inclusions and departure dates. Prices are illustrative and nothing is bookable yet.",
+  },
   terms: {
     path: "/terms",
     title: "Terms & conditions",
@@ -69,6 +87,12 @@ const seoEntries = {
     title: "Privacy policy",
     description:
       "What Uddol collects when you register an agency account, how those details are shared for verification, and the choices you will have over your data.",
+  },
+  cancellation: {
+    path: "/policies/cancellation",
+    title: "Cancellation, refund and rescheduling policy (draft)",
+    description:
+      "Draft policy for cancelling, refunding or rescheduling an Uddol booking, including airline rules, service charges, refund timing and no-shows.",
   },
   flightsSearch: {
     path: "/flights/search",
@@ -109,6 +133,12 @@ const seoEntries = {
     title: "Forgot password",
     description:
       "Password reset for Uddol agency accounts. This step opens once password reset is connected.",
+    noindex: true,
+  },
+  resetPassword: {
+    path: "/auth/reset-password",
+    title: "Reset password",
+    description: "Choose a new password for your Uddol account.",
     noindex: true,
   },
   notFound: {

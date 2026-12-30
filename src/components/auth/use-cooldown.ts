@@ -17,7 +17,9 @@ export function useCooldown() {
     setSecondsLeft(Math.max(1, Math.ceil(seconds)));
   };
 
-  return { secondsLeft, active: secondsLeft > 0, start };
+  const reset = () => setSecondsLeft(0);
+
+  return { secondsLeft, active: secondsLeft > 0, start, reset };
 }
 
 export function retryAfterSeconds(result: { retryAfter?: number; retry_after?: unknown }, fallback = 60): number {

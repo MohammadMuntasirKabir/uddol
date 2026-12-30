@@ -1,0 +1,101 @@
+{
+  "role": "07-devops-docs",
+  "findings": [
+    {
+      "id": "DVO3-01",
+      "severity": "P2",
+      "title": "[NEW] HSTS docs claim unconditional production emission; next.config gates it on an https NEXT_PUBLIC_SITE_URL",
+      "evidence": "next.config.ts:45-52 emits Strict-Transport-Security only when `isProd && isHttpsSite` (`isHttpsSite` = NEXT_PUBLIC_SITE_URL starts with https://). DEPLOYMENT.md:86-88 says 'HSTS is emitted by the Next.js app in production via next.config.ts (max-age=63072000; includeSubDomains; preload)' and DEPLOYMENT.md:238-239 repeats 'In production next.config.ts sends HSTS'; docs/SECURITY.md:60 lists 'HSTS in production' and docs/SECURITY.md:22 says HSTS is at the reverse proxy. README.md:261-262 was updated to 'HSTS when NEXT_PUBLIC_SITE_URL is HTTPS'. A production build with SITE_URL unset (the documented staging/preview case, DEPLOYMENT §7) sends no HSTS — verified `curl -sSI http://127.0.0.1:3200/` contains nosniff/X-Frame-Options/CSP/X-Robots-Tag but no Strict-Transport-Security. The Caddy example (DEPLOYMENT.md:63-81) adds no HSTS either.",
+      "fix": "Qualify every HSTS sentence with the actual gate: 'on production builds when NEXT_PUBLIC_SITE_URL is an https origin' (DEPLOYMENT §2/§8, SECURITY §3), and reconcile SECURITY §1's 'HSTS at the reverse proxy' with the app-emitted header (or add HSTS to the Caddy example). Add 'on production builds' to README.md:261-262. Optionally add the header in Caddy as a belt-and-braces measure for builds where SITE_URL is unset.",
+      "files": ["DEPLOYMENT.md", "docs/SECURITY.md", "README.md", "next.config.ts"]
+    },
+    {
+      "id": "DVO3-02",
+      "severity": "P2",
+      "title": "[NEW] SSR API origin fallback uses `??`, so documented prod value NEXT_PUBLIC_API_BASE_URL=\"\" never falls back to localhost:8000 as README claims",
+      "evidence": "src/app/(site)/flights/search/page.tsx:27-31: `process.env.API_INTERNAL_URL ?? process.env.NEXT_PUBLIC_API_BASE_URL ?? \"http://localhost:8000\"`. README.md:93 documents 'API_INTERNAL_URL ... falls back to NEXT_PUBLIC_API_BASE_URL, then http://localhost:8000'. With the documented production same-origin value `NEXT_PUBLIC_API_BASE_URL=\"\"`, nullish coalescing stops at `\"\"` (verified `\"\" ?? \"http://localhost:8000\"` → `\"\"`), so `fetch(\"\"/api/flights/search?...\")` runs against a relative URL in Node, throws TypeError, and the page renders a network error instead of results. DEPLOYMENT.md:144 does say API_INTERNAL_URL is required when the public base is empty, but README's contract is wrong and the code fails closed in a confusing way.",
+      "fix": "Use a truthy chain in search/page.tsx: `(process.env.API_INTERNAL_URL?.trim() || process.env.NEXT_PUBLIC_API_BASE_URL?.trim() || \"http://localhost:8000\")`, or throw a clear startup/config error. Update README.md:93 to state that an empty NEXT_PUBLIC_API_BASE_URL does not fall through and API_INTERNAL_URL must be set in that topology.",
+      "files": ["src/app/(site)/flights/search/page.tsx", "README.md", "DEPLOYMENT.md"]
+    },
+    {
+      "id": "DVO3-03",
+      "severity": "P2",
+      "title": "[NEW] ESLint ignores e2e/**, so the lint gate skips all Playwright specs and the pre-commit hook warns on every staged e2e file",
+      "evidence": "eslint.config.mjs:16 lists `\"e2e/**\"` in globalIgnores. `npm run lint` exits 0 without linting any of the 6 specs (28 tests, `npx playwright test --list` → 'Total: 28 tests in 6 files'). `.pre-commit-config.yaml:35` sets `files: ^(src|e2e)/.*\\.(ts|tsx|mjs|js)$`, so `npx eslint e2e/meta.spec.ts` exits 0 with 'warning File ignored because of a matching ignore pattern' — pre-commit prints a warning per e2e file and lints nothing. `npx eslint --no-ignore e2e/` exits 0 with zero output, i.e. the specs are currently clean.",
+      "fix": "Remove `e2e/**` from eslint.config.mjs globalIgnores (specs lint clean today) so `npm run lint`, CI, and the pre-commit hook actually cover e2e; if exclusion is intentional, drop `e2e` from the pre-commit files regex and state in README that e2e is typechecked only.",
+      "files": ["eslint.config.mjs", ".pre-commit-config.yaml", "README.md"]
+    },
+    {
+      "id": "DVO3-04",
+      "severity": "P2",
+      "title": "[NEW] DEPLOYMENT requires a ≥30 s stop grace period for in-flight 20 s upstream calls, but compose.yaml leaves the 10 s default",
+      "evidence": "DEPLOYMENT.md:172-173: 'Graceful shutdown: uvicorn handles SIGTERM; give deploys a stop grace period of at least 30 s so in-flight upstream calls (20 s timeout) can finish.' compose.yaml:21-52 (api service) defines no `stop_grace_period`; Docker/Compose default is 10 s, so `docker compose up -d`/`down` sends SIGKILL 10 s after SIGTERM and can cut a register/verify call whose read timeout is `FLYBOOKING_TIMEOUT_S=20` (backend/app/config.py:30).",
+      "fix": "Add `stop_grace_period: 30s` to the `api` service in compose.yaml (and document the same flag for non-compose runtimes); optionally start uvicorn with `--timeout-graceful-shutdown 20` so it finishes before the kill.",
+      "files": ["compose.yaml", "DEPLOYMENT.md", "backend/app/config.py"]
+    },
+    {
+      "id": "DVO3-05",
+      "severity": "P3",
+      "title": "[NEW] DEPLOYMENT says CSP/X-Frame-Options come from FastAPI middleware; the API only sends nosniff and Referrer-Policy",
+      "evidence": "DEPLOYMENT.md:84-86: '`X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options` and CSP come from the FastAPI middleware and `next.config.ts`'. `grep -rn -iE 'content-security|x-frame|permissions-policy|cross-origin' backend/app --include='*.py'` returns nothing; backend/app/main.py:108-109 and 215-216 only set `X-Content-Type-Options: nosniff` and `Referrer-Policy: no-referrer`. X-Frame-Options, CSP, COOP and Permissions-Policy are web-only headers from next.config.ts:38-54. Note FastAPI's Referrer-Policy (`no-referrer`) also differs from Next's `strict-origin-when-cross-origin`.",
+      "fix": "Reword: web responses get CSP, X-Frame-Options, Referrer-Policy, COOP, Permissions-Policy and HSTS from next.config.ts; FastAPI responses add only X-Content-Type-Options and Referrer-Policy (via its middleware). Decide whether the API's Referrer-Policy `no-referrer` should match the web value and document whichever is intended.",
+      "files": ["DEPLOYMENT.md", "backend/app/main.py", "next.config.ts"]
+    },
+    {
+      "id": "DVO3-06",
+      "severity": "P3",
+      "title": "[NEW] backend/.env.example omits APP_NAME despite docs calling it the authoritative list of every setting",
+      "evidence": "backend/app/config.py:21 defines `app_name: str = \"Uddol API\"`; README.md:98/127 and DEPLOYMENT.md:105/133 call `backend/.env.example` 'the authoritative list' and say it 'lists every setting'. The file (36 lines) contains 23 variables and no APP_NAME, while README.md:125 and DEPLOYMENT.md:125 do list APP_NAME. Field coverage script: 24 Settings fields, `.env.example missing ['APP_NAME']`; README/DEPLOYMENT cover 24/24.",
+      "fix": "Add `APP_NAME=Uddol API` (with a short comment) to backend/.env.example, or drop APP_NAME from the documented settings surface if it is not meant to be user-configurable; add a test/CI check comparing Settings fields to .env.example keys to prevent drift.",
+      "files": ["backend/.env.example", "backend/app/config.py", "README.md", "DEPLOYMENT.md"]
+    },
+    {
+      "id": "DVO3-07",
+      "severity": "P3",
+      "title": "[NEW] DEPLOYMENT calls the E2E job 'optional'; CI runs it unconditionally on every push/PR",
+      "evidence": "DEPLOYMENT.md:255: 'E2E (optional job): Playwright against a mock-mode API and Next dev server.' .github/workflows/ci.yml:89-93 defines `e2e` with `needs: [backend, frontend]` and no `if`/`continue-on-error`; it runs on every push to main and every pull_request. README.md:177-184 already describes three jobs without calling e2e optional.",
+      "fix": "Change DEPLOYMENT.md:255 to 'E2E job (runs after backend + frontend)' or add `continue-on-error: true` to the CI job if optional is the intent; keep README/DEPLOYMENT/CI wording aligned.",
+      "files": ["DEPLOYMENT.md", ".github/workflows/ci.yml"]
+    },
+    {
+      "id": "DVO3-08",
+      "severity": "P3",
+      "title": "[NEW] pre-commit pins ruff v0.12.0 while the project lock installs ruff 0.17.8 for CI/Makefile",
+      "evidence": ".pre-commit-config.yaml:21 `rev: v0.12.0` (ruff-pre-commit). backend/uv.lock:360-361 resolves `ruff 0.17.8`; CI (.github/workflows/ci.yml:45-48) and Makefile:26 run `uv run --frozen ruff` → 0.17.8 (local `.venv/bin/ruff --version` → 0.17.8, `ruff check .` clean, `ruff format --check .` → 21 files already formatted). Pre-commit therefore lints/formats with a year-older ruff than the gate that can fail CI, so hook-passing code can still fail CI (or auto-fix with different rules).",
+      "fix": "Bump `.pre-commit-config.yaml` ruff-pre-commit `rev` to `v0.17.8` (matching uv.lock) and add a comment/step to keep it in sync when ruff is upgraded; optionally run `ruff check`/`ruff format --check` in CI against the lock only.",
+      "files": [".pre-commit-config.yaml", "backend/uv.lock", ".github/workflows/ci.yml"]
+    },
+    {
+      "id": "DVO3-09",
+      "severity": "P3",
+      "title": "[NEW] next.config adds localhost:8000 / 127.0.0.1:8000 to connect-src even on production builds where NEXT_PUBLIC_API_BASE_URL is the documented empty string",
+      "evidence": "next.config.ts:6-18: `const rawApi = process.env.NEXT_PUBLIC_API_BASE_URL || \"\"`; when the value is the production same-origin `\"\"` (compose.yaml:60, README.md:91), `rawApi` is falsy and the else branch adds `http://localhost:8000` and `http://127.0.0.1:8000` to CSP. Live :3200 header confirms current build's `connect-src 'self' http://localhost:8000 http://127.0.0.1:8000`. docs/SECURITY.md:136-137 says connect-src is 'limited to the app's own origin and the configured API origin'. For same-origin production the only needed source is `'self'`; the localhost fallback should only apply in dev (or when the env var is undefined, not explicitly empty).",
+      "fix": "Treat empty string explicitly: add the localhost dev origins only when `!isProd` (or `process.env.NEXT_PUBLIC_API_BASE_URL === undefined` in dev); for `\"\"` in production rely on `'self'`. Optionally split CSP setting per environment and cover with a config unit test.",
+      "files": ["next.config.ts", "docs/SECURITY.md", "compose.yaml"]
+    },
+    {
+      "id": "DVO3-10",
+      "severity": "P3",
+      "title": "[NEW] compose sets NEXT_PUBLIC_SITE_URL as a web runtime env though it is build-time inlined (duplicate of the build arg, misleading on rebuild-less restarts)",
+      "evidence": "compose.yaml:61 passes `NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-}` as a build arg and compose.yaml:66 sets the same variable in the `web` runtime `environment`. DEPLOYMENT.md:143 and README.md:92 state NEXT_PUBLIC_SITE_URL is build-time inlined; `src/lib/seo.ts:7,12-13` reads it for inlined metadata/robots outputs. Changing the runtime env (e.g. `docker compose up` with a new value without rebuilding) cannot change canonical/sitemap/robots output, so the compose env entry implies a knob that does not work. (next.config.ts is also evaluated at build for headers.)",
+      "fix": "Remove `NEXT_PUBLIC_SITE_URL` from compose.yaml's `web.environment` and add a comment that changing it requires `docker compose build` (or switch to an explicit runtime-only server setting if runtime indexing control is desired).",
+      "files": ["compose.yaml", "DEPLOYMENT.md", "src/lib/seo.ts"]
+    },
+    {
+      "id": "DVO3-11",
+      "severity": "P3",
+      "title": "[NEW] DEPLOYMENT's always-noindex list omits /flights/search",
+      "evidence": "DEPLOYMENT.md:227-228: 'Utility and auth pages (`/auth/*`, `/account`, `/flights/book`, 404) are always noindex,nofollow regardless of the gate.' src/content/seo.ts:73-78 sets `flightsSearch` `noindex: true`; `metadataFor` maps that to robots noindex,nofollow (src/lib/seo.ts:30-32) and sitemap.ts:11-13 excludes noindex entries. So `/flights/search` is also always noindex, but the doc says only the listed pages are.",
+      "fix": "Add `/flights/search` to the DEPLOYMENT.md:227 list (or generate the list from content/seo.ts in docs/a test) and note in README's indexing table that the search results page is intentionally noindex even when the site is indexable.",
+      "files": ["DEPLOYMENT.md", "src/content/seo.ts", "src/lib/seo.ts", "src/app/sitemap.ts"]
+    },
+    {
+      "id": "DVO3-12",
+      "severity": "P3",
+      "title": "[REMAINING] docs/audit/README.md 'Current state' snapshot is stale (commit, test count, no CI/E2E)",
+      "evidence": "docs/audit/README.md:10 says 'git clean at 9b0252c, two commits on main'; :15-16 says pytest → 29 pass and 'No CI, no frontend unit/E2E test suite yet'. At HEAD d031037: `uv run --frozen pytest` → 180 passed in 1.44s; `.github/workflows/ci.yml` exists with backend/frontend/e2e jobs; `npx playwright test --list` → 28 tests in 6 files; `git log --oneline 9b0252c..HEAD` → 3 commits (cbea8f8, f3e92f7, d031037). README.md:363 links this file as the quality-pass protocol.",
+      "fix": "Refresh the 'Current state' block to HEAD (or label it explicitly as the wave-1 baseline snapshot) so the linked protocol doc does not contradict README/CI reality; note the wave-3 output directory convention there if needed.",
+      "files": ["docs/audit/README.md"]
+    }
+  ]
+}

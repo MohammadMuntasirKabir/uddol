@@ -31,9 +31,11 @@ const PANEL_GAP = 10;
 export function TravellersPopover({
   value,
   onChange,
+  triggerId,
 }: {
   value: Pax;
   onChange: (patch: Partial<Pax>) => void;
+  triggerId?: string;
 }) {
   const [open, setOpen] = useState(false);
   const [sheet, setSheet] = useState(false);
@@ -47,6 +49,17 @@ export function TravellersPopover({
   const cabinId = useId();
 
   const total = value.adults + value.children + value.infants;
+  const atTotalCap = total >= 9;
+  const canAdd = (key: "adults" | "children" | "infants", max: number): boolean => {
+    if (value[key] >= max || atTotalCap) return false;
+    if (key === "infants" && value.infants >= value.adults) return false;
+    return true;
+  };
+  const canRemove = (key: "adults" | "children" | "infants", min: number): boolean => {
+    if (value[key] <= min) return false;
+    if (key === "adults" && value.adults - 1 < value.infants) return false;
+    return true;
+  };
   const cabinLabel = CABIN_OPTIONS.find((c) => c.value === value.cabin)?.label ?? "Economy";
   const summary = `${value.adults} ${pluralize(value.adults, "adult")}, ${value.children} ${pluralize(
     value.children,
@@ -150,6 +163,7 @@ export function TravellersPopover({
       <span className="mb-1.5 block text-[12.5px] font-semibold text-ink-soft">Travellers</span>
       <button
         ref={triggerRef}
+        id={triggerId}
         type="button"
         onClick={() => (open ? close() : setOpen(true))}
         aria-haspopup="dialog"
@@ -189,7 +203,7 @@ export function TravellersPopover({
             style={sheet ? undefined : { maxHeight }}
             className={`fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-[24px] border-t border-line-strong bg-paper-soft p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-[0_-18px_40px_-20px_rgba(20,32,25,0.45)] outline-none sm:absolute sm:inset-x-auto sm:right-0 sm:z-30 sm:w-[320px] sm:max-w-[calc(100vw-2rem)] sm:overflow-y-auto sm:rounded-2xl sm:border sm:border-line sm:p-4 sm:shadow-[0_24px_50px_-20px_rgba(20,32,25,0.45)] ${placementClass}`}
           >
-            <div className="mb-4 flex items-start justify-between gap-3">
+            <div className="mb-3 flex items-start justify-between gap-3">
               <h2
                 id={headingId}
                 className="font-display text-[24px] leading-none tracking-[-0.01em] text-ink"
@@ -205,6 +219,9 @@ export function TravellersPopover({
                 <CloseIcon className="h-[18px] w-[18px]" />
               </button>
             </div>
+            <p className="mb-4 text-[12px] leading-snug text-ink-mute">
+              Up to 9 travellers in total. Each infant needs an adult beside them.
+            </p>
 
             <p role="status" className="sr-only">
               {summary}
@@ -226,7 +243,7 @@ export function TravellersPopover({
                     <button
                       type="button"
                       aria-label={`Remove one ${row.one}`}
-                      disabled={value[row.key] <= row.min}
+                      disabled={!canRemove(row.key, row.min)}
                       onClick={() => onChange({ [row.key]: value[row.key] - 1 })}
                       className={`flex h-11 w-11 items-center justify-center rounded-full border border-line-strong text-lg leading-none text-ink transition hover:border-ink hover:bg-paper-deep disabled:cursor-not-allowed disabled:opacity-40 ${FOCUS_RING}`}
                     >
@@ -238,7 +255,7 @@ export function TravellersPopover({
                     <button
                       type="button"
                       aria-label={`Add one ${row.one}`}
-                      disabled={value[row.key] >= row.max}
+                      disabled={!canAdd(row.key, row.max)}
                       onClick={() => onChange({ [row.key]: value[row.key] + 1 })}
                       className={`flex h-11 w-11 items-center justify-center rounded-full border border-line-strong text-lg leading-none text-ink transition hover:border-ink hover:bg-paper-deep disabled:cursor-not-allowed disabled:opacity-40 ${FOCUS_RING}`}
                     >

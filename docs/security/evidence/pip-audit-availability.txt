@@ -1,0 +1,5 @@
+Python 3.14.10
+uv 0.12.9 (x86_64-unknown-linux-gnu)
+error: Failed to spawn: `pip-audit`
+  Caused by: No such file or directory (os error 2)
+/home/rownak/Projects/uddol/backend/.venv/bin/python: No module named pip_audit

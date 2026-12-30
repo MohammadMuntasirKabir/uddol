@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "id": "SEC3-01",
+      "severity": "P1",
+      "title": "[REMAINING] --no-proxy-headers is Docker-only: default/README/Makefile/CI runs and the live :8000 server still let loopback X-Forwarded-For bypass the IP rate limit",
+      "evidence": "Dockerfile.api:37 passes '--no-proxy-headers --no-server-header', but README.md:53 ('uv run --frozen uvicorn app.main:app --reload --host 127.0.0.1 --port 8000'), Makefile:17,20 (api/api-mock), .github/workflows/ci.yml:135 and the running live server (ps pid 13021: 'uvicorn app.main:app --host 127.0.0.1 --port 8000') omit the flag. uvicorn 0.58 defaults proxy_headers=True with forwarded_allow_ips=127.0.0.1,::1, so it rewrites scope['client'] from X-Forwarded-For before app/net.py:resolve_client_ip runs; with TRUSTED_PROXIES empty (the default) resolve_client_ip trusts that rewritten peer. Runtime proof on an ephemeral :8031 started with the README command (mock, dev, rate limits on): 6 POST /api/auth/register (invalid body) from 127.0.0.1 with rotating 'X-Forwarded-For: 198.51.100.1..6' -> 6x422 and no 429 (5/hour IP cap bypassed; uvicorn access log prints the spoofed client as 198.51.100.x:0). Same server with '--no-proxy-headers TRUSTED_PROXIES=127.0.0.1': trusted peer + rotating last XFF hop -> 6x422; untrusted peer 127.0.0.2 + rotating XFF -> 5x422 then 6th 429 (expected). docs/SECURITY.md:37 claims 'uvicorn runs with --no-proxy-headers', which is false for every non-Docker run path and for the server under review. Live :8000 also exposes 'server: uvicorn' (no --no-server-header). Limited exploitability today because :8000 is loopback-only, but the documented invariant ('TRUSTED_PROXIES empty = trust none') does not hold and any same-host proxy/tunnel or non-Docker deploy reproduces the wave-1 SEC-01 bypass.",
+      "fix": "Add '--no-proxy-headers --no-server-header' to the README quickstart command, Makefile api/api-mock targets and ci.yml e2e launch (or wrap in a shared script/Make variable used by all of them) and restart the shared :8000 server with the flag; keep Dockerfile.api and DEPLOYMENT.md in sync. Add a unit/CI assertion or docs check that no launch command omits --no-proxy-headers, and consider a startup log line echoing proxy_headers/forwarded_allow_ips so operators can see the effective mode (app cannot override uvicorn's CLI flag itself).",
+      "files": [
+        "README.md",
+        "Makefile",
+        ".github/workflows/ci.yml",
+        "docs/SECURITY.md",
+        "DEPLOYMENT.md",
+        "Dockerfile.api",
+        "backend/app/net.py"
+      ]
+    },
+    {
+      "id": "SEC3-02",
+      "severity": "P2",
+      "title": "[REMAINING] CSP is 'unsafe-inline' for scripts: inline event handlers execute (accepted for wave 2, documented in SECURITY.md §4.4)",
+      "evidence": "curl -I http://localhost:3200/ shows Content-Security-Policy: script-src 'self' 'unsafe-inline' (no nonce/hash; 'unsafe-eval' is correctly absent in the production build). Playwright on http://localhost:3200/: injected <button onclick=\"window.__inline = 1\"> and dispatched click -> inlineHandlerFired=1, so inline event handlers are NOT blocked by policy; fetch('http://localhost:8000/api/health') from the page returned 200 (connect-src allows API). Framing is blocked: an about:blank page embedding http://localhost:3200/auth/login logged \"Framing 'http://localhost:3200/' violates ... frame-ancestors 'none'\" and the frame did not load. No XSS sink exists today (only dangerouslySetInnerHTML is JSON-LD with '<' escaped, src/components/json-ld.tsx:5; React escaping elsewhere), and docs/SECURITY.md:132-150 + PLAN 'Accepted for now' defer the nonce CSP. Residual risk rises sharply with any third-party script or future stored-HTML feature.",
+      "fix": "Deferred per PLAN (do not treat as a wave-3 blocker). When tightened: add src/middleware.ts generating a per-request nonce, build script-src 'self' 'nonce-...' 'strict-dynamic' (no unsafe-inline), keep style-src 'self' 'unsafe-inline' or move the few inline styles to classes, and update docs/SECURITY.md §4.4. Re-verify home, /flights/search streaming, /auth/* and error pages for CSP violations before removing unsafe-inline.",
+      "files": [
+        "next.config.ts",
+        "src/middleware.ts",
+        "docs/SECURITY.md"
+      ]
+    },
+    {
+      "id": "SEC3-03",
+      "severity": "P3",
+      "title": "[NEW] Production same-origin CSP still whitelists http://localhost:8000 and http://127.0.0.1:8000 in connect-src",
+      "evidence": "next.config.ts:6-18 sets rawApi = process.env.NEXT_PUBLIC_API_BASE_URL || '' and treats the falsy empty string as 'unset', adding the two localhost origins in the else branch. The documented production same-origin config is NEXT_PUBLIC_API_BASE_URL= (empty) — .env.production.example:12 and compose.yaml:60 pass exactly that at build time — so a production/same-origin build emits connect-src 'self' http://localhost:8000 http://127.0.0.1:8000. Static reading (the shared :3200 build has the env unset, so localhost is expected there). 'self' already covers the same-origin /api proxy; the extra origins let injected script reach services on a visitor's loopback:8000 (e.g. a dev API with no auth) and weaken the connect-src allow-list.",
+      "fix": "Distinguish undefined from '' in next.config.ts: only add the localhost fallbacks when the variable is actually undefined and !isProd, e.g. 'const rawApi = process.env.NEXT_PUBLIC_API_BASE_URL; if (rawApi) apiOrigins.add(new URL(rawApi).origin); else if (!isProd) { apiOrigins.add(\"http://localhost:8000\"); apiOrigins.add(\"http://127.0.0.1:8000\"); }'. Add a CSP assertion to the build/header tests (prod + empty API base -> connect-src 'self' only).",
+      "files": [
+        "next.config.ts",
+        ".env.production.example",
+        "compose.yaml"
+      ]
+    },
+    {
+      "id": "SEC3-04",
+      "severity": "P3",
+      "title": "[NEW] npm start binds the production server on all interfaces (*:3200) on developer machines",
+      "evidence": "package.json:10 'start': 'next start -p 3200' has no host flag; ss -ltnp shows next-server listening on *:3200 (pid 34137) and curl http://192.168.68.108:3200/ returned 200, so the reviewed production build is reachable from the LAN over plain HTTP. This is the same class as wave-1 SEC-10 (fixed for `dev` via 'next dev -H 127.0.0.1 -p 3200') but not for `start`. Dockerfile.web:42 runs `next start -H 0.0.0.0 -p 3000` directly, so the Docker image does not depend on the npm script.",
+      "fix": "Change package.json 'start' to 'next start -H 127.0.0.1 -p 3200' (or document that local production previews must pass -H 127.0.0.1) and note in README/DEPLOYMENT that containers bind 0.0.0.0 only inside the private Docker network. Re-verify with ss that local `npm start` is loopback-only.",
+      "files": [
+        "package.json",
+        "README.md",
+        "Dockerfile.web"
+      ]
+    }
+  ]
+}

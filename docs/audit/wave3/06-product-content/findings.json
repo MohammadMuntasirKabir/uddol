@@ -1,0 +1,109 @@
+{
+  "findings": [
+    {
+      "id": "PH-01",
+      "severity": "P0",
+      "title": "[REMAINING PROD-02] Live NID/passport agency signup still runs on placeholder Terms & Privacy",
+      "evidence": "Runtime `/auth/signup` on the production build (live `/api/meta`: mode=live): required NID number and passport number fields (`src/components/auth/signup-form.tsx:945,958`) plus trade/civil-aviation licences POST to the live `/api/auth/register`. The wave-2 consent line is present and verified: checkbox text names 'draft Terms' and 'draft Privacy Policy' and consents to sharing details 'with our booking partner to verify my agency', with 'Terms and Privacy are working drafts while final legal text is prepared.' (`signup-form.tsx:1092-1105`). But `/privacy` still reads 'Placeholder draft · final legal text pending', 'The final privacy policy will describe every category and its purpose.' and 'Final contact details and retention periods are pending.' (`src/content/pages.ts:80,85,95`); no controller/entity, no retention period, no rights contact. `/terms` is equally a placeholder (`pages.ts:53,58,68`). PROD-02's acceptance (publish minimum privacy notice OR gate live registration) is not met; only draft labelling + consent shipped.",
+      "fix": "Either (a) gate live registration behind a config/meta flag (e.g. `registrationAvailable` from `/api/meta`, rendered as a paused state, no POST to `/api/auth/register`) until the legal pack lands, or (b) publish a minimum privacy notice in `src/content/pages.ts` privacy: name the controller (Uddol, Dhaka), categories now collected (name, email, mobile, company, trade/civil-aviation licence, NID, passport, address), purpose (agency verification + account creation, OTP email), recipient/processor ('our booking partner'), that Uddol keeps no own database, that retention follows the provider's policy (or the to-be-confirmed period), and the rights contact once support opens. Keep the 'draft' banner until counsel signs off.",
+      "files": [
+        "src/content/pages.ts",
+        "src/components/auth/signup-form.tsx",
+        "src/app/(site)/privacy/page.tsx",
+        "src/app/(site)/terms/page.tsx",
+        "backend/app/routers/auth.py"
+      ]
+    },
+    {
+      "id": "PH-02",
+      "severity": "P1",
+      "title": "[NEW] Home destination cards dead-end on 'Pick a departure date.' instead of showing fares",
+      "evidence": "Runtime (Playwright 1440x900 and 390x844): every 'Where to next' card on `/` links to `/flights/search?from=DAC&to=<CXB|ZYL|BKK|DXB>&tripType=one_way&adults=1` with NO `depart` (`src/app/(site)/page.tsx:158`). Clicking the CXB card renders `<h1>Search flights</h1>` and `role=\"alert\"` 'Let's fix that search. Pick a departure date.' with 0 result cards — even though the card advertises 'sample from ৳ 4,690'. URL becomes `/flights/search?from=DAC&to=CXB&tripType=one_way&adults=1`. Server-side `validateSearchQuery` flags the empty depart (`src/lib/search-query.ts:80-82`) before any search.",
+      "fix": "In `src/app/(site)/flights/search/page.tsx`, when `from`/`to` are present but `depart` is missing, default it to `addDays(todayIso, 14)` (same default the home widget shows) and `redirect()` to the canonical URL (also default `return` to depart+5 for round_trip) so home cards and shared links land on fares. Alternatively make the destination card hrefs include a client-computed `depart` (useToday()+addDays). Add an e2e assertion: click a destination card on `/` → >=1 `button[aria-label^=\"Select\"]` and the sample banner.",
+      "files": [
+        "src/app/(site)/flights/search/page.tsx",
+        "src/app/(site)/page.tsx"
+      ]
+    },
+    {
+      "id": "PH-03",
+      "severity": "P1",
+      "title": "[REMAINING PROD-06] Contact page sells an email support channel that is an unstaffed placeholder",
+      "evidence": "Runtime `/contact` (1440/390): lead reads 'Questions about a route, an agency account or a partnership? Email is the way to reach the team today.' and the Email card reads 'hello@uddol.example — Best for bookings, documents and agency questions.'; the note at the bottom says 'The email address and phone number on this page are placeholders. The staffed inbox and phone line will be confirmed before live booking opens.' The address is a `.example` placeholder and renders as plain text (no mailto). Yet this is the only support destination: FAQ `/faq` ends 'Still stuck? Talk to us.' (link to /contact), `/about` has 'Get in touch', `/terms` and `/privacy` say 'Questions? Contact us.' (`src/components/legal-page.tsx:46-53`). `src/content/seo.ts:35` also promises 'the hours we aim to be around to help' while the page says the phone line is not connected.",
+      "fix": "While `site.contact.emailHref`/`phoneHref` are unset, do not imply a working channel: change `contact.lead` to e.g. 'Support isn't connected yet. The staffed inbox and phone line open before live booking; the FAQ explains what works today.' and change `contact.emailNote` to 'Placeholder — not monitored yet.' Replace 'Still stuck? Talk to us.' with a link to `/#what-works` or label it 'Contact status'; drop 'Questions? Contact us.' from `LegalPage` or point it to /faq. Remove the hours clause from the contact metadata description. Restore live-support wording only when a real, staffed address is configured.",
+      "files": [
+        "src/content/pages.ts",
+        "src/content/seo.ts",
+        "src/app/(site)/contact/page.tsx",
+        "src/app/(site)/faq/page.tsx",
+        "src/components/legal-page.tsx"
+      ]
+    },
+    {
+      "id": "PH-04",
+      "severity": "P2",
+      "title": "[REMAINING PROD-01] 'Airline partners' heading claims partnerships with 20 named carriers",
+      "evidence": "Runtime home section: eyebrow 'AIRLINE PARTNERS', heading 'Familiar tails, one search.', marquee listing Biman Bangladesh, US-Bangla, Air Astra, Novoair, Emirates, Qatar Airways, Singapore Airlines, Turkish Airlines, Malaysia Airlines, Thai Airways, Cathay Pacific, Air India, Saudia, SriLankan, China Southern, Etihad, IndiGo, Air Arabia, Gulf Air, Oman Air. The only qualifier is the small aside 'Sample carrier list — live schedules and fares arrive with the booking partner.' The heading is hard-coded in `src/app/(site)/page.tsx:241` (not in `src/content`).",
+      "fix": "Change the eyebrow to 'Sample carriers' (or 'Carrier list · sample') and move the copy into `src/content/home.ts`; remove the word 'partners' until airline agreements exist. Keep the sample aside. Acceptance: rendered home contains no 'Airline partners'.",
+      "files": [
+        "src/app/(site)/page.tsx",
+        "src/content/home.ts"
+      ]
+    },
+    {
+      "id": "PH-05",
+      "severity": "P2",
+      "title": "[REMAINING PROD-11] Home 'sample from' prices still do not match the sample inventory (DXB advertises below the real minimum)",
+      "evidence": "Runtime home shows default departure 2027-01-13. API minima for `DAC→<code>` on 2027-01-13: CXB ৳4,720, ZYL ৳4,520, BKK ৳32,990, DXB ৳54,880. Home cards (`src/content/home.ts:44-47`) claim ৳4,690 / ৳4,480 / ৳34,350 / ৳53,050. The DXB 'sample from ৳53,050' is ৳1,830 BELOW the cheapest fare returned for the default date. Sweeping 40 consecutive departure dates: CXB/BKK/DXB claimed values never equal that day's minimum (ZYL matched once).",
+      "fix": "Derive the four 'sample from' figures from the same sample generator for a fixed default date (server-side helper or daily revalidate) and add a test asserting `card.from === min(totalPrice)` for that date; or replace exact numbers with 'sample fares from Dhaka' until the numbers are derived. As an immediate fix, raise DXB to >= ৳54,880 and re-check all four.",
+      "files": [
+        "src/content/home.ts",
+        "src/app/(site)/page.tsx",
+        "backend/app/catalog.py"
+      ]
+    },
+    {
+      "id": "PH-06",
+      "severity": "P2",
+      "title": "[REMAINING PROD-03] Consumer positioning survives in metadata titles/descriptions and auth sidebar copy",
+      "evidence": "Runtime `<title>`/meta description: home 'Uddol — flights, stays and visas from Bangladesh' / 'Uddol is a Bangladesh-based travel platform for flights, stays, holidays and visas — sample fares are clearly labelled while live booking is connected.'; about 'building a calmer way to book flights, stays, holidays and visas' (`src/content/seo.ts:14-16,28-29`). Auth sidebar (signup/login/forgot): headline 'One account for flights, stays and the paperwork in between.' and bullet 'One account for flights, stays, holidays and visa support as each opens.' (`src/app/auth/layout.tsx:9,57-58`). `/auth/login` secondary CTA 'Create an account' → agency-only signup (`src/components/auth/login-form.tsx:258`) whereas header/home/account use 'Agency sign-up' / 'Register an agency'.",
+      "fix": "Make the metadata match the agency-first, flight-search-first product: e.g. home title 'Uddol — flight search for travel agencies' and description 'Sample fares for travel agencies in Bangladesh, with live booking and traveller accounts rolling out.'; trim stays/holidays/visas from the about description. Auth sidebar headline -> 'The agency desk, one sign-in.' and bullet -> 'One agency account for flights today; more services as they open.'; login CTA -> 'Register an agency'.",
+      "files": [
+        "src/content/seo.ts",
+        "src/app/auth/layout.tsx",
+        "src/components/auth/login-form.tsx"
+      ]
+    },
+    {
+      "id": "PH-07",
+      "severity": "P2",
+      "title": "[REMAINING PROD-04] /account leads with 'Sign in' and promises a profile while online sign-in is unavailable",
+      "evidence": "Runtime `/account` (signed out, live meta loginAvailable:false): 'Sign in to see your agency profile, or register a new travel agency. During this preview a sign-in stays in the browser you used — nothing is stored on a server yet.' with primary button 'Sign in' -> `/auth/login`, which then says 'Online sign-in isn't open yet.' and disables the form. AccountView does not read `/api/meta` (`src/components/account-view.tsx:32-43`). Signed-in heading falls back to 'Welcome back, traveller.' (`account-view.tsx:57`) though the only accounts are travel agencies.",
+      "fix": "Load `/api/meta` in `AccountView` and when `loginAvailable === false` render the same `AvailabilityNotice` used on login, make 'Register an agency' primary and demote 'Sign in' to a disabled/explained control (or omit). Change the fallback name from 'traveller' to 'agency'. Acceptance: in live mode /account never shows an enabled primary 'Sign in' without the unavailable notice.",
+      "files": [
+        "src/components/account-view.tsx",
+        "src/app/(site)/account/page.tsx"
+      ]
+    },
+    {
+      "id": "PH-08",
+      "severity": "P2",
+      "title": "[NEW] Booking page accepts typed lead-passenger PII ('For the e-ticket') while nothing can be submitted",
+      "evidence": "Runtime `/flights/book` after selecting a flight (2 adults + 1 child): `#book-first`, `#book-last`, `#book-email`, `#book-phone` are enabled (`disabled:false`) and the email placeholder reads 'For the e-ticket' (`src/components/flights/booking-view.tsx:238-300`). The only submit is a disabled 'Continue to payment' (`booking-view.tsx:302-310`) and the form only calls `event.preventDefault()`. A user can type name/email/mobile for a ticket that cannot be issued; there is no privacy note beside the fields. Surrounding copy does say online booking isn't connected yet.",
+      "fix": "While booking is disconnected, add `disabled` (or `readOnly`) to the four inputs with `aria-describedby` pointing at the existing 'Online booking isn't open yet' note, or replace the form with a read-only 'Passenger details open when booking is connected' panel. Remove the 'For the e-ticket' placeholder and change 'Total payable' to 'Total (sample)' until payment exists.",
+      "files": [
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "PH-09",
+      "severity": "P3",
+      "title": "[REMAINING PROD-13] Unknown airport code still renders as H1 'ZZZ → CXB'",
+      "evidence": "Runtime `/flights/search?from=ZZZ&to=CXB&depart=2027-01-15&tripType=one_way&adults=1`: H1 'ZZZ → CXB' with alert 'Check the search details. Unknown airport code. Pick an origin and destination from the list.' and actions Edit search / Start over. The message is good; the heading shows the raw invalid code.",
+      "fix": "When the API returns the unknown-airport 422 (or the code is not in the airport catalog), render the neutral heading 'Search flights' (or 'Unknown airport') instead of `${from} → ${to}`; keep Edit search as the primary action.",
+      "files": [
+        "src/components/flights/flight-results.tsx"
+      ]
+    }
+  ]
+}

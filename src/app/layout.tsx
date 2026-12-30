@@ -36,8 +36,16 @@ const OG_IMAGE = {
   alt: "Uddol — flights, stays and visas from Bangladesh",
 };
 
+function metadataBaseUrl(): URL {
+  try {
+    return new URL(SITE_URL);
+  } catch {
+    return new URL("http://localhost:3200");
+  }
+}
+
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: metadataBaseUrl(),
   title: {
     default: seo.home.title,
     template: "%s · Uddol",
@@ -45,6 +53,11 @@ export const metadata: Metadata = {
   description: seo.home.description,
   applicationName: "Uddol",
   manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    title: "Uddol",
+    statusBarStyle: "default",
+  },
   openGraph: {
     type: "website",
     siteName: "Uddol",
@@ -63,6 +76,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
   themeColor: "#f6f0e4",
   colorScheme: "light",
 };
@@ -71,6 +86,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${instrument.variable} ${manrope.variable} ${bengali.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">

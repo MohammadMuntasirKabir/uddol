@@ -11,6 +11,10 @@ export default function TermsPage() {
       title={terms.title}
       updated={terms.updated}
       sections={terms.sections}
+      related={[
+        { label: "Cancellation, refund & rescheduling policy (draft)", href: "/policies/cancellation" },
+        { label: "Privacy policy (draft)", href: "/privacy" },
+      ]}
     />
   );
 }

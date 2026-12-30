@@ -1,0 +1,84 @@
+name: Bug report
+description: Report a defect in a route, API endpoint, or developer workflow.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. **Do not include secrets, real provider credentials, OTPs, or personal data (NID/passport).**
+        For security issues, follow the disclosure guidance in `docs/SECURITY.md` (§6) instead of opening a public issue.
+  - type: input
+    id: routes
+    attributes:
+      label: Affected route(s) / URL(s)
+      description: Page routes, API endpoints, or make/npm targets involved.
+      placeholder: "/flights/search?from=DAC&to=CXB, POST /api/auth/login, make verify"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Frontend — Next.js page/UI
+        - Backend — FastAPI API
+        - Auth / booking / payment (mock or live)
+        - Search / catalog / verticals
+        - E2E / tests
+        - Tooling / CI / developer scripts
+        - Docs / content
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and its impact.
+      placeholder: Describe the observed behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the route, query string, account mode, and any relevant env flags.
+      placeholder: |
+        1. Start `make api-mock` and `make dev`
+        2. Open http://localhost:3200/...
+        3. Click ...
+        4. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Branch/commit, mock vs live mode, OS/browser, Node/Python versions, and whether this is local, CI, or Docker.
+      placeholder: "main @ abc1234 · FLYBOOKING_MODE=mock · Node 26 / Python 3.14 · Chromium 1259 · local"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, screenshots, or error codes
+      description: Request ID, API envelope error code, console output, or screenshot. Redact secrets and personal data.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I removed secrets, tokens, and personal data from everything above.
+          required: true

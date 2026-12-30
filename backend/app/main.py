@@ -12,7 +12,6 @@ import httpx
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
 from starlette.datastructures import MutableHeaders
 from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
@@ -22,8 +21,25 @@ from .guard import AttemptGuard, SingleFlight
 from .logging_config import configure_logging, request_id_var
 from .mock_provider import MockProvider
 from .net import parse_trusted_proxies, resolve_client_ip
-from .ratelimit import RateRule, SlidingWindowLimiter, is_json_content_type, rate_rules
-from .routers import auth, catalog
+from .ratelimit import (
+    RateRule,
+    SlidingWindowLimiter,
+    is_json_content_type,
+    match_rate_rule,
+    rate_rules,
+)
+from .responses import error_body, error_response, ok
+from .routers import (
+    account,
+    auth,
+    auth_ext,
+    bookings,
+    catalog,
+    catalog_extra,
+    content,
+    flights,
+    verticals,
+)
 from .upstream import FlyBookingClient
 
 _RID_RE = re.compile(r"^[A-Za-z0-9-]{8,64}$")
@@ -35,12 +51,30 @@ app_logger = logging.getLogger("uddol.app")
 
 
 def _cache_control(method: str, path: str, status: int) -> str:
-    if status >= 400 or method == "POST" or path == "/api/health":
+    if (
+        status >= 400
+        or method not in ("GET", "HEAD")
+        or path == "/api/health"
+        or path.startswith("/api/auth/")
+        or path == "/api/account"
+        or path.startswith("/api/account/")
+        or path.startswith("/api/bookings")
+        or path.startswith("/api/flights/search")
+    ):
         return "no-store"
-    if method == "GET" and (path == "/api/meta" or path.startswith("/api/catalog/")):
+    if method in ("GET", "HEAD") and (
+        path == "/api/meta"
+        or path.startswith("/api/catalog/")
+        or path.startswith("/api/content/")
+        or path == "/api/flights/calendar"
+        or path == "/api/hotels"
+        or path.startswith("/api/hotels/")
+        or path == "/api/tours"
+        or path.startswith("/api/tours/")
+        or path == "/api/visa"
+        or path.startswith("/api/visa/")
+    ):
         return PUBLIC_CACHE
-    if path.startswith("/api/auth/"):
-        return "no-store"
     return ""
 
 
@@ -118,14 +152,12 @@ class RequestContextMiddleware:
         ) -> None:
             state["status"] = status
             state["response_started"] = True
-            payload: dict[str, object] = {
-                "status": False,
-                "status_code": status,
-                "message": message,
-                "request_id": rid,
-            }
-            if extra:
-                payload.update(extra)
+            payload: dict[str, object] = error_body(
+                status,
+                message,
+                request_id=rid,
+                **(extra or {}),
+            )
             response_headers = {
                 **base_headers,
                 "Content-Type": "application/json",
@@ -146,17 +178,20 @@ class RequestContextMiddleware:
             await send({"type": "http.response.body", "body": json.dumps(payload).encode("utf-8")})
 
         try:
-            if method == "POST" and path in self.rules and self.settings.rate_limit_enabled:
+            matched = match_rate_rule(self.rules, method, path)
+            method_matches = matched is not None
+            if matched is not None and self.settings.rate_limit_enabled:
+                rule_key, rule = matched
                 client_ip = resolve_client_ip(
                     scope.get("client"), request.headers, self.trusted_networks
                 )
-                rule = self.rules[path]
-                key = f"{path}:ip:{client_ip}"
+                key = f"{rule_key}:ip:{client_ip}"
                 allowed, retry_after = self.limiter.allow(key, rule.ip_limit, rule.ip_window_s)
                 if not allowed:
                     request_logger.info(
-                        "rate_limit_hit scope=ip path=%s retry_after=%s request_id=%s",
+                        "rate_limit_hit scope=ip path=%s rule=%s retry_after=%s request_id=%s",
                         path,
+                        rule_key,
                         retry_after,
                         rid,
                     )
@@ -167,13 +202,6 @@ class RequestContextMiddleware:
                         headers={"Retry-After": str(retry_after)},
                     )
                     return
-            if (
-                method == "POST"
-                and path in self.rules
-                and not is_json_content_type(request.headers.get("content-type", ""))
-            ):
-                await send_error(415, "Send the request as JSON (Content-Type: application/json).")
-                return
             downstream_receive = receive
             if method in {"POST", "PUT", "PATCH"}:
                 content_length = request.headers.get("content-length", "")
@@ -194,6 +222,15 @@ class RequestContextMiddleware:
                     if not message.get("more_body", False):
                         break
                 body_bytes = bytes(body)
+                if (
+                    method_matches
+                    and body_bytes
+                    and not is_json_content_type(request.headers.get("content-type", ""))
+                ):
+                    await send_error(
+                        415, "Send the request as JSON (Content-Type: application/json)."
+                    )
+                    return
                 replayed = False
 
                 async def replay_receive() -> Message:
@@ -221,7 +258,17 @@ class RequestContextMiddleware:
                         headers["Access-Control-Allow-Origin"] = cors_headers[
                             "Access-Control-Allow-Origin"
                         ]
-                        headers["Vary"] = cors_headers["Vary"]
+                        # Preserve any Vary tokens set downstream (e.g. Accept-Encoding
+                        # on the gzip airport snapshot) and add Origin without duplicating.
+                        existing_vary = headers.get("vary")
+                        tokens = [
+                            token.strip()
+                            for token in (existing_vary or "").split(",")
+                            if token.strip()
+                        ]
+                        if "origin" not in {token.lower() for token in tokens}:
+                            tokens.append("Origin")
+                        headers["Vary"] = ", ".join(tokens)
                 await send(message)
 
             await self.app(scope, downstream_receive, send_wrapper)
@@ -266,6 +313,10 @@ def create_app(
                 app.state.limiter.sweep()
                 app.state.attempts.sweep()
                 app.state.mock.sweep()
+                for attr in ("flight_sessions", "booking_store", "account_store"):
+                    store = getattr(app.state, attr, None)
+                    if store is not None and hasattr(store, "sweep"):
+                        store.sweep()
 
         task = asyncio.create_task(sweeper())
         try:
@@ -299,21 +350,10 @@ def create_app(
 
     @app.exception_handler(RequestValidationError)
     async def validation_handler(request: Request, exc: RequestValidationError):
-        rid = getattr(request.state, "request_id", None)
-        return JSONResponse(
-            status_code=422,
-            content={
-                "status": False,
-                "status_code": 422,
-                "message": _first_error_message(exc),
-                "request_id": rid,
-            },
-            headers={"X-Request-Id": rid} if rid else None,
-        )
+        return error_response(request, 422, _first_error_message(exc))
 
     @app.exception_handler(StarletteHTTPException)
     async def http_exception_handler(request: Request, exc: StarletteHTTPException):
-        rid = getattr(request.state, "request_id", None)
         if exc.status_code == 404:
             message = "Not found."
         elif exc.status_code == 405:
@@ -323,63 +363,68 @@ def create_app(
         else:
             message = "Request failed."
         headers = dict(exc.headers or {})
-        if rid:
-            headers["X-Request-Id"] = rid
-        return JSONResponse(
-            status_code=exc.status_code,
-            content={
-                "status": False,
-                "status_code": exc.status_code,
-                "message": message,
-                "request_id": rid,
-            },
-            headers=headers or None,
-        )
+        return error_response(request, exc.status_code, message, headers=headers or None)
 
     @app.exception_handler(Exception)
     async def unhandled_handler(request: Request, exc: Exception):
         rid = getattr(request.state, "request_id", None)
         request_logger.exception("unhandled_exception request_id=%s path=%s", rid, request.url.path)
-        return JSONResponse(
-            status_code=500,
-            content={
-                "status": False,
-                "status_code": 500,
-                "message": "Unexpected server error.",
-                "request_id": rid,
-            },
-            headers={"X-Request-Id": rid} if rid else None,
-        )
+        return error_response(request, 500, "Unexpected server error.")
 
     app.include_router(auth.router)
+    app.include_router(auth_ext.router)
     app.include_router(catalog.router)
+    app.include_router(catalog_extra.router)
+    app.include_router(flights.router)
+    app.include_router(bookings.router)
+    app.include_router(account.router)
+    app.include_router(content.router)
+    app.include_router(verticals.router)
 
     @app.get("/api/health")
     async def health():
         data = {} if settings.is_production else {"mode": settings.mode}
-        return {"status": True, "status_code": 200, "message": "OK", "data": data}
+        return ok(data)
 
     @app.get("/api/meta")
     async def meta():
-        return {
-            "status": True,
-            "status_code": 200,
-            "message": "OK",
-            "data": {
+        mode = settings.mode
+        reset_available = mode == "mock" or bool(settings.flybooking_reset_path.strip())
+        return ok(
+            {
                 "name": settings.app_name,
-                "mode": settings.mode,
-                "loginAvailable": settings.mode == "mock"
-                or bool(settings.flybooking_login_path.strip()),
-                "resetAvailable": False,
-            },
-        }
+                "mode": mode,
+                "loginAvailable": mode == "mock" or bool(settings.flybooking_login_path.strip()),
+                "resetAvailable": reset_available,
+                "capabilities": {
+                    "search": True,
+                    "sampleSearch": mode == "mock",
+                    "calendar": mode == "mock",
+                    "fareRules": mode == "mock",
+                    "booking": mode == "mock",
+                    "payment": mode == "mock",
+                    "account": mode == "mock",
+                    "reset": reset_available,
+                    "individualSignup": mode == "mock",
+                    "twoFactor": bool(settings.mock_login_otp),
+                    "social": mode == "mock",
+                    "content": True,
+                    "hotels": True,
+                    "tours": True,
+                    "visa": True,
+                    "multiCity": mode == "mock",
+                    "fareTypes": ["regular", "student", "umrah"] if mode == "mock" else ["regular"],
+                    "registrationOpen": mode == "mock" or settings.legal_pages_final,
+                },
+            }
+        )
 
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.origins,
         allow_credentials=False,
-        allow_methods=["GET", "POST", "OPTIONS"],
-        allow_headers=["content-type", "authorization", "x-request-id"],
+        allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+        allow_headers=["content-type", "authorization", "x-request-id", "idempotency-key"],
         expose_headers=["x-request-id", "retry-after"],
         max_age=600,
     )

@@ -1,6 +1,19 @@
+/**
+ * JSON-LD structured data builders. Pure functions using the canonical site
+ * origin from {@link SITE_URL}.
+ */
+
 import { SITE_URL } from "@/lib/seo";
 
-export function siteGraph() {
+/**
+ * Return the site-wide Schema.org `@graph` (Organization + WebSite nodes)
+ * serialized by the root layout as JSON-LD. Uses absolute URLs rooted at
+ * `SITE_URL`.
+ */
+export function siteGraph(): {
+  "@context": "https://schema.org";
+  "@graph": Record<string, unknown>[];
+} {
   return {
     "@context": "https://schema.org",
     "@graph": [

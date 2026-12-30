@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* Reference/research captures under docs/ contain third-party HTML/JS class
+   strings; keep Tailwind's source scan out of them so they can't generate
+   invalid CSS rules in the dev build. */
+@source not "../../docs";
+
 @theme inline {
   --color-paper: #f6f0e4;
   --color-paper-soft: #fbf7ee;
@@ -25,6 +30,7 @@
 
 @layer base {
   html {
+    color-scheme: light;
     -webkit-text-size-adjust: 100%;
     scroll-behavior: smooth;
   }
@@ -76,6 +82,15 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
+}
+
+/* Decorative 404 watermark drawn as a CSS background so it is never exposed as
+   text to assistive tech and never trips text-contrast checks. */
+@utility ghost-404 {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 170'%3E%3Ctext x='0' y='140' font-family='Georgia, serif' font-size='160' letter-spacing='-4' fill='%23142019' fill-opacity='0.08'%3E404%3C/text%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: contain;
 }
 
 @utility ticket-edge {

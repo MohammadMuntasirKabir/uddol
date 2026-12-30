@@ -1,6 +1,9 @@
 // Placeholder copy — final content and media to be supplied by the client.
 
-export type NavItem = { label: string; href: string; soon?: boolean };
+export type NavItem = { label: string; href: string };
+
+export type FooterLink = { label: string; href: string };
+export type FooterColumn = { title: string; links: FooterLink[] };
 
 type Contact = {
   email: string;
@@ -18,12 +21,16 @@ const contact: Contact = {
   address: "Dhaka, Bangladesh",
 };
 
+// Only routes that exist (or are being built alongside this header) belong here. Nothing carries
+// a "soon" chip any more: a nav entry is a promise that the destination loads.
 const nav: NavItem[] = [
   { label: "Flights", href: "/#search-ticket" },
-  { label: "Stays", href: "/stays", soon: true },
-  { label: "Holidays", href: "/holidays", soon: true },
-  { label: "Visa", href: "/visa", soon: true },
+  { label: "Stays", href: "/stays" },
+  { label: "Holidays", href: "/holidays" },
+  { label: "Visa", href: "/visa" },
+  { label: "Umrah", href: "/umrah" },
   { label: "Offers", href: "/offers" },
+  { label: "Help", href: "/help" },
 ];
 
 export type Proof = { label: string; value: string; issuer?: string; url?: string };
@@ -39,25 +46,28 @@ export const site = {
   footer: {
     statement: "The world is wide. Go see it.",
     note: "A Bangladesh-based travel platform starting with flight search for travel agencies.",
+    contactHeading: "Say hello",
     contactNote:
-      "Contact details are placeholders until the support inbox and phone line are confirmed.",
+      "Placeholder details, shown for layout only. The support inbox and phone line are not staffed yet; they will be published here once confirmed.",
     columns: [
       {
-        title: "Explore",
+        title: "Book & plan",
         links: [
           { label: "Flights", href: "/#search-ticket" },
           { label: "Stays", href: "/stays" },
           { label: "Holidays", href: "/holidays" },
           { label: "Visa", href: "/visa" },
+          { label: "Umrah", href: "/umrah" },
           { label: "Offers", href: "/offers" },
         ],
       },
       {
-        title: "Company",
+        title: "Help & company",
         links: [
-          { label: "About Uddol", href: "/about" },
-          { label: "Contact", href: "/contact" },
+          { label: "Help centre", href: "/help" },
           { label: "FAQ", href: "/faq" },
+          { label: "Contact", href: "/contact" },
+          { label: "About Uddol", href: "/about" },
         ],
       },
       {
@@ -65,10 +75,10 @@ export const site = {
         links: [
           { label: "Terms & conditions", href: "/terms" },
           { label: "Privacy policy", href: "/privacy" },
-          { label: "Cancellation & refunds", href: "/terms#refunds" },
+          { label: "Cancellation policy", href: "/policies/cancellation" },
         ],
       },
-    ],
+    ] satisfies FooterColumn[],
   },
   contact,
   payments: ["bKash", "Nagad", "Visa", "Mastercard"],

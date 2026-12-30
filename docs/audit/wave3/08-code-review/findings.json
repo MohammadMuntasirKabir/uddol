@@ -1,0 +1,136 @@
+{
+  "findings": [
+    {
+      "id": "CR-01",
+      "severity": "P1",
+      "title": "NEW — Signup offers a 'DR' title and accepts mobile numbers the backend schema rejects",
+      "evidence": "src/components/auth/signup-form.tsx:725 renders <option value=\"DR\">DR</option> (confirmed in live HTML at :3200/auth/signup); validate() at line 114 only checks the title is non-empty; backend/app/schemas.py:41 restricts title to Literal[\"MR\",\"MRS\",\"MS\"]. TestClient probe (docs/audit/scratch/wave3-code/title_probe.py, mock mode): POST /api/auth/register with title='DR' -> 422 {\"message\":\"title: Input should be 'MR', 'MRS' or 'MS'\"} (raw Pydantic text surfaced by main.py:47-67). Same drift on mobile: signup-form.tsx:120 validates /^\\d{10}$/ while schemas.py:29 requires ^1[3-9][0-9]{8}$; mobile='1000000000' passes the client and returns 422 \"mobile: Mobile must be a 10-digit Bangladeshi number, e.g. 17XXXXXXXX.\". Selecting DR makes an otherwise valid registration impossible; the server error appears only as a generic form-level message after the full form is filled.",
+      "fix": "Remove the DR option from signup-form.tsx (or widen the backend Literal only if the provider contract accepts DR — currently the live provider expects MR/MRS/MS). Tighten client validation to /^1[3-9]\\d{8}$/ for the 10-digit mobile. Add a contract test/E2E asserting every title option and sample mobile rendered by the form is accepted by RegisterRequest, and map Literal errors to a friendly message instead of leaking Pydantic phrasing.",
+      "files": [
+        "src/components/auth/signup-form.tsx",
+        "backend/app/schemas.py",
+        "backend/app/main.py"
+      ]
+    },
+    {
+      "id": "CR-02",
+      "severity": "P2",
+      "title": "NEW — FlightResults ignores refreshed SSR props; editing a search double-fetches and skips SSR data",
+      "evidence": "docs/audit/scratch/wave3-code/probe.cjs: after initial SSR load (12 cards, 0 browser API calls), editing the search from DAC->DXB to DAC->BKK via the in-page widget produced 1 RSC request to /flights/search?...to=BKK&_rsc=... plus 1 browser GET http://localhost:8000/api/flights/search?from=DAC&to=BKK...; the new cards only appeared after the client fetch. Code: flight-results.tsx:214-216 initialises `entry` once via useState(() => initialEntry(...)); the fetch effect (flight-results.tsx:219-251) compares only against local `entry`/`reloadKey`, so updated initialQuery/initialData/initialError props from the soft navigation are never adopted. Every same-route search navigation therefore performs the server search and then redundantly repeats it in the browser with a loading skeleton.",
+      "fix": "Adopt fresh server props when the query key changes: add an effect that calls initialEntry(initialQuery, initialData, initialError) and, when its key differs from entry.key, sets entry to it and resets reloadKey to 0 (ignore prop updates whose key equals the current apiQuery so filter/sort RSC renders do not clobber state). The existing fetch effect guard (entry.key === apiQuery && entry.reload === reloadKey) then skips the redundant client call. Alternatively remount the client subtree by apiQuery.",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/app/(site)/flights/search/page.tsx"
+      ]
+    },
+    {
+      "id": "CR-03",
+      "severity": "P2",
+      "title": "NEW — Every sort/filter click triggers a server render and a server-side /api/flights/search request",
+      "evidence": "docs/audit/scratch/wave3-code/probe.cjs: clicking 'Fastest' and 'Non-stop' each issued an RSC request to /flights/search?...&sort=fastest / &stops=0. curl -H 'RSC: 1' on that URL (docs/audit/scratch/wave3-code/rsc.txt) returned 200/26 KB containing the full `itineraries` array (Biman/US-Bangla/Emirates entries), proving the server re-ran loadResults. Root cause: flight-results.tsx:262-291 writes view-only params with router.replace on a page that is `export const dynamic = \"force-dynamic\"` (page.tsx:13) and fetches with `cache: \"no-store\"` (page.tsx:79-83). Sort/filter state is purely client-side, so every click costs an RSC roundtrip plus a backend search and payload re-serialisation.",
+      "fix": "Sync view-only URL params (sort/stops/window/airlines/refundable) with the native History API instead of router.replace: `window.history.replaceState(null, \"\", qs ? `${pathname}?${qs}` : pathname)` — Next syncs useSearchParams without an RSC request. Alternatively keep the server fetch in a wrapper keyed only on the search keys (from/to/depart/return/tripType/pax/cabin) and render filter/sort client-side without forcing the dynamic page to refetch.",
+      "files": [
+        "src/components/flights/flight-results.tsx",
+        "src/app/(site)/flights/search/page.tsx"
+      ]
+    },
+    {
+      "id": "CR-04",
+      "severity": "P2",
+      "title": "NEW — SearchWidget never syncs from the `initial` prop; Edit search shows the previous query after Back/Forward",
+      "evidence": "docs/audit/scratch/wave3-code/probe2.cjs: open Edit search on DAC->DXB, submit DAC->BKK, then page.goBack(). URL and results return to DXB, the editor stays open and its 'To' combobox still displays 'Bangkok (BKK)' (stale). Code: search-widget.tsx:86-101 copies `initial` into useState once (from/to/depart/returnDate/pax) and has no effect keyed on `initial`; flight-results.tsx:547-551 renders <SearchWidget initial={parsed}> inside the persistent showEditor branch, and the same applies to the invalid-state widget. Submitting the stale form re-searches the wrong route.",
+      "fix": "Reset the widget when the query changes: key it in FlightResults (`<SearchWidget key={apiQuery} initial={parsed} ... />` and key the invalid-state widget by the raw search string), or add a useEffect in SearchWidget that rehydrates all local state when `initial` changes (compare a stable key; keep unsent edits only while the URL is unchanged). Add an E2E for browser Back after an edit.",
+      "files": [
+        "src/components/search/search-widget.tsx",
+        "src/components/flights/flight-results.tsx"
+      ]
+    },
+    {
+      "id": "CR-05",
+      "severity": "P2",
+      "title": "NEW — Widget validates dates against browser-local today while SSR/backend require Asia/Dhaka today",
+      "evidence": "src/lib/use-today.ts:5-11 returns todayISO() from src/lib/format.ts:147-149, which uses local Date getters; search-widget.tsx:49-75,102 uses that value for min/validation and the +14d default. SSR page (page.tsx:36-46,156,173) and backend (catalog.py:423-424,675-678) validate against Asia/Dhaka. date_probe.cjs shows at 2026-12-31T01:00+06:00 the NY local date is 2026-12-30 (Dhaka 2026-12-31): the widget accepts 2026-12-30 as 'today', then /flights/search renders the invalid state 'Pick a departure date from today onwards.' (or a URL edited to that date gets a backend 422). Affects users behind Dhaka for up to ~11h/day (e.g. Americas) and ~2h/day (Gulf).",
+      "fix": "Use one shared Asia/Dhaka date helper for shell validation and the server (e.g. compute with Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dhaka', year, month, day })), replacing todayISO() in use-today.ts and reusing it in page.tsx dhakaToday(); or pass initialToday from the server into SearchWidget and derive/validate with it. Add a unit test fixing the clock and a non-Dhaka timezone.",
+      "files": [
+        "src/lib/use-today.ts",
+        "src/lib/format.ts",
+        "src/components/search/search-widget.tsx",
+        "src/app/(site)/flights/search/page.tsx"
+      ]
+    },
+    {
+      "id": "CR-06",
+      "severity": "P2",
+      "title": "NEW — SingleFlight cancels coalesced waiters when the leader request is cancelled",
+      "evidence": "docs/audit/scratch/wave3-code/backend_probe.py: leader task cancelled mid-factory -> waiter task awaiting asyncio.shield(existing) raises CancelledError (output: 'waiter: CancelledError (propagated from leader cancellation)'). backend/app/guard.py:124-148 awaits factory() directly in the leader and on BaseException calls future.cancel(); waiters at line 127 are bound to that future. register (routers/auth.py:59-61) and verify_otp (routers/auth.py:136-138) coalesce on email / email+otp, so a client disconnect or aborted fetch on the first request makes other concurrent users' requests fail with CancelledError instead of receiving the provider result.",
+      "fix": "Decouple the shared work from any single caller: start `task = asyncio.create_task(factory())`, resolve the shared future from a done callback (set_result / set_exception, marking exceptions retrieved), and have callers await `asyncio.shield(task)` or the future so cancelling one waiter never cancels the provider call; pop the key when the task completes. Add tests for waiter survival on leader cancellation and exception propagation to all waiters.",
+      "files": [
+        "backend/app/guard.py",
+        "backend/app/routers/auth.py",
+        "backend/tests/test_guard.py"
+      ]
+    },
+    {
+      "id": "CR-07",
+      "severity": "P3",
+      "title": "NEW — Required upstream paths accept '/' and resolve to the API base URL root",
+      "evidence": "backend/app/config.py:13,76-82: `_PATH_RE = ^/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]*$` matches '/' (backend_probe.py: `flybooking_register_path='/'` accepted -> '/'). upstream.py:75 does `path.lstrip('/')` -> '' so FlyBookingClient posts to the base URL (/v1/) instead of the provider endpoint; flybooking_login_path='/' also makes /api/meta report loginAvailable:true (main.py:371-372) while targeting v1 root. Misconfiguration is not rejected at startup despite the config validation story, and tests only cover 'register' vs '/register'.",
+      "fix": "Require at least one non-empty segment for register/verify paths (`^/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+$`) and reject a bare '/' for the optional login path (blank remains allowed); add config tests for '/'. Also consider rejecting paths with a trailing slash.",
+      "files": [
+        "backend/app/config.py",
+        "backend/tests/test_config.py"
+      ]
+    },
+    {
+      "id": "CR-08",
+      "severity": "P3",
+      "title": "NEW — Duplicated search/envelope guards, inconsistent focus-token utility, and a dead generic exception handler",
+      "evidence": "Duplication: SEARCH_KEYS/hasSearchIntent in page.tsx:15-25,157 and flight-results.tsx:61-79,204; isResultsData in page.tsx:68-73 and flight-results.tsx:107-112; envelope guard in page.tsx:57-66 duplicates isEnvelopeBody in src/lib/api.ts:19-23 (not exported). Focus styling: 11 auth-UI spots (signup-form.tsx:544,647,660,702,827; login-form.tsx:229,256; password-field.tsx:72; forgot-password-form.tsx:151; error-summary.tsx:33; auth/layout.tsx:93) use `focus-visible:outline-[var(--color-focus,var(--color-marigold))]` while 11 other components use `focus-visible:outline-focus`; built CSS confirms --color-focus exists so rendering is currently correct, but the fallback references old --color-marigold (2.16:1 on paper), bypassing the WS8 token. Dead code: main.py:339-352 registers @app.exception_handler(Exception), but RequestContextMiddleware.__call__ catches Exception at main.py:228-233 and returns its own 500 envelope, so the handler is unreachable for route exceptions while duplicating the envelope/log logic.",
+      "fix": "Export shared helpers from src/lib (SEARCH_KEYS/isSearchIntent/isResultsData and isEnvelopeBody) and import them in both files; replace the 11 arbitrary focus values with `outline-focus` (or a shared FOCUS_RING constant) and drop the legacy fallback; either delete unhandled_handler or let RequestContext re-raise when response_started is false and delegate to it.",
+      "files": [
+        "src/app/(site)/flights/search/page.tsx",
+        "src/components/flights/flight-results.tsx",
+        "src/lib/api.ts",
+        "src/components/auth/signup-form.tsx",
+        "src/components/auth/login-form.tsx",
+        "src/components/auth/password-field.tsx",
+        "src/components/auth/forgot-password-form.tsx",
+        "src/components/auth/error-summary.tsx",
+        "src/app/auth/layout.tsx",
+        "backend/app/main.py"
+      ]
+    },
+    {
+      "id": "CR-09",
+      "severity": "P3",
+      "title": "NEW — Booking fare breakdown hard-codes BDT via formatBDT while totals use formatMoney(currency)",
+      "evidence": "src/components/flights/booking-view.tsx:97-123 BreakdownRows calls formatBDT(bucket.subtotal/bucket.unit) for adults/children/infants; the same summary renders formatMoney(total, currency) at lines 321,331,339,347 with currency from outbound.totalPrice.currency (line 202). FE-15 added formatMoney specifically to thread currency; any non-BDT fare (handled by format.ts formatMoney and validated by selection.ts) would show '৳' on breakdown rows next to a foreign-currency total. Current sample data is all BDT so it is latent.",
+      "fix": "Pass `currency` into BreakdownRows and format every amount with formatMoney(amount, currency); add a unit/E2E check with a non-BDT fixture.",
+      "files": [
+        "src/components/flights/booking-view.tsx"
+      ]
+    },
+    {
+      "id": "CR-10",
+      "severity": "P3",
+      "title": "NEW — SSR loadResults swallows timeout/abort during body read and reports a non-retryable 'unexpected response'",
+      "evidence": "src/app/(site)/flights/search/page.tsx:84-90 wraps `body = await res.json()` in a catch that sets body=null unconditionally; if the 6s AbortSignal.timeout(6000) (or a connection abort) fires after response headers arrive, the flow falls to lines 124-132 and returns message 'The server sent an unexpected response. Please try again.' with retryable:false, instead of the timeout/network branch at 133-147 (retryable:true). The client api.ts:74-76 explicitly rethrows when `timedOut || signal?.aborted`; SSR does not mirror that guard.",
+      "fix": "Rethrow the inner error when it is a timeout/abort (check error.name === 'TimeoutError' || 'AbortError' or signal.aborted) so the outer catch classifies it as timeout/network with retryable:true, or move res.json() into the outer try. Add a unit probe with a stalling body after 200 headers.",
+      "files": [
+        "src/app/(site)/flights/search/page.tsx"
+      ]
+    },
+    {
+      "id": "CR-11",
+      "severity": "P3",
+      "title": "NEW — Test gaps: SingleFlight cancellation/exception paths and concurrent AttemptGuard.lock untested; meta E2E auto-skips; search E2E depends on the CR-02 bug",
+      "evidence": "backend/tests/test_guard.py:64-96 only checks lock release for one coroutine and successful SingleFlight coalescing; there is no test for SingleFlight leader cancellation or factory exceptions (so CR-06 passes the suite) and no concurrent test for different-OTP verify serialisation under AttemptGuard.lock. e2e/meta.spec.ts:26-31 calls test.skip inside the test when any metadata route returns 404, so a future regression that drops /robots.txt or /sitemap.xml silently skips instead of failing (documented in WS9 risks). e2e/support/page-helpers.ts:3-7 explicitly relies on FlightResults staying mounted across Edit search to make the first client fetch mockable — fixing CR-02 will need this helper revised (e.g. mock the SSR fetch via API_INTERNAL_URL or a mock server).",
+      "fix": "Add tests: (a) waiter survives leader cancellation; (b) factory exception reaches leader and waiters and clears _inflight; (c) two concurrent verify calls with different OTPs serialise and each increments attempts once. Remove the test.skip from meta.spec.ts and make missing metadata routes fail. Update refineSearchOnPage after CR-02 (or point the web test server at the mock API for SSR).",
+      "files": [
+        "backend/tests/test_guard.py",
+        "e2e/meta.spec.ts",
+        "e2e/support/page-helpers.ts"
+      ]
+    }
+  ]
+}

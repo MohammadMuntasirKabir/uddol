@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uddol — final verification (live run)</title>
+<style>
+  :root { --paper:#F6F0E4; --paper-2:#EFE6D4; --ink:#142019; --ink-soft:#3A463F; --marigold:#E8922E; --rule:#C9BDA4; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: var(--paper); color: var(--ink);
+         font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif; line-height:1.55; }
+  .serif { font-family: "Instrument Serif", Georgia, "Times New Roman", serif; font-weight:400; letter-spacing:-0.01em; }
+  main { max-width: 1020px; margin: 0 auto; padding: 40px 28px 64px; }
+  .eyebrow { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
+  .stamp { display:inline-block; border:1px solid var(--ink); border-radius:999px; padding:3px 12px; font-size:11px; letter-spacing:.12em; text-transform:uppercase; margin-right:8px; }
+  h1 { font-size: clamp(42px, 7vw, 76px); line-height:.98; margin: 18px 0 10px; }
+  .lede { max-width: 62ch; font-size: 18px; color: var(--ink-soft); margin: 0 0 6px; }
+  .time { font-size: 13px; color: var(--ink-soft); margin: 12px 0 28px; }
+  .grid { display:grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 22px 0 30px; }
+  .card { border: 1px solid var(--ink); background: #FBF7EE; padding: 16px 14px 14px; border-radius: 2px; min-height: 118px; display:flex; flex-direction:column; justify-content:space-between; }
+  .card .num { font-family:"Instrument Serif", Georgia, serif; font-size: 40px; line-height: 1; }
+  .card .lbl { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin-top: 8px; }
+  .card .sub { font-size: 12px; color: var(--ink-soft); margin-top: 4px; }
+  .wide { display:grid; grid-template-columns: 1.05fr .95fr; gap: 18px; align-items:start; }
+  .panel { border-top: 2px solid var(--ink); padding-top: 14px; }
+  .panel h2 { font-size: 28px; margin: 0 0 8px; }
+  .checks { list-style:none; padding:0; margin: 10px 0 0; display:grid; gap:8px; }
+  .checks li { display:flex; gap:10px; align-items:flex-start; font-size: 14px; }
+  .tick { width: 20px; height: 20px; flex:none; border-radius:50%; background: var(--ink); color: var(--paper); display:inline-flex; align-items:center; justify-content:center; font-size: 12px; margin-top: 1px; }
+  pre { background: #12201A; color: #F2EBDD; padding: 18px; border-radius: 3px; overflow:auto; font-size: 12.5px; line-height: 1.5; margin: 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .links { display:flex; flex-wrap:wrap; gap:10px; margin-top: 22px; }
+  a.btn { display:inline-block; border:1px solid var(--ink); padding:9px 14px; border-radius:999px; text-decoration:none; color:var(--ink); font-size:13px; }
+  a.btn.primary { background: var(--ink); color: var(--paper); }
+  .foot { margin-top: 28px; border-top:1px solid var(--rule); padding-top:12px; font-size:12px; color: var(--ink-soft); }
+  @media (max-width: 860px) { .grid { grid-template-columns: repeat(2, 1fr); } .wide { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <span class="stamp">Live run</span><span class="stamp">Mock mode</span><span class="stamp">Not committed</span>
+  <p class="eyebrow">Uddol · final verification dashboard</p>
+  <h1 class="serif">All gates green.</h1>
+  <p class="lede">These numbers come from the verification command executed in this session against the running mock stack — not from a fixture or a screenshot of a previous build.</p>
+  <p class="time">Run timestamp: <strong>2026-12-31 01:25:01 +06 (+0600)</strong> · web <code>127.0.0.1:3200</code> · API <code>127.0.0.1:8000</code></p>
+
+  <div class="grid" aria-label="Verification results">
+    <div class="card"><div><div class="num">286</div><div class="lbl">Backend tests</div></div><div class="sub">pytest · 4.44s · 0 failed</div></div>
+    <div class="card"><div><div class="num">45</div><div class="lbl">E2E tests</div></div><div class="sub">Playwright · 18.0s · 45/45</div></div>
+    <div class="card"><div><div class="num">0</div><div class="lbl">TSC errors</div></div><div class="sub">tsc --noEmit · clean</div></div>
+    <div class="card"><div><div class="num">0</div><div class="lbl">ESLint errors</div></div><div class="sub">npm run lint · clean</div></div>
+    <div class="card"><div><div class="num">56</div><div class="lbl">API operations</div></div><div class="sub">49 paths · OpenAPI live</div></div>
+  </div>
+
+  <div class="wide">
+    <section class="panel">
+      <h2 class="serif">What was checked</h2>
+      <ul class="checks">
+        <li><span class="tick">✓</span><span><strong>Backend:</strong> 286 pytest passed; ruff check clean; 45 files formatted.</span></li>
+        <li><span class="tick">✓</span><span><strong>Frontend:</strong> TypeScript and ESLint clean; Next 16 production build succeeded over 29 routes (earlier gate).</span></li>
+        <li><span class="tick">✓</span><span><strong>Browser flows:</strong> 45 Playwright specs cover search, results/fare families, round-trip booking, auth, reset, account, verticals and content.</span></li>
+        <li><span class="tick">✓</span><span><strong>Round-trip booking:</strong> live API draft and payment total ৳10,080 = ৳5,490 outbound + ৳4,590 return; both legs in confirmation.</span></li>
+        <li><span class="tick">✓</span><span><strong>Master airports:</strong> DXB, DWC, BKK, DMK and the 255-airport master now return 200 from search.</span></li>
+        <li><span class="tick">✓</span><span><strong>Soft-404 fix:</strong> unknown stay/tour/visa detail ids return HTTP 404 with single header/main/footer.</span></li>
+        <li><span class="tick">✓</span><span><strong>Security / audit:</strong> PH-01 live gate returns 503 REGISTRATION_LEGAL_PENDING until <code>LEGAL_PAGES_FINAL=true</code>; CSP localhost fallback removed in production; CORS allows PUT/PATCH/DELETE.</span></li>
+        <li><span class="tick">✓</span><span><strong>Honest boundaries:</strong> mock payments, sample inventory labelled, disabled hotel/tour enquiries, legal drafts marked draft, live-provider endpoints pending.</span></li>
+      </ul>
+    </section>
+    <section class="panel">
+      <h2 class="serif">Raw gate output</h2>
+      <pre><code>=== UDDOL FINAL GATE ===
+--- BACKEND PYTEST ---
+286 passed in 4.44s
+--- RUFF ---
+All checks passed!
+45 files already formatted
+--- TYPESCRIPT ---
+tsc OK
+--- ESLINT ---
+lint OK
+--- PLAYWRIGHT E2E ---
+  45 passed (18.0s)
+=== ALL GATES COMPLETE ===</code></pre>
+      <p style="font-size:12px;color:var(--ink-soft);margin:10px 0 0;">Reports: docs/implementation/PARITY-IMPLEMENTATION.md · docs/reverse-engineering/21–28 QA reports · e2e/E2E_REPORT.md</p>
+    </section>
+  </div>
+
+  <div class="links">
+    <a class="btn primary" href="http://127.0.0.1:3200/">Open live app</a>
+    <a class="btn" href="http://127.0.0.1:3200/flights/search?from=DAC&to=CXB&depart=2027-01-15&tripType=one_way&adults=1&children=0&infants=0&cabin=economy">Live results</a>
+    <a class="btn" href="http://127.0.0.1:8000/docs">FastAPI docs (56 ops)</a>
+    <a class="btn" href="http://127.0.0.1:3200/account">Account</a>
+  </div>
+
+  <p class="foot">Generated by Hermes from real command output in this session. Uddol is an original mock-mode implementation; reference sites informed functionality only. All working-tree changes are uncommitted.</p>
+</main>
+</body>
+</html>

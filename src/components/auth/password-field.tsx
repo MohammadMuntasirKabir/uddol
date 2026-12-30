@@ -17,6 +17,8 @@ export function PasswordField({
   describedBy,
   required,
   disabled,
+  maxLength,
+  minLength,
   visible: controlledVisible,
   onVisibleChange,
 }: {
@@ -31,6 +33,8 @@ export function PasswordField({
   describedBy?: string;
   required?: boolean;
   disabled?: boolean;
+  maxLength?: number;
+  minLength?: number;
   visible?: boolean;
   onVisibleChange?: (visible: boolean) => void;
 }) {
@@ -54,6 +58,8 @@ export function PasswordField({
         autoComplete={autoComplete}
         required={required}
         disabled={disabled}
+        maxLength={maxLength}
+        minLength={minLength}
         aria-required={required || undefined}
         aria-invalid={!!error || undefined}
         aria-describedby={describedBy || undefined}

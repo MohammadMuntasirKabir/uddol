@@ -11,8 +11,9 @@ if (rawApi) {
   } catch {
     // ignore malformed URLs; the app surfaces its own config error
   }
-} else {
-  // Matches the default API base in src/lib/api.ts when NEXT_PUBLIC_API_BASE_URL is unset.
+} else if (!isProd) {
+  // Dev-only fallback for the default API base in src/lib/api.ts. In production an
+  // empty NEXT_PUBLIC_API_BASE_URL means same-origin requests; never widen CSP to localhost.
   apiOrigins.add("http://localhost:8000");
   apiOrigins.add("http://127.0.0.1:8000");
 }

@@ -12,7 +12,7 @@ export function VerticalPlaceholder({
 }) {
   return (
     <>
-      <PageHeader eyebrow={`${info.title} · coming soon`} title={info.kicker} lead={info.body} />
+      <PageHeader eyebrow={`${info.title} · preview`} title={info.kicker} lead={info.body} />
 
       <section className="wrap py-14 md:py-20">
         <div className="grid gap-8 border-b border-line pb-14 md:grid-cols-3 md:gap-12">
@@ -28,7 +28,7 @@ export function VerticalPlaceholder({
         <div className="mt-12 flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="eyebrow flex items-center gap-2 text-ink-mute">
-              <SparkIcon className="h-4 w-4 text-marigold-deep" /> In the meantime
+              <SparkIcon aria-hidden="true" className="h-4 w-4 text-marigold-deep" /> Sample preview
             </p>
             <h2 className="mt-2 max-w-xl font-display text-[clamp(2rem,4vw,2.8rem)] leading-[1.05]">
               Flights are open — come try the search.

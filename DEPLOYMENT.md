@@ -21,7 +21,7 @@ not a record of a completed deployment.
                 └──────┬───────┘  └────────────────┘
                        │ server-to-server only
                        ▼
-        https://api.flybookingbd.com/v1  (register + verify OTP only)
+        https://api.flybookingbd.com/v1  (register + verify OTP; optional login/forgot/reset paths)
 ```
 
 - **Same-origin `/api/*` proxy is the default.** The browser calls
@@ -70,6 +70,7 @@ Caddy configuration (save as `Caddyfile`, mount/add a Caddy service, publish
 	header {
 		-Server
 		-X-Powered-By
+		Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
 	}
 	handle /api/* {
 		reverse_proxy api:8000
@@ -81,15 +82,20 @@ Caddy configuration (save as `Caddyfile`, mount/add a Caddy service, publish
 ```
 
 Caddy serves HTTPS automatically for a real domain and redirects HTTP→HTTPS.
-`X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options` and CSP come from
-the FastAPI middleware and `next.config.ts`; the edge only strips `Server` and
-`X-Powered-By` to avoid duplicate header values. HSTS is emitted by the Next.js
-app in production via `next.config.ts`
-(`max-age=63072000; includeSubDomains; preload`) — if your proxy also sends
-HSTS, use the same value rather than a conflicting one. Because `preload` is
-sent, verify the whole domain (including subdomains) is HTTPS-only before
-submitting it to the HSTS preload list — or lower the directive in
-`next.config.ts` to `max-age=15552000; includeSubDomains` until then.
+`next.config.ts` sends CSP, `X-Frame-Options`, `X-Content-Type-Options`,
+`Referrer-Policy`, COOP and Permissions-Policy on Next.js responses; the FastAPI
+middleware sends only `X-Content-Type-Options` and `Referrer-Policy` (plus CORS
+and `X-Request-Id`) on `/api/*` responses, so the edge should keep
+`Strict-Transport-Security` (as in the example above) and may add
+`X-Frame-Options`/CSP there too. The edge also strips `Server` and
+`X-Powered-By` to avoid duplicate header values. `next.config.ts` emits HSTS
+(`max-age=63072000; includeSubDomains; preload`) only in a production build
+whose `NEXT_PUBLIC_SITE_URL` is `https://`; the proxy covers the other builds
+and the `/api/*` routes that bypass Next.js. If both emit HSTS, use the same
+value rather than a conflicting one. Because `preload` is sent, verify the whole
+domain (including subdomains) is HTTPS-only before submitting it to the HSTS
+preload list — or lower the directive in `next.config.ts` and the Caddyfile to
+`max-age=15552000; includeSubDomains` until then.
 
 `compose.yaml` is production-shaped, not a dev server: no bind mounts, no
 `--reload`. Local development uses `make api-mock` / `make dev`.
@@ -114,6 +120,10 @@ requests share the proxy's rate-limit bucket, which is safe but blunt.
 | `FLYBOOKING_REGISTER_PATH` | `/register` | → `POST /api/auth/register`. |
 | `FLYBOOKING_VERIFY_OTP_PATH` | `/register/register_otp_verify` | → `POST /api/auth/verify-otp`. |
 | `FLYBOOKING_LOGIN_PATH` | *(empty)* | Empty ⇒ `/api/auth/login` answers `501` in live mode until the provider supplies the endpoint. |
+| `FLYBOOKING_FORGOT_PATH` | *(empty)* | Empty ⇒ `/api/auth/forgot-password` answers `501` in live mode; mock mode handles it. |
+| `FLYBOOKING_RESET_PATH` | *(empty)* | Empty ⇒ `/api/auth/reset-password` answers `501` in live mode; mock mode handles it. |
+| `MOCK_LOGIN_OTP` | `false` | Require the extra login-OTP (2FA) step in mock mode (demo code `1234`). Ignored in live mode. |
+| `LEGAL_PAGES_FINAL` | `false` | **PH-01 registration gate.** While false, live `POST /api/auth/register` answers `503 REGISTRATION_LEGAL_PENDING` and `/api/meta` reports `registrationOpen: false`; mock mode is unaffected. Set `true` **only after final legal review and sign-off** of the Terms and Privacy policy. `compose.yaml` passes it through with default `false`. |
 | `OTP_MAX_ATTEMPTS` | `5` | In-process per-email wrong-code cap. |
 | `RATE_LIMIT_ENABLED` | `true` | Never disable in production. |
 | `RL_REGISTER_IP_PER_HOUR` | `5` | In-process sliding window per client IP. |
@@ -130,10 +140,21 @@ requests share the proxy's rate-limit bucket, which is safe but blunt.
 | `RL_FORGOT_IP_PER_HOUR` | `5` | Forgot-password attempts per client IP per hour. |
 | `RL_FORGOT_EMAIL_PER_HOUR` | `3` | Forgot-password attempts per email per hour (after validation). |
 
-`backend/app/config.py` and `backend/.env.example` are the authoritative list;
-any additional setting there must be set in the deployment environment too.
-Secrets (none today) belong in the platform's secret store or an untracked
-`.env` — never in `.env.example` or the repository.
+`backend/app/config.py` is the source of truth for settings;
+`backend/.env.example` mirrors it with mock-safe defaults and commented
+placeholders for upcoming provider paths. Any additional setting there must be
+set in the deployment environment too. Secrets (none today) belong in the
+platform's secret store or an untracked `.env` — never in `.env.example` or the
+repository.
+
+**Legal gate (PH-01):** leave `LEGAL_PAGES_FINAL=false` on every deployment
+until the Terms and Privacy policy have passed final legal review with written
+sign-off. With the flag false, live agency registration is paused (`503
+REGISTRATION_LEGAL_PENDING`, no upstream call) and `/api/meta` reports
+`registrationOpen: false`; mock mode is unaffected. The same gate is passed
+through `compose.yaml` and shown in `.env.production.example`. Do not flip it
+in the same release as a booking/payment launch without confirming counsel has
+approved the legal pages.
 
 ### Frontend
 
@@ -160,8 +181,9 @@ per-email single-flight lock is an `asyncio.Lock` in one process.
 2. **Client IP behind the proxy.** The API resolves client IPs itself
    (`backend/app/net.py`): forwarded headers are trusted only when the direct
    peer is listed in `TRUSTED_PROXIES` (comma-separated IPs/CIDRs), otherwise
-   the socket peer is used. `Dockerfile.api` passes `--no-proxy-headers` so
-   uvicorn does not rewrite the peer from spoofable headers. Set
+   the socket peer is used. Every launch command (`Dockerfile.api`, Makefile,
+   README, CI) passes `--no-proxy-headers --no-server-header` so uvicorn does not
+   rewrite the peer from spoofable headers and does not emit `Server`. Set
    `TRUSTED_PROXIES` to the reverse proxy's IP/CIDR on the private network;
    without it every client shares the proxy's rate-limit bucket. Port 8000
    must stay unpublished either way.
@@ -169,8 +191,10 @@ per-email single-flight lock is an `asyncio.Lock` in one process.
    counters and OTP attempt state to a shared store such as Redis (keys with
    TTLs, atomic increment before upstream verification; fail closed on store
    errors). Until then, one API replica is a hard operational constraint.
-4. Graceful shutdown: uvicorn handles SIGTERM; give deploys a stop grace period
-   of at least 30 s so in-flight upstream calls (20 s timeout) can finish.
+4. Graceful shutdown: uvicorn handles SIGTERM; `compose.yaml` sets
+   `stop_grace_period: 30s` on `api` and `web` so in-flight upstream calls
+   (20 s timeout) can finish. Keep an equivalent grace period on any other
+   orchestrator and give deploys at least 30 s.
 
 ## 5. Health checks
 
@@ -224,8 +248,8 @@ Consequences:
   to `http://localhost:3200` for internal links/metadata — fine while crawlers
   are blocked, but never reuse a staging build as the public production build;
   rebuild with the real `NEXT_PUBLIC_SITE_URL`.
-- Utility and auth pages (`/auth/*`, `/account`, `/flights/book`, 404) are
-  always `noindex,nofollow` regardless of the gate.
+- Utility and auth pages (`/auth/*`, `/account`, `/flights/book`,
+  `/flights/search`, 404) are always `noindex,nofollow` regardless of the gate.
 - `robots.txt`, `sitemap.xml` and `manifest.webmanifest` are generated by the
   app routes (`src/app/robots.ts`, `src/app/sitemap.ts`, `src/app/manifest.ts`);
   verify them with the post-deploy smoke below.
@@ -235,14 +259,19 @@ Consequences:
 Full controls and accepted risks are in [`docs/SECURITY.md`](docs/SECURITY.md). At
 the deployment level:
 
-- TLS terminates at the proxy. In production `next.config.ts` sends HSTS
-  (`max-age=63072000; includeSubDomains; preload`), `X-Content-Type-Options`,
-  `Referrer-Policy`, `X-Frame-Options: DENY`, COOP, Permissions-Policy and CSP;
-  `poweredByHeader` is off and the edge strips `Server`/`X-Powered-By`.
+- TLS terminates at the proxy. `next.config.ts` sends HSTS
+  (`max-age=63072000; includeSubDomains; preload`) only for a production build
+  with an `https://` `NEXT_PUBLIC_SITE_URL`; the proxy must also send HSTS
+  (the Caddy example does) because `/api/*` responses bypass Next.js. Next.js
+  also sends `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options: DENY`,
+  COOP, Permissions-Policy and CSP; `poweredByHeader` is off and the edge strips
+  `Server`/`X-Powered-By`.
 - CSP is the documented pragmatic Next.js policy (no nonce yet); revisit before
   adding third-party scripts.
 - `/docs`, `/redoc` and `/openapi.json` are disabled when `ENVIRONMENT=production`.
 - `FLYBOOKING_MODE=mock` is refused in production; mock is a local/test facility.
+- `LEGAL_PAGES_FINAL=false` pauses live agency registration (PH-01) until
+  Terms/Privacy sign-off; keep it false by default.
 - Auth routes are rate-limited per IP (and per email after validation) and the
   OTP guard is single-process (see §4).
 
@@ -252,7 +281,9 @@ the deployment level:
 
 - Backend: `uv sync --frozen`, `ruff check`, `ruff format --check`, `pytest`.
 - Frontend: `npm ci`, `npm run typecheck`, `npm run lint`, `npm run build`.
-- E2E (optional job): Playwright against a mock-mode API and Next dev server.
+- E2E (required job): Playwright against a mock-mode API and Next dev server
+  (the API is started with `--no-proxy-headers --no-server-header`, matching
+  production).
 
 **Before deploy**
 
@@ -260,6 +291,9 @@ the deployment level:
 - [ ] Release notes written and a tag created (`vX.Y.Z`) once a remote exists.
 - [ ] Production env reviewed: `ENVIRONMENT=production`,
       `FLYBOOKING_MODE=live`, `FLYBOOKING_LOGIN_PATH` empty unless supplied,
+      `FLYBOOKING_FORGOT_PATH` / `FLYBOOKING_RESET_PATH` empty unless supplied,
+      `MOCK_LOGIN_OTP=false`, `LEGAL_PAGES_FINAL=false` unless counsel has
+      signed off the Terms and Privacy policy (PH-01),
       `FRONTEND_ORIGINS` = public origin, `TRUSTED_PROXIES` = proxy IP/CIDR,
       `NEXT_PUBLIC_SITE_URL` = public origin, `NEXT_PUBLIC_API_BASE_URL=""`,
       `API_INTERNAL_URL=http://api:8000`, `RATE_LIMIT_ENABLED=true`.

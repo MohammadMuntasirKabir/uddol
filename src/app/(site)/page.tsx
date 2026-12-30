@@ -4,12 +4,15 @@ import { AirlineStrip } from "@/components/home/airline-strip";
 import { ArrowRightIcon, SparkIcon } from "@/components/icons";
 import { SearchWidget } from "@/components/search/search-widget";
 import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/styles";
+import { verticals } from "@/content/pages";
 import { destinations, hero, offers, trustPoints, type DestinationTone } from "@/content/home";
 import { proofs } from "@/content/site";
-import { formatBDT } from "@/lib/format";
+import { addDays, formatBDT } from "@/lib/format";
+import { buildSearchParams, defaultSearchQuery } from "@/lib/search-query";
 import { metadataFor } from "@/lib/seo";
 
 export const metadata = metadataFor("home");
+export const dynamic = "force-dynamic";
 
 const TONE_CARD: Record<DestinationTone, string> = {
   sun: "from-marigold-soft via-marigold/35 to-paper-deep text-ink",
@@ -18,7 +21,50 @@ const TONE_CARD: Record<DestinationTone, string> = {
   ink: "from-ink via-ink/85 to-moss text-paper",
 };
 
+const VERTICAL_TILES = ["stays", "holidays", "umrah", "visa"] as const;
+
+const UMRAH_TILE = {
+  title: "Umrah",
+  kicker: "Pilgrimage packages",
+} as const;
+
+const VERTICAL_PREVIEWS: Record<(typeof VERTICAL_TILES)[number], string> = {
+  stays:
+    "Sample stays across Bangladesh with destination filters, room previews and detail pages — sample preview inventory, not bookable yet.",
+  holidays:
+    "Sample short breaks and longer itineraries with country and nights filters, departures and inclusions — preview inventory only.",
+  umrah:
+    "Sample Makkah and Madinah packages with itineraries, inclusions and departure dates — preview inventory only, not bookable yet.",
+  visa:
+    "Sample visa services with document checklists, steps and an inquiry preview — preview inventory only, not an application.",
+};
+
+function dhakaTodayIso(): string {
+  const formatter = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Dhaka",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  });
+  const parts = formatter.formatToParts(new Date());
+  const pick = (type: string) => parts.find((part) => part.type === type)?.value ?? "";
+  return `${pick("year")}-${pick("month")}-${pick("day")}`;
+}
+
 export default function HomePage() {
+  const today = dhakaTodayIso();
+  const depart = addDays(today, 14);
+  const destinationHref = (code: string) =>
+    `/flights/search?${buildSearchParams(
+      defaultSearchQuery({
+        tripType: "one_way",
+        from: "DAC",
+        to: code,
+        depart,
+        returnDate: "",
+      }),
+    ).toString()}`;
+
   return (
     <>
       <section className="relative overflow-hidden">
@@ -155,7 +201,7 @@ export default function HomePage() {
             {destinations.map((place) => (
               <Link
                 key={place.code}
-                href={`/flights/search?from=DAC&to=${place.code}&tripType=one_way&adults=1`}
+                href={destinationHref(place.code)}
                 className={`group relative flex h-[310px] flex-col justify-between overflow-hidden rounded-[22px] border border-ink/15 bg-gradient-to-br p-5 transition duration-300 hover:-translate-y-1 hover:shadow-[5px_5px_0_0_var(--color-ink)] ${TONE_CARD[place.tone]}`}
               >
                 <span
@@ -185,6 +231,49 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+
+          <div className="mt-12 border-t border-line pt-8">
+            <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+              <div>
+                <p className="eyebrow text-clay">More ways to travel</p>
+                <h3 className="mt-2 font-display text-[clamp(1.7rem,3vw,2.35rem)] leading-[1.05] tracking-[-0.01em]">
+                  Stays, holidays, Umrah and visa previews are ready to browse.
+                </h3>
+              </div>
+              <p className="max-w-sm text-[12.5px] leading-relaxed text-ink-mute">
+                Sample preview inventory only — browse the searchable catalogues, filters and
+                detail pages. Nothing is bookable yet.
+              </p>
+            </div>
+            <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+              {VERTICAL_TILES.map((key) => {
+                const info = key === "umrah" ? UMRAH_TILE : verticals[key];
+                const previewBody = VERTICAL_PREVIEWS[key];
+                return (
+                  <Link
+                    key={key}
+                    href={`/${key}`}
+                    className="group flex flex-col rounded-2xl border border-line bg-paper-soft p-5 transition hover:-translate-y-0.5 hover:border-ink hover:shadow-[4px_4px_0_0_var(--color-ink)]"
+                  >
+                    <span className="eyebrow text-clay">Sample preview</span>
+                    <span className="mt-2 font-display text-[25px] leading-none tracking-[-0.01em]">
+                      {info.title}
+                    </span>
+                    <span className="mt-1.5 text-[12.5px] font-semibold text-ink-soft">
+                      {info.kicker}
+                    </span>
+                    <span className="mt-2 line-clamp-2 flex-1 text-[12px] leading-relaxed text-ink-mute">
+                      {previewBody}
+                    </span>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-bold text-ink">
+                      Open sample preview
+                      <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -192,12 +281,12 @@ export default function HomePage() {
         <div className="wrap">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="eyebrow text-marigold-deep">Offers</p>
+              <p className="eyebrow text-marigold">Offers</p>
               <h2 className="mt-3 font-display text-[clamp(2.2rem,4.6vw,3.6rem)] leading-[1.03] tracking-[-0.01em]">
-                Small things that <em className="italic text-marigold-deep">add up.</em>
+                Small things that <em className="italic text-marigold">add up.</em>
               </h2>
             </div>
-            <p className="max-w-sm text-[14px] leading-relaxed text-paper/65">
+            <p className="max-w-sm text-[14px] leading-relaxed text-paper/80">
               Launch offers are still being shaped. The cards below are examples of the shape
               they&apos;ll take — sample rewards only, not redeemable, with no live promotion
               attached.
@@ -223,7 +312,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          <p className="mt-8 text-[13px] text-paper/65">
+          <p className="mt-8 text-[13px] text-paper/80">
             <Link
               href="/offers"
               className="font-bold text-paper underline decoration-marigold decoration-2 underline-offset-4"
@@ -260,7 +349,7 @@ export default function HomePage() {
         />
         <div className="wrap relative flex flex-col items-start gap-7 py-16 md:flex-row md:items-center md:justify-between md:py-20">
           <div>
-            <p className="eyebrow text-ink/60">Ready when you are</p>
+            <p className="eyebrow text-ink">Ready when you are</p>
             <h2 className="mt-3 max-w-2xl font-display text-[clamp(2.2rem,4.6vw,3.8rem)] leading-[1.02] tracking-[-0.01em]">
               Your next trip starts with a single search.
             </h2>

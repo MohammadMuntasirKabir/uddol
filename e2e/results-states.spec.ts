@@ -24,6 +24,7 @@ test("a 500 envelope shows the error state and Try again recovers", async ({ pag
   await expect(retry).toBeVisible();
   await expect(page.getByText(/search desk hit a snag/i)).toBeVisible();
   await expect(page.getByText(/mock-500/)).toBeVisible();
+  await expect(page.getByText(/We couldn.t load flights just now/i)).toBeVisible();
   await expect(selectButtons(page)).toHaveCount(0);
 
   mode = "ok";
@@ -54,6 +55,7 @@ test("invalid search params are rejected before any API request", async ({ page 
     "/flights/search?from=DAC&to=DAC&depart=2027-03-10&tripType=one_way&adults=1&children=0&infants=0&cabin=economy",
   );
   await expect(page.locator("main")).toContainText(/different/i);
+  await expect(page.getByRole("heading", { name: /Let.s fix that search/i })).toBeVisible();
   await expect(selectButtons(page)).toHaveCount(0);
 
   await page.goto(
@@ -72,7 +74,7 @@ test("zero results shows an explicit empty state with no cards", async ({ page }
   await page.goto(SEARCH_PATH);
   await refineSearchOnPage(page);
 
-  await expect(page.getByText(/no flights/i).first()).toBeVisible();
+  await expect(page.getByText(/No flights found for this route and date/i).first()).toBeVisible();
   await expect(selectButtons(page)).toHaveCount(0);
   const text = await page.locator("main").innerText();
   expect(text).toMatch(/0 of 0|no flights/i);

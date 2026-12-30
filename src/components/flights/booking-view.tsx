@@ -1,126 +1,68 @@
 "use client";
 
 import Link from "next/link";
-import { useSyncExternalStore } from "react";
+import type { ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 
-import { ArrowLeftIcon, ArrowRightIcon, ShieldIcon } from "@/components/icons";
-import { inputClass, labelClass, primaryButtonClass, secondaryButtonClass } from "@/components/ui/styles";
+import { AuthGate } from "@/components/booking/auth-gate";
+import { failureOf } from "@/components/booking/api-failure";
+import { BookingSidebar } from "@/components/booking/booking-sidebar";
 import {
-  formatBDT,
-  formatDateWithWeekday,
-  formatDuration,
-  formatMoney,
-  pluralize,
-  timeOf,
-} from "@/lib/format";
+  clearBookingDraft,
+  readBookingDraft,
+  writeBookingDraft,
+} from "@/components/booking/draft-storage";
+import { parseExpiryMillis } from "@/components/booking/hold-countdown";
+import { StepAddOns } from "@/components/booking/step-add-ons";
+import { StepConfirmation } from "@/components/booking/step-confirmation";
+import { StepFolio, type BookingStep } from "@/components/booking/step-folio";
+import { StepPayment } from "@/components/booking/step-payment";
+import { StepTravellers } from "@/components/booking/step-travellers";
+import { BookingSkeleton } from "@/components/booking/ui";
+import { ArrowLeftIcon, ArrowRightIcon } from "@/components/icons";
+import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/styles";
+import { apiFetch, postJson } from "@/lib/api";
+import { pluralize } from "@/lib/format";
 import { CABIN_OPTIONS, buildSearchParams } from "@/lib/search-query";
 import { readSelection, type Selection } from "@/lib/selection";
+import { clearSession } from "@/lib/session";
 import { useSession } from "@/lib/use-session";
-import type { FareBreakdown, Itinerary } from "@/lib/types";
+import type { Booking, Confirmation, Itinerary } from "@/lib/types";
 
-import { airlineBadgeColors } from "./flight-card";
+const STEP_COPY: Record<
+  BookingStep,
+  { eyebrow: string; title: string; description: string }
+> = {
+  1: {
+    eyebrow: "Step 1 of 4",
+    title: "Travellers & contact",
+    description:
+      "Enter each traveller exactly as it appears on their ID, plus where we should send the ticket.",
+  },
+  2: {
+    eyebrow: "Step 2 of 4",
+    title: "Add-ons",
+    description: "Optional extras for this booking. Skip anything you don't need.",
+  },
+  3: {
+    eyebrow: "Step 3 of 4",
+    title: "Payment",
+    description:
+      "Choose how to pay. This preview uses a demo payment and takes no real money.",
+  },
+  4: {
+    eyebrow: "Step 4 of 4",
+    title: "Confirmation",
+    description: "Your booking is confirmed. Keep this slip for your records.",
+  },
+};
 
-const BUCKETS: { key: keyof FareBreakdown; label: string }[] = [
-  { key: "adults", label: "Adults" },
-  { key: "children", label: "Children" },
-  { key: "infants", label: "Infants" },
-];
-
-function validBreakdown(itinerary: Itinerary): FareBreakdown | null {
-  const value = itinerary.fareBreakdown;
-  if (!value) return null;
-  const ok = BUCKETS.every(({ key }) => {
-    const bucket = value[key];
-    return (
-      bucket &&
-      Number.isFinite(bucket.count) &&
-      Number.isFinite(bucket.unit) &&
-      Number.isFinite(bucket.subtotal)
-    );
-  });
-  return ok ? value : null;
-}
-
-function ItinerarySummary({ label, itinerary }: { label: string; itinerary: Itinerary }) {
-  return (
-    <div className="rounded-2xl border border-line bg-paper-soft p-5">
-      <div className="flex items-center justify-between gap-3">
-        <span className="eyebrow text-clay">{label}</span>
-        <span className="text-[12px] text-ink-soft">
-          {formatDateWithWeekday(itinerary.departure.at.slice(0, 10))}
-        </span>
-      </div>
-      <div className="mt-3 flex items-center gap-3">
-        <span
-          className="flex h-9 w-11 shrink-0 items-center justify-center rounded-lg text-[11px] font-extrabold"
-          style={airlineBadgeColors(itinerary.airline.color)}
-        >
-          {itinerary.airline.code}
-        </span>
-        <div>
-          <p className="text-[14px] font-extrabold">{itinerary.airline.name}</p>
-          <p className="text-[11.5px] text-ink-soft">
-            {itinerary.flightNumber} · {itinerary.fareName}
-          </p>
-        </div>
-      </div>
-      <div className="mt-4 grid grid-cols-[auto_1fr_auto] items-center gap-3">
-        <div>
-          <p className="font-display text-[28px] leading-none">{timeOf(itinerary.departure.at)}</p>
-          <p className="mt-1 text-[12px] font-bold text-ink-soft">
-            {itinerary.departure.airport} · {itinerary.departure.city}
-          </p>
-        </div>
-        <div className="text-center">
-          <p className="text-[11px] text-ink-soft">{formatDuration(itinerary.durationMinutes)}</p>
-          <div className="dashed-rule my-1.5" />
-          <p className="text-[11px] font-bold text-ink-soft">
-            {itinerary.stops === 0
-              ? "Non-stop"
-              : `${itinerary.stops} ${pluralize(itinerary.stops, "stop")}`}
-          </p>
-        </div>
-        <div className="text-right">
-          <p className="font-display text-[28px] leading-none">{timeOf(itinerary.arrival.at)}</p>
-          <p className="mt-1 text-[12px] font-bold text-ink-soft">
-            {itinerary.arrival.airport} · {itinerary.arrival.city}
-          </p>
-        </div>
-      </div>
-      <p className="mt-4 border-t border-dashed border-line pt-3 text-[11.5px] text-ink-soft">
-        {itinerary.baggageKg} kg baggage · {itinerary.refundable ? "Refundable" : "Non-refundable"}
-      </p>
-    </div>
-  );
-}
-
-function BreakdownRows({ breakdown }: { breakdown: FareBreakdown }) {
-  return (
-    <>
-      {BUCKETS.map(({ key, label }) => {
-        const bucket = breakdown[key];
-        if (!bucket || bucket.count <= 0) return null;
-        return (
-          <div key={key} className="flex items-baseline justify-between gap-3 pl-3">
-            <dt className="text-[12px] text-ink-soft">
-              {label} × {bucket.count}
-            </dt>
-            <dd className="text-right text-[12px] text-ink-soft">
-              {bucket.count === 1 ? (
-                <span className="font-semibold text-ink">{formatBDT(bucket.subtotal)}</span>
-              ) : (
-                <>
-                  {formatBDT(bucket.unit)} each
-                  <span className="ml-2 font-semibold text-ink">{formatBDT(bucket.subtotal)}</span>
-                </>
-              )}
-            </dd>
-          </div>
-        );
-      })}
-    </>
-  );
-}
+type ViewState =
+  | { kind: "booting" }
+  | { kind: "ready" }
+  | { kind: "error"; message: string }
+  | { kind: "expired"; message: string }
+  | { kind: "invalid"; message: string };
 
 function subscribeSelection(): () => void {
   return () => {};
@@ -139,6 +81,94 @@ function getSelectionSnapshot(): Selection | null {
   return cachedSelection;
 }
 
+function selectionExpiryMs(selection: Selection): number | null {
+  return parseExpiryMillis(selection.expiresAt ?? selection.outbound.expiresAt ?? null);
+}
+
+function fareIdForItinerary(itinerary: Itinerary | null | undefined, explicit?: string): string | undefined {
+  const direct = explicit?.trim();
+  if (direct) return direct;
+  if (!itinerary) return undefined;
+  const fromItinerary = itinerary.fareId?.trim();
+  if (fromItinerary) return fromItinerary;
+  const families = Array.isArray(itinerary.fareFamilies) ? itinerary.fareFamilies : [];
+  const byName = families.find(
+    (family) =>
+      family.fareName === itinerary.fareName || family.brandName === itinerary.fareName,
+  );
+  return byName?.fareId ?? families[0]?.fareId;
+}
+
+function resolveFareId(selection: Selection): string | undefined {
+  return fareIdForItinerary(selection.outbound, selection.fareId);
+}
+
+function resolveReturnFareId(selection: Selection): string | undefined {
+  if (!selection.returning) return undefined;
+  return fareIdForItinerary(selection.returning, selection.returnFareId);
+}
+
+function newIdempotencyKey(searchId: string, itineraryId: string): string {
+  const random =
+    typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
+      ? crypto.randomUUID()
+      : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+  return `book-${searchId.slice(0, 28)}-${itineraryId.slice(0, 28)}-${random}`.slice(0, 120);
+}
+
+function resumeStep(booking: Booking, storedStep?: number): BookingStep {
+  if (booking.status === "CONFIRMED") return 4;
+  if (!Array.isArray(booking.passengers) || booking.passengers.length === 0) return 1;
+  if (storedStep === 3) return 3;
+  if (storedStep === 2) return 2;
+  return 2;
+}
+
+function RecoveryScreen({
+  eyebrow = "Booking",
+  title,
+  children,
+  primaryHref = "/flights/search",
+  primaryLabel = "Search flights",
+  secondaryHref = "/",
+  secondaryLabel = "Back to home",
+  onRetry,
+}: {
+  eyebrow?: string;
+  title: string;
+  children: ReactNode;
+  primaryHref?: string;
+  primaryLabel?: string;
+  secondaryHref?: string;
+  secondaryLabel?: string;
+  onRetry?: () => void;
+}) {
+  return (
+    <div className="wrap min-h-[calc(100svh-70px)] py-12 md:py-16">
+      <div className="max-w-xl">
+        <p className="eyebrow text-clay">{eyebrow}</p>
+        <h1 className="mt-3 font-display text-[clamp(2.4rem,5vw,3.6rem)] leading-[1.02] tracking-[-0.01em]">
+          {title}
+        </h1>
+        <div className="mt-4 space-y-2 text-[15px] leading-relaxed text-ink-soft">{children}</div>
+        <div className="mt-7 flex flex-wrap gap-3">
+          {onRetry && (
+            <button type="button" onClick={onRetry} className={primaryButtonClass}>
+              Try again
+            </button>
+          )}
+          <Link href={primaryHref} className={onRetry ? secondaryButtonClass : primaryButtonClass}>
+            {primaryLabel} <ArrowRightIcon className="h-4 w-4" />
+          </Link>
+          <Link href={secondaryHref} className={secondaryButtonClass}>
+            {secondaryLabel}
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function BookingView() {
   const { session, ready } = useSession();
   const selection = useSyncExternalStore<Selection | null | undefined>(
@@ -147,64 +177,416 @@ export function BookingView() {
     () => undefined,
   );
 
-  if (selection === undefined) {
-    return (
-      <div className="wrap min-h-[calc(100svh-70px)] py-10 md:py-14" aria-busy="true">
-        <p role="status" className="sr-only">
-          Loading your selected flight…
-        </p>
-        <div aria-hidden="true">
-          <span className="skeleton block h-4 w-32 rounded" />
-          <span className="skeleton mt-6 block h-4 w-24 rounded" />
-          <span className="skeleton mt-3 block h-12 w-72 max-w-full rounded-lg" />
-          <span className="skeleton mt-3 block h-4 w-full max-w-xl rounded" />
-          <div className="mt-8 grid gap-7 lg:grid-cols-[minmax(0,1fr)_320px]">
-            <div className="space-y-4">
-              <span className="skeleton block h-64 rounded-2xl" />
-              <span className="skeleton block h-28 rounded-2xl" />
-              <span className="skeleton block h-[420px] rounded-2xl" />
-            </div>
-            <span className="skeleton block h-80 rounded-2xl" />
-          </div>
-        </div>
-      </div>
-    );
+  const [viewState, setViewState] = useState<ViewState>({ kind: "booting" });
+  const [booking, setBooking] = useState<Booking | null>(null);
+  const [confirmation, setConfirmation] = useState<Confirmation | null>(null);
+  const [step, setStep] = useState<BookingStep>(1);
+  const [retryToken, setRetryToken] = useState(0);
+  const stepHeadingRef = useRef<HTMLHeadingElement>(null);
+  const previousStepRef = useRef<BookingStep>(1);
+  const idempotencyRef = useRef<{ key: string; value: string } | null>(null);
+
+  const outbound = selection?.outbound ?? null;
+  const selectedReturning = selection?.returning ?? null;
+  const searchId = selection
+    ? selection.searchId?.trim() || outbound?.searchId?.trim() || ""
+    : "";
+  const itineraryId = outbound?.id ?? "";
+  const fareId = selection ? resolveFareId(selection) : undefined;
+  const explicitFareId = selection
+    ? selection.fareId?.trim() || outbound?.fareId?.trim() || undefined
+    : undefined;
+  const returnItineraryId = selectedReturning?.id ?? "";
+  const returnFareId = selection ? resolveReturnFareId(selection) : undefined;
+  const explicitReturnFareId = selection
+    ? selection.returnFareId?.trim() || selectedReturning?.fareId?.trim() || undefined
+    : undefined;
+  const selectionExpiryKey = selection
+    ? String(selection.expiresAt ?? outbound?.expiresAt ?? "")
+    : "";
+  const ownerEmail = session?.user.email.trim().toLowerCase() ?? "";
+  const bootstrapKey = [
+    ready ? "1" : "0",
+    session?.token ?? "",
+    ownerEmail,
+    searchId,
+    itineraryId,
+    fareId ?? "",
+    explicitFareId ?? "",
+    returnItineraryId,
+    returnFareId ?? "",
+    explicitReturnFareId ?? "",
+    selectionExpiryKey,
+    String(retryToken),
+  ].join("|");
+
+  const getCreateIdempotencyKey = useCallback((key: string) => {
+    if (idempotencyRef.current?.key === key) return idempotencyRef.current.value;
+    const value = newIdempotencyKey(searchId, itineraryId);
+    idempotencyRef.current = { key, value };
+    return value;
+  }, [searchId, itineraryId]);
+
+  useEffect(() => {
+    if (!ready || !session || !selection || !outbound) return;
+    if (!searchId || !itineraryId) return;
+    let cancelled = false;
+    const email = session.user.email.trim().toLowerCase();
+    const expiry = selectionExpiryMs(selection);
+    const expiredAtBoot = expiry !== null && expiry <= Date.now();
+
+    const boot = async () => {
+      await Promise.resolve();
+      if (cancelled) return;
+      setViewState({ kind: "booting" });
+      setBooking(null);
+      setConfirmation(null);
+      setStep(1);
+      previousStepRef.current = 1;
+
+      const stored = readBookingDraft();
+      const expectedReturnFareId = returnFareId ?? "";
+      const matchesCurrent =
+        !!stored &&
+        stored.searchId === searchId &&
+        stored.itineraryId === itineraryId &&
+        (!explicitFareId || (stored.fareId ?? "") === explicitFareId) &&
+        (stored.returnItineraryId ?? "") === returnItineraryId &&
+        (stored.returnFareId ?? "") === expectedReturnFareId &&
+        (!stored.ownerEmail || stored.ownerEmail.toLowerCase() === email);
+      if (stored && !matchesCurrent) clearBookingDraft();
+
+      if (stored && matchesCurrent) {
+        const res = await apiFetch<Booking>(
+          `/api/bookings/${encodeURIComponent(stored.bookingId)}`,
+        );
+        if (cancelled) return;
+        if (res.status && res.data) {
+          const found = res.data;
+          if (found.status === "CONFIRMED") {
+            const resolvedFareId = found.itinerary?.fareId ?? stored.fareId ?? fareId;
+            const resolvedReturnFareId =
+              found.returnFareId ?? stored.returnFareId ?? returnFareId;
+            const resolvedReturnId =
+              found.returnItinerary?.id ?? stored.returnItineraryId ?? returnItineraryId;
+            writeBookingDraft({
+              bookingId: found.bookingId,
+              searchId,
+              itineraryId,
+              ...(resolvedFareId ? { fareId: resolvedFareId } : {}),
+              ...(resolvedReturnId ? { returnItineraryId: resolvedReturnId } : {}),
+              ...(resolvedReturnFareId ? { returnFareId: resolvedReturnFareId } : {}),
+              ownerEmail: email,
+              step: 4,
+              updatedAt: new Date().toISOString(),
+            });
+            setBooking(found);
+            setConfirmation(found.confirmation ?? null);
+            setStep(4);
+            previousStepRef.current = 4;
+            setViewState({ kind: "ready" });
+            return;
+          }
+          if (found.status === "EXPIRED") {
+            clearBookingDraft();
+            setViewState({
+              kind: "expired",
+              message: "Your fare hold expired before payment. Search again for current fares.",
+            });
+            return;
+          }
+          if (found.status !== "CANCELLED" && found.status !== "FAILED") {
+            const holdExpiry = parseExpiryMillis(found.holdExpiresAt);
+            if (holdExpiry !== null && holdExpiry <= Date.now()) {
+              clearBookingDraft();
+              setViewState({
+                kind: "expired",
+                message: "This fare hold has expired. Search again for current fares.",
+              });
+              return;
+            }
+            if (expiredAtBoot) {
+              clearBookingDraft();
+              setViewState({
+                kind: "expired",
+                message: "This search has expired. Search again for current fares.",
+              });
+              return;
+            }
+            const resolvedStep = resumeStep(found, stored.step);
+            const resolvedFareId = found.itinerary?.fareId ?? stored.fareId ?? fareId;
+            const resolvedReturnFareId =
+              found.returnFareId ?? stored.returnFareId ?? returnFareId;
+            const resolvedReturnId =
+              found.returnItinerary?.id ?? stored.returnItineraryId ?? returnItineraryId;
+            writeBookingDraft({
+              bookingId: found.bookingId,
+              searchId,
+              itineraryId,
+              ...(resolvedFareId ? { fareId: resolvedFareId } : {}),
+              ...(resolvedReturnId ? { returnItineraryId: resolvedReturnId } : {}),
+              ...(resolvedReturnFareId ? { returnFareId: resolvedReturnFareId } : {}),
+              ownerEmail: email,
+              step: resolvedStep,
+              updatedAt: new Date().toISOString(),
+            });
+            setBooking(found);
+            setConfirmation(found.confirmation ?? null);
+            setStep(resolvedStep);
+            previousStepRef.current = resolvedStep;
+            setViewState({ kind: "ready" });
+            return;
+          }
+          clearBookingDraft();
+        } else {
+          const failure = failureOf(res);
+          if (failure.kind === "auth") return;
+          if (failure.kind === "expired") {
+            clearBookingDraft();
+            setViewState({ kind: "expired", message: failure.message });
+            return;
+          }
+          if (failure.kind !== "not_found") {
+            setViewState({
+              kind: "error",
+              message: failure.message || "We couldn't load your saved booking draft.",
+            });
+            return;
+          }
+          clearBookingDraft();
+        }
+      }
+
+      if (expiredAtBoot) {
+        clearBookingDraft();
+        setViewState({
+          kind: "expired",
+          message: "This search has expired. Search again for current fares.",
+        });
+        return;
+      }
+
+      const idempotencyKey = getCreateIdempotencyKey(
+        `${searchId}|${itineraryId}|${fareId ?? ""}|${returnItineraryId}|${returnFareId ?? ""}`,
+      );
+      const res = await postJson<Booking>("/api/bookings", {
+        searchId,
+        itineraryId,
+        ...(fareId ? { fareId } : {}),
+        ...(returnItineraryId ? { returnItineraryId } : {}),
+        ...(returnItineraryId && returnFareId ? { returnFareId } : {}),
+        idempotencyKey,
+      });
+      if (cancelled) return;
+      if (res.status && res.data) {
+        const created = res.data;
+        const resolvedFareId = fareId ?? created.itinerary?.fareId;
+        const resolvedReturnFareId = created.returnFareId ?? returnFareId;
+        const resolvedReturnId =
+          created.returnItinerary?.id ?? returnItineraryId;
+        writeBookingDraft({
+          bookingId: created.bookingId,
+          searchId,
+          itineraryId,
+          ...(resolvedFareId ? { fareId: resolvedFareId } : {}),
+          ...(resolvedReturnId ? { returnItineraryId: resolvedReturnId } : {}),
+          ...(resolvedReturnFareId ? { returnFareId: resolvedReturnFareId } : {}),
+          ownerEmail: email,
+          step: 1,
+          updatedAt: new Date().toISOString(),
+        });
+        setBooking(created);
+        setConfirmation(created.confirmation ?? null);
+        setStep(1);
+        previousStepRef.current = 1;
+        setViewState({ kind: "ready" });
+        return;
+      }
+      const failure = failureOf(res);
+      if (failure.kind === "auth") return;
+      if (failure.kind === "expired") {
+        clearBookingDraft();
+        setViewState({ kind: "expired", message: failure.message });
+        return;
+      }
+      if (failure.kind === "not_found") {
+        clearBookingDraft();
+        setViewState({ kind: "invalid", message: failure.message });
+        return;
+      }
+      setViewState({
+        kind: "error",
+        message: failure.message || "We couldn't start your booking draft. Please try again.",
+      });
+    };
+
+    void boot();
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [bootstrapKey]);
+
+  useEffect(() => {
+    if (!booking || !session) return;
+    const stored = readBookingDraft();
+    if (!stored || stored.bookingId !== booking.bookingId) return;
+    if (stored.step === step) return;
+    writeBookingDraft({
+      ...stored,
+      step,
+      updatedAt: new Date().toISOString(),
+    });
+  }, [booking, step, session]);
+
+  useEffect(() => {
+    if (viewState.kind !== "ready") return;
+    if (previousStepRef.current === step) return;
+    previousStepRef.current = step;
+    stepHeadingRef.current?.focus();
+  }, [step, viewState.kind]);
+
+  const handleAuthRequired = useCallback(() => {
+    clearSession();
+    setBooking(null);
+    setConfirmation(null);
+    setViewState({ kind: "booting" });
+  }, []);
+
+  const handleExpired = useCallback((message?: string) => {
+    clearBookingDraft();
+    setBooking(null);
+    setConfirmation(null);
+    setStep(1);
+    previousStepRef.current = 1;
+    setViewState({
+      kind: "expired",
+      message:
+        message && message.trim()
+          ? message.trim()
+          : "This booking hold has expired. Search again for current fares.",
+    });
+  }, []);
+
+  const handleHoldExpired = useCallback(() => {
+    handleExpired("This fare hold has expired. Search again to pick up current fares.");
+  }, [handleExpired]);
+
+  const handleTravellersSaved = useCallback((updated: Booking) => {
+    setBooking(updated);
+    setConfirmation(updated.confirmation ?? null);
+    setStep(2);
+  }, []);
+
+  const handleAddOnsSaved = useCallback((updated: Booking) => {
+    setBooking(updated);
+    setStep(3);
+  }, []);
+
+  const handleConfirmed = useCallback((updated: Booking, confirmed?: Confirmation) => {
+    setBooking(updated);
+    setConfirmation(confirmed ?? updated.confirmation ?? null);
+    setStep(4);
+    setViewState({ kind: "ready" });
+  }, []);
+
+  const handleRetry = useCallback(() => {
+    setViewState({ kind: "booting" });
+    setBooking(null);
+    setConfirmation(null);
+    setStep(1);
+    previousStepRef.current = 1;
+    setRetryToken((token) => token + 1);
+  }, []);
+
+  const backToTravellers = useCallback(() => setStep(1), []);
+  const backToAddOns = useCallback(() => setStep(2), []);
+
+  if (!ready || selection === undefined) {
+    return <BookingSkeleton />;
+  }
+
+  if (!session) {
+    return <AuthGate selection={selection} />;
   }
 
   if (!selection) {
     return (
-      <div className="wrap min-h-[calc(100svh-70px)] py-16 md:py-20">
-        <div className="max-w-xl">
-          <p className="eyebrow text-clay">Booking</p>
-          <h1 className="mt-3 font-display text-[clamp(2.4rem,5vw,3.6rem)] leading-[1.02]">
-            No flight selected yet.
-          </h1>
-          <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
-            Pick a flight from the results page and it will appear here for review.
-          </p>
-          <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/#search-ticket" className={primaryButtonClass}>
-              Search flights <ArrowRightIcon className="h-4 w-4" />
-            </Link>
-            <Link href="/" className={secondaryButtonClass}>
-              Back to home
-            </Link>
-          </div>
-        </div>
-      </div>
+      <RecoveryScreen title="No flight selected yet." primaryLabel="Search flights">
+        <p>
+          Pick a flight from the search results and it will appear here for booking.
+        </p>
+      </RecoveryScreen>
     );
   }
 
-  const { query, outbound, returning } = selection;
-  const paxCount = query.adults + query.children + query.infants;
-  const cabinLabel = CABIN_OPTIONS.find((option) => option.value === query.cabin)?.label ?? "Economy";
-  const total = outbound.totalPrice.amount + (returning ? returning.totalPrice.amount : 0);
-  const currency = outbound.totalPrice.currency;
-  const outboundBreakdown = validBreakdown(outbound);
-  const returnBreakdown = returning ? validBreakdown(returning) : null;
-  const missingBreakdown =
-    !outboundBreakdown || (Boolean(returning) && !returnBreakdown);
-  const resultsHref = `/flights/search?${buildSearchParams(query).toString()}`;
+  const readyOutbound = selection.outbound;
+  const readySearchId = selection.searchId?.trim() || readyOutbound.searchId?.trim() || "";
+  if (!readyOutbound || !readySearchId) {
+    return (
+      <RecoveryScreen title="This selection can't be booked." primaryLabel="Choose a flight">
+        <p>
+          The saved flight is missing its search reference. Open the flight again from search
+          results so we can attach it to a live search session.
+        </p>
+      </RecoveryScreen>
+    );
+  }
+
+  if (viewState.kind === "expired") {
+    return (
+      <RecoveryScreen title="This fare is no longer held." primaryLabel="Search flights again">
+        <p>{viewState.message}</p>
+        <p>
+          Fares are held only while the search session and hold timer are live. Search again to
+          pick up current prices.
+        </p>
+      </RecoveryScreen>
+    );
+  }
+
+  if (viewState.kind === "invalid") {
+    return (
+      <RecoveryScreen title="This flight is no longer available." primaryLabel="Search flights again">
+        <p>{viewState.message}</p>
+      </RecoveryScreen>
+    );
+  }
+
+  if (viewState.kind === "error") {
+    return (
+      <RecoveryScreen
+        title="We couldn't start your booking."
+        onRetry={handleRetry}
+        primaryLabel="Search flights"
+      >
+        <p>{viewState.message}</p>
+        <p>Your selected flight is still saved in this browser while you retry.</p>
+      </RecoveryScreen>
+    );
+  }
+
+  if (viewState.kind === "booting" || !booking) {
+    return <BookingSkeleton />;
+  }
+
+  const returning = booking.returnItinerary ?? selection.returning ?? null;
+  const counts = {
+    adults: selection.query.adults,
+    children: selection.query.children,
+    infants: selection.query.infants,
+  };
+  const paxCount = counts.adults + counts.children + counts.infants;
+  const cabinLabel =
+    CABIN_OPTIONS.find((option) => option.value === selection.query.cabin)?.label ?? "Economy";
+  const paxNote = `${paxCount} ${pluralize(paxCount, "traveller")} · ${cabinLabel}`;
+  const resultsHref = `/flights/search?${buildSearchParams(selection.query).toString()}`;
+  const displayName =
+    [session.user.title, session.user.firstName, session.user.lastName]
+      .filter(Boolean)
+      .join(" ") || session.user.email;
+  const isConfirmedBooking = booking.status === "CONFIRMED";
+  const copy = STEP_COPY[step];
 
   return (
     <div className="wrap min-h-[calc(100svh-70px)] py-10 md:py-14">
@@ -215,151 +597,87 @@ export function BookingView() {
         <ArrowLeftIcon className="h-4 w-4" /> Back to results
       </Link>
 
-      <p className="eyebrow mt-5 text-clay">Passenger details</p>
-      <h1 className="mt-2 font-display text-[clamp(2.3rem,4.6vw,3.3rem)] leading-[1.02] tracking-[-0.01em]">
-        Review your trip.
+      <p className="eyebrow mt-5 text-clay">Booking</p>
+      <h1 className="mt-2 min-h-[2.04em] font-display text-[clamp(2.3rem,4.6vw,3.3rem)] leading-[1.02] tracking-[-0.01em]">
+        {isConfirmedBooking ? "Your booking is confirmed." : "Complete your booking."}
       </h1>
       <p className="mt-3 max-w-2xl text-[14.5px] leading-relaxed text-ink-soft">
-        Check the flights you picked, then add the lead passenger. Online booking and payment
-        aren&apos;t open yet, so nothing is submitted or charged in this preview.
+        Booking as <span className="font-bold text-ink">{displayName}</span>.{" "}
+        {isConfirmedBooking
+          ? "Keep your PNR and invoice for your records."
+          : booking.sampleData === false
+            ? "Fares are issued by the booking service; payment runs through the selected method."
+            : "Sample inventory from Uddol's preview build — payment runs in demo mode and takes no real money."}
       </p>
 
+      <StepFolio current={step} />
+
       <div className="mt-8 grid gap-7 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <div className="space-y-4">
-          <ItinerarySummary label="Outbound" itinerary={outbound} />
-          {returning && <ItinerarySummary label="Return" itinerary={returning} />}
-
-          <div className="rounded-2xl border border-marigold-deep/50 bg-marigold-soft/60 p-4 text-[13px] leading-relaxed text-ink">
-            <span className="font-extrabold">Online booking isn&apos;t connected yet.</span> These
-            are sample fares from Uddol&apos;s preview inventory; passenger details and payment will
-            open once online booking is live.
-          </div>
-
-          <form
-            className="rounded-2xl border border-line bg-paper-soft p-5 md:p-6"
-            onSubmit={(event) => event.preventDefault()}
-          >
-            <h2 className="text-[15px] font-extrabold">Lead passenger</h2>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2">
-              <div>
-                <label htmlFor="book-first" className={labelClass}>
-                  First name
-                </label>
-                <input
-                  id="book-first"
-                  name="firstName"
-                  type="text"
-                  autoComplete="given-name"
-                  defaultValue={ready ? (session?.user.firstName ?? "") : ""}
-                  placeholder="Given name"
-                  className={inputClass}
-                />
-              </div>
-              <div>
-                <label htmlFor="book-last" className={labelClass}>
-                  Last name
-                </label>
-                <input
-                  id="book-last"
-                  name="lastName"
-                  type="text"
-                  autoComplete="family-name"
-                  defaultValue={ready ? (session?.user.lastName ?? "") : ""}
-                  placeholder="Surname"
-                  className={inputClass}
-                />
-              </div>
-              <div>
-                <label htmlFor="book-email" className={labelClass}>
-                  Email address
-                </label>
-                <input
-                  id="book-email"
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  inputMode="email"
-                  defaultValue={ready ? (session?.user.email ?? "") : ""}
-                  placeholder="For the e-ticket"
-                  className={inputClass}
-                />
-              </div>
-              <div>
-                <label htmlFor="book-phone" className={labelClass}>
-                  Mobile number
-                </label>
-                <input
-                  id="book-phone"
-                  name="phone"
-                  type="tel"
-                  autoComplete="tel"
-                  inputMode="tel"
-                  placeholder="+880 1XXXXXXXXX"
-                  className={inputClass}
-                />
-              </div>
-            </div>
-            <button
-              type="button"
-              disabled
-              aria-describedby="booking-unavailable"
-              className={`${primaryButtonClass} mt-5 w-full sm:w-auto`}
+        <section aria-labelledby="booking-step-title" className="min-w-0">
+          <div className="mb-5">
+            <p className="eyebrow text-clay">{copy.eyebrow}</p>
+            <h2
+              id="booking-step-title"
+              ref={stepHeadingRef}
+              tabIndex={-1}
+              className="mt-2 font-display text-[clamp(1.8rem,3.4vw,2.4rem)] leading-[1.05] focus:outline-none"
             >
-              Continue to payment
-              <ArrowRightIcon className="h-4 w-4" />
-            </button>
-            <p id="booking-unavailable" className="mt-2 text-[12.5px] leading-relaxed text-ink-soft">
-              Online booking isn&apos;t open yet. This preview cannot take payment or issue tickets.
+              {copy.title}
+            </h2>
+            <p className="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-ink-soft">
+              {copy.description}
             </p>
-          </form>
-        </div>
-
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <div className="rounded-2xl border border-ink/80 bg-paper-soft p-5 shadow-[4px_4px_0_0_var(--color-ink)]">
-            <p className="eyebrow text-ink-soft">Fare summary</p>
-            <p className="mt-2 font-display text-[34px] leading-none">
-              {formatMoney(total, currency)}
-            </p>
-            <p className="mt-1.5 text-[12px] text-ink-soft">
-              {paxCount} {pluralize(paxCount, "traveller")} · {cabinLabel}
-            </p>
-            <div className="dashed-rule my-4" />
-            <dl className="space-y-2 text-[13px]">
-              <div className="flex justify-between gap-3">
-                <dt className="text-ink-soft">Outbound</dt>
-                <dd className="font-semibold">
-                  {formatMoney(outbound.totalPrice.amount, currency)}
-                </dd>
-              </div>
-              {outboundBreakdown && <BreakdownRows breakdown={outboundBreakdown} />}
-              {returning && (
-                <div className="flex justify-between gap-3">
-                  <dt className="text-ink-soft">Return</dt>
-                  <dd className="font-semibold">
-                    {formatMoney(returning.totalPrice.amount, currency)}
-                  </dd>
-                </div>
-              )}
-              {returning && returnBreakdown && <BreakdownRows breakdown={returnBreakdown} />}
-              <div className="border-t border-line pt-2">
-                <div className="flex justify-between gap-3">
-                  <dt className="font-extrabold text-ink">Total payable</dt>
-                  <dd className="font-extrabold text-ink">{formatMoney(total, currency)}</dd>
-                </div>
-              </div>
-            </dl>
-            {missingBreakdown && (
-              <p className="mt-3 text-[11.5px] leading-relaxed text-ink-soft">
-                Per-passenger breakdown isn&apos;t available for{" "}
-                {outboundBreakdown || returnBreakdown ? "every fare" : "these fares"}.
-              </p>
-            )}
-            <div className="mt-5 flex items-start gap-2 rounded-xl bg-paper p-3 text-[11.5px] leading-relaxed text-ink-soft">
-              <ShieldIcon className="mt-0.5 h-4 w-4 shrink-0 text-moss" />
-              Sample fare for this preview build — not a ticket and not charged.
-            </div>
           </div>
-        </aside>
+
+          {step === 1 && (
+            <StepTravellers
+              booking={booking}
+              session={session}
+              counts={counts}
+              onContinue={handleTravellersSaved}
+              onExpired={handleExpired}
+              onAuthRequired={handleAuthRequired}
+            />
+          )}
+          {step === 2 && (
+            <StepAddOns
+              booking={booking}
+              onContinue={handleAddOnsSaved}
+              onBack={backToTravellers}
+              onExpired={handleExpired}
+              onAuthRequired={handleAuthRequired}
+            />
+          )}
+          {step === 3 && (
+            <StepPayment
+              booking={booking}
+              resultsHref={resultsHref}
+              fareId={fareId ?? null}
+              onBack={backToAddOns}
+              onConfirmed={handleConfirmed}
+              onExpired={handleExpired}
+              onAuthRequired={handleAuthRequired}
+            />
+          )}
+          {step === 4 && (
+            <StepConfirmation
+              booking={booking}
+              confirmation={confirmation}
+              returning={returning}
+              onAuthRequired={handleAuthRequired}
+            />
+          )}
+        </section>
+
+        <BookingSidebar
+          outbound={readyOutbound}
+          returning={returning}
+          booking={booking}
+          paxNote={paxNote}
+          confirmed={isConfirmedBooking}
+          showItinerary={step !== 4}
+          onHoldExpired={handleHoldExpired}
+        />
       </div>
     </div>
   );
